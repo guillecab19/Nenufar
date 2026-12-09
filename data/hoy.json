@@ -1,6 +1,673 @@
 {
-  "generado": "2026-12-09T00:57:30+00:00",
+  "generado": "2026-12-09T07:50:16+00:00",
   "notas": [
+    {
+      "id": "f5057674b758",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "idioma_original": "en",
+      "titulo": "The New York Times demanda a SpaceX por usar sus noticias en Grok",
+      "resumen": [
+        "The New York Times demandó a SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.",
+        "Sostiene que Grok usó sus artículos para entrenarse y funcionar, y que reproduce textos casi literales que le quitan tráfico y suscripciones.",
+        "Es su última acción legal contra empresas de IA, después de las demandas a OpenAI, Microsoft y Perplexity."
+      ],
+      "texto": [
+        "La última ofensiva legal del diario contra empresas de IA llega después de las demandas contra OpenAI, Microsoft y Perplexity.",
+        "The New York Times demanda a SpaceX, la empresa de Elon Musk, por infracción de derechos de autor: afirma que la compañía usó ilegalmente sus artículos para entrenar y hacer funcionar a su chatbot de IA, Grok.",
+        "La demanda, presentada el lunes en un tribunal federal de San Francisco, dice que SpaceX promociona a Grok como fuente de noticias y asegura que el chatbot regurgita o “parafrasea de cerca” contenido del Times. Incluye ejemplos de Grok reproduciendo fragmentos textuales de artículos del diario, lo que, según el Times, desvía tráfico de su sitio y reduce la demanda de suscripciones.",
+        "Si las personas pueden acceder a su contenido sin pagar ni visitar directamente el sitio, “muchas lo harán”, sostiene la demanda.",
+        "Pese a que existe un “mercado bien establecido” de licencias de contenido que le genera al grupo millones de dólares por año, el Times afirma que SpaceX no pidió permiso ni lo compensó por usar su material. La “infracción sistemática amenaza a The Times y a toda la industria editorial de noticias”, dice la demanda.",
+        "Es la más reciente de una serie de acciones legales de The New York Times contra empresas de IA por el uso de su material protegido para entrenar y hacer funcionar modelos. En 2023 demandó a Microsoft y OpenAI por infracción de derechos de autor, y hace un año demandó a Perplexity por producir copias “textuales” de su trabajo. El mes pasado, junto con otras publicaciones, demandó a la empresa que desarrolla el navegador Brave por extraer contenido con IA y saltear muros de pago.",
+        "El caso se suma a una ola más amplia de reclamos de titulares de derechos —autores, editoriales musicales y medios— contra empresas de IA que usan su material para entrenar modelos. La mayoría de los casos sigue en curso, aunque el año pasado Anthropic aceptó pagar 1.500 millones de dólares a autores en un acuerdo histórico, sin admitir culpa."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-08T06:35:34-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "derechos de autor",
+        "Grok",
+        "medios"
+      ],
+      "grupo": [
+        {
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "publicada": "2026-12-08T19:22:29+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2856f9b624bb",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "idioma_original": "en",
+      "titulo": "Los autos nuevos subirán de precio porque los centros de datos de IA acaparan los chips",
+      "resumen": [
+        "Según la consultora Mobility Global, citada por The Wall Street Journal, un auto nuevo costará en promedio 300 dólares más en 2027.",
+        "Las automotrices compiten con las tecnológicas por chips escasos, sobre todo de memoria, y los proveedores priorizan a los centros de datos.",
+        "Subaru tuvo que frenar su fábrica en Estados Unidos varios días en octubre y noviembre."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+      "publicada": "2026-12-08T17:53:05+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "chips",
+        "autos",
+        "centros de datos"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "27eba2d9ee06",
+      "tema": "dis",
+      "fuente": "Creative Bloq",
+      "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
+      "idioma_original": "en",
+      "titulo": "Cómo hizo Disney el corto Lilo & Scratch con una nueva técnica de animación híbrida",
+      "resumen": [
+        "Lilo & Scratch, el primer corto de cine de Walt Disney Animation Studios en cinco años, se proyecta antes de la película Hexed.",
+        "Los personajes son modelos 3D con aspecto 2D, combinados con fondos pintados en acuarela, algunos reutilizados del filme de 2002.",
+        "Videos de pruebas internas muestran cómo se animaron las expresiones de Lilo y la transformación de Stitch."
+      ],
+      "texto": [
+        "Mientras Hexed fracasa en taquilla, la película también nos da una primera muestra de una prometedora técnica de animación de Disney que podría ayudar al estudio a evitar futuras acusaciones de que sus personajes sufren el “síndrome de la misma cara”.",
+        "Antes de la película principal se proyecta, junto con Hexed, Lilo & Scratch, el primer cortometraje para cines de Walt Disney Animation Studios en cinco años. Escrito y dirigido por Fawn Veerasunthorn y Malcon Pierce, muestra al querido alienígena azul Stitch teniendo que lidiar con la llegada de un gato travieso llamado Scratch.",
+        "El corto se parece mucho al Lilo & Stitch original de 2002, pero Disney usó un nuevo enfoque de animación híbrida. Algunos elementos, incluidos parte de los fondos, se pintaron a mano como en aquella época, pero los personajes principales, entre ellos Lilo y Stitch, son modelos 3D, como se ve en el material detrás de escena.",
+        "Hector Abraham es rigger de personajes en Walt Disney Animation Studios y antes trabajó en la saga Spider-Verse de Sony. En una publicación de Instagram comparte una prueba temprana de expresiones faciales de Lilo, que se usó para explorar su rango de movimiento y las formas estilizadas de su boca.",
+        "Como los largometrajes de animación de Disney de los últimos 15 años, Lilo & Scratch se hizo con animación por computadora a partir de modelos 3D, pero estos se combinan con elementos dibujados a mano, como en Gatto, de Pixar.",
+        "Hector también compartió una prueba aún más temprana de Stitch, que explora su transformación a su forma alienígena. El modelo de Stitch lo creó Nicole Padilha, y el supervisor de animación Henry Sanchez animó la prueba en Maya.",
+        "Disney dice que alrededor del 25 % de los fondos de Lilo & Scratch son pinturas en acuarela reutilizadas del Lilo & Stitch original, mientras que artistas como Tia Kratter y Larry Wu crearon más de una docena de fondos nuevos. Algunos se pintaron digitalmente en Photoshop para que parecieran acuarelas y otros se pintaron a mano sobre papel.",
+        "Este nuevo proceso permite a los animadores de Disney aplicar distintos estilos artísticos a modelos 3D, reemplazando el estilo realista 3D que popularizó Pixar sin perder la eficiencia de la animación por computadora basada en modelos 3D, que permite ajustar e intercambiar escenarios, personajes y objetos cuando hay cambios, algo que en la animación tradicional dibujada a mano podría requerir redibujar todo.",
+        "El director creativo Jared Bush dijo que, a partir de Clay en 2028, todas las nuevas películas originales de animación de Disney se verán “radicalmente distintas” entre sí. Eso podría convertir a Hexed en la última película original con el aspecto 3D de Disney que conocemos. Mientras respeten los principios de animación de Disney, a mí me parece bien.",
+        "Lilo & Scratch se proyecta ahora en cines junto con Hexed. Maia Kealoha pone la voz de Lilo, repitiendo su papel de la versión live action de Lilo & Stitch de 2025, mientras que Chris Sanders, como siempre, le pone la voz a Stitch."
+      ],
+      "imagen": "https://cdn.mos.cms.futurecdn.net/ZvngBkB6mDzWDdgGuhbwgS-1920-80.jpg",
+      "publicada": "2026-12-08T09:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "animación",
+        "Disney",
+        "3D"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "cb8e3cafb7a6",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-in-london-for-exhibition-of-saws/",
+      "idioma_original": "en",
+      "titulo": "Spazio Leone replica una galería veneciana en Londres para una muestra de serruchos",
+      "resumen": [
+        "La galería Spazio Leone y Jasper Morrison Studio presentan en Londres una exposición de 11 serruchos antiguos que se vio antes en Venecia.",
+        "Para mostrarla, construyeron dentro del local una réplica exacta de la galería de Giorgio Mastinu, con las mismas medidas, pintura y clavos.",
+        "El título homenajea una muestra de hoces que curó Enzo Mari en 1989; se puede visitar del 5 al 19 de diciembre."
+      ],
+      "texto": [
+        "La galería de diseño coleccionable Spazio Leone y Jasper Morrison Studio presentaron ¿Por qué una exposición de serruchos?, una instalación de serruchos de mano dentro de una galería en miniatura montada en el showroom londinense de Spazio Leone.",
+        "La exposición se mostró por primera vez en la Giorgio Mastinu Gallery de Venecia en febrero de este año y presenta 11 serruchos antiguos.",
+        "Entre las piezas exhibidas hay un serrucho con forma de pistola y un serrucho en miniatura que parece un pincel.",
+        "Titulada en italiano Perché una mostra di seghe? (¿Por qué una exposición de serruchos?), la instalación es un guiño a una exposición del diseñador italiano Enzo Mari.",
+        "En 1989, Mari curó una exposición de unas cuarenta hoces, titulada Perchè una mostra di falci?, en la Danese Gallery de Milán.",
+        "Junto con Jasper Morrison Studio y el estudio creativo veneciano Lorenzo Mason Studio, el fundador de Spazio Leone, Gennaro Leone, llevó a Londres la exposición de la Giorgio Mastinu Gallery.",
+        "“¿Por qué una exposición de serruchos? Creo que es una forma de intentar reconectar a la gente con el uso de las herramientas”, dijo Leone a Dezeen.",
+        "“Visité la galería de Giorgio Mastinu y estaba mostrando esto. Durante años estuvo coleccionando serruchos; me encantó y quise traerlo a Londres.”",
+        "Sin embargo, presentar los serruchos fue un problema dentro de Spazio Leone, un espacio que no fue pensado para exhibir muestras en sus paredes.",
+        "En cambio, Leone decidió crear una réplica directa del espacio de exposición de Venecia, con una galería duplicada diseñada y producida por Jasper Morrison Studio.",
+        "“Esta es en realidad la galería [de Giorgio Mastinu]”, explicó Leone. “Tomamos el plano y la construimos exactamente como es en Venecia: las mismas medidas, la misma altura, la misma pintura, los mismos clavos.”",
+        "“Permite que el visitante se transporte realmente a Venecia”, agregó.",
+        "Como la de Venecia, la galería dentro de la galería de Londres también tiene una mesa celeste pálido, un tono que eligió la diseñadora Nathalie du Pasquier para una exposición de su obra en Venecia.",
+        "Además de replicar la galería, los creadores duplicaron el catálogo de la muestra de Venecia, que incluía aportes de diseñadores como Morrison y Martino Gamper.",
+        "“El catálogo también es una reproducción del catálogo original de la muestra”, dijo a Dezeen Simone Spinazzè, de Lorenzo Mason Studio.",
+        "“Lo imprimimos con la plancha original del catálogo original.”",
+        "Además de la muestra de serruchos, Spazio Leone presenta una selección de piezas de archivo que, según la galería, “comparten el espíritu y los principios de diseño de los artistas cuyas ideas inspiran la exposición”.",
+        "“Es realmente la misma sensación que en Venecia y, además, la comunidad se parece mucho a la que tenemos en Venecia”, concluyó.",
+        "Las exposiciones centradas en un solo tipo de producto o herramienta se volvieron populares en los últimos años. A comienzos de este año, la galería de diseño danesa Tableau curó una exposición de tazas, mientras que estudiantes del RCA diseñaron asientos para One Tool, One Stool durante el London Design Festival.",
+        "¿Por qué una exposición de serruchos? se presenta del 5 al 19 de diciembre en Spazio Leone, Londres."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
+      "publicada": "2026-12-09T06:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "exposiciones",
+        "diseño",
+        "herramientas"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "e5ff0522b066",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
+      "idioma_original": "en",
+      "titulo": "Lore Supreme, la bola de disco gigante que se volvió viral en la semana del arte de Miami",
+      "resumen": [
+        "El artista Christopher Joshua Benton y el estudio Cutwork instalaron en Faena Beach una bola de disco gigante “parcialmente estrellada”.",
+        "Los paneles faltantes dibujan un mapa de África, el Caribe y América Latina según su influencia en la música de Miami.",
+        "Por dentro tenía un sistema de sonido de club y fue sede de recitales y fiestas; sus materiales se reciclarán tras el desmontaje."
+      ],
+      "texto": [
+        "El artista Christopher Joshua Benton trabajó con el estudio de arquitectura Cutwork para crear Lore Supreme, la instalación con forma de bola de disco que se volvió viral durante la semana del arte de Miami, inspirada en la migración global de la música de club negra.",
+        "Lore Supreme quedó “parcialmente estrellada” sobre Faena Beach, según el diseñador principal de Cutwork, Liam Siminowicz.",
+        "La instalación fue el resultado de un mes de inmersión de Benton en la escena musical de Miami, que incluyó sesiones de relatos, clases de danza afrocubana e investigación sobre la historia musical de la ciudad.",
+        "Durante la semana del arte de Miami de este año atrajo atención viral en internet como escenario de presentaciones musicales, sets de DJ a la madrugada y fiestas de baile.",
+        "“Nuestro objetivo siempre fue hablar con la comunidad de Miami y no en su nombre: que el proyecto haya sido tan bien recibido por la diáspora de aquí nos dio una sensación de ‘misión cumplida’”, dijo Benton a Dezeen.",
+        "El exterior de Lore Supreme estaba cubierto de placas cuadradas de acero inoxidable pulido espejo de 20 por 20 centímetros, mientras que su estructura y su sistema de sonido “de nivel club” quedaban ocultos en el interior, con acceso por una puerta de servicio escondida.",
+        "La ausencia de paneles formaba un mapa, orientado para mostrar los continentes africano, caribeño y latinoamericano “en proporción a su influencia musical en la ciudad”, según Siminowicz.",
+        "“Miami tiene una historia particular con la música disco y es uno de sus lugares de origen”, dijo Benton. “La disco es música negra inspirada en el funk, el R&B y las secciones rítmicas de gente de las Bahamas.”",
+        "“Una gran parte de este proyecto es dar testimonio de la naturaleza afrodiaspórica de las músicas de club globales y de cómo los flujos migratorios influyeron en la alquimia especial de géneros musicales que hace única a Miami.”",
+        "“Yuxtaponer la bola de disco con un mapa poéticamente improvisado es intuitivo y resalta formas específicas de circulación desde África, el Caribe y América Central y del Sur”, continuó.",
+        "Para hacer posible la instalación, junto con la empresa de fabricación PRG, el equipo tuvo en cuenta elementos como la costa activa, una base de arena y los vientos costeros de Miami Beach.",
+        "Se construyó principalmente con una estructura de cimentación enterrada en el suelo y una estructura modular de tres partes. Se prefabricó durante tres meses y constaba de un marco portante principal, una grilla secundaria más liviana y la piel cinética.",
+        "Su superestructura pesaba en total 50.000 libras, y hicieron falta 30 montajistas, operadores de maquinaria pesada y terminadores de metal para ensamblar sus partes.",
+        "En el interior, el equipo instaló un sistema de parlantes Funktion-One, la misma marca que se usa en el club Berghain de Berlín.",
+        "Sus 7.000 escamas metálicas se fijaron a la estructura de forma independiente y vibraban levemente con el viento.",
+        "“Lo central del concepto es activar la obra todas las noches, acercando lo mejor del talento local de Miami a la comunidad artística global”, dijo Benton. “Es una invitación a bailar.”",
+        "Lore Supreme formó parte de la programación de Faena Art. La organización dijo a Dezeen que sus metales y materiales se desarmarían y reciclarían para reutilizarse en otros proyectos tras su desmontaje, el 6 de diciembre.",
+        "La semana del arte de Miami se desarrolla en toda la ciudad del 30 de noviembre al 6 de diciembre."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_sq-1-1024x1024.jpg",
+      "publicada": "2026-12-08T06:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "instalación",
+        "Miami",
+        "música"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "13b896beff3a",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
+      "idioma_original": "en",
+      "titulo": "La nueva ecuación de crecimiento del consumo masivo: escala global, relevancia local",
+      "resumen": [
+        "El descubrimiento de productos pasa de la góndola a las redes sociales y a las plataformas de IA.",
+        "En ese cambio, las marcas locales les están ganando en relevancia a las grandes empresas globales de consumo masivo.",
+        "McKinsey propone que estas aprendan de tres tipos de ganadores locales y de la mirada de un CEO global."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-09T07:47:02.065161+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "consumo masivo",
+        "marcas",
+        "estrategia"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "cc7b7f8164c3",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217/",
+      "idioma_original": "en",
+      "titulo": "Cómo la directora de casting de Wild Horse Nine llegó a John Malkovich",
+      "resumen": [
+        "En las Craft Roundtables de IndieWire, la directora de casting Sarah Finn contó cómo eligió a Malkovich para Wild Horse Nine.",
+        "Explicó que su trabajo empieza años antes, siguiendo la carrera de los actores, desde The Killing Fields hasta De ratones y hombres.",
+        "Como él no había hecho papeles tan vulnerables y cálidos, buscó entrevistas donde mostrara ese lado."
+      ],
+      "texto": [
+        "Al ver una actuación como la de John Malkovich en Wild Horse Nine, cuesta imaginar a otro actor en el papel. Pero aunque la unión entre un actor y un guion pueda parecer escrita en las estrellas, en realidad es el resultado de años de trabajo de una directora de casting talentosa.",
+        "Durante las recientes Craft Roundtables de IndieWire, Sarah Finn, directora de casting de Wild Horse Nine, repasó el largo camino que la llevó a Malkovich. Explicó que su trabajo a veces empieza años o décadas antes de aceptar un encargo, porque siempre sigue la carrera de los actores y los ve desarrollar su oficio.",
+        "“Construimos sobre nuestro conocimiento a lo largo de toda la carrera”, dijo Finn. “En mi caso, creo que vi a John por primera vez en The Killing Fields. Fue hace muchísimos años. Y después empezás a mirar trabajos suyos como Con Air, que es mucho más conocido para el público, o En la línea de fuego. Pero en contraste con eso, también pensé en su actuación en De ratones y hombres como Lenny. Y en todo el trabajo muy gracioso que hizo.”",
+        "Finn luego fue más a fondo y miró varias entrevistas que Malkovich dio a lo largo de los años, lo que le permitió identificar aspectos de su personalidad que no habían tenido oportunidad de aparecer en papeles anteriores.",
+        "“Y entonces busqué entrevistas. Porque una de las preguntas que habían surgido era que, hasta ese momento, él no había hecho papeles tan vulnerables y cálidos”, dijo. “Y ahí es donde somos detectives, buscadores de tesoros: buscamos todos esos detalles que nos ayudan a pintar el cuadro. Y encontré algunos momentos hermosos de él, sin guardia, en entrevistas. Y dije: ‘¡Eso! Eso es exactamente lo que quiero mostrar’.”"
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7982.jpg?w=650",
+      "publicada": "2026-12-09T01:00:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "casting",
+        "John Malkovich",
+        "actuación"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "243f1b75bc8a",
+      "tema": "tec",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/audiencia-granada-ha-condenado-a-mujer-a-pagar-231-000-euros-apagado-incendio-que-ella-provoco",
+      "idioma_original": "es",
+      "titulo": "Condenan a una mujer en Granada a pagar 231.000 euros por apagar el incendio que provocó",
+      "resumen": [
+        "Una mujer que quemaba restos de poda sin permiso en Gorafe provocó un incendio que arrasó 122 hectáreas.",
+        "La Audiencia de Granada confirmó la condena por incendio forestal por imprudencia grave: nueve meses de cárcel e indemnizaciones.",
+        "Deberá pagar 231.013 euros a la Junta de Andalucía por la extinción, casi 1.894 euros por hectárea quemada."
+      ],
+      "texto": [
+        "Quemar los restos de poda en el campo es una práctica sumamente antigua, pero el problema es que un mal control del fuego puede provocar un incendio forestal. Esto mismo es lo que le ocurrió a una mujer granadina que provocó en el año 2021 de forma imprudente en Gorafe un incendio forestal que derivó en una factura de más de 230.000 euros para apagarlo. Ahora la Audiencia Provincial de Granada le ha obligado a pagarlo.",
+        "¿Qué ha pasado? Tal y como recoge Granada Hoy, nos tenemos que ir hasta octubre de 2022 en el paraje Fuente Mimbre, dentro del término municipal de Gorafe. Aquí la condenada prendió varias hogueras en su finca para deshacerse de restos de poda de sus olivos, pero no contaba con los permisos para usar fuego, y tampoco adoptó las precauciones necesarias para evitar que las llamas se descontrolaran.",
+        "El resultado fue el más desafortunado, puesto que las llamas comenzaron a expandirse rápidamente en el terreno seco y se saltaron los límites de la parcela, haciendo que se calcinaran 122 hectáreas.",
+        "La condena. La sentencia no se queda en una sanción administrativa, sino que el tribunal considera los hechos constitutivos de un delito de incendio forestal por imprudencia grave, y mantiene las penas que ya le habían sido impuestas por otro tribunal de menor rango.",
+        "En este caso deberá enfrentar nueve meses de cárcel, indemnizar a sus vecinos con 4.636 euros y también pagar 231.013 euros a favor de la Junta de Andalucía para cubrir el despliegue que hizo falta para sofocar el fuego. En total, el desembolso supera los 235.000 euros.",
+        "Un incendio no sale gratis. Por desgracia, en los últimos años son muchos los incendios forestales que hemos tenido que ver en nuestro país, y casi siempre tenemos en mente el gran desembolso de recursos que se tiene que invertir para evitar su expansión. En este caso tenemos una estimación de lo que cuesta, puesto que si dividimos la factura de la Junta entre las 122 hectáreas arrasadas en Fuente Mimbre, el coste de extinción roza los 1.894 euros por cada hectárea quemada.",
+        "Detrás de esa cifra está la maquinaria que se activa en cuanto un fuego se escapa del control, como por ejemplo la movilización de brigadas especializadas, vehículos autobomba, la coordinación técnica e incluso los medios aéreos que pueden disparar la factura rápidamente. Y cuando detrás del fuego hay alguien que lo haya provocado, la Administración no duda en reclamarlo por vía judicial.",
+        "El peligro de ciertas prácticas. Aunque el hecho de encender una hoguera en el campo para quemar los rastrojos tras talar los olivos es algo que se ha hecho toda la vida, la verdad es que poco a poco vemos que cada vez es más peligroso. Y es que basta un cambio repentino de viento o una brasa mal vigilada para convertir una quema doméstica en un incendio de más de un centenar de hectáreas.",
+        "En el plano jurídico, además, no hace falta intención alguna de causar daño para acabar condenado por lo penal. En el delito de incendio forestal por imprudencia grave basta con concurrir en dos fallos elementales que aquí se dieron a la vez: no contar con la autorización de la administración y omitir las medidas básicas de seguridad y contención."
+      ],
+      "imagen": "https://i.blogs.es/f4c5b6/incendio-forestall/1024_2000.jpeg",
+      "publicada": "2026-12-09T08:22:13+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "incendios forestales",
+        "justicia",
+        "Granada"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "df83f370b90a",
+      "tema": "neg",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/movilidad/china-lleva-anos-intentando-plantar-cara-a-airbus-boeing-comac-acaba-sumar-200-pedidos",
+      "idioma_original": "es",
+      "titulo": "El avión chino C919 de COMAC suma más de 200 pedidos para competir con Airbus y Boeing",
+      "resumen": [
+        "COMAC consiguió 210 pedidos del C919 en el salón aeronáutico de Zhuhai, todos de compradores chinos.",
+        "Su gran problema es fabricar: en 2025 entregó 16 aviones frente a un objetivo de 75, en parte por los controles de EE. UU. a los motores.",
+        "Todavía no tiene la certificación de los reguladores europeo y estadounidense, pero cuenta con el enorme mercado interno chino."
+      ],
+      "texto": [
+        "Viajemos mucho o poco, si alguna vez hemos subido a un avión comercial, es muy probable que lo hayamos hecho a bordo de un Airbus o un Boeing. Ambos fabricantes concentran cerca del 80% de la flota comercial mundial en servicio. Su dominio es todavía más pronunciado en el segmento de los reactores de pasillo único, donde las familias A320 y 737, habituales en los trayectos de corta y media distancia, representan más del 90% de la flota de este segmento. Hacerse un hueco en ese mercado no es precisamente sencillo.",
+        "China aspira a tener un papel protagonista en esta industria, y para entender el alcance de su apuesta tenemos que remontarnos a 2008. Fue entonces cuando se fundó COMAC (Commercial Aircraft Corporation of China), el fabricante estatal responsable del C919, un avión concebido para competir con modelos como el Airbus A320neo y el Boeing 737 MAX 8. Desde entonces, el país ha conseguido que varias de sus aerolíneas incorporen a sus flotas un avión de desarrollo nacional. Esta semana, en el salón aeronáutico de Zhuhai, la compañía ha dado un nuevo paso en esa dirección.",
+        "Según recoge Xinhua, COMAC ha conseguido 210 pedidos del C919 durante la feria, todos ellos procedentes de compradores chinos. Air China y Sichuan Airlines han encargado 20 unidades cada una de la variante diseñada para operar en aeropuertos de gran altitud, mientras que Donghai Group ha solicitado otros 20 aviones. El grueso de las compras procede de dos empresas de arrendamiento de aeronaves: SPDB Financial Leasing, con 100 unidades, y BOC Financial Leasing, con 50. Esta última también ha encargado diez C909, un avión regional del mismo fabricante, lo que eleva a 220 el total de pedidos en firme, según Reuters.",
+        "El C919 ya tiene un recorrido comercial que nos permite ir más allá de las especificaciones sobre el papel. El modelo básico está diseñado para transportar entre 158 y 192 pasajeros y ofrece una autonomía de entre 4.075 y 5.555 kilómetros, según la versión. Desde su estreno comercial en mayo de 2023 hasta mediados de octubre de 2026, había transportado a más de 8,4 millones de pasajeros y prestado servicio en 27 ciudades, según COMAC. El pasado agosto también estrenó su primera ruta comercial internacional regular, operada por Air China entre Pekín y Ulán Bator, en Mongolia.",
+        "Conseguir compradores es solo una parte del negocio aeronáutico. La otra pasa por disponer de una capacidad industrial suficiente para responder a la demanda, y ahí encontramos una de las grandes diferencias entre COMAC y sus competidores. En 2025, el fabricante chino entregó 16 C919 frente a un objetivo inicial de 75 unidades, según datos de Cirium recogidos por Reuters. Ese mismo año, Airbus entregó 607 aviones de la familia A320 y Boeing, otros 447 de la familia 737. Las dificultades persisten en 2026: según Cirium, las tres principales aerolíneas estatales chinas habían recibido hasta el 7 de diciembre solo 12 de los 33 C919 que esperaban este año.",
+        "Parte de las dificultades tiene que ver con la cadena de suministro. Como ya contamos en Xataka, aunque el C919 es un avión de desarrollo chino, incorpora componentes de numerosos proveedores extranjeros. Entre ellos destacan los motores LEAP-1C de CFM International, una empresa conjunta de la estadounidense GE Aerospace y la francesa Safran. Según Reuters, los controles estadounidenses a la exportación de estos motores han contribuido a las dificultades de entrega del C919 en 2026. China trabaja en una alternativa de desarrollo nacional, el CJ-1000A, que todavía no está en servicio comercial.",
+        "La expansión internacional también plantea barreras regulatorias. Aunque el C919 cuenta con la certificación de las autoridades aeronáuticas chinas y ya opera vuelos internacionales, todavía no ha obtenido la de la Agencia de la Unión Europea para la Seguridad Aérea (EASA) ni la de la Administración Federal de Aviación (FAA) de Estados Unidos. En enero de 2026, el regulador europeo confirmó que había realizado vuelos de prueba como parte del proceso de validación. La certificación europea facilitaría el acceso a otros mercados, pero todavía no hay una fecha confirmada para su obtención.",
+        "China tiene, entretanto, una ventaja importante: las dimensiones de su propio mercado. Según la Administración de Aviación Civil de China, la aviación civil del país registró 770 millones de viajes de pasajeros en 2025, un 5,5% más que el año anterior. En su nuevo informe de perspectivas de mercado, COMAC estima que la flota china de aviones de pasajeros alcanzará las 10.306 unidades en 2045, aproximadamente una quinta parte del total mundial previsto. La compañía tiene, por tanto, un amplio margen para crecer dentro de sus propias fronteras. Aprovechar esa oportunidad dependerá, en buena medida, de su capacidad para fabricar y entregar los aviones que sus clientes necesitan."
+      ],
+      "imagen": "https://i.blogs.es/287d46/comac-c919/1024_2000.jpeg",
+      "publicada": "2026-12-09T07:30:21+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "aviación",
+        "China",
+        "industria"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "73e38374cf66",
+      "tema": "tec",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
+      "idioma_original": "es",
+      "titulo": "Dos buceadores encontraron en Alicante 53 monedas de oro de la Roma tardía",
+      "resumen": [
+        "En 2021, dos cuñados que buceaban en la bahía del Portitxol, en Xàbia, hallaron monedas que parecían de 10 céntimos.",
+        "Los arqueólogos recuperaron 53 sólidos de oro de fines del siglo IV y principios del V, uno de los mayores conjuntos de su tipo en Europa.",
+        "Podrían ser un patrimonio familiar escondido durante los saqueos de la época; aún se investiga si venían de un barco."
+      ],
+      "texto": [
+        "Quién tuviera tanta suerte (no es como si te tocara el Gordo de la Navidad, pero la ilusión tiene que ser parecida): dos cuñados que veraneaban en Xàbia (Alicante) salieron en barco un agosto de 2021, echaron el ancla en la bahía del Portitxol y se pusieron a bucear en apnea, como llevaban haciendo toda la vida.",
+        "Han pasado más de cinco años entre trabajos y restauraciones y su hallazgo sigue siendo una de las historias más curiosas de la arqueología subacuática española. Porque lo que tenían entre las manos, a unos siete metros de profundidad, aunque no parecía gran cosa (parecían monedas de 10 céntimos, decían) era algo de muchísimo más valor.",
+        "Destello sobre las rocas. Según la Universidad de Alicante, el 23 de agosto Lens y Gimeno vieron un destello en una roca y recogieron una moneda. En una hendidura había otras siete. Al día siguiente llevaron las ocho piezas al Ayuntamiento de Xàbia, que activó el protocolo habitual en estos casos. Los primeros análisis realizados por el Instituto Universitario de Investigación en Arqueología y Patrimonio Histórico de la Universidad de Alicante (INAPH) desvelaron que aquello era algo importante.",
+        "Del aviso al operativo. Esta bahía no es un lugar cualquiera. El proyecto arqueológico del Portitxol arrancó en 2019 y ya había sacado a la luz anclas de distintas épocas, cargamentos de ánforas y restos cerámicos. Cuando llegaron las monedas, los arqueólogos de la UA y los GEAS de la Guardia Civil hicieron varias inmersiones. Resultado: 53 monedas de oro, 3 clavos probablemente de cobre y restos de plomo que podrían pertenecer a un cofre.",
+        "Qué hay exactamente. Son 53 sólidos, monedas de oro de la Roma tardía. Su buen estado permite leer las inscripciones: hay piezas de Valentiniano I (3), Valentiniano II (7), Teodosio I (15), Arcadio (17) y Honorio (10), más una sin identificar. El conjunto data de finales del siglo IV y principios del V, y el catedrático Jaime Molina, que dirige al equipo, lo considera uno de los mayores de su tipo hallados en España y en Europa.",
+        "¿Qué hacían al fondo del mar? Los historiadores apuntan a que pudieron ocultarse a propósito en un contexto de saqueos, como los que los alanos protagonizaban en la zona en esa época. Sería una fotografía de un momento de enorme inseguridad, con la llegada a Hispania de suevos, vándalos y alanos y el fin definitivo del dominio romano en la península a partir del año 409.",
+        "Molina explicó además que este tipo de monedas no solían circular, sino que se acumulaban para fijar la riqueza de una familia, de modo que el conjunto podría ser un patrimonio familiar guardado en un cofre. Y encaja con el patrón que dibujan las grandes bases de datos. Un trabajo con 494.229 monedas de 5.625 tesoros enterrados entre los años 325 y 950 que ya contamos y sitúa el inicio del declive económico mediterráneo en el siglo V, justo la época del cofre del Portitxol.",
+        "¿Un barco? Nadie lo sabe con certeza. La directora general de Cultura y Patrimonio, Carmen Amoraga, planteó la duda de si el cofre cayó de algún barco que pasaba por allí o si pertenece a un pecio hundido en el fondo. Para averiguarlo, la Generalitat habilitó 17.800 euros para una excavación subacuática en la zona. Todavía están en ello.",
+        "Final feliz. La Generalitat felicitó a los dos buceadores por su comportamiento ejemplar: en lugar de quedarse con las piezas, avisaron a las autoridades. Los técnicos tuvieron que retirar las adherencias biológicas que dejaron los pólipos marinos y después se hicieron limpiezas con ultrasonidos y análisis del oro por rayos X para conocer su pureza.",
+        "Tras pasar estos \"solidus\" acuñados a finales del siglo IV por los rayos X del IVACR+i, hoy están depositados en el Museo Arqueológico y Etnográfico Soler Blasco de Xàbia."
+      ],
+      "imagen": "https://i.blogs.es/21491d/portitxol-xabia2/1024_2000.jpeg",
+      "publicada": "2026-12-08T18:00:22+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "arqueología",
+        "Imperio romano",
+        "Alicante"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "17dc8488a4d3",
+      "tema": "psi",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/que-dicen-centenarios-famosos-como-llegar-a-100-anos-que-opina-ciencia-sus-trucos",
+      "idioma_original": "es",
+      "titulo": "Qué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia",
+      "resumen": [
+        "Dick Van Dyke atribuye su longevidad al buen humor, y hay estudios que vinculan el optimismo con vivir más.",
+        "Julie Andrews destaca no dejar de trabajar y aprender, algo que se asocia con menor riesgo de demencia.",
+        "David Attenborough habla de suerte, pero también de actividad, naturaleza y una dieta mayormente vegetal."
+      ],
+      "texto": [
+        "Llegar a los 90 o los 100 años es el resultado de un cóctel de genética, buenos hábitos y, en muchos casos, bastante suerte. Muchos de esos ingredientes no se pueden controlar, pero la ciencia lleva siglos obsesionada con entender los que sí pueden estar bajo nuestro control. Además de analizar genomas y estudiar cerebros, uno de los mejores métodos para intentar desentrañar el misterio es tan simple como preguntar a quienes han llegado a cumplir esos años. Puede que tengamos un vecino o un familiar a mano, pero, en caso negativo, siempre nos quedarán las declaraciones de personas famosas nonagenarias y centenarias.",
+        "Es el caso de actores como Dick Van Dyke y Julie Andrews o del naturalista David Attenborough, entre otros. Todos ellos han explicado a su manera los motivos que creen que les han llevado a ser tan longevos. Algunos consejos son bastante comprensibles, otros resultan algo más sorprendentes.",
+        "Dick Van Dyke. El deshollinador más famoso de la historia del cine cumplió 100 años en 2025 y aprovechó para escribir un libro contando cuáles considera que han sido las claves de su longevidad. En general, él cree que su buen humor es el que ha tenido más peso en que llegue al siglo de edad. Y lo cierto es que lo que dice tiene evidencia científica. Por ejemplo, en 2001 se publicó un estudio muy interesante al respecto. En él, se analizaban las autobiografías escritas por 180 monjas cuando tenían de media 22 años. Después, se comprobó a qué edad habían muerto y se vio que aquellas que referían más emociones positivas vivieron de media diez años más. Bastante después, en 2019, se publicó un estudio que concluía que el optimismo puede favorecer una vida un 15% más larga.",
+        "Julie Andrews. La compañera de Van Dyke en “Mary Poppins” cumplió hace poco los 91 años y considera que su longevidad se debe a que nunca ha dejado de trabajar y aprender. Hoy en día es la voz en off de Lady Whistledown en “Los Bridgerton” y sigue escribiendo cuentos infantiles junto a su hija. No trabaja tan intensamente como cuando era más joven, pero tampoco se ha retirado por completo.",
+        "Más que al trabajo en sí, todo esto se debe a que siempre ha tenido muy activo el cerebro. Y esto es un argumento que también cuenta con bastante evidencia científica detrás. Por ejemplo, en 2021 se llevó a cabo un metaanálisis en el que se incluyeron más de 100.000 personas, con diferentes profesiones. Se vio que aquellas que tenían trabajos más estimulantes cognitivamente tenían un 23% menos de riesgo de demencia. Aunque el estudio no habla de longevidad, los resultados pueden relacionarse con una longevidad más sana, porque no se trata solo de envejecer, sino de hacerlo con la mejor salud cognitiva posible.",
+        "David Attenborough. El naturalista inglés cumplió 100 años el pasado mes de mayo. Generalmente, cuando le preguntan cuál es su truco suele decir que se trata de pura suerte. Y no está mal encaminado, como hemos visto al principio. La suerte y la genética juegan un papel importante. Sin embargo, también reconoce que toda su vida se ha mantenido activo, ha pasado mucho tiempo en la naturaleza y ha llevado a cabo una dieta mayormente vegetal. No es vegetariano estricto, pero apenas come carne.",
+        "Todos sabemos que el ejercicio físico es una de las claves de la longevidad. Pero el resto de trucos también tienen una relación bien demostrada con esta. Por ejemplo, en un estudio de 2016 se siguió el estado de salud de más de 100.000 mujeres durante 8 años. Además, se analizaron los niveles de vegetación alrededor de su casa mediante imágenes por satélite. Así, se vio que las mujeres que vivían en los entornos más verdes tuvieron un 12% menos de mortalidad total que las de las zonas menos verdes. La mortalidad por enfermedad respiratoria fue un 34% menor y la de cáncer un 13% menor. En cuanto a la alimentación vegetal, hay muchos estudios que señalan sus beneficios. Eso sí, no vale con cualquier alimentación vegetal. Debe ser saludable, pues no todo lo vegetal es sano.",
+        "Marla Gibbs. Esta actriz, comediante y cantante estadounidense de 95 años dijo hace 4 años que los 91 son los nuevos 30. De aquí no extraemos estudios, pero parece que la actitud también cuenta. Desde luego, eso a ella le sobra."
+      ],
+      "imagen": "https://i.blogs.es/ba1d38/famosos-longevos/1024_2000.jpeg",
+      "publicada": "2026-12-08T17:00:28+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "longevidad",
+        "salud",
+        "envejecimiento"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "db32e66ff6ec",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/directores-y-guionistas/muere-frank-miller-uno-mayores-genios-historia-comic-visionario-que-modelo-al-batman-daredevil-que-ahora-conocemos",
+      "idioma_original": "es",
+      "titulo": "Murió Frank Miller, el autor que redefinió a Batman y Daredevil",
+      "resumen": [
+        "El historietista Frank Miller murió a los 69 años.",
+        "Firmó obras como El regreso del Caballero Oscuro, Batman Año Uno, Sin City y 300, y transformó a Batman y Daredevil.",
+        "También escribió dos secuelas de RoboCop y llevó Sin City al cine en 2005."
+      ],
+      "texto": [
+        "Antes de Frank Miller, Batman aún tenía el sambenito de la serie de los años 60 y Daredevil era un personaje tan de segunda que Marvel se estaba planteando cancelar su serie. Sin embargo, supo dar un giro necesario a los personajes que acabó cambiando para siempre la manera en la que los vemos en la cultura pop. Pero el legado de Miller va mucho más allá de los superhéroes: un auténtico genio multidisciplinar que falleció ayer a los 69 años.",
+        "No todos los artistas de cómic pueden presumir de tener siquiera una sola obra maestra imperecedera. Miller no las podía ni contar con los dedos de las dos manos: 'Daredevil born again', 'El regreso del Caballero Oscuro', 'Batman Año Uno', 'Sin City', '300', 'Ronin', 'Elektra lives again'... Pero, además de su maestría como guionista y dibujante de cómics, su carrera también tocó el cine como guionista y director.",
+        "Miller fue el autor de los libretos de las dos primeras secuelas de 'RoboCop', y parecía que todo había terminado ahí hasta que en 2005 tuvo la oportunidad de llevar a la pantalla su visión de 'Sin City' en una película que marcó época. Tres años después tuvo otra oportunidad con 'The Spirit' y la secuela de 'Sin City', a las que ya no fue tan bien en taquilla.",
+        "Con Miller se nos va uno de los artistas con estilo propio más descarados, influyentes e impredecibles de la historia del cómic, y su pérdida es absolutamente irreparable. Estuvo trabajando hasta este mismo año, y, sin duda, deja un agujero enorme en el mundo de la narrativa audiovisual. En lo personal, 'El regreso del Caballero Oscuro' y su etapa en 'Daredevil' siempre tendrán un sitio eterno en mi estantería. Hasta siempre, Frank. Se te echará de menos."
+      ],
+      "imagen": "https://i.blogs.es/b48554/miller/1024_2000.jpeg",
+      "publicada": "2026-12-09T08:27:02+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "cómic",
+        "Frank Miller",
+        "Batman"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "6b8c56798c35",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/criticas/solo-asesinatos-londres-me-ha-embelesado-otra-vez-eso-mera-excusa-mayores-novedades-exclusivamente-no-le-pidan",
+      "idioma_original": "es",
+      "titulo": "Crítica de Solo asesinatos en Londres: la misma fórmula, con acento británico",
+      "resumen": [
+        "La sexta temporada de Solo asesinatos en el edificio traslada al trío protagonista a Londres.",
+        "Según la crítica, el cambio es solo estético y repite los defectos recientes: cameos forzados y una trama dispersa.",
+        "Aun así, la química de Steve Martin, Martin Short y Mabel sigue sosteniendo la serie."
+      ],
+      "texto": [
+        "A estas alturas, cada nueva temporada de 'Solo asesinatos en el edificio' no es tanto un evento televisivo como quedar para tomar algo con unos colegas a los que ves de vez en cuando y con los que siempre te lo pasas bien, pero no tienen nada nuevo que contar. Siempre es agradable y siempre es divertido, pero os conocéis tan bien que, aunque no sabéis exactamente qué os vais a contar, sí sabéis el cómo. No hay sorpresas. Es puro confort. Qué queréis que os diga, todos necesitamos una serie así.",
+        "En esta sexta temporada, retitulada 'Solo asesinatos en Londres', la serie corría el peligro de saltar el tiburón mostrando al trío en un nuevo lugar distinto al Arconia. Sin embargo, ni se pasa de excéntrica ni supone un soplo de aire fresco: como ella misma parodia en sus primeros compases, es exactamente lo mismo, solo que con acento británico y bebiendo té. El mismo formato en cada episodio, los cliffhangers que nos hacen querer seguir adelante, las bromas que funcionan como un reloj, los cameos forzados... Lo dicho: como ver a un viejo amigo del que te conoces todos sus dejes.",
+        "Lo mejor, como siempre, es el trío de Mabel, Charles y Oliver y sus pullas constantes. Aunque tratan de mostrarnos su lado más dramático (dejando de lado la grabación del propio podcast, por cierto, del que apenas dan pinceladas), si seguimos viendo la serie tanto tiempo después no es por su tragedia interior, sino por su química perfecta. Se le pueden sacar mil defectos a 'Solo asesinatos en el edificio', pero ninguno de ellos será su delicioso grupo protagonista. Si se quieren ir a Londres, no seremos nosotros los que les paremos los pies.",
+        "Esta temporada 6 cae en los mismos defectos que las últimas, y a estas alturas parece que ni puede ni sabe cómo evitarlo: una sobredosis de cameos forzados no logran ocultar que la trama de la temporada está excesivamente desperdigada por un guion que no logra centrarse como sí pasaba en sus primeros casos. Hay que creerse demasiadas carambolas, sí, pero si entras en su juego en lugar de cuestionar todo lo que pasa (si no tenían dinero para estar más de un fin de semana en Londres, ¿por qué deciden quedarse?) vas a disfrutar como siempre de sus giros, sus pistas, sus misterios y sus excentricidades.",
+        "Los gags de esta temporada 6 siguen funcionando en su afán por sacar media sonrisilla constante y el misterio sigue estando igual de bien (o mal) construido que en los cinco casos anteriores, pero no ofrecerá nada nuevo al espectador que quiera algo nuevo o una reinvención de la serie. El cambio de localización es meramente estético y, más allá de unas cuantas bromas (incluyendo toda una subtrama sobre el remake británico de 'Brazzos') y personajes, el guion habría funcionado, muy parecido, en Nueva York.",
+        "Al fin y al cabo, el caso sigue siendo la excusa para juntar a un grupo de personajes extraños y que parecen ocultar algo, y desgranar lo que saben poco a poco, episodio a episodio, hasta confirmar si nuestras cábalas son o no correctas. Eso sí, sin depender tanto de temporadas anteriores y personajes que ya habíamos olvidado, lo que, quieras que no, es un añadido para una serie con tantísimo trasfondo y tantísimas tramas. Por el camino, el equipo se da el lujo de hacer un episodio especial y de ir preparando, de alguna manera, el inevitable cierre de la serie, con Mabel enfrentándose a su propio futuro.",
+        "Enfadarse con el inmovilismo de 'Solo asesinatos en Londres' es absurdo: la serie nunca ha prometido innovar, limitándose a gozar de su triplete protagonista y, particularmente, de Steve Martin y Martin Short siempre certeros en su timing cómico. Lo que ocurre a su alrededor es, cada vez más, una mera excusa para ver a los podcásters del Arconia y saber cómo les va. A mí, la verdad, ya me compensa."
+      ],
+      "imagen": "https://i.blogs.es/f40f70/solo/1024_2000.jpeg",
+      "publicada": "2026-12-08T13:00:29+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "series",
+        "crítica",
+        "comedia"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "0c70b2a0e533",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/trailers/simpson-estrenan-primer-trailer-su-secuela-descafeinada-parodia-vengadores-doomsday-digna-camiseta-friki",
+      "idioma_original": "es",
+      "titulo": "Los Simpson presentan el primer avance de su nueva película con una parodia de Vengadores",
+      "resumen": [
+        "El teaser se proyectará antes de Vengadores: Doomsday y muestra a Bart como Thor y a Homer como el Capitán América.",
+        "Confirma el título, Los Simpson contra el futuro, que llegará a cines el 3 de septiembre del año que viene.",
+        "La familia se enfrentará a sus versiones de unos años después; el crítico considera el avance una parodia sin riesgo."
+      ],
+      "texto": [
+        "Hace 20 años exactos, en 'Los Simpson: La película', Bart se ponía un sujetador en la cabeza, como si fueran las orejas de Mickey Mouse, y afirmaba, con voz aguda, \"¡Soy la mascota de una malvada empresa!\". En marzo de 2019, Disney compraba Fox, y se acabaron las bromas a su costa. A partir de ese momento, los crossovers con todo tipo de franquicias de la casa en Disney+ fueron habituales, y la progresiva degradación de 'Los Simpson', convertida en mero vehículo promocional, solo podía acabar en un tráiler como este.",
+        "Con un estilo visual similar al de 'Los Simpson en Plusversario', 'Casi Rogue One' o 'La buena, el malo y Loki' (los cortos publicitarios de 'Los Simpson' para Disney+), la familia amarilla ha debutado con el primer tráiler de su nueva película, que se proyectará antes de 'Vengadores: Doomsday'. Como podéis imaginar, es una parodia blanquita, sin riesgo de ningún tipo y despojada de todo lo que hizo a la serie un fenómeno en su momento.",
+        "En él tan solo aparecen Bart ataviado como Thor y Homer como el Capitán América, luchando mano a mano hasta que Rompetormentas acaba en el ojo del patriarca amarillo, un guiño al tráiler de la primera entrega cinematográfica de 'Los Simpson' que, honestamente, cae en saco roto. Un cruce de franquicias al más puro estilo \"camiseta friki\" que al menos nos deja el nombre oficial de la película: 'Los Simpson contra el futuro'.",
+        "Esta secuela, que llegará a cines el 3 de septiembre del año que viene, enfrentará a la familia con sus \"yoes\" de unos años después, sin saber mucho más al respecto. Obviamente, este teaser que viene pegado a 'Vengadores: Doomsday' no tendrá nada que ver con la película final, y podremos juzgar mejor cuando se lance su primer tráiler real. Esto, con todo el dolor de mi corazón fan de 'Los Simpson', es lo que más temía ver."
+      ],
+      "imagen": "https://i.blogs.es/4c4cd2/can-i-borrow/375_142.jpeg",
+      "publicada": "2026-12-08T11:00:23+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Los Simpson",
+        "tráiler",
+        "Disney"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "cc343e1650b1",
+      "tema": "cine",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/centenario-de-rafael-azcona-el-guionista-que-debuto-apuntando-hacia-el-problema-de-la-vivienda-295041",
+      "idioma_original": "es",
+      "titulo": "Centenario de Rafael Azcona, el guionista que debutó hablando del problema de la vivienda",
+      "resumen": [
+        "Se cumplen cien años del nacimiento de Rafael Azcona, guionista de 94 largometrajes y ganador de seis premios Goya.",
+        "Sus primeras películas, El pisito y El cochecito, sufrieron cortes de la censura franquista.",
+        "Ambas retrataban la carestía de la vivienda y el desprecio a la vejez, problemas que el autor ve vigentes en 2026."
+      ],
+      "texto": [
+        "Se cumplen cien años del nacimiento de Rafael Azcona, probablemente el guionista español más conocido de la historia del cine.",
+        "Aunque no era amigo de premios y reconocimientos, fue galardonado hasta en seis ocasiones con el Goya al mejor guion y recibió el de Honor en 1998 (ninguno de los cuales recogió). Resulta indiscutible la calidad de sus trabajos, asociada a colaboraciones con directores como Marco Ferreri, Luis García Berlanga, Carlos Saura, José Luis Cuerda o José Luis García Sánchez.",
+        "La suya fue una trayectoria muy prolífica y firmó nada menos que 94 largometrajes. Sin embargo, inicialmente Azcona se había marchado de Logroño a Madrid para hacerse un hueco como escritor. Cuando llegó, publicó novelas (algunas del oeste con seudónimo, porque el hambre manda) y colaboró con la revista satírica La Codorniz. De hecho, con motivo de este centenario, la editorial Pepitas de Calabaza acaba de lanzar su narrativa completa. Quería dedicarse a la literatura pero el azar, en cambio, le llevó al cine.",
+        "Para esa otra escritura aprendió de su padre, que era sastre, “el modo en que la familiaridad con los patrones del corte y confección se adapta a la variedad de las anatomías humanas”. Esto “le permitiría poner orden en las historias para que fluyeran sin acusar las costuras, logrando esa rara naturalidad que desprenden las suyas”, como recuerda Agustín Sánchez Vidal.",
+        "En su oficio de confeccionar historias para el cine, se cruzó tempranamente con los estragos de la censura.",
+        "De todos sus guiones, veinte son adaptaciones de obras literarias. Dentro de estas se incluyen sus dos primeras películas: El pisito (1958) y El cochecito (1960), dirigidas por el italiano Ferreri, también debutante en el cine. Ambas se basaron en textos literarios del propio Azcona. Y ambas, a pesar del amortiguador de la comedia y de sus “discretos” títulos con diminutivos procedentes de sus dos novelas (publicadas sin obstáculo), sufrieron mutilaciones. La segunda incluso tuvo que modificar su final.",
+        "Los regímenes totalitarios recelan especialmente del cine por su gran capacidad para llegar a amplios públicos. Como explicaban los expertos Román Gubern y Domènec Font, a la temprana y progresiva “censura improvisada” que, ya durante la guerra civil española, comenzó a implantar el fascismo en las zonas ocupadas, le siguió una institucional que, en una orden del 2 de noviembre de 1938, proclamaba:",
+        "“Siendo innegable la gran influencia que el cinematógrafo tiene en la difusión del pensamiento y en la educación de las masas, es indispensable que el Estado vigile en todos los órdenes en que haya riesgo de que se desvíe de su misión”.",
+        "¿Qué debía vigilar la censura franquista en El pisito y El cochecito? En este caso, en lugar de enfrascarse en las preocupaciones morales del nacionalcatolicismo, como los besos muy prolongados que atentan contra las “buenas costumbres” (algo que tan bien retrató Cinema Paradiso), lo que les escamaba era la imagen que se traslucía del país.",
+        "Los guiones de Azcona, entre burlas y veras, señalaban dos problemas que en 2026, casi 70 años después, están lejos de haberse resuelto, y que confluyen en el mediático caso del desahucio y fallecimiento de Maricarmen: el encarecimiento desmesurado del precio de la vivienda y el soslayamiento de la vejez.",
+        "En El pisito, una pareja que lleva muchos años de noviazgo pero no puede acceder a una vivienda, decide que el novio se case con la anciana que le subarrienda una habitación y así, cuando esta fallezca, ambos puedan quedarse con el piso de renta antigua. Esta mezquindad de la pareja es la respuesta, como último recurso, a la mezquindad de aquel sistema.",
+        "En esa misma década ya habían tratado el tema otras comedias como Esa pareja feliz (1951) de Juan Antonio Bardem y Berlanga, el díptico de Fernando Fernán-Gómez La vida por delante (1958) y La vida alrededor (1959), y, sobre todo, El inquilino (1957) de José Antonio Nieves Conde, que también tuvo que vérselas con la censura.",
+        "En esta última incluso se apreciaba la triple vertiente del problema: el elemento privado (bancos y fondos de inversión implacables), la dimensión gubernamental (una oficina kafkiana que solo pone trabas burocráticas y lanza mensajes hipócritas) y el matiz ciudadano (subastas inflacionistas, cruel especulación a nivel “casero”). Donde El inquilino era directo, El pisito, de forma más sutil, ponía también el dedo en la llaga.",
+        "En El cochecito, lo que se desliza es la cuestión de cómo un jubilado debe vivir si desea seguir integrado en la sociedad. Para no sentirse desplazado, el protagonista reclama un coche de paralítico, el “cochecito”, porque su círculo de amigos lo tiene y no puede seguirle el ritmo sin uno. Por absurda que parezca su petición, ya que no padece invalidez alguna, necesita el vehículo para socializar. Su familia se opone a que invierta sus propios ahorros en ese objeto de deseo, negándole el derecho a disfrutar de lo que se ha ganado.",
+        "Como sigue percibiéndose en muchas ocasiones, una persona anciana es una molestia y hay que “aparcarla”. Quien no produce, no vale ya nada. Igual que en El pisito, la risa se torna finalmente en mueca de disgusto hacia la crueldad de ese entramado social.",
+        "Eso es lo que irritó a la censura. La misión que el Régimen adjudicaba a la ficción era el escapismo (piénsese en taquillazos como El último cuplé) o el patrioterismo acomodaticio con el poder (como en Alba de América), no la denuncia, por velada que fuera.",
+        "Por eso conviene recordar, ahora que celebramos el centenario de este excepcional creador, que la ficción también está para mirar hacia lo incómodo. Por más que llevemos, como demuestra el debut de Azcona, tantos años con los mismos problemas, hay que seguir reclamando soluciones."
+      ],
+      "imagen": "https://images.theconversation.com/files/775734/original/file-20261202-62-ncam72.jpg?ixlib=rb-4.1.1&amp;rect=143%2C0%2C2272%2C1515&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T06:27:12+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "cine español",
+        "guion",
+        "censura"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "59ce05f61498",
+      "tema": "neg",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/economia-colaborativa-por-que-alquilar-en-vez-de-comprar-294704",
+      "idioma_original": "es",
+      "titulo": "Economía colaborativa: por qué algunas personas prefieren alquilar en vez de comprar",
+      "resumen": [
+        "Un estudio con 717 personas analizó qué impulsa a usar bienes sin comprarlos.",
+        "La preocupación ambiental y económica y la apertura a probar novedades favorecen la economía colaborativa; valorar la propiedad la frena.",
+        "Las marcas de lujo potencian ese interés, sobre todo en quienes buscan expresar su identidad."
+      ],
+      "texto": [
+        "Durante mucho tiempo, comprar un producto ha sido la forma habitual de disfrutarlo. Hoy existen alternativas: podemos utilizar un coche durante unos minutos, alquilar ropa para una ocasión especial o acceder temporalmente a bienes que no necesitamos tener en propiedad. Estas opciones forman parte de la economía colaborativa. Es decir, aquellas actividades que facilitan el uso temporal de bienes y servicios, a menudo mediante plataformas digitales. En la práctica, esto puede significar compartir un trayecto, alquilar una vivienda durante unos días o utilizar un vehículo sin comprarlo.",
+        "Las cifras ayudan a entender la dimensión del fenómeno. Por ejemplo, se estima que el valor total de la economía colaborativa a nivel mundial superará el billón de dólares para 2030, frente a los 366 millones de dólares registrados en 2024. Esto se traduce en una tasa de crecimiento anual compuesta de aproximadamente el 25 %. Otro dato: en 2023, este tipo opciones de consumo fueron utilizadas al menos una vez por más del 20 % de los europeos.",
+        "La posibilidad de utilizar un bien sin comprarlo plantea preguntas importantes: ¿qué características hacen que una persona se interese por esa opción y otra la descarte? ¿Qué papel desempeñan las marcas en esa decisión?",
+        "Para intentar responder a esas preguntas, realizamos una investigación que contó con una muestra de 717 personas. En primer lugar, examinamos qué sentimientos de los consumidores impulsan su predisposición a utilizar la economía colaborativa: la preocupación por el medio ambiente, la preocupación económica o la importancia concedida a la posesión de los bienes.",
+        "Los resultados muestran que tanto la preocupación por el medio ambiente como la preocupación económica impulsan el uso de la economía colaborativa. En cambio, cuanto más importante es para una persona tener los productos en propiedad, menor es su predisposición a explorar estas alternativas.",
+        "Pensemos en alguien que necesita un coche solo algunos fines de semana. Comprar uno supone asumir su precio y otros gastos, mientras que utilizar un servicio de acceso temporal permite pagar por el uso. Para quien busca reducir gastos o evitar una compra poco frecuente, esta segunda opción puede resultar más interesante.",
+        "La motivación ambiental también influye. Algunas personas consideran que compartir o aprovechar mejor los bienes es una forma de consumir con mayor responsabilidad.",
+        "Este estudio también analiza el grado de innovación del consumidor: su predisposición a probar novedades y a adoptar formas distintas de consumir. Esto no significa necesariamente que una persona sea experta en tecnología o que compre constantemente productos nuevos. Se refiere, más bien, a su apertura a cambiar sus hábitos.",
+        "Así, las personas con mayor predisposición a innovar presentan actitudes más favorables hacia la economía colaborativa y una mayor intención de participar en ella.",
+        "La diferencia es relevante. Antes de utilizar un servicio, una persona debe considerarlo conveniente y estar dispuesta a probarlo. Si está acostumbrada a comprar todo lo que necesita, puede que ni siquiera contemple alquilarlo o compartirlo. En cambio, alguien abierto a experimentar con nuevas alternativas puede estar más dispuesto a cambiar esa costumbre.",
+        "Uno de los resultados más interesantes tiene que ver con las marcas. Para estudiarlo, comparamos escenarios hipotéticos con marcas de gama baja, gama media y gama alta o lujo.",
+        "Los niveles de marca intervienen en la relación entre la actitud y las intenciones de consumo. Así, cuanto mayor es el nivel de la marca, mayor será el efecto de una actitud positiva hacia la economía colaborativa sobre las intenciones de consumo.",
+        "¿El motivo? Alquilar o utilizar un producto permite disfrutar de sus prestaciones o de su imagen sin tener que pagar el precio de compra completo. Una persona que no compraría un coche o una prenda de lujo podría plantearse utilizarlos durante un periodo limitado.",
+        "El efecto de las marcas de gama alta es especialmente relevante con aquellas personas que dan especial importancia a expresar su identidad y distinguirse de los demás.",
+        "Para ellas, acceder temporalmente a un producto exclusivo puede aportar algo más que utilidad. También puede ser una manera de expresar estilo o personalidad, y la economía colaborativa es una forma de que consumidores incapaces de comprar estas marcas puedan acceder a ellas. Así, el deseo de diferenciación puede reforzar el atractivo de determinadas ofertas de consumo sin propiedad.",
+        "El atractivo de la economía colaborativa como alternativa a la compra tradicional no se explica solo por el ahorro o la comodidad. También intervienen la apertura a probar novedades, la importancia que damos a poseer objetos y lo que una marca representa para nosotros.",
+        "Comprender estas motivaciones ayuda a explicar por qué unas personas están dispuestas a consumir sin poseer y otras prefieren seguir comprando. En definitiva, elegir entre comprar y acceder temporalmente a un producto no depende únicamente de lo que cuesta, sino también de nuestros valores, nuestros hábitos y de cómo queremos expresarnos."
+      ],
+      "imagen": "https://images.theconversation.com/files/774503/original/file-20261126-76-dyfouf.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C7008%2C4672&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T06:26:30+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "consumo",
+        "economía colaborativa",
+        "marcas"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "ed941cf61f62",
+      "tema": "neg",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/responsabilidad-de-los-estados-frente-al-cambio-climatico-que-dicen-los-tribunales-internacionales-297726",
+      "idioma_original": "es",
+      "titulo": "Qué dicen los tribunales internacionales sobre la responsabilidad de los Estados ante el cambio climático",
+      "resumen": [
+        "Tres tribunales internacionales emitieron opiniones consultivas sobre las obligaciones climáticas de los Estados entre 2024 y 2025.",
+        "La Corte IDH reconoció el derecho a un clima sano y el Tribunal del Mar consideró los gases de efecto invernadero contaminación marina.",
+        "La Corte Internacional de Justicia afirmó que incumplir esas obligaciones es un hecho ilícito que genera responsabilidad del Estado."
+      ],
+      "texto": [
+        "Las Naciones Unidas han advertido de que la Tierra se enfrenta a una triple crisis planetaria: el cambio climático, la pérdida de biodiversidad y la contaminación. De estas amenazas, el cambio climático constituye uno de los mayores desafíos de nuestro tiempo. Los sucesivos informes del Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC) han puesto de manifiesto la magnitud de sus efectos y los riesgos que supone para los ecosistemas, las sociedades y las generaciones presentes y futuras.",
+        "La respuesta internacional se ha articulado, en buena medida, mediante instrumentos jurídicos como la Convención Marco de las Naciones Unidas sobre el Cambio Climático, el Protocolo de Kioto y el Acuerdo de París. Estos establecen compromisos y obligaciones para los Estados, entre ellos la reducción de las emisiones de gases de efecto invernadero, la adaptación a los efectos del cambio climático y la cooperación internacional.",
+        "Sin embargo, este marco normativo no ha resuelto todas las cuestiones jurídicas. ¿Qué obligaciones concretas tienen los Estados para proteger el sistema climático y qué consecuencias jurídicas pueden derivarse de su incumplimiento? ¿Hasta dónde llega su responsabilidad cuando sus acciones u omisiones contribuyen al cambio climático?",
+        "Estas cuestiones han sido trasladadas recientemente a algunos de los principales tribunales internacionales. A través de sus opiniones consultivas, estos órganos han comenzado a aclarar el alcance de las obligaciones estatales y las consecuencias jurídicas de su incumplimiento. Sus pronunciamientos representan un paso importante en la evolución del derecho internacional frente a la crisis climática.",
+        "Los tribunales internacionales desempeñan principalmente una función contenciosa, consistente en resolver controversias jurídicas. Sin embargo, algunos tribunales también pueden pronunciarse sobre cuestiones jurídicas planteadas por Estados, organizaciones u órganos internacionales autorizados para ello. Estas respuestas son denominadas “opiniones consultivas”.",
+        "Aunque, por regla general, no son de obligatorio cumplimiento, poseen una importante relevancia jurídica. Permiten interpretar las normas internacionales, aclarar el alcance de las obligaciones existentes y orientar la actuación de los Estados.",
+        "En materia climática destacan tres pronunciamientos: el del Tribunal Internacional del Derecho del Mar (TIDM), de 21 de mayo de 2024; el de la Corte Interamericana de Derechos Humanos (Corte IDH), de 29 de mayo de 2025, y el de la Corte Internacional de Justicia (CIJ), de 23 de julio de 2025. A ellos se suma la iniciativa planteada ante el Tribunal Africano de Derechos Humanos y de los Pueblos, todavía pendiente.",
+        "Aunque las tres consultas comparten el objetivo de aclarar las obligaciones internacionales de los Estados frente al cambio climático, cada una aborda el problema desde una perspectiva diferente.",
+        "La Corte IDH, a solicitud de Chile y Colombia, examinó las obligaciones estatales derivadas de los derechos humanos ante la emergencia climática. Entre las cuestiones planteadas figuraban la protección de la vida, la salud y el medio ambiente, la situación de los grupos vulnerables, los derechos de la infancia y de las generaciones futuras y la cooperación internacional.",
+        "El TIDM respondió a una consulta presentada por la Comisión de Pequeños Estados Insulares sobre el Cambio Climático y el Derecho Internacional. La cuestión central era determinar qué obligaciones impone la Convención de las Naciones Unidas sobre el Derecho del Mar para prevenir, reducir y controlar la contaminación marina causada por las emisiones antropogénicas de gases de efecto invernadero.",
+        "Finalmente, la Asamblea General de las Naciones Unidas solicitó a la CIJ que aclarase qué obligaciones tienen los Estados, conforme al derecho internacional, para proteger el sistema climático y el medio ambiente frente a las emisiones de origen humano, y qué consecuencias jurídicas pueden derivarse de su incumplimiento.",
+        "Los pronunciamientos ofrecen respuestas distintas, pero complementarias, que contribuyen a perfilar el marco jurídico internacional frente al cambio climático.",
+        "La Corte IDH vinculó la respuesta a la emergencia climática con la protección de los derechos humanos. Reconoció el derecho a un clima sano, en el marco del derecho a un medio ambiente sano, y desarrolló las obligaciones estatales de prevención, mitigación y adaptación. Prestó especial atención a las personas y grupos en situación de vulnerabilidad, a la infancia y a las generaciones futuras. También destacó la importancia de garantizar el acceso a la información, la participación pública y la justicia, así como de adoptar decisiones basadas en la mejor ciencia disponible.",
+        "El TIDM aclaró que las emisiones antropogénicas de gases de efecto invernadero constituyen contaminación del medio marino a efectos de la Convención sobre el Derecho del Mar. De ello se derivan obligaciones de prevenir, reducir y controlar dicha contaminación. El tribunal precisó que estas exigen una diligencia debida rigurosa, teniendo en cuenta la mejor ciencia disponible y las normas internacionales pertinentes.",
+        "La CIJ precisó que las obligaciones estatales frente al cambio climático no se limitan a los tratados específicos sobre esta materia, sino que también derivan del derecho internacional consuetudinario, aquel formado por normas no escritas que surgen de la práctica constante de los Estados aceptada como jurídicamente obligatoria, y de otras normas aplicables, incluidas las relativas a los derechos humanos.",
+        "Además, la CIJ afirmó que el incumplimiento de las obligaciones constituye un hecho internacionalmente ilícito que genera responsabilidad del Estado. Entre sus posibles consecuencias figuran el cese de la conducta ilícita, las garantías de no repetición cuando procedan y la reparación íntegra del daño, conforme a las reglas generales de la responsabilidad internacional.",
+        "La importancia de estos pronunciamientos va más allá de las respuestas concretas a las preguntas formuladas. Su principal contribución, aunque no la única, consiste en conectar obligaciones que aparecen en distintos sectores del derecho internacional: el derecho del cambio climático, el derecho del mar, los derechos humanos y el régimen general de responsabilidad de los Estados, entre otros.",
+        "Las opiniones consultivas no crean por sí mismas un nuevo régimen jurídico, pero contribuyen a aclarar el contenido de las obligaciones existentes, reforzar los estándares de diligencia debida y precisar las consecuencias de su incumplimiento. También ofrecen argumentos jurídicos que pueden orientar las políticas públicas, la legislación nacional y futuras controversias ante tribunales internacionales y nacionales.",
+        "Aunque todavía es pronto para evaluar plenamente sus efectos, el escenario es otro: la respuesta al cambio climático no depende solo de compromisos políticos y cooperación. También implica obligaciones jurídicas cuya observancia puede examinarse desde distintas ramas del derecho internacional. En este terreno, las opiniones consultivas cumplen un papel esencial."
+      ],
+      "imagen": "https://images.theconversation.com/files/775918/original/file-20261203-76-2i913r.jpeg?ixlib=rb-4.1.1&amp;rect=616%2C412%2C4875%2C3250&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T06:26:17+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "cambio climático",
+        "derecho internacional",
+        "tribunales"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "8b91eafe9e6a",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/que-sabemos-y-que-no-sobre-el-origen-neurobiologico-del-autismo-294272",
+      "idioma_original": "es",
+      "titulo": "Qué se sabe y qué no sobre el origen neurobiológico del autismo",
+      "resumen": [
+        "La investigación no apunta a una causa única: hay más de un centenar de genes asociados y perfiles biológicos muy diversos.",
+        "Se estudia cómo interactúan la epigenética, el metabolismo, las mitocondrias, la microglía y la microbiota.",
+        "Las diferencias observadas no implican causalidad ni describen a todo el espectro, y no hay intervención que sea una cura."
+      ],
+      "texto": [
+        "El cerebro no se construye únicamente siguiendo las instrucciones de una lista de genes. Su desarrollo requiere coordinar cuándo se activan esos genes, cómo obtienen energía las células y cómo se comunican entre sí las neuronas y las células inmunitarias, entre otras cosas. Por eso la investigación del autismo está profundizando en estas conexiones, consciente de que distintas alteraciones podrían converger en los procesos que regulan la maduración de los circuitos cerebrales.",
+        "No hablamos, por tanto, de una causa única. El autismo agrupa perfiles muy diversos, también en el plano biológico. Comprender esa diversidad exige estudiar conjuntamente las sinapsis, el metabolismo, el sistema inmunitario y los mecanismos epigenéticos que regulan la expresión génica.",
+        "Se han descrito más de un centenar de genes asociados al riesgo de autismo. Muchos participan en la regulación génica y la comunicación neuronal. Pero identificar una asociación no significa que cada gen puede provocar por sí solo la aparición del autismo. Mientras se desarrolla el cerebro, muchos genes se activan a la vez con distintos patrones. Por eso, además de conocer la secuencia de ADN de cada gen, necesitamos entender cómo se organiza su actividad y qué ocurre si están descoordinados.",
+        "Aquí cobra protagonismo la epigenética, esto es, los mecanismos que regulan la expresión o “lectura” de las instrucciones genéticas sin modificar su secuencia. Procesos moleculares como la metilación del ADN, las modificaciones de las histonas y la organización de la cromatina contribuyen a determinar qué genes se expresan, en qué células y durante cuánto tiempo. Y eso los convierte en procesos esenciales para la diferenciación de las neuronas y la maduración de las conexiones cerebrales.",
+        "En personas autistas se han observado diferencias en algunas de estas marcas. Sin embargo, tampoco existe una “firma epigenética” universal: los resultados dependen del tejido, de la edad y del perfil biológico. Ni siquiera toda diferencia observada implica una relación causa-efecto, ya que algunas podrían reflejar adaptaciones o ser consecuencia de otros procesos.",
+        "¿Por qué resultan interesantes, entonces? Por su capacidad para conectar distintos niveles de la biología. Las señales metabólicas e inmunitarias pueden modificar la regulación epigenética. Y esta, a su vez, influye en genes implicados en la función sináptica, la respuesta inflamatoria y el metabolismo. No estamos ante una cadena lineal de fichas de dominó que caen una sobre otra, sino ante una red de interacciones.",
+        "Construir y mantener conexiones exige energía. Las mitocondrias son los “orgánulos energéticos” de la célula. Transforman los nutrientes en ATP, la moneda energética que las neuronas necesitan para transmitir señales y remodelar sus conexiones.",
+        "Además de eso, ayudan a controlar el equilibrio oxidativo, es decir, el balance entre las moléculas reactivas de oxígeno que se generan al producir energía (útiles en pequeñas cantidades y dañinas en exceso) y las defensas antioxidantes que las neutralizan.",
+        "En determinados subgrupos de personas autistas se han descrito alteraciones mitocondriales y metabólicas, aunque no se trata de un rasgo compartido por todo el espectro.",
+        "El metabolismo también proporciona materiales para regular la expresión génica. Un ejemplo es el metabolismo del carbono, que en última instancia afecta a la producción de S-adenosilmetionina (SAM). Esta molécula aporta grupos metilo que modifican directamente al ADN o a las histonas que lo rodean. Es decir, a los genes y a la epigenética.",
+        "En una revisión reciente, planteamos que los cambios en su disponibilidad podrían afectar de manera diferente a distintas enzimas epigenéticas. Para entenderlo mejor, imaginemos la SAM como la tinta de un taller con muchas impresoras. Estas impresoras son las enzimas que añaden grupos metilo al ADN y a las histonas, cambiando su lectura. Todas necesitan tinta, pero no todas la usan igual. Unas siguen imprimiendo aunque les queda poca, mientras que otras necesitan el depósito casi lleno. Si la tinta baja, no se apagan todas a la vez: fallan antes las más exigentes.",
+        "Por eso, una misma limitación metabólica podría alterar unas marcas epigenéticas más que otras. El efecto dependerá del tipo de célula y del momento del desarrollo. Es un modelo conceptual que aún debe confirmarse y, de nuevo, no describe a todo el espectro autista.",
+        "El intercambio de información entre neuronas se produce en las sinapsis. Su formación y remodelado dependen, entre otras cosas, de la disponibilidad energética y de señales procedentes de otras células, como las células de la microglía.",
+        "La microglía participa en la defensa inmunitaria cerebral, pero también contribuye a remodelar conexiones durante el desarrollo y a lo que se conoce como “poda sináptica”. Es decir, eliminar las conexiones que “sobran”.",
+        "Cambios en la respuesta inmunitaria, en el metabolismo microglial o en su regulación epigenética podrían modificar este proceso. Pero no podemos afirmar que todas las personas autistas tengan una poda insuficiente o una neuroinflamación persistente. Depende del momento del desarrollo, el circuito y el contexto biológico.",
+        "El intestino también participa en esta red. La microbiota produce metabolitos capaces de influir en el metabolismo del organismo, la respuesta inmunitaria y algunos mecanismos epigenéticos. Estas señales ofrecen vías de comunicación con el cerebro y sus células gliales.",
+        "Se han descrito diferencias en la microbiota de personas autistas, pero asociación no equivale a causalidad, como ya hemos subrayado antes. La alimentación, los problemas gastrointestinales y los medicamentos también pueden modificarla. Aún no existe una composición microbiana que explique todo el espectro, ni mucho menos una intervención sobre la microbiota que pueda presentarse como cura.",
+        "En cualquier caso, y aunque este enfoque integrador amplia la visión del autismo, no pretende sustituir una explicación genética única por una explicación epigenética universal. Se trata de identificar qué mecanismos importan en cada subgrupo y comprobar si intervenir sobre ellos mejora la salud, la comunicación y la autonomía. Todo ello sin abordar la diversidad humana como algo que deba ser eliminado."
+      ],
+      "imagen": "https://images.theconversation.com/files/775632/original/file-20261202-62-eqh82x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C5200%2C3466&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T06:24:57+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "autismo",
+        "neurociencia",
+        "epigenética"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "5ec40a9e8acd",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/sirven-para-algo-los-test-de-microbiota-298013",
+      "idioma_original": "es",
+      "titulo": "¿Sirven para algo los test comerciales de microbiota?",
+      "resumen": [
+        "Una misma muestra enviada a distintas empresas dio resultados y recomendaciones muy diferentes.",
+        "No existe un patrón universal de microbiota sana, y las técnicas y protocolos no están estandarizados.",
+        "El autor concluye que estos test tienen escaso valor diagnóstico, aunque los análisis clínicos en hospitales sí son útiles."
+      ],
+      "texto": [
+        "Desde hace tiempo padezco algunos trastornos que los médicos no han sabido diagnosticar: digestiones pesadas, hinchazón, gases, trastornos digestivos, malestar general, ansiedad… He leído en internet que los microbios intestinales están relacionados con todo esto. Decidí hacerme una prueba de microbiota intestinal. Los resultados que me enviaron demuestran que mi microbiota no es normal y que sufro una disbiosis. En el informe detallan un montón de nombres de bacterias que están alteradas en mi intestino. Me han recomendado un cambio de dieta, además de tomar probióticos y otros suplementos alimenticios. Me aconsejan repetir el análisis dentro de unos meses, pero cuesta más de 350 euros y no sé qué hacer. ¿Qué me recomienda usted para restaurar mi microbiota sana?",
+        "Algunas compañías ofrecen test de microbiota intestinal, vaginal o de piel, y afirman que pueden determinar si la microbiota del cliente es sana o padece un desequilibrio o disbiosis, lo que podría ser la causa de muchos problemas de salud: desde enfermedades crónicas intestinales, vaginosis, dermatitis e incluso depresión.",
+        "Normalmente, estos test requieren rellenar un cuestionario sobre la salud, hábitos y estilo de vida, recoger una muestra de heces y enviarla al laboratorio. Ahí se analiza mediante diversas técnicas que permiten describir la composición y abundancia relativa de los principales grupos de microorganismos. La comparación de los resultados con los de otros individuos sanos y con otras enfermedades permitirán describir la microbiota como saludable o no.",
+        "Muchas de esas compañías recomiendan, además, cambios de hábitos, suplementos alimenticios y otros servicios nutricionales para restaurar una microbiota sana, y repetir el test para comprobar si esas recomendaciones están teniendo algún efecto.",
+        "Estas pruebas están ganando mucha popularidad, pero ¿son realmente fiables?",
+        "En un reciente artículo en la revista Nature se describe la experiencia de una reportera que envió muestras de sus heces a dos empresas distintas. Una de ellas detectó 133 especies de bacterias y calificó su microbioma de “excelente”, mientras que la otra identificó 61 tipos de microorganismos, le aconsejó cambiar de dieta y le ofreció suplementos personalizados.",
+        "Este resultado no es sorprendente. En un estudio llevado a cabo en 2024, se envió una única muestra fecal a seis empresas diferentes (cinco en Europa y una en Estados Unidos). La abundancia relativa de diferentes grupos bacterianos varió enormemente de un informe a otro. Tres empresas calificaron la diversidad microbiana de “buena” o “excelente”, dos de “media” y una de “desfavorable”.",
+        "Más recientemente se ha analizado el rendimiento de siete servicios de venta directa al consumidor de análisis de microbioma intestinal utilizando una muestra fecal humana estandarizada. Y, de nuevo, los resultados revelaron importantes discrepancias, tanto en la abundancia y diversidad de grupos microbianos como en los indicadores de salud y las recomendaciones posteriores. Cabe destacar que la variabilidad entre los distintos proveedores era comparable a la variabilidad biológica entre diferentes donantes.",
+        "Estos ejemplos demuestran la falta de evidencia científica sólida en los análisis de microbiota y su limitada utilidad clínica.",
+        "Definir una microbiota normal o saludable es una pregunta importante y aparentemente sencilla, pero con una respuesta muy compleja. ¿Hay microbios buenos y otros malos? Los que consideramos buenos, ¿son siempre buenos o pueden ser malos en algunas circunstancias?",
+        "Algunos microorganismos que normalmente son benignos o incluso beneficiosos, bajo ciertas condiciones pueden volverse patógenos y causar enfermedad. Son lo que se denominan patobiontes: pueden comportarse como comensales (“comen de la misma mesa” sin causar daño), como simbiontes (tanto el microorganismo como el hospedador se benefician) o, incluso, como patógenos. Este comportamiento está influenciado por factores del microorganismo y del hospedador, así como por el ambiente en el que interactúan.",
+        "Muchas bacterias de nuestra microbiota se pueden clasificar como patobiontes. He aquí algunos ejemplos:",
+        "Staphylococcus aureus es parte de la microbiota normal de la piel y de las mucosas en muchos individuos sanos, pero en determinadas condiciones puede causar infecciones graves, neumonía o septicemia.",
+        "El hongo Candida albicans es otro componente la microbiota normal de la piel, de la boca y del tracto gastrointestinal, pero puede causar infecciones oportunistas, como candidiasis oral o vaginal, especialmente en individuos inmunocomprometidos.",
+        "Clostridioides difficile también forma parte del ecosistema microbiano de nuestro sistema digestivo, manteniéndose en equilibrio con otras bacterias que inhiben su crecimiento excesivo y la expresión de sus factores de virulencia. Sin embargo, bajo ciertas condiciones, como la administración de antibióticos de amplio espectro, se puede alterar significativamente la microbiota intestinal, reduciendo la competencia y permitiendo que C. difficile prolifere y produzca toxinas que causen infecciones graves. Las condiciones del propio hospedador, como el estado inmunitario, la edad avanzada, la hospitalización prolongada y el uso de dispositivos médicos pueden predisponer a una infección por C. difficile.",
+        "Por otra parte, la composición y diversidad de la microbiota en una persona sana cambia según la dieta, la edad, el origen étnico, el estilo de vida, las relaciones familiares, la medicación y un largo etcétera. Un análisis que emplea una muestra de heces no es más que una foto fija al final de un trayecto y, probablemente, no sea representativo de todo lo que está ocurriendo a lo largo del intestino.",
+        "Por eso, la simplificación en buenos/malos, normal/anormal, sano/insano no es adecuada para la complejidad de las interacciones entre el hospedador y la microbiota: la diversidad microbiana entre individuos aparentemente sanos es enorme. No se requiere una única configuración de la microbiota saludable; más bien, varias configuraciones y combinaciones diferentes de microbios pueden ser compatibles con la salud.",
+        "A pesar de la enorme diversidad de la microbiota intestinal entre individuos distintos y la variabilidad temporal en una misma persona, la función metabólica (es decir, la actividad concreta de la microbiota en su conjunto) es mucho menos diversa. Dos personas sanas pueden albergar bacterias muy distintas y, aun así, compartir parte de su repertorio metabólico.",
+        "Para entender una microbiota, además de preguntar quién vive allí (definición taxonómica), conviene averiguar qué hace (definición funcional). Cuando una enfermedad se acompaña de cambios en la microbiota, hablamos a menudo de disbiosis. Esa observación, por sí sola, deja abierta una pregunta: ¿qué cambió primero?",
+        "Además, como todavía carecemos de un patrón universal de microbiota sana, un análisis comercial de heces rara vez permite decirle a una persona qué microorganismos le faltan o qué debería tomar para “recuperar el equilibrio”.",
+        "Sin embargo, aunque la microbiota sana de una persona puede que no sea igual de sana en otro contexto, sí es verdad que hay algunos microorganismos que tienden a proteger la salud y otros que aumentan el riesgo de la enfermedad.",
+        "Las técnicas empleadas actualmente para analizar la microbiota no son capaces de identificar y cuantificar todas las bacterias presentes en la muestra, no detallan el tipo de cepa presente y, en muchos casos, no analizan otros microorganismos (como virus, levaduras, protozoos…) que también son parte importante en la definición de microbiota.",
+        "Tampoco existen protocolos comunes sobre la toma de muestras, las condiciones de conservación, los reactivos empleados, el procedimiento de extracción del material genético, el tipo de técnica, los programas de análisis bioinformáticos o las bases de datos que se emplean como referencia. Esto explica la dificultad para replicar los resultados con la misma muestra y para comparar estudios de distintos laboratorios.",
+        "Adicionalmente, para recomendar que alguien cambie de alimentación hace falta demostrar que esa intervención produce un beneficio, y son escasas las evidencias clínicas que demuestren que las recomendaciones e intervenciones para reestablecer la microbiota tengan el efecto deseado. Modificar de forma concreta esa comunidad de microorganismos es mucho más complicado de que lo pensábamos.",
+        "La conclusión es que los test comerciales de microbiota tienen escaso valor diagnóstico, no están validados por un organismo oficial e independiente y necesitan de una mayor regulación. Un problema adicional es que pueden retrasar la consulta médica y promover el autodiagnóstico y autotratamiento, lo que puede tener consecuencias graves para la salud.",
+        "Todo esto no quiere decir que los análisis de la microbiota y el microbioma que se realizan en un entorno clínico en hospitales no tenga validez. Cada vez hay más datos que demuestran que hay cientos de enfermedades relacionas de alguna forma con cambios y alteraciones en la composición y diversidad de la microbiota. En el contexto de una consulta médica, estos test sí tienen interés clínico y pueden ayudar a entender el diagnóstico y personalizar posibles tratamientos."
+      ],
+      "imagen": "https://images.theconversation.com/files/775261/original/file-20261201-62-1etjc2.jpg?ixlib=rb-4.1.1&amp;rect=462%2C0%2C4993%2C3328&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T06:24:22+00:00",
+      "minutos": 7,
+      "etiquetas": [
+        "microbiota",
+        "salud",
+        "diagnóstico"
+      ],
+      "grupo": []
+    },
     {
       "id": "0fbfb1fe0310",
       "tema": "ia",
@@ -112,6 +779,11 @@
           "fuente": "Hacker News (más de 200 puntos)",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "publicada": "2026-12-08T17:03:55+00:00"
+        },
+        {
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "publicada": "2026-12-08T17:14:00+00:00"
         }
       ]
     },
