@@ -39,6 +39,10 @@ export function Icono({ nombre, tam = 20, col = color.tinta, lleno }: IconoProps
     atras: <Path d="M15 5l-7 7 7 7" {...p} />,
     compartir: <Path d="M12 15V4M8 8l4-4 4 4M6 12v7h12v-7" {...p} />,
     afuera: <Path d="M14 5h5v5M19 5l-8 8M17 14v5H5V7h5" {...p} />,
+    escuchar: <Path d="M4 10v4h3l5 4V6L7 10zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" {...p} />,
+    pausa: <Path d="M9 6v12M15 6v12" {...p} />,
+    play: <Path d="M8 5.5v13l10-6.5z" {...p} />,
+    cerrar: <Path d="M7 7l10 10M17 7L7 17" {...p} />,
   };
   return (
     <View style={{ width: tam, height: tam }}>

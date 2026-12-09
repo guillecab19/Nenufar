@@ -9,7 +9,7 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
 - **Actualizar**: el botón de arriba o tirar la lista hacia abajo traen la última edición
 - **Detalle** con tres pestañas:
   - **Resumen**: tres frases
-  - **Leer**: la nota completa en español, con letra para leer (Newsreader) y botón **Aa** para agrandar la letra
+  - **Leer**: la nota completa en español, con letra para leer (Newsreader), botón **Aa** para agrandar la letra y botón para **escucharla** en voz alta (usa la voz en español del teléfono; prefiere la de Argentina si está instalada)
   - **Fuentes**: el medio original y otros que contaron lo mismo
 - Si una nota no tiene el texto completo, la original se abre dentro de la app
 - **Guardados**: guarda la nota entera, así se lee aunque no haya conexión

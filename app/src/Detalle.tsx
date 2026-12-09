@@ -8,6 +8,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { hace, Nota } from './datos';
 import { Boton, Icono, useFoto, vibrar, Vidrio } from './piezas';
 import { color, fuente, temaDe } from './tema';
+import { hayVoz, useVoz } from './voz';
 
 type Props = {
   nota: Nota | null;
@@ -25,6 +26,9 @@ const ALTO = Dimensions.get('window').height;
 export function Detalle({ nota, guardada, letraGrande, onCerrar, onGuardar, onLetra }: Props) {
   const [pestana, setPestana] = useState<Pestana>('resumen');
   const ins = useSafeAreaInsets();
+  // Lo que se escucha: el título y después el texto completo (o el resumen si no hay texto)
+  const paraEscuchar = nota ? [nota.titulo, ...(nota.texto.length ? nota.texto : nota.resumen)] : [];
+  const voz = useVoz(paraEscuchar);
   const foto = useFoto(nota ?? ({ tema: 'ia', imagen: '' } as Nota));
   if (!nota) return null;
   const t = temaDe(nota.tema);
@@ -99,13 +103,38 @@ export function Detalle({ nota, guardada, letraGrande, onCerrar, onGuardar, onLe
             <View style={{ paddingHorizontal: 22, paddingTop: 8 }}>
               <View style={st.barraLectura}>
                 <Text style={st.mono}>{hayTexto ? `${nota.minutos} min de lectura` : 'Sin texto completo'}</Text>
-                <Pressable onPress={onLetra} style={st.aa} accessibilityLabel="Cambiar tamaño de letra">
-                  <Text style={{ color: color.tinta, fontFamily: fuente.cuerpoMedio, fontSize: letraGrande ? 13 : 16 }}>Aa</Text>
-                </Pressable>
+                <View style={{ flexDirection: 'row', gap: 8 }}>
+                  {voz.estado !== 'quieto' && (
+                    <Pressable onPress={voz.detener} style={st.aa} accessibilityLabel="Dejar de escuchar">
+                      <Icono nombre="cerrar" tam={18} />
+                    </Pressable>
+                  )}
+                  {hayVoz() && (
+                    <Pressable
+                      onPress={voz.alternar}
+                      style={[st.aa, voz.estado !== 'quieto' && { backgroundColor: color.blush, borderColor: color.blush }]}
+                      accessibilityLabel={voz.estado === 'hablando' ? 'Pausar' : voz.estado === 'pausa' ? 'Seguir escuchando' : 'Escuchar la nota'}
+                    >
+                      <Icono
+                        nombre={voz.estado === 'hablando' ? 'pausa' : voz.estado === 'pausa' ? 'play' : 'escuchar'}
+                        tam={18}
+                        col={voz.estado !== 'quieto' ? '#2a1f1e' : color.tinta}
+                      />
+                    </Pressable>
+                  )}
+                  <Pressable onPress={onLetra} style={st.aa} accessibilityLabel="Cambiar tamaño de letra">
+                    <Text style={{ color: color.tinta, fontFamily: fuente.cuerpoMedio, fontSize: letraGrande ? 13 : 16 }}>Aa</Text>
+                  </Pressable>
+                </View>
               </View>
+              {voz.estado !== 'quieto' && (
+                <Text style={[st.mono, { marginBottom: 12, color: color.blush }]}>
+                  {voz.estado === 'pausa' ? 'EN PAUSA' : voz.actual <= 0 ? 'ESCUCHANDO EL TÍTULO' : hayTexto ? `ESCUCHANDO · PÁRRAFO ${voz.actual} DE ${nota.texto.length}` : 'ESCUCHANDO EL RESUMEN'}
+                </Text>
+              )}
               {hayTexto ? (
                 nota.texto.map((p, i) => (
-                  <Text key={i} style={[st.lectura, { fontSize: tamLetra, lineHeight: tamLetra * 1.62 }]}>
+                  <Text key={i} style={[st.lectura, { fontSize: tamLetra, lineHeight: tamLetra * 1.62 }, voz.estado !== 'quieto' && voz.actual !== i + 1 && { opacity: 0.45 }]}>
                     {i === 0 ? <Text style={{ color: color.blush, fontSize: tamLetra * 1.5 }}>{p.slice(0, 1)}</Text> : null}
                     {i === 0 ? p.slice(1) : p}
                   </Text>
