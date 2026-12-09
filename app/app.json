@@ -33,6 +33,17 @@
       "imageWidth": 160,
       "resizeMode": "contain",
       "backgroundColor": "#121311"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ca87db45-38c1-447f-bc57-505cb9a6dffe"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/ca87db45-38c1-447f-bc57-505cb9a6dffe"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
     }
   }
 }
