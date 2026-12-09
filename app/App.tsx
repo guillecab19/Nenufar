@@ -41,7 +41,7 @@ import {
   traerEdicion,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
-import { hayVoz, listarVoces, probarVoz, VozInfo } from './src/voz';
+import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
@@ -151,7 +151,9 @@ function Nenufar() {
         <Ajustes
           token={token}
           vozId={prefs.voz}
+          velocidad={prefs.velocidad}
           onVoz={(v) => cambiarPrefs({ voz: v })}
+          onVelocidad={(v) => cambiarPrefs({ velocidad: v })}
           generado={esMuestra ? '' : edicion?.generado ?? ''}
           onToken={async (t) => {
             await guardarToken(t);
@@ -173,6 +175,7 @@ function Nenufar() {
           guardada={guardados.some((g) => g.id === abierta.id)}
           letraGrande={prefs.letraGrande}
           vozId={prefs.voz}
+          velocidad={prefs.velocidad}
           onCerrar={() => setAbierta(null)}
           onGuardar={alternarGuardado}
           onLetra={() => cambiarPrefs({ letraGrande: !prefs.letraGrande })}
@@ -384,7 +387,7 @@ function Guardados({ notas, vista, leidas, onAbrir }: { notas: Nota[]; vista: Pr
 
 // ——— Ajustes ———
 
-function Ajustes({ token, vozId, onVoz, generado, onToken }: { token: string; vozId: string; onVoz: (v: string) => void; generado: string; onToken: (t: string) => Promise<void> }) {
+function Ajustes({ token, vozId, velocidad, onVoz, onVelocidad, generado, onToken }: { token: string; vozId: string; velocidad: number; onVoz: (v: string) => void; onVelocidad: (v: number) => void; generado: string; onToken: (t: string) => Promise<void> }) {
   const ins = useSafeAreaInsets();
   const [valor, setValor] = useState(token);
   const [guardando, setGuardando] = useState(false);
@@ -430,7 +433,7 @@ function Ajustes({ token, vozId, onVoz, generado, onToken }: { token: string; vo
         </View>
       </Vidrio>
 
-      <PanelVoz vozId={vozId} onVoz={onVoz} />
+      <PanelVoz vozId={vozId} velocidad={velocidad} onVoz={onVoz} onVelocidad={onVelocidad} />
 
       <Vidrio style={{ marginHorizontal: 20, marginTop: 14 }}>
         <View style={{ padding: 20, gap: 8 }}>
@@ -443,7 +446,7 @@ function Ajustes({ token, vozId, onVoz, generado, onToken }: { token: string; vo
   );
 }
 
-function PanelVoz({ vozId, onVoz }: { vozId: string; onVoz: (v: string) => void }) {
+function PanelVoz({ vozId, velocidad, onVoz, onVelocidad }: { vozId: string; velocidad: number; onVoz: (v: string) => void; onVelocidad: (v: number) => void }) {
   const [voces, setVoces] = useState<VozInfo[] | null>(null);
   useEffect(() => {
     listarVoces().then(setVoces);
@@ -455,6 +458,25 @@ function PanelVoz({ vozId, onVoz }: { vozId: string; onVoz: (v: string) => void 
       <View style={{ padding: 20, gap: 10 }}>
         <Text style={st.h3}>Voz para escuchar</Text>
         <Text style={st.sub}>Tocá una voz para elegirla y escucharla. Si no suena nada, revisá que el iPhone no esté en silencio.</Text>
+        <Text style={[st.mono, { marginTop: 4 }]}>VELOCIDAD</Text>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+          {VELOCIDADES.map((v) => {
+            const on = Math.abs(v.valor - velocidad) < 0.01;
+            return (
+              <Pressable
+                key={v.valor}
+                onPress={() => {
+                  onVelocidad(v.valor);
+                  probarVoz(vozId, v.valor);
+                }}
+                style={[st.chip, on && st.chipOn]}
+              >
+                <Text style={[st.chipTxt, on && { color: '#2a1f1e' }]}>{v.nombre}</Text>
+              </Pressable>
+            );
+          })}
+        </View>
+        <Text style={[st.mono, { marginTop: 4 }]}>VOZ</Text>
         {voces === null ? (
           <ActivityIndicator color={color.tinta} />
         ) : voces.length === 0 ? (
@@ -467,7 +489,7 @@ function PanelVoz({ vozId, onVoz }: { vozId: string; onVoz: (v: string) => void 
                 key={v.id || 'auto'}
                 onPress={() => {
                   onVoz(v.id);
-                  probarVoz(v.id);
+                  probarVoz(v.id, velocidad);
                 }}
                 style={[st.filaVoz, on && { borderColor: color.blush, backgroundColor: 'rgba(233,201,198,0.12)' }]}
               >

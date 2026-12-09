@@ -5,7 +5,13 @@ import { Platform } from 'react-native';
 // Lectura en voz alta con la voz que ya trae el teléfono (gratis, sin servicios externos).
 // Prefiere español de Argentina; si el teléfono no la tiene, usa la más cercana.
 const PREFERENCIA = ['es-AR', 'es-419', 'es-US', 'es-MX', 'es-CO', 'es-CL', 'es-ES'];
-const VELOCIDAD = 0.98;
+const VELOCIDAD_BASE = 1;
+export const VELOCIDADES = [
+  { valor: 0.85, nombre: 'Lenta' },
+  { valor: 1, nombre: 'Normal' },
+  { valor: 1.15, nombre: 'Rápida' },
+  { valor: 1.3, nombre: 'Muy rápida' },
+];
 
 export type EstadoVoz = 'quieto' | 'hablando' | 'pausa';
 
@@ -60,7 +66,7 @@ function vozWeb(vozId: string): SpeechSynthesisVoice | undefined {
 }
 
 // Prueba corta para Ajustes (siempre dentro de un toque)
-export function probarVoz(vozId: string) {
+export function probarVoz(vozId: string, velocidad = VELOCIDAD_BASE) {
   const texto = 'Hola. Así suena Nenúfar leyendo tus notas.';
   const s = sintetizador();
   if (s) {
@@ -70,11 +76,11 @@ export function probarVoz(vozId: string) {
     const v = vozWeb(vozId);
     if (v) u.voice = v;
     u.lang = v?.lang ?? 'es-MX';
-    u.rate = VELOCIDAD;
+    u.rate = velocidad;
     s.speak(u);
     return;
   }
-  if (!esWeb) Speech.speak(texto, { voice: vozId || undefined, language: 'es-AR', rate: VELOCIDAD });
+  if (!esWeb) Speech.speak(texto, { voice: vozId || undefined, language: 'es-AR', rate: velocidad });
 }
 
 // Safari a veces enmudece si se cancela justo antes de hablar, y el navegador
@@ -89,7 +95,7 @@ export function hayVoz(): boolean {
   return esWeb ? sintetizador() !== null : true;
 }
 
-export function useVoz(parrafos: string[], vozId = '') {
+export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BASE) {
   const [estado, setEstado] = useState<EstadoVoz>('quieto');
   const [actual, setActual] = useState(-1);
   const sesion = useRef(0); // para ignorar eventos de una lectura anterior
@@ -132,7 +138,7 @@ export function useVoz(parrafos: string[], vozId = '') {
         vivas.push(u);
         u.lang = voz?.lang ?? 'es-MX';
         if (voz) u.voice = voz;
-        u.rate = VELOCIDAD;
+        u.rate = velocidad;
         u.onstart = () => sesion.current === id && setActual(i);
         u.onend = () => {
           if (sesion.current === id && i === lista.length - 1) {
@@ -157,13 +163,13 @@ export function useVoz(parrafos: string[], vozId = '') {
       Speech.speak(lista[i], {
         language: 'es-AR',
         voice: vozId || vozNativa.current,
-        rate: VELOCIDAD,
+        rate: velocidad,
         onDone: () => decir(i + 1),
         onError: () => detener(),
       });
     };
     decir(0);
-  }, [parrafos, detener, vozId]);
+  }, [parrafos, detener, vozId, velocidad]);
 
   const alternar = useCallback(() => {
     const s = sintetizador();
