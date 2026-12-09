@@ -1,6 +1,610 @@
 {
-  "generado": "2026-12-09T00:35:55+00:00",
+  "generado": "2026-12-09T00:57:30+00:00",
   "notas": [
+    {
+      "id": "0fbfb1fe0310",
+      "tema": "ia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "idioma_original": "es",
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA",
+      "resumen": [
+        "Brad Smith, presidente de Microsoft, propuso un plan de cinco puntos para que el Congreso de Estados Unidos apruebe una ley de seguridad de la IA en el primer semestre de 2027.",
+        "Pide prohibir que actores privados desplieguen IA diseñada para romper el cifrado y los procesos de automejora recursiva sin control humano efectivo.",
+        "También propone evaluaciones gubernamentales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de ciertos clientes."
+      ],
+      "texto": [
+        "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector, cómo las compañías tecnológicas reorganizaban sus prioridades y cómo la capacidad de cómputo adquiría una importancia estratégica. Pero, mientras se sucedían los avances, también hemos escuchado advertencias de investigadores y directivos sobre los riesgos de esta tecnología. Ahora, el debate empieza a centrarse en dónde debemos poner los límites.",
+        "Microsoft ha dado este martes un paso más en esa dirección. Brad Smith, presidente y vicepresidente del consejo de administración de la compañía, ha presentado una propuesta de cinco puntos con la que insta al Congreso de Estados Unidos a aprobar una legislación bipartidista sobre la seguridad de la IA durante el primer semestre de 2027. Lo singular de esta iniciativa es que no se limita a reclamar evaluaciones de seguridad o mecanismos de supervisión gubernamental. La firma sostiene que hay determinadas capacidades cuyo riesgo para la sociedad justifica establecer prohibiciones legales.",
+        "Uno de los ejemplos que mejor nos permite entender esta preocupación tiene que ver con la criptografía, una disciplina de la que depende buena parte de nuestra seguridad digital. Hace unos días, OpenAI y Anthropic comunicaron que habían identificado, de forma independiente, debilidades en los fundamentos matemáticos de algunos sistemas criptográficos durante las pruebas de modelos que todavía no han llegado al público. La Agencia de Seguridad Nacional de Estados Unidos (NSA) ha instado a acelerar la transición hacia la criptografía poscuántica. Según las autoridades estadounidenses, los hallazgos no representan una amenaza inmediata y generalizada, y las compañías señalan que no afectan a los estándares poscuánticos del NIST.",
+        "Lo que plantea Microsoft es establecer límites legales al despliegue, por parte de actores privados, de aplicaciones de IA diseñadas para romper el cifrado. Brad Smith considera que poner estas capacidades al alcance de cualquier persona entraña un riesgo para la sociedad que no está justificado por sus posibles beneficios. La distinción es importante: la compañía diferencia el progreso de la investigación matemática del desarrollo y despliegue de capacidades que considera especialmente peligrosas. Plantea incluso estudiar si determinadas actividades de investigación de alto riesgo deberían quedar bajo control gubernamental.",
+        "El otro gran escenario que preocupa a Microsoft es el de una inteligencia artificial capaz de mejorarse a sí misma de forma autónoma. Es lo que se conoce como automejora recursiva: un sistema contribuye al desarrollo de otro más capaz, que a su vez puede continuar ese proceso. Aunque la IA ya se utiliza para desarrollar nuevos modelos bajo supervisión humana, Smith defiende que deben quedar prohibidos los procesos de automejora recursiva de los sistemas más avanzados que dispongan de recursos de cómputo prácticamente ilimitados y carezcan de un control humano efectivo.",
+        "¿Cómo se pueden establecer estas restricciones sin renunciar a los beneficios de la tecnología? Brad Smith encuentra un precedente en la regulación de los materiales nucleares, cuyo acceso está sujeto a diferentes restricciones en función de sus aplicaciones. Un hospital puede emplear isótopos radiactivos para tratar el cáncer, pero no adquirir el combustible de un submarino nuclear. \"Es imperativo que los gobiernos y los países prohíban las capacidades peligrosas de la IA\", sostiene Smith. Microsoft reclama, además, evaluaciones gubernamentales obligatorias antes del lanzamiento de los modelos más avanzados y que las autoridades puedan impedirlo si representan un riesgo inaceptable.",
+        "La iniciativa también afecta a un negocio en el que Microsoft tiene intereses directos: la computación en la nube. La compañía propone que los proveedores de estos servicios estén obligados a verificar la identidad de los clientes que acceden a capacidades de IA de alto riesgo o contratan grandes cantidades de recursos de cómputo para desarrollar los modelos más avanzados. Para ello, toma como referencia los mecanismos de identificación de clientes que utiliza el sector bancario. Es una medida que implicaría nuevas responsabilidades para la propia Microsoft como operadora de Azure.",
+        "Microsoft no es la única gran tecnológica que considera insuficiente la autorregulación de la industria. Dario Amodei, CEO de Anthropic, ya había defendido que las autoridades evaluaran los modelos más avanzados antes de su lanzamiento y tuvieran capacidad para bloquearlos. OpenAI, por su parte, ha reclamado mecanismos independientes de supervisión de los avances potencialmente peligrosos. Según Reuters, este mismo martes Anthropic ha prohibido utilizar Claude para desarrollar métodos nuevos o mejorados destinados a romper sistemas criptográficos ampliamente utilizados. Microsoft va un paso más allá al plantear que determinadas capacidades especialmente peligrosas queden legalmente fuera del alcance de los actores privados.",
+        "El desafío está en conseguir que estas propuestas prosperen en Washington, donde la competencia tecnológica con China ocupa un lugar destacado en el debate sobre la inteligencia artificial. Algunos legisladores temen que imponer restricciones a las compañías estadounidenses termine dando ventaja a sus competidores. Frente a este planteamiento, Microsoft defiende que debemos seguir innovando, pero modular el ritmo de desarrollo de las capacidades más avanzadas para disponer de tiempo suficiente para comprender sus riesgos y establecer mecanismos de control. La iniciativa también contempla reforzar la preparación de la sociedad y la cooperación internacional. Y advierte de que no debemos esperar a que se produzca una crisis para actuar."
+      ],
+      "imagen": "https://i.blogs.es/f01526/2022_-_press_conferences_sz9_3996_-52473601822-/1024_2000.jpeg",
+      "publicada": "2026-12-08T21:00:26+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "IA",
+        "regulación",
+        "Microsoft"
+      ],
+      "grupo": [
+        {
+          "fuente": "The Verge · IA",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "publicada": "2026-12-08T13:21:20-05:00"
+        },
+        {
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "publicada": "2026-12-08T19:44:47+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e76e2cccc9cd",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "idioma_original": "en",
+      "titulo": "Canva lanza Cora, un agente de IA que diseña en toda su plataforma",
+      "resumen": [
+        "Cora reemplaza al asistente de IA que Canva lanzó en abril y puede crear presentaciones, documentos, planillas, sitios web, posts y videos.",
+        "Según Canva, le cuesta más de un 90 % menos operarlo que al asistente anterior y sigue mejor las instrucciones de varios pasos.",
+        "Se está habilitando para usuarios gratuitos y pagos en Estados Unidos, Canadá, el Reino Unido, Australia y Nueva Zelanda."
+      ],
+      "texto": [
+        "Cora puede seguir instrucciones de varios pasos y reemplaza al asistente de IA anterior de Canva.",
+        "Canva dice que está mejorando su plataforma con un nuevo agente de IA que entiende mejor sus formatos y herramientas, lo que le permite crear mejores diseños de forma más eficiente. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, planillas, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o llevándolo uno mismo al editor de Canva.",
+        "Cora reemplaza al asistente de IA que Canva lanzó en abril como parte de su gran actualización AI 2.0. Poco después, la empresa pausó el despliegue de esa actualización por preocupaciones sobre el costo y la carga de los servidores. Tras meses de rehacer sus herramientas de IA, Canva lanza ahora Cora como un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes.",
+        "“[Cora] sabe cuál es tu marca, cómo son las imágenes en un diseño, qué son las plantillas, cómo se ven las animaciones, el audio, el video, los gráficos y las tipografías, y puede manipularlos todos directamente”, dijo Cameron Adams, cofundador y director de producto de Canva, durante una presentación a la prensa. “Esto significa que puede crear de todo, desde documentos y sitios web hasta presentaciones y pizarras, y mantener el diseño armonizado en todos ellos”. Además, a Canva le cuesta más de un 90 % menos operar Cora que el asistente de IA que lanzó en abril.",
+        "No hace falta empezar un diseño con Cora solo describiéndolo. Como señala Canva, el agente muestra plantillas relevantes mientras uno escribe, para elegir diseños que Cora puede tomar como referencia. Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas en un diseño, a través de su “fondo para la creatividad humana”.",
+        "Cora también sigue mejor las instrucciones de varios pasos y puede trabajar en diseños en segundo plano mientras uno está lejos de la computadora. En ejemplos compartidos por Canva, la empresa muestra a Cora convirtiendo publicaciones de redes en una presentación de siete páginas y creando varios diseños a partir de una sola instrucción, entre ellos un póster, un post de LinkedIn, una planilla y un post de Instagram. Cora crea los diseños con elementos individuales, así que se pueden ajustar colores, tipografías y gráficos con el editor de Canva.",
+        "El lanzamiento de Cora llega pocas semanas después de que Canva anunciara Craft, su primer modelo de imágenes propio, y Brush, su modelo de visión y lenguaje. Cora se está habilitando para usuarios gratuitos y pagos en Estados Unidos, Canadá, el Reino Unido, Australia y Nueva Zelanda. Canva planea ampliar su disponibilidad con el tiempo."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-08T13:00:00-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Canva",
+        "agentes de IA",
+        "diseño"
+      ],
+      "grupo": [
+        {
+          "fuente": "Creative Bloq",
+          "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
+          "publicada": "2026-12-08T18:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6ba31eae9ec8",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "idioma_original": "en",
+      "titulo": "Google presenta Nano Banana 3, su generador de imágenes que se adapta a un estilo propio",
+      "resumen": [
+        "Google anunció el modelo de imágenes Nano Banana 3 junto con una nueva experiencia de generación de imágenes en la app Gemini.",
+        "Ahora se puede crear un “estilo personalizado” y hacer ajustes simples, como cambiar el color de un objeto con un código hex o el texto a una tipografía específica.",
+        "Google dice que el modelo mejora la consistencia entre turnos, la consistencia de los sujetos y la representación de texto."
+      ],
+      "texto": [
+        "Las mejoras del modelo de imágenes de Google ayudan a hacer ajustes simples sin un editor como Photoshop o Canva.",
+        "Google anunció hoy su nuevo modelo de imágenes Nano Banana 3 junto con una experiencia de generación de imágenes renovada en la app Gemini. Como parte de los cambios, ahora se puede crear un “estilo personalizado” para usar con las imágenes y hacer ajustes simples que a veces se harían en editores más potentes como Photoshop o Canva.",
+        "Un gran cambio de Nano Banana 3 es que el nuevo modelo permite editar objetos individuales: se puede cambiar el color de un objeto con un código hex o pasar un texto a una tipografía específica. También se pueden hacer fondos transparentes y adaptar las imágenes a distintas proporciones. Google dice además que Nano Banana 3 mejoró la consistencia en varios turnos, la consistencia de los sujetos y la representación de texto."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-08T12:00:00-05:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Google",
+        "Gemini",
+        "imágenes con IA"
+      ],
+      "grupo": [
+        {
+          "fuente": "Hacker News (más de 200 puntos)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "publicada": "2026-12-08T17:03:55+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a2c35f269a2e",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "idioma_original": "en",
+      "titulo": "El Departamento de Justicia vincula a Megaspeed con el presunto contrabando de chips de Nvidia",
+      "resumen": [
+        "Una acusación ampliada sostiene que el ejecutivo chino Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con GPU de Nvidia y a coordinar su envío a China.",
+        "El caso se suma al proceso contra el cofundador de Super Micro, Yih-Shyan “Wally” Liaw, y otros acusados de violar las leyes de exportación.",
+        "Megaspeed, con sede en Singapur, está en el centro del reciente escándalo que involucró al CEO de Nvidia, Jensen Huang."
+      ],
+      "texto": [
+        "Los fiscales federales sostienen que Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con chips de Nvidia y coordinó su envío a China.",
+        "El Departamento de Justicia de Estados Unidos afirma que un ejecutivo tecnológico chino trabajó en nombre de Megaspeed para desviar a China los potentes chips de IA de Nvidia, según informaron antes Associated Press y The New York Times. La acusación ampliada, que se hizo pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusadas de canalizar chips hacia China en violación de las leyes de exportación de Estados Unidos.",
+        "Los fiscales federales sostienen que Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con GPU de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. Huang renunció como CEO el mes pasado tras informes sobre relaciones con empleadas de Nvidia y con Alice Huang, exejecutiva de Megaspeed sospechada de ser espía china. El directorio de Nvidia restituyó a Huang después de concluir que su regreso “no representa ningún riesgo para la seguridad nacional”.",
+        "La semana pasada, Huang fue citado ante el Congreso, donde los legisladores lo interrogaron sobre las acusaciones de contrabando de chips y sobre sus relaciones. Aunque Huang admitió que el contrabando de chips a China era una posibilidad, dijo: “Creo que Megaspeed no desvió chips a China”. Hoy, el NYT informó que ejecutivos de Megaspeed estuvieron en contacto con la principal agencia de espionaje de China.",
+        "El Departamento de Justicia afirma que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang, acusados en marzo, para desviar chips de Nvidia a China. Ting-Wei “Willy” Sun, un contratista vinculado a Super Micro, también fue acusado en marzo y luego se declaró culpable.",
+        "“Según se sostiene en la acusación ampliada, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed, junto al cofundador de un importante fabricante estadounidense de servidores y uno de sus gerentes de ventas, para conseguir y desviar enormes cantidades de tecnología estadounidense a China”, dijo en un comunicado Jamie McDonald, fiscal federal del Distrito Sur de Nueva York, y agregó que los acusados desviaron los chips a Megaspeed y a sus clientes en China, incluidos “algunos con vínculos con el ejército chino”."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-08T14:40:46-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Nvidia",
+        "chips",
+        "China"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "fdeace86b777",
+      "tema": "tec",
+      "fuente": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "idioma_original": "en",
+      "titulo": "Por qué la nostalgia y la tecnología retro se volvieron masivas este año",
+      "resumen": [
+        "Aparatos de hace décadas, como reproductores de casetes, auriculares con cable y teléfonos básicos, atraen tanto a adultos como a jóvenes.",
+        "La nota cita datos como el crecimiento del mercado de teclados mecánicos y el salto del 148 % en ventas de teléfonos no inteligentes entre jóvenes de 18 a 24 años entre 2021 y 2024.",
+        "Los entrevistados lo explican como una búsqueda de tangibilidad, menos distracciones, privacidad y control frente a la presencia constante de la IA y la tecnología."
+      ],
+      "texto": [],
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
+      "publicada": "2026-12-08T09:40:15+00:00",
+      "minutos": 14,
+      "etiquetas": [
+        "tecnología retro",
+        "nostalgia",
+        "consumo"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "7daa418e4137",
+      "tema": "tec",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
+      "idioma_original": "es",
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "resumen": [
+        "Un estudio en Proceedings of the Royal Society B concluye que la humanidad es el segundo motor más rápido de degradación de la biosfera en la historia del planeta.",
+        "Los investigadores compararon las grandes crisis del registro fósil con la actividad humana en riqueza de especies, de géneros, productividad biológica y biomasa total.",
+        "El impacto de Chicxulub sigue primero: según un estudio de 2023, detuvo la fotosíntesis global en dos semanas y tardó unos cuatro años en recuperarse."
+      ],
+      "texto": [
+        "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la Tierra, bloqueando la luz solar y deteniendo la fotosíntesis en todo el planeta, marcando el final del Cretácico y borrando del mapa a los dinosaurios y al 75% de las especies terrestres y marinas.",
+        "A partir de ahí. Desde entonces, la vida en la Tierra ha atravesado crisis climáticas, erupciones volcánicas masivas y glaciaciones, pero ningún fenómeno había vuelto a golpear la biosfera a una velocidad comparable. Hasta ahora.",
+        "En este momento, un estudio publicado en la revista Proceedings of the Royal Society B concluye que la humanidad se ha convertido en el segundo motor más rápido de degradación de la biosfera en toda la historia del planeta, únicamente por detrás del impacto de Chicxulub. Y la pregunta es aquí clara: ¿cómo están tan seguros de que somos tan destructivos?",
+        "Cómo se compara. Uno de los mayores retos de la paleontología y las ciencias de la Tierra consiste en poner en la misma balanza fenómenos que operan en escalas temporales radicalmente distintas. Y es que, mientras que los grandes trastornos ambientales del registro fósil se extienden durante decenas de miles o millones de años, la transformación industrial y agrícola de la humanidad se ha concentrado en apenas unos siglos.",
+        "Para poder salvar la brecha, los investigadores cogieron datos de geólogos y paleontólogos sobre las grandes crisis que ha atravesado la Tierra y midieron su impacto en cuatro variables. Estas han sido la riqueza de especies, de géneros diferentes, la productividad biológica y la biomasa total, que es el conjunto de organismos vivos.",
+        "Lo que vieron. Al traducir los indicadores modernos a tasas de cambio geológico, se vio que la actividad humana juega en otro lugar. En concreto, la transformación del territorio, la sobreexplotación de recursos y la alteración de ciclos biogeoquímicos están reduciendo la biomasa, simplificando los ecosistemas y acelerando la pérdida de biodiversidad a un ritmo que supera a las grandes crisis volcánicas.",
+        "Para que nos hagamos una idea de dónde estamos, el informe Planetary Health Check 2025 apunta a que la Tierra ha cruzado la zona segura en siete de los nueve procesos que regulan su estabilidad: cambio climático, integridad de la biosfera, cambio en el uso del suelo, modificación del agua dulce, flujos biogeoquímicos, nuevas entidades químicas y plásticos, y la acidificación de los océanos, que superó su umbral crítico en 2025.",
+        "No somos peor que un asteroide. Que la humanidad ocupe el segundo puesto en esta clasificación histórica no significa que el impacto actual sea equivalente al de Chicxulub, puesto que la diferencia entre ambos sigue siendo abismal en términos de brusquedad física.",
+        "Tal como demostró un estudio publicado en Nature Geoscience en 2023, el choque del asteroide levantó enormes cantidades de polvo fino de silicatos que permanecieron suspendidos en la atmósfera durante años. Según sus simulaciones paleoclimáticas, la fotosíntesis global se detuvo por completo en apenas dos semanas tras el impacto, no volvió a reactivarse hasta pasados 620 días y tardó alrededor de cuatro años en recuperar sus niveles previos. Esto explica por qué sigue en el primer puesto de catástrofes, y no la mano humana."
+      ],
+      "imagen": "https://i.blogs.es/cf6a60/tierraa/1024_2000.jpeg",
+      "publicada": "2026-12-08T19:00:20+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "biodiversidad",
+        "ciencia",
+        "medio ambiente"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "967e8c59023c",
+      "tema": "dis",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
+      "idioma_original": "es",
+      "titulo": "Kiruna, la ciudad sueca que se mudó tres kilómetros para no cerrar su mina",
+      "resumen": [
+        "En 2004, la minera LKAB advirtió que profundizar la mina de hierro de Kiruna agrietaría el terreno bajo la ciudad, de unos 18.000 habitantes.",
+        "Desde 2006 se trasladaron o reconstruyeron viviendas, hoteles y edificios, incluida una iglesia de madera de 672 toneladas movida intacta en 2025.",
+        "LKAB ya gastó unos 3.260 millones de euros y la ciudad aprovechó para rediseñarse, aunque el proyecto preocupa al pueblo sami por sus rutas de renos."
+      ],
+      "texto": [
+        "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo parecido debió ocurrir con la llegada del siglo XXI a Kiruna, una de las ciudades más al norte de Suecia, donde sus cerca de 18.000 habitantes llevan años protagonizando una mudanza urbana prácticamente sin precedentes en Europa.",
+        "Corría el año 2004 cuando desde Luossavaara-Kiirunavaara AB (LKAB), la empresa encargada de operar el que está considerado hoy el yacimiento subterráneo de hierro más grande y moderno del mundo, advirtió de que profundizar las excavaciones provocaría grietas y deformaciones en el terreno bajo los edificios. Había que parar de cavar, pero, al mismo tiempo, Kiruna necesitaba su mina, era su principal fuente de ingresos y le daba empleo a 1.000 personas, por lo que movieron la ciudad tres kilómetros.",
+        "Hasta se llevaron una iglesia en las maletas. El traslado obligó a reubicar miles de viviendas (aunque muchas se derruyeron y volvieron a construir sin más), hoteles y edificios públicos y privados como un centro comercial para permitir que la explotación minera continuara sin poner en riesgo la ciudad. Entre las construcciones desplazadas destacó un templo de 672 toneladas, que fue elevado en 2025 sobre vigas y transportado intacta en un convoy durante varios kilómetros hasta llegar a su nueva ubicación.",
+        "Una operación de miles de millones de euros. Para que os hagáis una idea, se estima que solo el traslado de su emblemática iglesia de madera costó más de 500 millones de coronas suecas (unos 44 millones de euros). Y eso no deja de ser un pequeño capítulo dentro de un proyecto colosar: a fecha de 2025, LKAB ya había desembolsado alrededor de 37.100 millones de coronas suecas (3.260 millones de euros) en la transformación urbana iniciada en 2006 y mantenía otros 32.422 millones de coronas suecas provisionados (en torno a 2.850 millones de euros) para el futuro.",
+        "Y, pese a todo, les sale a cuentas. Por muchos ceros que veas aquí, a LKAB le compensaba asumir una factura tan descomunal. Y es que gracias a esta operación, la compañía puede seguir extrayendo mineral de hierro para así mantener una industria estratégica para el país y generar grandes ingresos en Suecia. Además, el valor de Kiruna va más allá del hierro: se estima la existencia de 2,2 millones de toneladas de óxidos de tierras raras, un recurso codiciado y estratégico para la Unión Europea.",
+        "En Kiruna hicieron de este problema una oportunidad y aprovecharon para rediseñar la ciudad desde cero, con un plan urbanístico que apuesta por un centro urbano más compacto, nuevos espacios culturales, más zonas de encuentro y unas 3.000 viviendas adicionales. Todo ello con la naturaleza siempre cerca, de manera que nadie tenga que caminar más de tres manzanas para acceder a ella, y con el objetivo de diversificar la economía local para no depender exclusivamente de la minería.",
+        "Sin embargo, el proyecto tampoco ha estado exento de polémica y ha generado preocupación entre los sami, el pueblo indígena que habita tradicionalmente la región y cuyos pastores de renos ven amenazadas sus rutas migratorias y zonas de pastoreo por la expansión minera y urbanística, como se hacían eco en The Guardian hace tres años."
+      ],
+      "imagen": "https://i.blogs.es/0da3e9/en-2016-suecia-traslado-toda-una-ciudad-en-lugar-de-cerrar-su-mina.-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-de-distancia/1024_2000.jpeg",
+      "publicada": "2026-12-08T20:02:19+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "urbanismo",
+        "Suecia",
+        "minería"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "8d2ae22c554b",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "idioma_original": "en",
+      "titulo": "Estados Unidos afloja el bloqueo a la aprobación de proyectos eólicos en tierra",
+      "resumen": [
+        "El Departamento de Defensa, que debe evaluar si cada proyecto eólico interfiere con los radares, había dejado de participar en ese proceso al inicio del segundo mandato de Trump.",
+        "En los últimos meses empezaron a salir aprobaciones, aunque un tribunal ya había ordenado en agosto que el organismo cumpliera la ley.",
+        "Según la nota, el cambio parece deberse a una nueva ley de infraestructura que permite a los desarrolladores demandar al gobierno por el costo total si sus proyectos se bloquean sin motivo."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
+      "publicada": "2026-12-08T20:14:43+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "energía eólica",
+        "Estados Unidos",
+        "energías renovables"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "09e522f6756b",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "idioma_original": "en",
+      "titulo": "Microsoft desiste de migrar automáticamente a los usuarios de Outlook clásico en 2027",
+      "resumen": [
+        "Microsoft actualizó su documentación el 4 de diciembre: no migrará automáticamente a los usuarios al nuevo Outlook ni cambiará la configuración de las organizaciones.",
+        "Los administradores de TI podrán decidir si empiezan la migración, y los usuarios podrán optar por no hacerla.",
+        "Marzo de 2027 queda como fecha recomendada para iniciar una migración controlada por los administradores."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
+      "publicada": "2026-12-08T23:09:00+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Microsoft",
+        "Outlook",
+        "Windows"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "09e001470bc9",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/",
+      "idioma_original": "en",
+      "titulo": "House of Hackney presenta un papel tapiz que brilla con luz ultravioleta",
+      "resumen": [
+        "La marca británica de interiores lanzó Luciferin Wood, una colección de papeles tapiz con escenas de bosque que describe como “primicia mundial”.",
+        "Un tóner transparente aplicado en la impresión absorbe la luz ultravioleta y la emite como luz visible, así que el papel se ve normal de día y brilla de noche.",
+        "La marca recomienda usar lámparas de luz negra UV-A GU10 y dice que la resina del tóner incluye PET reciclado y no tiene solventes orgánicos."
+      ],
+      "texto": [
+        "La marca británica de interiores House of Hackney lanzó un papel tapiz decorativo cubierto con un tóner invisible que brilla intensamente cuando absorbe luz ultravioleta.",
+        "Descrita por el estudio como una “primicia mundial”, Luciferin Wood es una colección de papeles tapiz ilustrados con escenas de bosque, con árboles y plantas, en tres tonos llamados noir, earth y midnight.",
+        "House of Hackney desarrolló un tóner transparente que se aplica al papel durante la impresión y que absorbe la luz ultravioleta (UV) y la libera como luz visible.",
+        "El resultado es un papel tapiz que de día parece convencional, pero que de noche brilla de forma impactante y convierte las escenas de bosque en un “paraíso bioluminiscente”. El estudio diseñó la colección para celebrar la interconexión de los árboles y llamar la atención sobre “una capa oculta del mundo natural”.",
+        "El tóner se fabrica como una película seca de poliéster en lugar de una tinta líquida, mezclada con un abrillantador óptico común en lugar de pigmento, para darle al papel su fluorescencia bajo luz UV.",
+        "House of Hackney le dijo a Dezeen que la resina del tóner incluye tereftalato de polietileno (PET) reciclado y no contiene solventes orgánicos.",
+        "“Según nuestra revisión de materiales, creemos que esta es una de las tecnologías de impresión digital más responsables con el medio ambiente disponibles hoy”, dijo la marca.",
+        "House of Hackney recomendó lámparas de luz negra UV-A GU10 como la iluminación más adecuada para acompañar el papel tapiz.",
+        "Los diseñadores suelen aprovechar la luz UV para generar conversación.",
+        "A principios de este año, la agencia creativa australiana TBWA\\Eleven y los diseñadores de efectos de criaturas Odd Studio tapizaron un auto con una piel similar a la humana que se enrojece al sol, para concientizar sobre los peligros de la exposición a los rayos UV al manejar."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/uv-light-wallpaper-sq-1024x1024.jpg",
+      "publicada": "2026-12-08T10:45:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "interiorismo",
+        "materiales",
+        "luz ultravioleta"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "451cc708b219",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
+      "idioma_original": "en",
+      "titulo": "Una casa minimalista en Japón pensada para abrirse al paisaje",
+      "resumen": [
+        "Shigeo Takizawa Architects diseñó una casa de una sola planta en una zona rural de Kitamoto, ubicada en diagonal para tener vistas en todas las direcciones.",
+        "Tiene puertas corredizas de vidrio bajo un alero profundo y un solárium de policarbonato que remite a los invernaderos de la zona.",
+        "Una pared central separa los espacios sociales abiertos de los dormitorios y depósitos, y los sociales pueden convertirse en un espacio tipo engawa."
+      ],
+      "texto": [
+        "Ventanas corredizas y un solárium de policarbonato permiten una conexión estrecha con el paisaje que rodea a esta casa de una sola planta en Japón, diseñada por el estudio local Shigeo Takizawa Architects.",
+        "Ubicada en un terreno rural de Kitamoto, la casa está rodeada por una mezcla de casas pequeñas y construcciones agrícolas separadas por árboles y parcelas de cultivo, con vistas a un valle cercano.",
+        "El estudio Shigeo Takizawa Architects, con sede en Tokio, ubicó la forma larga y angosta de la casa en diagonal para permitir vistas abiertas hacia todos los lados.",
+        "También agregó puertas corredizas de vidrio protegidas del sol por el alero profundo de un techo de madera y metal.",
+        "“La idea era traer a la vida cotidiana el paisaje propio de este lugar a través de espacios semiexteriores como el engawa, los espacios bajo los aleros y el doma exterior”, le dijo a Dezeen el arquitecto principal, Shigeo Takizawa.",
+        "“Con los aleros bajos, como acurrucada contra la tierra, la casa conserva algo del carácter de las viviendas semienterradas del período Kofun cuyos restos se excavaron en el terreno”.",
+        "“A medida que las vistas cambiantes del paisaje se despliegan en varias direcciones, el interior gana una sensación de profundidad y amplitud”, agregó.",
+        "La Casa en Kitamoto se construyó con una estructura de madera basada en una retícula tradicional de 1,5 ken (unos 2,73 metros), que quedó a la vista en el interior y se completó con placas de fibrocemento por dentro y por fuera.",
+        "En el extremo sur de la casa, un solárium envuelto en policarbonato se diseñó como un guiño a los invernaderos agrícolas de la zona y da a una pequeña huerta.",
+        "Este solárium funciona como amortiguador de un doma (piso de tierra) semiexterior, que se extiende a través de puertas corredizas hacia la entrada y el área de guardado de la casa.",
+        "Adentro, una pared recorre el centro de la casa y separa una fila abierta de espacios sociales al oeste de los dormitorios, depósitos y espacios de servicio, más compartimentados, al este.",
+        "Puertas corredizas conectan estos espacios entre sí, mientras que unas escaleras llevan a pequeños altillos ubicados bajo el techo inclinado.",
+        "A ambos lados de la casa, puertas corredizas de vidrio se abren hacia el paisaje.",
+        "En su base tienen asientos de madera empotrados y se cubren con cortinas, lo que permite convertir las áreas sociales en un espacio al estilo engawa.",
+        "“Una mitad del ancho del edificio forma un espacio continuo, como un engawa ampliado, con una línea de visión que va desde la huerta al sur, a través del comedor y el living, hasta el bosque mixto al norte”, le dijo Takizawa a Dezeen.",
+        "“A lo largo de la casa, la repetición de muros exteriores y aberturas que se corresponden en los lados este y oeste crea un ritmo, mientras que las visuales también se extienden a lo largo del eje corto”, agregó.",
+        "En otro lugar de Japón, Kraft Architects diseñó una forma igual de mínima para An Unfinished House, en la ciudad de Isesaki: una estructura de madera de una sola planta revestida con chapas de metal corrugado."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg",
+      "publicada": "2026-12-08T11:30:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "arquitectura",
+        "Japón",
+        "vivienda"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "6f927eff359c",
+      "tema": "neg",
+      "fuente": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/",
+      "idioma_original": "en",
+      "titulo": "Los alumnos pierden motivación cuando sus docentes usan IA",
+      "resumen": [
+        "Un estudio de Wharton en 14 escuelas de Turquía, con 2.816 alumnos y 193 docentes, encontró que cuando los docentes preparan clases con IA sus alumnos pierden motivación y algo de confianza.",
+        "En promedio no bajó el rendimiento académico, pero sí cayó mucho en los alumnos de docentes con bajo desempeño, sin efecto en los de alto desempeño.",
+        "Los autores no dicen que la IA sea buena o mala para enseñar: concluyen que puede perjudicar a quien no la usa bien y ayudar a quien sí."
+      ],
+      "texto": [
+        "Los alumnos de secundaria cuyos docentes usan IA para preparar material didáctico están menos motivados y tienen menos confianza en clase, según un estudio de Wharton.",
+        "Los docentes pueden sentirse tentados a usar inteligencia artificial para aliviar su gran carga de trabajo, pero una nueva investigación de Wharton sugiere que lo hagan con cautela.",
+        "Un estudio a gran escala en escuelas secundarias de Turquía encontró que, cuando los docentes usaron herramientas de IA personalizadas para preparar programas, clases y ejercicios, sus alumnos perdieron confianza y motivación. Los alumnos de las clases asistidas por IA las calificaron como menos interesantes, menos disfrutables y menos importantes que los alumnos cuyos docentes no usaron IA.",
+        "En el trabajo, titulado “La IA generativa puede perjudicar la enseñanza”, los autores concluyen que los docentes pueden perder su estilo propio cuando dependen demasiado de la IA, que tiende a dar resultados genéricos. Y su voz propia es vital en el aula.",
+        "“Enseñar no es solo transmitir información. Vimos en la literatura que los alumnos necesitan una conexión personal con sus docentes para que aparezcan los avances en el aprendizaje. Si a los alumnos no les cae bien su docente, sobre todo en la escuela primaria y secundaria, es realmente difícil lograr que escuchen”, dijo Alp Sungu, profesor de operaciones, información y decisiones.",
+        "Sungu hizo la investigación junto con Angela Duckworth, profesora del mismo departamento y codirectora académica de la iniciativa Behavior Change for Good, y Benjamin Lira, investigador posdoctoral de Wharton. Los autores dijeron que querían estudiar el efecto de la IA en los docentes porque la mayor parte de la investigación existente se centra en el uso que hacen los alumnos. También querían entender si la rápida adopción de la IA en la educación está dando los mismos beneficios de productividad que se promocionan en otras profesiones.",
+        "“En la mayoría de los mercados, la gente usa la IA para trabajar más rápido y de forma más eficiente, pero también puede usarla como muleta. La docencia está entre las profesiones donde la calidad importa más que la eficiencia”, dijo Sungu.",
+        "El estudio, de un año de duración, abarcó a 2.816 alumnos y 193 docentes de 11 materias en 14 escuelas. Los investigadores los dividieron en dos grupos. Los docentes del grupo de control no recibieron asistencia de IA. Los del grupo experimental recibieron acceso y capacitación para usar un chatbot basado en GPT cargado con una base de recursos provista por el Ministerio de Educación de Turquía.",
+        "Los resultados mostraron que la herramienta de IA para docentes redujo significativamente la motivación de los alumnos y redujo levemente su confianza. Y en los docentes que más usaron la IA, las caídas fueron mayores.",
+        "En promedio, la IA no bajó el rendimiento académico, pero los resultados tuvieron matices: redujo mucho tanto el rendimiento como la confianza de los alumnos de docentes con bajo desempeño. No tuvo impacto en los docentes de alto desempeño.",
+        "Sungu dijo que los resultados indican que los docentes de menor desempeño pueden estar apoyándose demasiado en la IA para complementar sus habilidades, o la falta de ellas.",
+        "“Todo se reduce a cómo se usa. Los docentes que no tienen la experiencia o la capacidad para aprovechar bien la IA pueden perder su voz en el aula”, dijo. “Esto no significa que la IA sea mala para la enseñanza. Significa que hay posibles desventajas y consecuencias para los docentes con menos habilidades técnicas o pedagógicas”.",
+        "Los investigadores también midieron la percepción sobre la IA preguntando a los docentes del grupo experimental lo mismo antes y después de un semestre de uso del chatbot: ¿qué impacto general cree que tienen las herramientas de IA en los resultados de aprendizaje de los alumnos?",
+        "Los docentes que más usaban la IA antes del experimento se volvieron más pesimistas sobre ella, mientras que los que la usaban menos se volvieron más optimistas. Los investigadores dijeron que una explicación es que la familiaridad genera desprecio: los docentes que quizás estaban maravillados con el potencial de la IA conocieron rápidamente sus limitaciones cuanto más la usaron.",
+        "Sungu dijo que el estudio no debe interpretarse como que la asistencia de IA para la docencia es buena o mala. Pero hay lecciones para quienes diseñan políticas. Los efectos en la dirección observada, como que la adopción de la IA redujera la motivación intrínseca de los alumnos, y las diferencias entre docentes de menor y mayor desempeño son dignos de atención. Los distritos escolares de todo el país discuten cómo deberían usar la IA los docentes en su trabajo, y los beneficios o perjuicios podrían depender de las habilidades de cada docente.",
+        "“Los efectos que se compensan en el aprendizaje que vimos en las escuelas estudiadas son muy importantes porque son a la vez una advertencia y una oportunidad. La lección no es que la IA sea neutral. Es que la IA puede perjudicar la enseñanza de quienes no la usan bien y ayudar a quienes sí”, dijo.",
+        "Sungu dijo que encuentra un resultado positivo dentro de los resultados estadísticos negativos: la IA puede mejorar la educación si está hecha a medida, bien estructurada y se implementa con cuidado. Los patrones podrían parecerse a los de las aplicaciones para alumnos. En un estudio anterior, Sungu y sus coautores mostraron que dar acceso irrestricto a la IA a alumnos de secundaria podía perjudicar su aprendizaje. Sin embargo, en un estudio posterior, encontró que un tutor de IA bien estructurado también podía dar varios beneficios.",
+        "“Si hay un mensaje acá, es que usar versiones comerciales estándar de estas herramientas, en su forma actual, puede no ser el mejor enfoque ni para alumnos ni para docentes, porque no fueron diseñadas para eso. Como con cualquier otra innovación que se aplica a gran escala, sea un medicamento o una tecnología, es esencial investigar, diseñar y probar con cuidado antes de que llegue a todos”, dijo."
+      ],
+      "imagen": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/12.9.26-alp-sungu-generative-AI-harms-teaching-GettyImages-1461110091.jpg",
+      "publicada": "2026-12-08T17:00:39+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "educación",
+        "IA",
+        "docentes"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "e56ab598b833",
+      "tema": "neg",
+      "fuente": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+      "idioma_original": "en",
+      "titulo": "Qué revelan los datos de un prestamista indio de vehículos eléctricos sobre cómo escalar las microfinanzas",
+      "resumen": [
+        "Un trabajo de Wharton y otras universidades analizó más de 7.300 préstamos para vehículos eléctricos otorgados en India entre 2022 y 2025.",
+        "Propone una política de “doble prioridad” que asigna un puntaje a cada deudor para decidir cuándo recuperar el vehículo y cuándo darle más tiempo para pagar.",
+        "Con supuestos muy conservadores mejoró el flujo de fondos un 1,5 %, y las simulaciones sugieren una mejora promedio del 15 %."
+      ],
+      "texto": [],
+      "imagen": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/12.9.26-neha-sharma-expanding-EV-access-India-rickshaw-GettyImages-2259845728.jpg",
+      "publicada": "2026-12-07T21:31:33+00:00",
+      "minutos": 7,
+      "etiquetas": [
+        "microfinanzas",
+        "datos",
+        "India"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "b1bc6dd3f106",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
+      "idioma_original": "es",
+      "titulo": "Los precios dinámicos llegan a los cines de Estados Unidos: ver 'Vengadores Doomsday' y 'Dune 3' costará más",
+      "resumen": [
+        "Según un análisis de Bloomberg, las entradas normales para 'Vengadores Doomsday' y 'Dune 3' cuestan en promedio un dólar más que las del resto de la cartelera.",
+        "La entrada media de adulto ronda los 14,70 dólares para la película de Marvel y los 13,54 para 'Dune 3'; en salas premium supera los 19 y 20 dólares.",
+        "El autor cree que la práctica se extenderá a otros países y recuerda que Cinesa probó en España precios según la ubicación de la butaca, con mala recepción."
+      ],
+      "texto": [
+        "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales como las salas IMAX en las que el precio cambia. Sin embargo, en una sala convencional daba igual a cuál entrases en ese momento porque ibas a pagar lo mismo. Esos días puede que hayan llegado a su fin.",
+        "Esa es la conclusión a la que llegamos con el estudio que ha publicado Bloomberg sobre la estrategia que están llevando a cabo los cines de Estados Unidos y que lleva a las entradas normales para ver 'Vengadores Doomsday' y 'Dune 3' tienen un coste de un dólar adicional de media al del resto de películas en cartelera, pero la cosa no se acaba ahí.",
+        "Desde Regal Entertainment Group, la segunda cadena de cines más grande del mundo, no han querido pronunciarse sobre este movimiento que ha detectado la empresa de medición de audiencias EntTelligence. De hecho. Steve Buck, director de estrategia de esa compañía, asegura que el funcionamiento en taquilla de ambas películas \"servirá de referencia durante muchos años\" para este tipo de estrategias.",
+        "Eso sí, incluso entre 'Vengadores Doomsday' y 'Dune 3' hay diferencias, pues el precio medio de una entrada normal para adultos para la película de Marvel se dispara hasta los 14 dólares con 70 centavos, mientras que para el final de la épica trilogía de ciencia ficción se queda en 13 dólares con 54 centavos.",
+        "Donde la cosa cambia es en las salas premium, puese 'Dune 3' tiene la exclusividad de las pantallas IMAX, así que ahí el coste medio para un espectador adulto se dispara hasta 20 dólares con 46 centavos. En Marvel se tienen que conformar con su invento de Infinity Vision para dar más importancia a salas preexistentes, donde el precio medio se queda en 19 dólares con 24 centavos.",
+        "Dicho todo esto, lo realmente importante aquí es que tendría que darse un colapso totalmente inesperado por parte de ambas para que esta toma de contacto con los precios dinámicos en los cines se quede en una anécdota. Que ahora igual es solamente una prueba en Estados Unidos, pero no tengo la más mínima duda de que se acabará extendiendo a otros países.",
+        "Todo esto me recuerda a la queja reciente de Karra Elejalde sobre que no tiene sentido que valgan lo mismo las entradas para todas las películas. Y no creo que vaya mal encaminado, pero el problema es que dudo que esto sirva para rebajar precio ninguno y que todo se quedará en simplemente elevar el coste en casos puntuales de películas que quiera ver todo el mundo. Una estrategia para seguir ganando lo mismo o más, importando poco que baje el número global de espectadores.",
+        "No nos olvidemos de que Cinesa ya intentó un movimiento similar en España, pero con la particularidad de que el precio dependía de la ubicación de tu butaca en la sala y no de la película que fueras a ver. El recibimiento de la medida fue rotundamente negativo."
+      ],
+      "imagen": "https://i.blogs.es/c436e4/avengers-doomsday-dune-3-taquilla-culturageek.co/1024_2000.jpeg",
+      "publicada": "2026-12-08T20:29:25+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "cines",
+        "precios",
+        "taquilla"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "64dd6ba4965b",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/",
+      "idioma_original": "en",
+      "titulo": "El Sindicato de Productores anuncia sus nominados a mejor documental",
+      "resumen": [
+        "La PGA es el primer gran sindicato en anunciar sus nominados a documental para su 38.ª entrega de premios, el 27 de febrero de 2027.",
+        "Entre los nominados están 'You Can See Everything', 'Everest', 'Musk', 'The AI Doc', 'American Doctor', 'Closure' y 'Nuisance Bear'.",
+        "También se anunciaron los finalistas del Premio a la Innovación, cuyo ganador se conocerá el 25 de febrero de 2027."
+      ],
+      "texto": [
+        "El Sindicato de Productores de Estados Unidos (PGA) es el primer gran sindicato en anunciar sus nominados de 2027 a película documental para la 38.ª edición de los Producers Guild Awards, que se hará el sábado 27 de febrero de 2027 en el Fairmont Century Plaza.",
+        "Entre los candidatos que pasan a la ronda final de votación está 'You Can See Everything', de Nathan Fielder y Lance Oppenheim, que hace poco arrasó en los Critics Choice Documentary Awards. Por su parte, los IDA Documentary Awards, que se entregaron el 4 de diciembre, tuvieron como gran ganadora a 'Concrete Land', una película que la PGA no reconoció este año. Sin embargo, 'American Doctor', otra gran ganadora de los IDA, sí quedó seleccionada acá.",
+        "El sindicato también anunció los finalistas del Premio PGA a la Innovación, cuyo ganador se dará a conocer en una recepción previa a la ceremonia en Los Ángeles el jueves 25 de febrero de 2027.",
+        "Según la PGA, estas categorías reconocen producciones que demuestran un logro excepcional en el cine documental y avances significativos en la aplicación de tecnologías emergentes.",
+        "En general, los Producers Guild Awards premian la excelencia en producciones de cine, televisión y medios emergentes, además de a los nombres más destacados de la industria que dan forma a la profesión de productor. Ya se había anunciado que Casey Bloys recibirá el Milestone Award. Se anunciarán más homenajeados.",
+        "Las películas nominadas ahora pasan por la verificación de elegibilidad de cada productor. Podían competir las producciones estrenadas entre el 1 de enero de 2026 y el 31 de diciembre de 2026.",
+        "Las productoras Mariska Hargitay y Trish Adlesic son las ganadoras más recientes del premio al mejor productor de película documental, por 'My Mom Jayne: A Film by Mariska Hargitay'.",
+        "Para el Premio a la Innovación podían competir las producciones estrenadas entre el 1 de octubre de 2025 y el 1 de octubre de 2026. El premio se entrega a la producción en su conjunto, no a productores individuales, por lo que estos no pasan por el proceso de elegibilidad de la PGA.",
+        "'The Wizard of Oz at Sphere', producida por Sphere Entertainment Co., ganó el Premio PGA a la Innovación 2026.",
+        "El Premio a la Innovación reconoce la originalidad, la inventiva y el impacto excepcionales al ampliar las convenciones del formato, el contenido, la interacción con el público, la técnica de producción y la distribución. La ampliación de la programación en torno a este premio subraya la misión del sindicato de reconocer y adoptar la innovación y las tecnologías emergentes que usan los productores.",
+        "Un jurado codirigido por Joanna Popper (CEO de Laurel Beach), Angela Russo-Otstot (presidenta y directora creativa de AGBO) y Justin Wilkes (presidente de Imagine Entertainment) elegirá a los ganadores del Premio a la Innovación.",
+        "Por tercer año, los miembros de la PGA podrán conocer a todos los finalistas e interactuar con algunos de sus productores en la muestra de finalistas del Premio a la Innovación, que AGBO organizará en su campus del centro de Los Ángeles el 30 de enero de 2027. Cada finalista aparecerá además en la revista Produced By, y sus productores participarán en un panel virtual en enero.",
+        "Los nominados a programas de deportes, infantiles y de formato corto se anunciarán este viernes 11 de diciembre. Los nominados a película para cines, película animada, serie o especial de televisión y película para televisión o streaming se anunciarán el viernes 8 de enero de 2027."
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
+      "publicada": "2026-12-08T18:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "premios",
+        "documentales",
+        "PGA"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "043d1e4e8a37",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/stop-worrying-start-living/202612/why-is-behavior-change-so-hard",
+      "idioma_original": "en",
+      "titulo": "Por qué cuesta tanto cambiar un comportamiento",
+      "resumen": [
+        "Una terapeuta cognitivo-conductual cuenta el caso de una paciente que sabe qué debería cambiar al buscar pareja, pero la ansiedad la lleva a revisar apps y buscar certezas.",
+        "Esos comportamientos se repiten porque alivian la incomodidad en el corto plazo, aunque no ayuden a largo plazo.",
+        "Según la autora, el cambio duradero requiere priorizar la conducta por encima de cómo uno se siente y dejar de que la incomodidad decida el próximo paso."
+      ],
+      "texto": [
+        "Linda (el nombre fue cambiado) quiere de verdad estar en pareja, pero le cuesta salir con gente. Contrató coaches de citas que le dieron muchos buenos consejos, pero le resulta difícil ponerlos en práctica.",
+        "Mientras otras personas pueden sentir entusiasmo, o simple neutralidad, ante la incertidumbre propia de las citas, a Linda le provoca casi pánico. Más frustrante todavía es saber que es muy capaz en otras áreas. Pero cree que no puede controlarse cuando se trata de revisar en exceso una app de citas, buscar confirmación sobre posibles candidatos, darle vueltas a las cosas cuando alguien no responde un mensaje e interrogar sutilmente a la gente porque necesita saber si le van a hacer perder el tiempo.",
+        "Es una pregunta con la que yo misma lidié y que escucho de mis pacientes todas las semanas: ¿por qué es tan difícil hacer los cambios que sabemos que nos ayudarían?",
+        "Muchos factores dificultan el cambio. Sin embargo, hay tres procesos distintos, comunes en las personas con trastornos de ansiedad, que suelen hacerlo más difícil.",
+        "Linda quiere el resultado (una pareja), pero el proceso para llegar a él (las citas online) está lleno de incertidumbre, imprevisibilidad, incomodidad y la posibilidad de salir lastimada. Cuando no está en plena incomodidad, Linda sabe exactamente qué quiere hacer distinto. Planea revisar la app con menos frecuencia, resistir el impulso de dirigir las conversaciones y darse tiempo para observar cómo se comporta la otra persona. Pero cuando aparece la ansiedad, sus prioridades cambian. En lugar de concentrarse en cómo quiere salir con gente, se concentra en aliviar su incomodidad.",
+        "La respuesta corta: porque funcionan… al menos a corto plazo. Pero acá es donde las soluciones de Linda se convierten en sus problemas. Lo que se pierde son oportunidades de descubrir que puede tolerar no saber, y resistir el impulso de revisar mientras sigue con su día sin tener que resolver su incomodidad: un enfoque que le daría la oportunidad de observar cómo se comporta alguien, conocerlo de verdad y después evaluar su interés.",
+        "Linda sabe que sus comportamientos no la ayudan a encontrar pareja. Pero en los momentos incómodos la ayudan a manejar su ansiedad. Aunque sepamos que un comportamiento puede no ayudarnos a largo plazo, en el momento, cuando las ganas de alivio son tan fuertes, puede ser muy difícil hacer lo que más nos conviene a largo plazo. Y cuando un comportamiento da alivio, aunque sea temporal, es probable que lo repitamos.",
+        "El cambio duradero requiere cambiar la relación con la incomodidad. Muchas veces nos concentramos en nuestros sentimientos y no en el cambio que queremos hacer. O hacemos que nuestras acciones dependan de un sentimiento. En cambio, conviene concentrarse en la conducta a pesar de cómo nos sentimos.",
+        "Si buscamos un cambio duradero, tenemos que hacer de nuestra conducta la mayor prioridad, no de cómo nos sentimos. Cómo nos sentimos es secundario; el sentimiento, por incómodo que sea, nos acompaña igual mientras hacemos la acción.",
+        "Linda está aprendiendo a sentirse ansiosa mientras sale con gente y, a medida que lo logra, sale con menos estrés. En lugar de dejar que la incomodidad dicte su conducta, está aprendiendo a permitir la incertidumbre para que el proceso se desarrolle de forma más natural.",
+        "Cambiar un comportamiento muchas veces significa estar dispuesto a sentirse incómodo. El objetivo no es que la incomodidad desaparezca. Es dejar de permitir que decida nuestro próximo paso."
+      ],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/field_blog_entry_images/2026-12/shutterstock_2546975013__1_.jpg?itok=LTvg6tmY",
+      "publicada": "2026-12-08T13:15:10-05:00",
+      "minutos": 3,
+      "etiquetas": [
+        "ansiedad",
+        "hábitos",
+        "terapia"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "d46a7ba25526",
+      "tema": "psi",
+      "fuente": "Greater Good (Berkeley)",
+      "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+      "idioma_original": "en",
+      "titulo": "Cómo cultivar la autoestima y un apego “más o menos seguro”",
+      "resumen": [
+        "Es una entrevista con la psicóloga Marisa Franco sobre su libro Worth, acerca de la ciencia de la autoestima y el apego seguro.",
+        "Franco define la autoestima como tratar el mundo interno como algo que importa, y propone un método de tres pasos: sentir, sanar y hacer.",
+        "Sostiene que la meta no es ser siempre “seguro” en los vínculos sino “más o menos seguro”, reconociendo las partes ansiosas o evitativas de uno mismo."
+      ],
+      "texto": [],
+      "imagen": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/self-worth_and_secure_attachment_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+      "publicada": "2026-12-07T16:18:00+00:00",
+      "minutos": 11,
+      "etiquetas": [
+        "autoestima",
+        "apego",
+        "vínculos"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "50cb39509cb3",
+      "tema": "neg",
+      "fuente": "Genbeta",
+      "url": "https://www.genbeta.com/nuevo/pequenas-salas-madrid-se-suman-a-quejas-vecinales-chorreo-macroeventos-baja-facturacion",
+      "idioma_original": "es",
+      "titulo": "Las salas pequeñas de Madrid se quejan de que los macroeventos les bajan la facturación",
+      "resumen": [
+        "Promotores de salas como Ochoymedio dicen que el público bajó porque los grandes conciertos, como las residencias de Bad Bunny y Shakira, se llevan el presupuesto para ocio musical.",
+        "Según Madrid En Vivo, en 2026 las salas de menos de 1.000 espectadores facturaron un 30 % menos que en el mismo período de 2025, aunque no sabe cuánto se debe a los macroeventos.",
+        "También señalan la suba de costos, la saturación del calendario y los conciertos gratuitos del Ayuntamiento y la Comunidad."
+      ],
+      "texto": [
+        "Bad Bunny ha sido uno de los artistas que ha tenido una residencia en Madrid. Diez conciertos en el Metropolitano de mayo a junio de 2026. Otro caso es Shakira. Esta cantante ha estado en Madrid hasta el pasado día 12 de octubre. Trece conciertos en el estadio que se montó en el interior de Macondo Park. Los problemas de movilidad y ruido de los “macroeventos” también están siendo denunciados por las asociaciones de vecinos., pero los que organizan conciertos en salas pequeñas también se quejan de los macroeventos.",
+        "“Se nota que baja la facturación”, comenta Belén Chanes Gálvez, socia de Ochoymedio. Esta empresa comenzó en el año 2000 en la conocida Sala Flamingo. Allí empezó como club y promotora de conciertos. Después pasó por el BUT y el Teatro Eslava. Tiene su sede en El Sol, aunque también organiza conciertos en otros sitios. El sector nocturno estaba hablando en 2023 de recuperación tras la pandemia. Desde luego, en 2022 ya se facturaba más que en 2019, como comentaba Vicente Pizcueta, portavoz de Noche Madrid. Sin embargo, Chanes afirma que el público ha bajado en los conciertos y en el club.",
+        "El director general de Madrid En Vivo, Javier Olmedo, habla de que en lo que iba de 2026 las salas de menos de 1.000 espectadores vieron cómo su facturación bajaba un 30 % respecto al mismo periodo de 2025. Olmedo aclara que no tiene datos sobre qué parte de la caída se debe a los macroeventos. Otro problema es que los precios de las entradas siguen en el mismo nivel medio, pero los costes de producción suben por efecto de la inflación. Los problemas son anteriores a 2026, añade Olmedo, y la saturación ha aumentado.",
+        "Belén Chanes habla de que el público tiene un presupuesto para el ocio musical. Cuando hay un concierto de un artista en el que se puede gastar mucho en una sola noche, entonces quedará menos presupuesto para otras salidas. Además, cuando un artista hace ocho o nueve fechas con invitados especiales, es más difícil para las salas con menos recursos. En 2025, la Organización de Consumidores y Usuarios (OCU) denunció los cargos en la venta de entradas de Bad Bunny, ya que había gastos extra sobre el precio anunciado.",
+        "Luis García Moráis, socio de Chanes en Ochoymedio, dice que las grandes compañías generan la mayor parte de los ingresos. También hay que hablar del calendario del Movistar Arena. Hay un puñado de fechas en estadios que puede ser algo que se tenga en cuenta, pero es más complicado cuando se trata de un recinto que tiene habitualmente conciertos y puede acoger a miles de personas.",
+        "También ha habido protestas de los vecinos del entorno del antiguo Palacio de los Deportes (barrio de Goya) por la sucesión de conciertos y los inconvenientes que generan. García Moráis opina que este es un problema que va más allá de la música. Afirma que el Ayuntamiento y la Comunidad están facilitando que haya grandes citas seguidas. Por ejemplo, cita la Fórmula 1, la visita del papa, las celebraciones de la Hispanidad y la liga estadounidense de fútbol americano (NFL).",
+        "Moráis opina que todo gira en torno a los grandes nombres. Olmedo afirma que las salas hacen gran parte de su propia promoción. Por ello, Madrid En Vivo tiene una agenda de música en directo que sirve de referencia para que el público pueda conocer a aquellos artistas que no están tan presentes en la prensa. Olmedo calcula que en Madrid se celebran unos 20.000 conciertos al año. El problema es que es muy difícil saber de los que no tienen detrás a un artista que puede llenar un pabellón.",
+        "Olmedo recuerda que siempre se sabe que agosto es un mes malo. Algunas aprovechaban para cerrar o hacer trabajos de mantenimiento. Sin embargo, en estos momentos hay un periodo de varios meses en el que coinciden días de fiesta de barrio, giras y conciertos en grandes recintos.",
+        "Además de todo esto, están los conciertos gratuitos que organizan el Ayuntamiento y la Comunidad de Madrid. García Moráis explica que algunos bolos salen adelante gracias a que se cobran 15 o 20 euros. Aunque el sector reciba ayudas públicas, es importante que haya un precio de entrada. Chanes opina que, en este contexto en el que hay conciertos gratis y grandes conciertos que mueven a miles de personas, es cada vez más difícil que puedan sacar adelante una noche de club o un evento de menor tamaño."
+      ],
+      "imagen": "https://i.blogs.es/54813d/concierto/1024_2000.jpeg",
+      "publicada": "2026-12-08T12:30:25+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "música en vivo",
+        "Madrid",
+        "conciertos"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "3e8683cfa85f",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
+      "idioma_original": "es",
+      "titulo": "Harrison Ford, a los 84 años: “Cuando me muera, estaré retirado”",
+      "resumen": [
+        "En una entrevista con E! News, Harrison Ford dejó claro que no piensa retirarse.",
+        "El actor, que recibió hace poco el Legendary Actor Award, también habló de qué significa que lo llamen “leyenda”.",
+        "Ya en 2023, al cumplir 81 años, había descartado la jubilación en una entrevista con CNN."
+      ],
+      "texto": [
+        "Llega un momento en la vida de cualquier estrella consagrada en el que tiene que enfrentarse, sí o sí, a la pregunta de marras: ¿Cuándo vas a retirarte? El icónico Harrison Ford, que sigue al pie del cañón a sus 84 años, ha vuelto a dejar claro en una entrevista con E! News que abandonar su oficio no entra entre sus planes y que cualquier tipo de adjetivo o etiqueta rimbombante no tiene demasiado sentido para él.",
+        "Durante la conversación, el intérprete, recientemente galardonado con el Legendary Actor Award, explicó qué significa que le cataloguen como \"leyenda\". Su razonamiento, teniendo en cuenta los precedentes y su peculiar carácter, no sorprende en absoluto.",
+        "Igualmente esperable fue su respuesta a la pregunta sobre su potencial jubilación, que zanjó con un contundente \"Cuando me muera, estaré retirado\". Una sentencia de lo más clara que Ford acompañó de una ristra de elogios a su oficio y una lista de razones que le hacen seguir acudiendo al set de rodaje —junto a un buen cheque, supongo—.",
+        "En 2023, cuando el bueno de Harrison cumplió 81 años ya se pronunció al respecto durante una entrevista con CNN en la que también descartó la idea de la jubilación del siguiente modo."
+      ],
+      "imagen": "https://i.blogs.es/5ae792/harrison-ford-lands-first-emmy-nomination-at-age-83---imdb/1024_2000.jpeg",
+      "publicada": "2026-12-08T16:00:25+01:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Harrison Ford",
+        "actores"
+      ],
+      "grupo": []
+    },
     {
       "id": "f308c92456de",
       "tema": "neg",
