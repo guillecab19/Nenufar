@@ -32,11 +32,64 @@ if (s0) {
   });
 }
 
+export type VozInfo = { id: string; nombre: string; idioma: string };
+
+// Voces en español instaladas en el teléfono, para elegir en Ajustes
+export async function listarVoces(): Promise<VozInfo[]> {
+  const s = sintetizador();
+  if (s) {
+    for (let i = 0; i < 15 && !vocesWeb.length; i++) {
+      await new Promise((r) => setTimeout(r, 100));
+      vocesWeb = s.getVoices();
+    }
+    return vocesWeb
+      .filter((v) => v.lang.toLowerCase().startsWith('es'))
+      .map((v) => ({ id: v.voiceURI, nombre: v.name, idioma: v.lang }));
+  }
+  if (esWeb) return [];
+  const vs = await Speech.getAvailableVoicesAsync().catch(() => []);
+  return vs.filter((v) => v.language.toLowerCase().startsWith('es')).map((v) => ({ id: v.identifier, nombre: v.name, idioma: v.language }));
+}
+
+function vozWeb(vozId: string): SpeechSynthesisVoice | undefined {
+  if (vozId) {
+    const v = vocesWeb.find((x) => x.voiceURI === vozId);
+    if (v) return v;
+  }
+  return elegir(vocesWeb, (v) => v.lang, (v) => v.localService);
+}
+
+// Prueba corta para Ajustes (siempre dentro de un toque)
+export function probarVoz(vozId: string) {
+  const texto = 'Hola. Así suena Nenúfar leyendo tus notas.';
+  const s = sintetizador();
+  if (s) {
+    limpiar(s);
+    const u = new SpeechSynthesisUtterance(texto);
+    vivas.push(u);
+    const v = vozWeb(vozId);
+    if (v) u.voice = v;
+    u.lang = v?.lang ?? 'es-MX';
+    u.rate = VELOCIDAD;
+    s.speak(u);
+    return;
+  }
+  if (!esWeb) Speech.speak(texto, { voice: vozId || undefined, language: 'es-AR', rate: VELOCIDAD });
+}
+
+// Safari a veces enmudece si se cancela justo antes de hablar, y el navegador
+// puede descartar frases que nadie referencia: se cancela solo si hace falta y se guardan.
+let vivas: SpeechSynthesisUtterance[] = [];
+function limpiar(s: SpeechSynthesis) {
+  if (s.speaking || s.pending) s.cancel();
+  vivas = [];
+}
+
 export function hayVoz(): boolean {
   return esWeb ? sintetizador() !== null : true;
 }
 
-export function useVoz(parrafos: string[]) {
+export function useVoz(parrafos: string[], vozId = '') {
   const [estado, setEstado] = useState<EstadoVoz>('quieto');
   const [actual, setActual] = useState(-1);
   const sesion = useRef(0); // para ignorar eventos de una lectura anterior
@@ -54,7 +107,7 @@ export function useVoz(parrafos: string[]) {
   const detener = useCallback(() => {
     sesion.current++;
     const s = sintetizador();
-    if (s) s.cancel();
+    if (s) limpiar(s);
     else if (!esWeb) Speech.stop();
     setEstado('quieto');
     setActual(-1);
@@ -72,11 +125,12 @@ export function useVoz(parrafos: string[]) {
     const s = sintetizador();
     if (s) {
       // En el iPhone hay que encolar todo dentro del mismo toque
-      s.cancel();
-      const voz = elegir(vocesWeb, (v) => v.lang, (v) => v.localService);
+      limpiar(s);
+      const voz = vozWeb(vozId);
       lista.forEach((texto, i) => {
         const u = new SpeechSynthesisUtterance(texto);
-        u.lang = voz?.lang ?? 'es-AR';
+        vivas.push(u);
+        u.lang = voz?.lang ?? 'es-MX';
         if (voz) u.voice = voz;
         u.rate = VELOCIDAD;
         u.onstart = () => sesion.current === id && setActual(i);
@@ -102,14 +156,14 @@ export function useVoz(parrafos: string[]) {
       setActual(i);
       Speech.speak(lista[i], {
         language: 'es-AR',
-        voice: vozNativa.current,
+        voice: vozId || vozNativa.current,
         rate: VELOCIDAD,
         onDone: () => decir(i + 1),
         onError: () => detener(),
       });
     };
     decir(0);
-  }, [parrafos, detener]);
+  }, [parrafos, detener, vozId]);
 
   const alternar = useCallback(() => {
     const s = sintetizador();

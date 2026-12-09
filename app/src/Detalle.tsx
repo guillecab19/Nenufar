@@ -14,6 +14,7 @@ type Props = {
   nota: Nota | null;
   guardada: boolean;
   letraGrande: boolean;
+  vozId: string;
   onCerrar: () => void;
   onGuardar: (n: Nota) => void;
   onLetra: () => void;
@@ -23,12 +24,12 @@ type Pestana = 'resumen' | 'leer' | 'fuentes';
 
 const ALTO = Dimensions.get('window').height;
 
-export function Detalle({ nota, guardada, letraGrande, onCerrar, onGuardar, onLetra }: Props) {
+export function Detalle({ nota, guardada, letraGrande, vozId, onCerrar, onGuardar, onLetra }: Props) {
   const [pestana, setPestana] = useState<Pestana>('resumen');
   const ins = useSafeAreaInsets();
   // Lo que se escucha: el título y después el texto completo (o el resumen si no hay texto)
   const paraEscuchar = nota ? [nota.titulo, ...(nota.texto.length ? nota.texto : nota.resumen)] : [];
-  const voz = useVoz(paraEscuchar);
+  const voz = useVoz(paraEscuchar, vozId);
   const foto = useFoto(nota ?? ({ tema: 'ia', imagen: '' } as Nota));
   if (!nota) return null;
   const t = temaDe(nota.tema);

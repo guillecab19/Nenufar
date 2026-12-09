@@ -86,8 +86,9 @@ export async function escribirGuardados(n: Nota[]) {
   await AsyncStorage.setItem(CLAVE_GUARDADOS, JSON.stringify(n));
 }
 
-export type Prefs = { vista: 'tarjetas' | 'lista'; letraGrande: boolean; leidas: string[] };
-export const prefsBase: Prefs = { vista: 'tarjetas', letraGrande: false, leidas: [] };
+// voz: identificador de la voz elegida para escuchar ('' = automática)
+export type Prefs = { vista: 'tarjetas' | 'lista'; letraGrande: boolean; leidas: string[]; voz: string };
+export const prefsBase: Prefs = { vista: 'tarjetas', letraGrande: false, leidas: [], voz: '' };
 
 export async function leerPrefs(): Promise<Prefs> {
   const s = await AsyncStorage.getItem(CLAVE_PREFS);

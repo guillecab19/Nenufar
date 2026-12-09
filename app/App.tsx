@@ -41,6 +41,7 @@ import {
   traerEdicion,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
+import { hayVoz, listarVoces, probarVoz, VozInfo } from './src/voz';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
@@ -149,6 +150,8 @@ function Nenufar() {
       {seccion === 'ajustes' && (
         <Ajustes
           token={token}
+          vozId={prefs.voz}
+          onVoz={(v) => cambiarPrefs({ voz: v })}
           generado={esMuestra ? '' : edicion?.generado ?? ''}
           onToken={async (t) => {
             await guardarToken(t);
@@ -169,6 +172,7 @@ function Nenufar() {
           nota={abierta}
           guardada={guardados.some((g) => g.id === abierta.id)}
           letraGrande={prefs.letraGrande}
+          vozId={prefs.voz}
           onCerrar={() => setAbierta(null)}
           onGuardar={alternarGuardado}
           onLetra={() => cambiarPrefs({ letraGrande: !prefs.letraGrande })}
@@ -380,7 +384,7 @@ function Guardados({ notas, vista, leidas, onAbrir }: { notas: Nota[]; vista: Pr
 
 // ——— Ajustes ———
 
-function Ajustes({ token, generado, onToken }: { token: string; generado: string; onToken: (t: string) => Promise<void> }) {
+function Ajustes({ token, vozId, onVoz, generado, onToken }: { token: string; vozId: string; onVoz: (v: string) => void; generado: string; onToken: (t: string) => Promise<void> }) {
   const ins = useSafeAreaInsets();
   const [valor, setValor] = useState(token);
   const [guardando, setGuardando] = useState(false);
@@ -426,6 +430,8 @@ function Ajustes({ token, generado, onToken }: { token: string; generado: string
         </View>
       </Vidrio>
 
+      <PanelVoz vozId={vozId} onVoz={onVoz} />
+
       <Vidrio style={{ marginHorizontal: 20, marginTop: 14 }}>
         <View style={{ padding: 20, gap: 8 }}>
           <Text style={st.h3}>Edición actual</Text>
@@ -434,6 +440,49 @@ function Ajustes({ token, generado, onToken }: { token: string; generado: string
         </View>
       </Vidrio>
     </ScrollView>
+  );
+}
+
+function PanelVoz({ vozId, onVoz }: { vozId: string; onVoz: (v: string) => void }) {
+  const [voces, setVoces] = useState<VozInfo[] | null>(null);
+  useEffect(() => {
+    listarVoces().then(setVoces);
+  }, []);
+  if (!hayVoz()) return null;
+  const opciones = [{ id: '', nombre: 'Automática', idioma: 'la más cercana a Argentina' }, ...(voces ?? [])];
+  return (
+    <Vidrio style={{ marginHorizontal: 20, marginTop: 14 }}>
+      <View style={{ padding: 20, gap: 10 }}>
+        <Text style={st.h3}>Voz para escuchar</Text>
+        <Text style={st.sub}>Tocá una voz para elegirla y escucharla. Si no suena nada, revisá que el iPhone no esté en silencio.</Text>
+        {voces === null ? (
+          <ActivityIndicator color={color.tinta} />
+        ) : voces.length === 0 ? (
+          <Text style={st.sub}>Este navegador no tiene voces en español instaladas.</Text>
+        ) : (
+          opciones.map((v) => {
+            const on = v.id === vozId;
+            return (
+              <Pressable
+                key={v.id || 'auto'}
+                onPress={() => {
+                  onVoz(v.id);
+                  probarVoz(v.id);
+                }}
+                style={[st.filaVoz, on && { borderColor: color.blush, backgroundColor: 'rgba(233,201,198,0.12)' }]}
+              >
+                <Icono nombre="escuchar" tam={18} col={on ? color.blush : color.mute} />
+                <View style={{ flex: 1 }}>
+                  <Text style={[st.filaTit, { fontSize: 15 }]}>{v.nombre}</Text>
+                  <Text style={st.filaMeta}>{v.idioma}</Text>
+                </View>
+                {on && <Text style={[st.mono, { color: color.blush }]}>ELEGIDA</Text>}
+              </Pressable>
+            );
+          })
+        )}
+      </View>
+    </Vidrio>
   );
 }
 
@@ -505,6 +554,7 @@ const st = StyleSheet.create({
   filaTit: { fontFamily: fuente.titulo, fontSize: 17, lineHeight: 20, color: color.tinta },
   filaMeta: { fontFamily: fuente.cuerpo, fontSize: 13, color: color.mute },
   lirio: { width: 74, height: 74, borderRadius: 22, backgroundColor: '#3a3b37', alignItems: 'center', justifyContent: 'center', marginBottom: 8 },
+  filaVoz: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 12, borderRadius: 16, borderWidth: 1, borderColor: color.borde },
   input: { height: 50, borderRadius: 16, borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(0,0,0,0.25)', color: color.tinta, paddingHorizontal: 14, fontFamily: fuente.mono, fontSize: 14 },
   nav: { position: 'absolute', alignSelf: 'center', width: Math.min(390, Dimensions.get('window').width - 32) },
   navBtn: { flex: 1, height: 52, borderRadius: 999, alignItems: 'center', justifyContent: 'center', gap: 2 },
