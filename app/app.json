@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Nenúfar",
+    "slug": "nenufar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#121311",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-image",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-font"
+    ],
+    "backgroundColor": "#121311",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "imageWidth": 160,
+      "resizeMode": "contain",
+      "backgroundColor": "#121311"
+    }
+  }
+}

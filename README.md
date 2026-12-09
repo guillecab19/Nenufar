@@ -47,6 +47,7 @@ fuentes (RSS)  →  tarea programada de Claude  →  data/*.json  →  app en el
 - [x] `feeds/TAREA.md`: instrucciones para traducir, resumir y agrupar
 - [x] Fuentes verificadas: 26 activas, 24 con notas nuevas el 2026-12-09; 3 sin RSS que funcione (It's Nice That, a16z, HBR)
 - [x] Primera edición: `data/hoy.json` con 17 notas, 10 con el texto completo en español
-- [ ] Programar la tarea 2 o 3 veces por día
-- [ ] App con Expo: feed, vistas tarjeta/lista, modo lectura, guardados
+- [x] Tarea programada "Edición Nenúfar": 4:45 y 16:45 (hora de Argentina), para que la edición esté lista a las 5:00 y a las 17:00
+- [ ] La tarea todavía no puede subir la edición: falta darle permiso de escritura sobre el repo
+- [x] App con Expo: feed, vistas tarjeta/lista, lectura completa, guardados, actualizar (ver `app/README.md`)
 - [ ] Probar en el celular una o dos semanas y ajustar

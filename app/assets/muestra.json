@@ -1,0 +1,486 @@
+{
+  "generado": "2026-12-09T00:35:55+00:00",
+  "notas": [
+    {
+      "id": "f308c92456de",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
+      "idioma_original": "en",
+      "titulo": "Donde se cruzan la IA física y la digital: conversación con Rob Painter, CEO de Trimble",
+      "resumen": [
+        "Es una entrevista de McKinsey con el CEO de Trimble.",
+        "Repasa cómo la empresa pasó de ser pionera del GPS a líder en tecnología para la construcción.",
+        "Habla de cómo la IA podría transformar la forma de diseñar y construir el mundo físico."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-09T00:33:32.582231+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "IA",
+        "construcción",
+        "liderazgo"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "a6f29c6d2484",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
+      "idioma_original": "en",
+      "titulo": "Matt Reeves firma un acuerdo de varios años con Warner Bros.",
+      "resumen": [
+        "El director de The Batman firmó un acuerdo de primera opción por tres años con su productora 6th & Idaho, desde el 1 de enero de 2027.",
+        "Llega tras un año agitado: Skydance compró Warner Bros. y cambió la conducción de DC Studios.",
+        "The Batman Part II se estrena en febrero de 2028, y hay en desarrollo otros proyectos, como una nueva versión de THEM!."
+      ],
+      "texto": [
+        "Matt Reeves se queda en Warner Bros. El director de The Batman firmó, a través de su productora 6th & Idaho, un acuerdo de primera opción por varios años que lo mantendrá ligado al estudio bajo su nueva propiedad. Es un acuerdo por tres años, no se informaron los términos económicos y es independiente del acuerdo de televisión que Reeves y su socia productora Lynn Harris ya tienen con Warner Bros. Comienza el 1 de enero de 2027.",
+        "Después de dirigir The Batman, que recaudó más de 750 millones de dólares en todo el mundo para Warner Bros., Reeves tuvo un papel importante en la supervisión de otros derivados de DC. Produjo The Penguin para HBO y la reciente película Clayface antes de volver a dirigir The Batman Part II. Reeves finalmente tuvo que apartarse del rodaje por un asunto personal, y Steven Soderbergh completó la filmación principal.",
+        "El futuro de la franquicia de The Batman es incierto después de un año agitado en el que Skydance compró Warner Bros., que luego apartó a James Gunn y Peter Safran de la dirección de DC Studios, y que terminó dejando a Robert Pattinson, protagonista de The Batman, libre para quedarse con el papel de James Bond. Pero el nuevo acuerdo indica que los próximos proyectos de Reeves serán en Warner Bros., transcurran o no en Gotham.",
+        "Reeves y Harris están en preproducción de otro proyecto de DC Studios y Warner Bros. Pictures Animation llamado Dynamic Duo. También están en desarrollo para 6th & Idaho una nueva versión de la película de 1954 THEM!, que dirige Michael Giacchino, y una adaptación del artículo de The New York Times «A Daring Rescue Behind Enemy Lines».",
+        "«Estoy feliz de volver a casa, a Warner Bros. Tengo ganas de ampliar nuestra relación en todo el estudio y de construir más con esta nueva conducción», dijo Reeves en un comunicado. «Lynn y yo estamos entusiasmados de trabajar con Josh, Dana, Jesse, Jeremy y todo el equipo de Skydance para que este sea un período emocionante y productivo para 6th & Idaho. Tengo mucho respeto por Dana y Josh, y mucho agradecimiento por el apoyo que todos en Skydance me dieron en un momento difícil de mi vida personal. Y me entusiasma llevar The Batman Part II al público de todo el mundo en febrero de 2028.»",
+        "«Matt hace películas que importan al público de todo el mundo», agregó Jesse Ehrman, presidente de Warner Bros. Motion Picture Group. «Estamos felices de recibirlo de vuelta en Warner Bros. Pictures, junto con Lynn y todo el equipo de 6th & Idaho. De The Batman a Clayface, Matt, Lynn y el equipo de 6th & Idaho llevan al público películas audaces y distintivas, y esperamos este próximo capítulo juntos.»",
+        "Entre los otros grandes créditos de Reeves como director están Cloverfield y dos películas de El planeta de los simios. Reeves y 6th & Idaho están representados por CAA y Narrative."
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1393879904.jpg?w=650",
+      "publicada": "2026-12-09T00:19:36+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "industria",
+        "Warner Bros.",
+        "The Batman"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "cd8addfc92fa",
+      "tema": "dis",
+      "fuente": "UX Collective (Medium)",
+      "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+      "idioma_original": "en",
+      "titulo": "El cuidado como función: qué se pierde cuando un producto deja de cuidar",
+      "resumen": [
+        "El ensayo parte de una escena: un padre llega tarde a buscar a su hija y avisa por la app de la guardería.",
+        "La app marca el mensaje como recibido, pero nadie responde.",
+        "A partir de ahí plantea qué está en juego cuando el cuidado desaparece del diseño de un servicio digital."
+      ],
+      "texto": [],
+      "imagen": "https://cdn-images-1.medium.com/max/1024/1*ZVAvDSagxT0vJRLZN87mqQ.png",
+      "publicada": "2026-12-08T23:28:03+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "UX",
+        "diseño de servicios",
+        "ensayo"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "f6e28b906371",
+      "tema": "dis",
+      "fuente": "Creative Bloq",
+      "url": "https://www.creativebloq.com/news/pixars-renderman-28-brings-toy-story-5-rendering-to-vfx-pipelines",
+      "idioma_original": "en",
+      "titulo": "RenderMan 28: la tecnología de render de Toy Story 5 llega a los estudios de efectos visuales",
+      "resumen": [
+        "Pixar lanzó RenderMan 28, con eliminación de ruido interactiva acelerada por GPU y soporte nativo de Gaussian splatting.",
+        "Suma herramientas de estilo pictórico y tipo dibujo animado, y permite retomar renders interrumpidos.",
+        "Tras usarlo en Toy Story 5, estudios como ILM lo están adoptando; es gratis para uso no comercial."
+      ],
+      "texto": [
+        "RenderMan 28 incorpora eliminación de ruido interactiva acelerada por GPU y Gaussian splatting.",
+        "Ya considerábamos a RenderMan de Pixar el mejor software de render para animación. Usado en las películas del propio estudio de Disney, y gratuito para uso no comercial, ofrece tecnología de render de punta y, desde el año pasado, render híbrido por CPU y GPU.",
+        "Hoy el software se volvió más rápido y potente con el lanzamiento de RenderMan 28, que mejora XPU y lo hace más práctico como solución completa para animación de largometrajes y efectos visuales, además de sumar una serie de funciones nuevas.",
+        "El avance principal de la versión 28 está en RenderMan XPU, presentado en la versión del año pasado. Amplía sus capacidades de producción con eliminación de ruido interactiva acelerada por GPU; recuperación de render, que permite retomar y refinar renders interrumpidos; selección avanzada de luces para renderizar millones de luces, y optimizaciones de volúmenes que reducen el tiempo de arranque y el uso de memoria.",
+        "Las herramientas de estilos ampliadas suman trazos pictóricos y efectos de dibujo animado, lo que da más control sobre las imágenes no fotorrealistas, y la versión 28 también incorpora Gaussian splatting nativo a través de USD y Hydra.",
+        "Pixar ofrece una demo descargable basada en una escena de Houdini de su campus, con la lámpara y la pelota de Pixar.",
+        "Después de que Pixar usara XPU en la producción de Toy Story 5, estudios como Industrial Light & Magic (ILM) lo están adoptando en sus propios flujos de trabajo. ILM destacó que los materiales Lama acelerados por GPU dan a sus artistas un salto enorme de rendimiento.",
+        "La versión se alinea con la VFX Reference Platform 2026 y actualiza las integraciones con aplicaciones como Maya 2027, Houdini 22, Katana 9 y Blender 5.2.",
+        "RenderMan 28 ya está disponible en renderman.pixar.com para clientes con mantenimiento. Las licencias individuales cuestan 595 dólares, y el mantenimiento anual, 250 dólares."
+      ],
+      "imagen": "https://cdn.mos.cms.futurecdn.net/c8i3MNetZheS4UP88MXqzX-1920-80.jpg",
+      "publicada": "2026-12-08T23:16:57+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "3D",
+        "animación",
+        "herramientas"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "0f5c5814175f",
+      "tema": "ia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "idioma_original": "es",
+      "titulo": "Meta lanza en España Muse, su agente de IA gratuito que compra, gestiona correos y reserva viajes",
+      "resumen": [
+        "Muse está disponible en la Unión Europea desde el 7 de diciembre: no solo responde, arma un plan y ejecuta tareas.",
+        "Se conecta con correo, calendario y apps de Meta, y puede seguir trabajando aunque cierres la aplicación.",
+        "La contracara: le das acceso a buena parte de tu vida digital, y estos sistemas todavía se equivocan."
+      ],
+      "texto": [
+        "Si seguimos de cerca las novedades en inteligencia artificial desde Europa, probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o incluso meses para poder utilizarlo. Lo hemos visto con Apple y también con OpenAI, aunque las circunstancias de cada lanzamiento son diferentes. Esta vez ha sido el turno de Meta, que desde septiembre ofrece en Estados Unidos un producto con el que quiere cambiar la forma en la que utilizamos la inteligencia artificial en nuestro día a día. Ahora también podemos acceder a él desde España.",
+        "Se llama Muse y está disponible en la Unión Europea desde el 7 de diciembre. Meta lo define como un agente personal de inteligencia artificial, una categoría de productos que conviene distinguir de los chatbots que llevamos años utilizando. La diferencia está en lo que sucede después de enviar una petición: en lugar de limitarse a ofrecernos una respuesta, Muse está diseñado para elaborar un plan y ejecutar determinadas acciones para llevarlo a cabo. La propuesta pasa por delegar parte de nuestras gestiones cotidianas.",
+        "Si queremos darle una oportunidad, podemos descargar su aplicación para iOS o Android o acceder directamente a muse.ai desde el navegador. El servicio está reservado a mayores de edad y requiere una cuenta de Meta, que podemos crear si todavía no tenemos una. Es posible darle a nuestro asistente un nombre, elegir su aspecto y configurar su personalidad, así como comunicarnos con él desde WhatsApp sin perder la continuidad de nuestras interacciones. No es necesario pagar para empezar, aunque la compañía ofrece suscripciones opcionales para ampliar los límites de uso.",
+        "Lo que permite a Muse encargarse de nuestras peticiones es una infraestructura que va más allá del propio modelo de IA. El agente está impulsado por Muse Spark, el primer modelo desarrollado por Meta Superintelligence Labs, y dispone de su propio ordenador virtual en la nube. Cuando le pedimos que haga algo, puede dividir el encargo en distintos pasos y utilizar ese entorno para navegar por internet, consultar aplicaciones conectadas o rellenar formularios. Esta arquitectura le permite realizar tareas de forma remota, sin depender de que mantengamos encendido nuestro ordenador personal.",
+        "Pensemos, por ejemplo, en nuestra bandeja de entrada. Si utilizamos Gmail u Outlook, podemos conectar nuestra cuenta a Muse y pedirle que revise los mensajes pendientes, identifique aquellos que requieren nuestra atención o prepare una respuesta. También es posible vincular nuestro calendario para organizar la semana teniendo en cuenta los compromisos que ya tenemos. Esto nos permite combinar información de distintos servicios en una misma petición. Si solo queremos que consulte nuestros correos, tenemos la opción de limitar sus permisos a la lectura.",
+        "También resulta interesante cómo Meta aprovecha su propio ecosistema de aplicaciones para ofrecer funcionalidades adicionales. Imaginemos que hemos guardado en Instagram un reel con una receta que queremos preparar el fin de semana. Con nuestra cuenta vinculada, podemos pedirle al agente que convierta ese vídeo en una lista de la compra y nos ayude a localizar los productos. La compañía está colaborando con comercios locales para facilitar estas gestiones y contempla el uso de servicios de pago compatibles. En España, entre las empresas con las que Meta está colaborando figuran Mango, idealista, Fotocasa y eDreams ODIGEO.",
+        "Una de las características más interesantes del servicio es que no tenemos que permanecer pendientes de la aplicación mientras trabaja. Podemos encargarle tareas que requieran más tiempo, como buscar alternativas para reducir el importe de una factura o gestionar una solicitud de reembolso. El agente está diseñado para avanzar en estos encargos incluso después de que hayamos cerrado la aplicación. Según explica Meta, puede avisarnos cuando se produzca alguna novedad o necesite nuestra intervención para continuar con el trabajo.",
+        "Otra posibilidad es utilizar Muse para crear nuestras propias herramientas. Meta ha introducido una función llamada \"espacios\" que permite hacerlo dentro de la aplicación sin necesidad de saber programar. Si estamos ahorrando para unas vacaciones, por ejemplo, podemos pedirle que diseñe un panel en el que llevar un registro de nuestros progresos. Otras posibilidades son un planificador familiar o un tablero para organizar una reforma en casa. El agente puede encargarse de construir estas herramientas y mantenerlas actualizadas, y nosotros podemos fijarlas en la aplicación para tenerlas siempre a mano.",
+        "La contrapartida de todas estas posibilidades es que estamos concediendo a una inteligencia artificial acceso a una parte considerable de nuestra vida digital. Y estos sistemas siguen cometiendo errores, con la diferencia de que ahora un fallo puede tener consecuencias más allá de una respuesta incorrecta en un chat. En septiembre, Reuters se hizo eco de una investigación de The Information sobre una vulnerabilidad en Muse que podía comprometer información personal sensible. Aunque no sabemos si ese problema concreto persiste, conviene revisar periódicamente los permisos que concedemos y supervisar las operaciones del agente.",
+        "En materia de privacidad también hay algunos detalles que conviene conocer. Meta asegura que nuestras conversaciones con Muse y los datos de su ordenador virtual no se comparten con sus sistemas publicitarios, y que podemos decidir desde los ajustes si permitimos el uso de nuestras interacciones para mejorar sus modelos de IA. Hay otro aspecto menos evidente: desconectar un servicio no implica necesariamente eliminar la información que el agente ya ha utilizado. Según la documentación de la propia compañía, esta puede permanecer en su memoria y en nuestro historial de conversaciones."
+      ],
+      "imagen": "https://i.blogs.es/c719a6/muse/1024_2000.jpeg",
+      "publicada": "2026-12-08T22:40:01+01:00",
+      "minutos": 5,
+      "etiquetas": [
+        "IA",
+        "agentes",
+        "Meta"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "9f681a678f54",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/directores-y-guionistas/christopher-nolan-pelicula-ciencia-ficcion-que-le-cambio-vida-cada-vez-que-hago-pelicula-quiero-transmitir-al-publico-experiencia-que-tuve-al-verla",
+      "idioma_original": "es",
+      "titulo": "Christopher Nolan y la película de ciencia ficción que le cambió la vida",
+      "resumen": [
+        "Nolan cuenta que Star Wars cambió por completo su forma de ver el cine y fue una gran inspiración para Origen.",
+        "Dice que con cada película quiere que el público sienta lo mismo que él sintió al verla.",
+        "Y que su objetivo es superarse en cada proyecto en lugar de repetir lo que ya sabe hacer."
+      ],
+      "texto": [
+        "Christopher Nolan es uno de los directores más importantes del cine actual, logrando que incluso proyectos tan arriesgados como 'La odisea' se conviertan en éxitos arrolladores. Es cuestión de tiempo que surjan cineastas que quedaron tan marcados por algún trabajo de Nolan que intenten replicarlo con sus largometrajes, algo que ya sucedió en su momento con el autor de 'Memento'.",
+        "El propio Nolan así lo reconoce con 'Star Wars', hasta el punto de que confiesa que una de las grandes inspiraciones para 'Origen' fue la monumental película de ciencia ficción de George Lucas: \"Eso cambió por completo mi perspectiva sobre el cine. Realmente lo cambió todo\".",
+        "Obviamente, el impacto de 'Una nueva esperanza' va mucho más allá de Nolan, pero es que dejó una huella especialmente profunda en el director de 'Interstellar': \"A lo largo de toda mi carrera cinematográfica, cada vez que hago una película, quiero transmitir al público la misma experiencia que yo tuve al verla, donde realmente sentí que todo era posible en ese mundo\".",
+        "\"Es una experiencia realmente extraordinaria para un cinéfilo\", asegura Nolan, quien tiene claro que en su carrera siempre tiene que ir sumando a lo que ya ha hecho para así seguir superándose y sorprender al público: \"Con cada nueva película, mi objetivo ha sido superarme. No quiero repetir lo mismo. No quiero hacer algo que ya sé hacer. Quiero intentar crear algo que se base en lo que he aprendido, que lo lleve a un nuevo nivel\"."
+      ],
+      "imagen": "https://i.blogs.es/3059fd/christopher-nolan-trabajando-duro-reabrir-cines-/1024_2000.jpeg",
+      "publicada": "2026-12-08T22:00:24+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "cine",
+        "ciencia ficción",
+        "Nolan"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "c1bf5264cbc0",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/sandbar-stream-ai-smart-ring/",
+      "idioma_original": "en",
+      "titulo": "Sandbar lanza un anillo con IA para tomar notas por voz",
+      "resumen": [
+        "Stream es un anillo liviano que se usa en el índice: al presionar su panel táctil graba una nota de voz.",
+        "La app ordena lo dictado en listas o agendas; el panel tiene forma de gota de agua.",
+        "La empresa dice que el micrófono solo se activa al presionar y que no guarda ni comparte los datos."
+      ],
+      "texto": [
+        "La start-up neoyorquina Sandbar lanzó un anillo inteligente y liviano con inteligencia artificial que funciona como un dispositivo para tomar notas de voz a texto en movimiento.",
+        "El anillo Stream y su app para el teléfono fueron desarrollados por los fundadores de Sandbar, Mina Fahmi y Kirak Hong, que se conocieron trabajando en tecnología vestible e interacción humano-computadora en Meta.",
+        "Tiene un cuerpo de aluminio y resina que contiene una batería curva, con acabado cepillado plateado o dorado.",
+        "Pensado para usarse en el dedo índice, funciona presionando un panel táctil rectangular de vidrio en el lado izquierdo del anillo, que activa una grabación de voz que se envía a una app de notas.",
+        "La información se organiza luego en elementos como listas o agendas, y puede usarse para fijar una cita. Sandbar dice que un cliente típico trabaja en salud o marketing o, como descubrió la empresa tras el lanzamiento, son «madres que trabajan y tienen muchas responsabilidades».",
+        "Fahmi le contó a Dezeen que Stream nació de su obsesión personal por lograr que «la tecnología se sienta parte de uno», parecida a la relación entre una persona y una prótesis.",
+        "También surgió de su deseo de hacer más ergonómico el acceso a la IA: evitar tener que sacar el teléfono mientras uno piensa ideas durante una caminata, por ejemplo.",
+        "«Tenía la intuición de que había que crear dispositivos para estas nuevas tecnologías, para que se sintieran fáciles de usar», le dijo a Dezeen.",
+        "El diseño del anillo gira sobre todo en torno a su pequeño panel táctil. Fahmi y Hong querían controles que se sintieran «sin fricción», y el panel sirve también para otras funciones, como ajustar el volumen.",
+        "Según la empresa, el panel está diseñado para parecerse a una gota de agua, y tiene un leve chaflán que hace que su cara de vidrio sobresalga apenas del marco del anillo.",
+        "Stream se carga en una pequeña base, también diseñada por la empresa. Para acertar con el talle, Sandbar primero envía un kit con modelos de distintos tamaños; el usuario elige uno y avisa antes de que le manden el definitivo.",
+        "Sandbar dice que su software combina grandes modelos de lenguaje: «modelos por API, como los de Anthropic, modelos de código abierto y modelos propios».",
+        "Fahmi también afirmó que, como el anillo es «una extensión» de quien lo usa, es «increíblemente privado», y que no almacena datos ni los comparte para entrenar al modelo del socio.",
+        "Según la empresa, su pequeño micrófono solo se enciende y apaga al presionarlo.",
+        "Sandbar se fundó en 2023 y tiene sede en Nueva York. Fabrica el anillo en Nueva York, Taiwán y China.",
+        "Stream estuvo disponible en preventa este año, y los primeros anillos se enviaron a clientes en noviembre de 2026.",
+        "La start-up planea explorar otros objetos vestibles y llevar el software de Stream a distintos productos.",
+        "A comienzos de 2026, Sandbar recibió 23 millones de dólares de inversión para desarrollar Stream.",
+        "Los anillos y dispositivos vestibles con IA están en auge, aunque se diseñan y venden para usos distintos. Entre ellos hay un anillo de diamantes pensado como cruce entre tecnología y alta joyería, y un anillo inteligente de Samsung para seguimiento de la salud."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/sandbar-stream-wearable-ring_dezeen_2364_sq-2-1024x1024.jpg",
+      "publicada": "2026-12-08T20:24:22+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "wearables",
+        "diseño de producto",
+        "IA"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "c8d4d94e41f2",
+      "tema": "neg",
+      "fuente": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/ripple-effect/the-insider-advantage-how-to-get-ahead-at-work/",
+      "idioma_original": "en",
+      "titulo": "La ventaja de ser de adentro: cómo crecer en el trabajo",
+      "resumen": [
+        "El profesor de Wharton Matthew Bidwell estudia cuánto pesan las relaciones y conocer la organización en el desarrollo de una carrera.",
+        "Explica por qué construir vínculos y buscar oportunidades dentro de la propia empresa ayuda a rendir y a avanzar.",
+        "También da ideas para conocer un trabajo nuevo y para que los managers desarrollen talento desde adentro."
+      ],
+      "texto": [
+        "El éxito profesional suele atribuirse al talento y al trabajo duro. Pero ¿cuánto importa a quién conocés y qué tan bien entendés tu organización?",
+        "Matthew Bidwell, profesor de management en la Wharton School, analiza por qué construir relaciones y buscar oportunidades dentro de una organización puede ayudar a las personas a rendir y a avanzar. También comparte cómo conocer un lugar de trabajo nuevo y cómo pueden pensar los managers el desarrollo de talento desde adentro.",
+        "La conversación se basa en el libro de Bidwell, The Insider Advantage, y en su curso de Wharton Online «The Insider Advantage: Building Talent and Careers From Within»."
+      ],
+      "imagen": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/Ripple-Effect-Episode-K@W-Bidwell-399x271.png",
+      "publicada": "2026-12-08T17:03:35+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "carrera",
+        "vínculos laborales",
+        "talento"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "8f044baa9467",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/actualizacion-spam-google-diciembre-2026/",
+      "idioma_original": "es",
+      "titulo": "Google lanza su actualización antispam de diciembre de 2026, con alcance global",
+      "resumen": [
+        "El despliegue empezó el 8 de diciembre y puede tardar hasta una semana; aplica a todos los países e idiomas.",
+        "Los sitios que incumplan las políticas pueden perder posiciones o dejar de aparecer en la búsqueda.",
+        "Recuperar posiciones puede llevar meses, así que conviene vigilar el tráfico sin sacar conclusiones antes de que termine."
+      ],
+      "texto": [
+        "Google anunció el lanzamiento de su actualización de spam de diciembre de 2026, un cambio en sus sistemas automatizados de detección de contenido spam que impactará los resultados de búsqueda a nivel mundial.",
+        "Según el panel de estado de Google Search, el despliegue comenzó el 8 de diciembre a las 00:29 hora del Pacífico (PST), equivalentes a las 09:29 en España.",
+        "La empresa estima que el proceso podría tardar hasta una semana en completarse. La actualización se aplicará a todos los países y todos los idiomas en los que está disponible Google Search.",
+        "Today we released the December 2026 spam update. We’ll update our ranking release history page when the rollout is complete: https://t.co/ms1X2upUX3",
+        "Las actualizaciones de spam buscan mejorar los sistemas automatizados que identifican prácticas que incumplen las políticas de contenido de Google, entre ellos se encuentra SpamBrain, su sistema de prevención de spam basado en inteligencia artificial, que recibe mejoras periódicas para detectar nuevas formas de manipulación de los resultados.",
+        "Aunque Google no ha detallado qué técnicas específicas busca combatir esta actualización, sí advierte que los sitios que infrinjan sus políticas pueden experimentar una pérdida de posiciones o incluso dejar de aparecer en los resultados de búsqueda.",
+        "Google recomienda que los responsables de sitios web que detecten cambios en su visibilidad después de estas actualizaciones revisen sus políticas de spam y comprueben que sus prácticas cumplen con las directrices de la plataforma.",
+        "Un aspecto importante es que recuperar posiciones no será necesariamente inmediato. Según la documentación oficial, los sistemas automatizados de Google pueden tardar varios meses en reconocer que un sitio ha corregido sus problemas y vuelve a cumplir las políticas.",
+        "Por ahora, los equipos de SEO deberán vigilar de cerca la evolución de sus posiciones, el tráfico orgánico y el rendimiento de sus páginas durante el despliegue, evitando atribuir ninguna fluctuación a esta actualización antes de que finalice.",
+        "El avance y la finalización del proceso pueden consultarse en el panel de estado de Google Search."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/actualizacion-de-spam-de-google-diciembre-2026-1024x614.jpg",
+      "publicada": "2026-12-08T17:00:42+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "SEO",
+        "Google",
+        "búsqueda"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "aba798d2b850",
+      "tema": "ia",
+      "fuente": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "idioma_original": "en",
+      "titulo": "Los creadores de Pokémon Go lanzan una IA que construye mapas 3D del mundo real en minutos",
+      "resumen": [
+        "Niantic Spatial presentó Vega, un modelo que convierte fotos, video y datos de sensores en un mapa 3D que se actualiza.",
+        "Según la empresa, reconstruye un lugar a partir de un minuto de video 360 unas 25 veces más rápido que su sistema anterior.",
+        "Apunta a fábricas, obras y centros de datos, y a robots que necesitan orientarse sin GPS; estará disponible de forma más amplia en enero."
+      ],
+      "texto": [],
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+      "publicada": "2026-12-08T17:00:00+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "IA",
+        "mapas 3D",
+        "robótica"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "faf32df9b734",
+      "tema": "cine",
+      "fuente": "Hipertextual",
+      "url": "https://hipertextual.com/cine-television/los-fracasos-de-los-grandes-directores-en-2026/",
+      "idioma_original": "es",
+      "titulo": "Los fracasos de los grandes directores en 2026",
+      "resumen": [
+        "La nota sostiene que 2026 quedará como el año en que varios grandes directores decepcionaron.",
+        "Repasa tres casos: El día de la revelación, La Odisea de Nolan y Digger de Iñárritu.",
+        "Lo vincula con la presión de las redes, un público más exigente y una competencia cada vez mayor."
+      ],
+      "texto": [
+        "Es probable que 2026 sea recordado como el año de los fracasos de grandes directores. Un hecho poco frecuente que parece sugerir cierto desgaste en la forma como el mundo del séptimo arte actual analiza a sus ídolos y referentes. También tiene una evidente relación con cómo los grandes autores contemporáneos dialogan con su público o incluso con una nueva generación. Lo cierto es que 2026 ha demostrado que las relaciones entre la audiencia y las grandes artífices de la industria son al menos complicadas.",
+        "Ya sea porque cada proyecto cinematográfico debe enfrentar a la gran conversación en redes sociales y a fanáticos críticos. O solo porque ahora toda cinta y premisa debe someterse a un escrutinio detallado sobre su sensibilidad y calibre político. Los mejores directores deben lidiar con una presión sostenida de no solo contar la mejor historia a su alcance. A la vez, asegurarse de que cada producción pueda convertirse en motivo de debate cultural. Eso, en una época sobresaturada de contenido e hiperconectada, en la que cualquier película o serie debe enfrentar la indiferencia colectiva.",
+        "Por ese motivo, los tres grandes estrenos de directores históricos del 2026 parecen haber enfrentado una complicada disyuntiva. La de complacer a un público exigente y además competir con una cantidad cada vez más numerosa de propuestas. El resultado ha sido dispar y, de hecho, digno de análisis. Y si te interesa el tema, esta lista es para ti. Te dejamos los estrenos de grandes cineastas que por algún motivo fracasaron. Ya fuera por su falta de ambición, tono anacrónico o su incapacidad de sorprender al público. Una reflexión un tanto complicada sobre el cine actual.",
+        "Antes de su estreno, El día de la revelación se convirtió en un misterio para el público y la crítica. En especial, porque la campaña de marketing alrededor del proyecto se cuidó mucho de ofrecer detalles sobre su premisa. Por lo que se sabía, poco más allá de su elenco multipremiado. Además, de la insinuación de un evento a nivel filosófico sobre la vida extraterrestre. Pero la combinación de elementos y el hecho de que Steven Spielberg regresara a su tema favorito en una época de teorías conspirativas, cautivó.",
+        "Mucho más, abrió la puerta al debate acerca de si la cinta era algo más que un ambicioso proyecto. ¿Se trataba de una insinuación de un mensaje mayor acerca de un gran misterio de la humanidad? Por supuesto, con semejantes expectativas, el día de la revelación tenía mucho que manejar. Pero el descalabro de su estreno fue mucho peor de lo esperado. ¿El motivo? El confuso guion de David Koepp que prioriza las persecuciones genéricas por encima del desarrollo temático y la coherencia lógica. Durante gran parte de la cinta, los protagonistas interpretados por Josh O’Connor y Emily Blunt huyen de agencias gubernamentales secretas. Y lo hacen en secuencias de acción convencionales que apenas conectan con el misterio alienígena central. Lo que provocó que el guion postergara las verdaderas revelaciones hasta un desenlace apresurado e insatisfactorio.",
+        "En particular, porque en lugar de ofrecer una reflexión madura o innovadora, la cinta pareció ser un ejercicio rutinario y anticuado de ciencia ficción. Mucho peor, uno que recicla tropos vistos decenas de veces en la televisión y el cine de los años noventa. La enorme expectativa generada por su misterioso tráiler chocó frontalmente con una propuesta que carece de verdadero asombro. Por lo que buena parte de la decepción llegó porque la cinta se convirtió en una producción menor. Una, además, calificada como deslucida e insípida en la filmografía de su director. Uno de los grandes fracasos del año, por donde se le mire.",
+        "Lo sabemos: La Odisea se volvió un taquillazo y conquistó más o menos a la crítica. Pero lo cierto es que la cinta de Christopher Nolan decepcionó a un amplio sector de historiadores y amantes de la literatura clásica. Puede parecer un punto menor en un éxito colosal cinematográfico, pero en realidad no lo es tanto. Mucho más, cuando se suponía que esta reinterpretación del poema épico fundacional era un homenaje a una historia esencial para Occidente.",
+        "Por lo que hubo un amplio debate acerca del hecho de que el director parece confundir la majestuosidad audiovisual con la verdadera profundidad narrativa. La cinta fue señalada por reducir uno de los pilares de la cultura a un frío espectáculo visual. Uno, además, que carece de la poesía, la magia y la emoción del poema de Homero. Figuras académicas de primer nivel, como la traductora Emily Wilson, criticaron al guion por su visión confusa y superficial. Por lo que compararon la experiencia con unos fuegos artificiales vacíos de alma.",
+        "Otro punto del desencanto general con la película radica en las drásticas decisiones de adaptación. La mayoría de las cuales despojaron al relato original de su esencia mítica y psicológica. Nolan optó por un realismo excesivo y bélico que eliminó casi por completo la intervención directa de los dioses olímpicos. Por lo que mutiló pasajes fundamentales, como el descenso al Hades. Además, transformó al astuto y elocuente Odiseo, interpretado por Matt Damon, en un héroe pasivo, atormentado por la culpa moderna. También el estrés postraumático, perdiendo la picardía que define al personaje. Todos los elementos que terminaron convirtiendo una epopeya inmortal en un drama distante y frío. ¿Un dato singular? El director Matt Johnson abrió de nuevo el debate sobre el tema al llamar a la película fría y muerta.",
+        "El estreno de Digger de Alejandro González Iñárritu se convirtió en una monumental decepción. Y lo hizo por partida doble: tanto en la taquilla mundial como entre gran parte de la crítica especializada. La histórica colaboración entre el ganador del Oscar y Tom Cruise prometía un acontecimiento cinematográfico sin precedentes. Pero, en lugar de eso, derivó en un estrepitoso fracaso financiero que alcanzó aproximadamente 245 millones de dólares para Warner Bros.",
+        "Los motivos parecen ser múltiples, pero casi todos apuntan a una dirección. La incapacidad de la sátira sobre el cambio climático y los magnates petroleros de indagar en sus grandes temas de manera profunda y aguda. En lugar de eso, se le consideró un ejercicio pretencioso, estridente y profundamente tedioso. Además, la producción resultó un desperdicio decepcionante de un equipo técnico y actoral extraordinario. En específico, porque el cineasta mexicano parece mucho más interesado en admirar su propio artificio metalingüístico que en conectar emocionalmente con la audiencia.",
+        "De este modo, el intento de combinar el humor negro de Stanley Kubrick con el teatro épico de Bertolt Brecht terminó generando rechazo. Además, dejando la sensación de ser una broma pesada de presupuesto desorbitado que confunde la provocación gratuita con la verdadera profundidad artística. Para los anales de los grandes fracasos de un año cinematográfico especialmente complicado."
+      ],
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/Fracasos.jpg?fit=1024%2C819&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "publicada": "2026-12-08T17:00:00+00:00",
+      "minutos": 6,
+      "etiquetas": [
+        "cine",
+        "directores",
+        "crítica"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "e94cbfe69674",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "idioma_original": "en",
+      "titulo": "Anthropic impide que Claude investigue nuevas formas de romper el cifrado",
+      "resumen": [
+        "Anthropic actualizó su política de uso para que Claude no desarrolle formas nuevas o mejoradas de romper la criptografía.",
+        "La decisión llega después de que modelos de IA encontraran debilidades en sistemas criptográficos actuales.",
+        "La empresa aclara que no bloquea agregar cifrado a una app ni buscar errores en código criptográfico, aunque admite que puede frenar algo de investigación legítima."
+      ],
+      "texto": [
+        "Anthropic impedirá que Claude desarrolle formas nuevas o mejoradas de romper la criptografía, la base de la seguridad en internet. En su anuncio, la empresa explica que actualiza su política de uso a raíz de avances recientes que llevaron a sus modelos de IA a encontrar debilidades en la criptografía.",
+        "Las salvaguardas impedirán usar Claude para investigar «nuevas formas de romper la criptografía de uso extendido, como ataques a los algoritmos estándar actuales, a sus reemplazos poscuánticos o al diseño de protocolos de comunicación seguros», según Anthropic. Se aplican a Claude Opus 5.5, Fable 5.2 y Mythos 5.2.",
+        "La criptografía usa matemática y algoritmos para proteger la información en la web, y sostiene tecnologías como la mensajería cifrada y las criptomonedas. La semana pasada, grandes empresas tecnológicas como Google, Microsoft, Amazon, Apple, OpenAI y Anthropic anunciaron su apoyo al impulso del gobierno de Estados Unidos para migrar a estándares de criptografía poscuántica. Más tarde, OpenAI y Anthropic contaron que sus modelos aún no lanzados encontraron fallas en sistemas criptográficos actuales, aunque agregaron que no representan una «amenaza inmediata para el público».",
+        "Anthropic aclara que las nuevas salvaguardas no buscan impedir que se agregue cifrado a una app, que se desarrollen algoritmos cuánticos no criptográficos ni que se encuentren errores en código criptográfico. También reconoce que la política puede bloquear algo de trabajo legítimo, como el diseño de nueva criptografía o cierta investigación matemática, pero planea seguir ajustando las salvaguardas según los comentarios que reciba."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-08T16:31:00-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "IA",
+        "seguridad",
+        "criptografía"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "aaf665b8f75b",
+      "tema": "mkt",
+      "fuente": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "idioma_original": "en",
+      "titulo": "La formación para managers que nunca recibiste",
+      "resumen": [
+        "Las encuestas de Lenny muestran que un buen manager es la mayor palanca para estar a gusto en el trabajo.",
+        "Menos de un tercio de las personas califica bien a su manager, y casi nadie recibió formación para ese rol.",
+        "Melissa y Johnathan Nightingale proponen una lista de nueve frases para evaluarte como manager y saber dónde mejorar."
+      ],
+      "texto": [],
+      "imagen": "https://substackcdn.com/image/fetch/$s_!xBda!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png",
+      "publicada": "2026-12-08T14:31:17+00:00",
+      "minutos": 13,
+      "etiquetas": [
+        "liderazgo",
+        "equipos",
+        "carrera"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "4c94f3975f2f",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/facing-lifes-challenges/202612/no-means-no-heres-how-to-say-it-and-why-you-should-mean-it",
+      "idioma_original": "en",
+      "titulo": "«No» es «no»: cómo decirlo y por qué sostenerlo con los chicos",
+      "resumen": [
+        "A través del caso de una familia, la nota muestra cómo las pantallas sin límites afectan la atención de los chicos.",
+        "Aprender a tolerar un «no» es parte del paso de una mirada centrada en uno mismo a una compartida.",
+        "Propone empezar de a poco: horarios claros y opciones acotadas, sostenidos todos los días."
+      ],
+      "texto": [],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-mizunokozuki-12788270.jpg?itok=CPfkIbaw",
+      "publicada": "2026-12-08T14:09:43-05:00",
+      "minutos": 7,
+      "etiquetas": [
+        "crianza",
+        "pantallas",
+        "límites"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "6dd98a2adffe",
+      "tema": "psi",
+      "fuente": "Greater Good (Berkeley)",
+      "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_hope_in_schools_when_society_is_in_crisis",
+      "idioma_original": "en",
+      "titulo": "Cómo cultivar la esperanza en la educación cuando la sociedad está en crisis",
+      "resumen": [
+        "Un estudio con 16 docentes universitarios de Ucrania que enseñan en medio de la guerra.",
+        "Para ellos la esperanza no es un sentimiento sino una acción: una visión clara del futuro más un plan.",
+        "La conclusión central: en tiempos de crisis, la esperanza funciona como infraestructura social y emocional."
+      ],
+      "texto": [],
+      "imagen": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/teaching_in_ukraine_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
+      "publicada": "2026-12-08T12:15:00+00:00",
+      "minutos": 8,
+      "etiquetas": [
+        "esperanza",
+        "educación",
+        "investigación"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "105e2c2c6267",
+      "tema": "nue",
+      "fuente": "Aeon",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "idioma_original": "en",
+      "titulo": "El capitalismo completo: por qué su historia es tanto asiática como europea",
+      "resumen": [
+        "El historiador Sven Beckert discute la idea de que el capitalismo fue un invento europeo.",
+        "Sostiene que leer su historia solo desde Occidente impide entender el presente, con el centro económico desplazándose hacia Asia.",
+        "Propone contarla desde una perspectiva global que incluya Asia, África, América Latina y el Caribe."
+      ],
+      "texto": [],
+      "imagen": "https://images.aeonmedia.co/images/ef0f8bc9-4b1a-4698-9b67-6bd5a379ed73/essay-al-hariri-traders-v2.jpg?width=1200&quality=75&format=auto",
+      "publicada": "2026-12-08T11:00:00+00:00",
+      "minutos": 29,
+      "etiquetas": [
+        "historia",
+        "economía",
+        "ensayo"
+      ],
+      "grupo": []
+    },
+    {
+      "id": "27bf206286ab",
+      "tema": "dis",
+      "fuente": "Gràffica",
+      "url": "https://graffica.info/si-buscas-un-espacio-para-trabajar-grabar-o-dar-un-taller-cocow-reune-mas-de-2-500-en-espana/",
+      "idioma_original": "es",
+      "titulo": "Cocow reúne más de 2.500 espacios en España para trabajar, grabar o dar un taller",
+      "resumen": [
+        "La plataforma conecta a profesionales con coworkings, estudios de foto y pódcast, aulas y salas.",
+        "Se alquilan por horas, días o meses.",
+        "Los espacios pueden anunciarse gratis."
+      ],
+      "texto": [
+        "La plataforma conecta a profesionales con coworkings, estudios de fotografía y pódcast, aulas y salas por horas, días o meses. También permite a los espacios anunciarse gratis.",
+        "Si trabajas por tu cuenta, quizá alguna vez hayas necesitado una sala para reunirte con un cliente, un estudio para hacer fotos o un aula donde impartir un taller. Y si viajas por trabajo, puede que te hayas preguntado dónde instalarte durante unas horas sin depender de una cafetería. The Cocow Space quiere facilitar esa búsqueda: es una plataforma para localizar espacios de trabajo flexibles en distintas ciudades de España."
+      ],
+      "imagen": "https://graffica.ams3.digitaloceanspaces.com/2026/12/NMjvht3N-cocow-chico-portatil-1-768x512.jpg",
+      "publicada": "2026-12-08T08:00:00+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "trabajo independiente",
+        "espacios",
+        "España"
+      ],
+      "grupo": []
+    }
+  ]
+}
