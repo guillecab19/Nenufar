@@ -44,6 +44,9 @@ fuentes (RSS)  →  tarea programada de Claude  →  data/*.json  →  app en el
 - [x] Prototipo 1: estructura del feed
 - [x] Prototipo 2: dirección visual Nenúfar
 - [ ] Verificar las fuentes RSS (la red de la sesión de desarrollo las bloquea; hay que habilitar esos dominios en el entorno)
-- [ ] Tarea de procesamiento: traer, traducir, resumir, agrupar
+- [x] `feeds/traer.py`: trae y filtra las notas (probado con feeds de ejemplo)
+- [x] `feeds/TAREA.md`: instrucciones para traducir, resumir y agrupar
+- [ ] Habilitar los dominios y hacer la primera corrida real
+- [ ] Programar la tarea 2 o 3 veces por día
 - [ ] App con Expo: feed, vistas tarjeta/lista, modo lectura, guardados
 - [ ] Probar en el celular una o dos semanas y ajustar
