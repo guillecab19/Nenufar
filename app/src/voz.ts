@@ -169,7 +169,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
           if (sesion.current !== id) return;
           setEstado('quieto');
           setActual(-1);
-          setAviso('No se pudo usar la voz natural. Revisá la conexión o elegí otra voz en Ajustes.');
+          setAviso(`${piper.motivo(e)}. Probá de nuevo o elegí otra voz en Ajustes.`);
         }
       })();
       return;

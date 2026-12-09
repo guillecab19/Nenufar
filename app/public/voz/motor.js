@@ -1,65 +1,116 @@
 // Motor de voz natural de Nenúfar: Piper (código abierto, licencia MIT) corriendo dentro del navegador.
 // Se carga solo en la versión web y fuera del empaquetador de la app.
 //
-// - Las voces se bajan una vez desde el repositorio oficial de Piper en Hugging Face
-//   y quedan guardadas en el teléfono (Cache Storage).
-// - El fonetizador (espeak-ng) y ONNX Runtime se bajan de jsDelivr, que replica npm.
-//
-// Piezas incluidas en esta carpeta:
-//   piper_phonemize.js  de @mintplex-labs/piper-tts-web 1.0.5 (MIT), basado en @diffusionstudio/piper-wasm
-//   ort.wasm.min.js     de onnxruntime-web 1.18.0 (MIT, Microsoft)
+// - Las voces se bajan una vez desde Hugging Face (repositorio oficial de Piper, con una
+//   réplica de respaldo) y quedan guardadas en el teléfono (Cache Storage).
+// - Todo lo demás vive en esta carpeta y se sirve desde el mismo sitio:
+//   piper_phonemize.js        de @mintplex-labs/piper-tts-web 1.0.5 (MIT)
+//   piper_phonemize.wasm/.data de @diffusionstudio/piper-wasm 1.0.0 (MIT; datos de espeak-ng, GPL-3.0)
+//   ort.wasm.min.js y ort-wasm*.wasm de onnxruntime-web 1.18.0 (MIT, Microsoft)
 
 import { createPiperPhonemize } from './piper_phonemize.js';
 import * as ort from './ort.wasm.min.js';
 
-const VOCES_BASE = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
-const PIPER_WASM = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize';
-const ORT_WASM = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.18.0/dist/';
+const AQUI = new URL('./', import.meta.url).href;
+const PIPER_WASM = AQUI + 'piper_phonemize';
+// Lugares donde buscar las voces, en orden
+const ORIGENES = [
+  'https://huggingface.co/rhasspy/piper-voices/resolve/main',
+  'https://huggingface.co/diffusionstudio/piper-voices/resolve/main',
+];
 const CACHE = 'nenufar-voces-v1';
 
 export const VOCES = {
-  'es_AR-daniela-high': { nombre: 'Daniela', detalle: 'Argentina · natural', ruta: 'es/es_AR/daniela/high/es_AR-daniela-high.onnx' },
-  'es_MX-claude-high': { nombre: 'Claude', detalle: 'México · natural', ruta: 'es/es_MX/claude/high/es_MX-claude-high.onnx' },
+  'es_AR-daniela-high': { nombre: 'Daniela', ruta: 'es/es_AR/daniela/high/es_AR-daniela-high.onnx' },
+  'es_MX-claude-high': { nombre: 'Claude', ruta: 'es/es_MX/claude/high/es_MX-claude-high.onnx' },
 };
 
-ort.env.wasm.wasmPaths = ORT_WASM;
+ort.env.wasm.wasmPaths = AQUI;
 // Sin aislamiento de origen no hay hilos: se usa uno solo
 ort.env.wasm.numThreads = 1;
 
-const urlModelo = (id) => `${VOCES_BASE}/${VOCES[id].ruta}`;
+// Clave fija para guardar cada voz, venga del origen que venga
+const claveModelo = (id) => `https://nenufar.voces/${VOCES[id].ruta}`;
 
-// Descarga con progreso; guarda en Cache Storage para la próxima vez
-async function bajar(url, alProgreso) {
+// Error con una explicación corta de qué falló, para mostrar en la app
+function falla(que, detalle) {
+  const e = new Error(`${que} (${detalle})`);
+  e.nenufar = true;
+  return e;
+}
+
+async function pedir(url, que) {
+  let res;
+  try {
+    res = await fetch(url);
+  } catch (e) {
+    throw falla(que, 'sin conexión o bloqueado');
+  }
+  if (!res.ok) throw falla(que, `error ${res.status}`);
+  return res;
+}
+
+// Descarga con progreso; guarda en Cache Storage para la próxima vez.
+// urls: una o varias direcciones posibles, se prueban en orden.
+async function bajar(clave, urls, que, alProgreso) {
   const cache = await caches.open(CACHE);
-  const guardada = await cache.match(url);
+  const guardada = await cache.match(clave);
   if (guardada) return guardada.arrayBuffer();
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`No se pudo bajar la voz (${res.status})`);
+  let res;
+  let error;
+  for (const url of [].concat(urls)) {
+    try {
+      res = await pedir(url, que);
+      break;
+    } catch (e) {
+      error = e;
+    }
+  }
+  if (!res) throw error;
   const total = +(res.headers.get('Content-Length') || 0);
   const lector = res.body && res.body.getReader();
   if (!lector) {
     const buf = await res.arrayBuffer();
-    await cache.put(url, new Response(buf));
+    await guardar(cache, clave, buf);
     return buf;
   }
   const partes = [];
   let recibido = 0;
   for (;;) {
-    const { done, value } = await lector.read();
+    let paso;
+    try {
+      paso = await lector.read();
+    } catch (e) {
+      throw falla(que, 'se cortó la descarga');
+    }
+    const { done, value } = paso;
     if (done) break;
     partes.push(value);
     recibido += value.length;
     if (alProgreso && total) alProgreso(recibido / total);
   }
   const blob = new Blob(partes);
-  await cache.put(url, new Response(blob, { headers: { 'Content-Type': 'application/octet-stream' } }));
-  return blob.arrayBuffer();
+  partes.length = 0;
+  const buf = await blob.arrayBuffer();
+  await guardar(cache, clave, buf);
+  return buf;
 }
+
+// Si el teléfono no deja guardar (poco espacio), la voz igual funciona esta vez
+async function guardar(cache, clave, buf) {
+  try {
+    await cache.put(clave, new Response(buf, { headers: { 'Content-Type': 'application/octet-stream' } }));
+  } catch (e) {
+    console.warn('No se pudo guardar', clave, e);
+  }
+}
+
+const urlsModelo = (id, ext = '') => ORIGENES.map((o) => `${o}/${VOCES[id].ruta}${ext}`);
 
 export async function descargada(id) {
   try {
     const cache = await caches.open(CACHE);
-    return !!(await cache.match(urlModelo(id))) && !!(await cache.match(urlModelo(id) + '.json'));
+    return !!(await cache.match(claveModelo(id))) && !!(await cache.match(claveModelo(id) + '.json'));
   } catch {
     return false;
   }
@@ -67,8 +118,8 @@ export async function descargada(id) {
 
 export async function borrar(id) {
   const cache = await caches.open(CACHE);
-  await cache.delete(urlModelo(id));
-  await cache.delete(urlModelo(id) + '.json');
+  await cache.delete(claveModelo(id));
+  await cache.delete(claveModelo(id) + '.json');
   if (estado.id === id) estado = { id: null };
 }
 
@@ -82,16 +133,29 @@ export function preparar(id, alProgreso) {
   if (estado.id === id) return Promise.resolve();
   if (preparando && preparando.id === id) return preparando.promesa;
   const promesa = (async () => {
-    const [configBuf, modelo, wasm, data] = await Promise.all([
-      bajar(urlModelo(id) + '.json'),
-      bajar(urlModelo(id), alProgreso),
-      piperWasm || bajar(PIPER_WASM + '.wasm'),
-      piperData || bajar(PIPER_WASM + '.data'),
+    const nombre = VOCES[id].nombre;
+    // Primero lo chico: si algo falla, se sabe enseguida
+    const configBuf = await bajar(claveModelo(id) + '.json', urlsModelo(id, '.json'), `No encontré la voz ${nombre}`);
+    const [wasm, data] = await Promise.all([
+      piperWasm || bajar(PIPER_WASM + '.wasm', PIPER_WASM + '.wasm', 'No se pudo bajar el lector de español'),
+      piperData || bajar(PIPER_WASM + '.data', PIPER_WASM + '.data', 'No se pudo bajar el diccionario de español'),
     ]);
     piperWasm = wasm;
     piperData = data;
-    const config = JSON.parse(new TextDecoder().decode(configBuf));
-    const sesion = await ort.InferenceSession.create(modelo, { executionProviders: ['wasm'] });
+    const modelo = await bajar(claveModelo(id), urlsModelo(id), `No se pudo bajar la voz ${nombre}`, alProgreso);
+    let config;
+    try {
+      config = JSON.parse(new TextDecoder().decode(configBuf));
+    } catch (e) {
+      await borrar(id);
+      throw falla(`La voz ${nombre} llegó dañada`, 'probá de nuevo');
+    }
+    let sesion;
+    try {
+      sesion = await ort.InferenceSession.create(new Uint8Array(modelo), { executionProviders: ['wasm'] });
+    } catch (e) {
+      throw falla('El teléfono no pudo arrancar la voz', String((e && e.message) || e).slice(0, 80));
+    }
     estado = { id, sesion, config };
   })();
   preparando = { id, promesa };

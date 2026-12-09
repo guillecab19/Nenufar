@@ -13,7 +13,9 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
   - **Fuentes**: el medio original y otros que contaron lo mismo
 - Si una nota no tiene el texto completo, la original se abre dentro de la app
 - **Guardados**: guarda la nota entera, así se lee aunque no haya conexión
-- Las notas ya leídas se ven más tenues
+- Una nota cuenta como leída si queda abierta unos segundos, si la escuchás o si abrís la original. Las leídas bajan a "Ya leídas" (mantener apretada una nota la marca o desmarca) y se van con la próxima edición
+- Dentro de una nota: deslizar a la izquierda o a la derecha pasa a la siguiente o a la anterior; deslizar hacia abajo desde arriba vuelve a la lista
+- Mientras lee en voz alta, la pantalla acompaña el párrafo que suena
 - **Ajustes**: token de GitHub y estado de la edición
 
 ## De dónde salen las notas
@@ -58,7 +60,7 @@ Configuración del proyecto en Cloudflare Pages:
 
 Con esa última regla, las ediciones de noticias (que solo tocan `data/`) no vuelven a publicar el sitio: la app trae las notas sola desde GitHub. La edición de muestra que va dentro del sitio no lleva los textos completos, solo títulos y resúmenes, porque la dirección del sitio es pública (aunque no aparece en buscadores).
 
-**Voces naturales (Piper).** En la versión web, Ajustes ofrece voces de [Piper](https://github.com/rhasspy/piper) (código abierto, MIT): Daniela (Argentina) y Claude (México). El modelo (~63 MB) se baja una vez desde Hugging Face y queda en el teléfono; el audio se genera en el iPhone, frase por frase. El motor está en `public/voz/` (incluye `onnxruntime-web` 1.18 y el fonetizador de `piper-tts-web`, ambos MIT).
+**Voces naturales (Piper).** En la versión web, Ajustes ofrece voces de [Piper](https://github.com/rhasspy/piper) (código abierto, MIT): Daniela (Argentina) y Claude (México). El modelo (~63 MB) se baja una vez desde Hugging Face (repositorio oficial, con una réplica de respaldo) y queda en el teléfono; el audio se genera en el iPhone, frase por frase. El resto del motor se sirve desde el mismo sitio, en `public/voz/`: `onnxruntime-web` 1.18 (MIT) y el fonetizador de `piper-tts-web` / `piper-wasm` (MIT, con datos de espeak-ng, GPL-3.0). Si algo falla, la app dice qué archivo y por qué.
 
 En la web no existen la máscara de trébol ni el pie desenfocado de las fotos; se ven un poco más simples.
 

@@ -42,7 +42,7 @@ import {
 } from './src/datos';
 import { Detalle } from './src/Detalle';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
-import { cargarMotor, hayPiper, PREFIJO, VOCES_PIPER } from './src/piper';
+import { cargarMotor, hayPiper, motivo, PREFIJO, VOCES_PIPER } from './src/piper';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
@@ -78,7 +78,7 @@ function Nenufar() {
   const [token, setToken] = useState('');
   const [guardados, setGuardados] = useState<Nota[]>([]);
   const [prefs, setPrefs] = useState<Prefs>(prefsBase);
-  const [abierta, setAbierta] = useState<Nota | null>(null);
+  const [lector, setLector] = useState<{ notas: Nota[]; indice: number } | null>(null);
   const [tema, setTema] = useState<string>('todo');
 
   const actualizar = useCallback(async (tk: string) => {
@@ -112,16 +112,31 @@ function Nenufar() {
     })();
   }, [actualizar]);
 
-  const cambiarPrefs = (p: Partial<Prefs>) => {
-    const nuevo = { ...prefs, ...p };
-    setPrefs(nuevo);
-    escribirPrefs(nuevo);
+  const cambiarPrefs = useCallback((cambio: Partial<Prefs> | ((p: Prefs) => Partial<Prefs>)) => {
+    setPrefs((antes) => {
+      const nuevo = { ...antes, ...(typeof cambio === 'function' ? cambio(antes) : cambio) };
+      escribirPrefs(nuevo);
+      return nuevo;
+    });
+  }, []);
+
+  // Abre una nota dentro de la lista que se estaba viendo, para poder pasar a la siguiente
+  const abrir = (n: Nota, lista: Nota[]) => {
+    const i = lista.findIndex((x) => x.id === n.id);
+    setLector(i >= 0 ? { notas: lista, indice: i } : { notas: [n], indice: 0 });
   };
 
-  const abrir = (n: Nota) => {
-    setAbierta(n);
-    if (!prefs.leidas.includes(n.id)) cambiarPrefs({ leidas: [n.id, ...prefs.leidas].slice(0, 600) });
-  };
+  const marcarLeida = useCallback(
+    (id: string) => cambiarPrefs((p) => (p.leidas.includes(id) ? {} : { leidas: [id, ...p.leidas].slice(0, 600) })),
+    [cambiarPrefs],
+  );
+  const alternarLeida = useCallback(
+    (id: string) => {
+      vibrar();
+      cambiarPrefs((p) => ({ leidas: p.leidas.includes(id) ? p.leidas.filter((x) => x !== id) : [id, ...p.leidas].slice(0, 600) }));
+    },
+    [cambiarPrefs],
+  );
 
   const alternarGuardado = (n: Nota) => {
     const ya = guardados.some((g) => g.id === n.id);
@@ -144,10 +159,11 @@ function Nenufar() {
           onTema={setTema}
           onVista={(v) => cambiarPrefs({ vista: v })}
           onAbrir={abrir}
+          onLeida={alternarLeida}
           onActualizar={() => actualizar(token)}
         />
       )}
-      {seccion === 'guardados' && <Guardados notas={guardados} vista={prefs.vista} leidas={prefs.leidas} onAbrir={abrir} />}
+      {seccion === 'guardados' && <Guardados notas={guardados} vista={prefs.vista} leidas={prefs.leidas} onAbrir={abrir} onLeida={alternarLeida} />}
       {seccion === 'ajustes' && (
         <Ajustes
           token={token}
@@ -169,17 +185,19 @@ function Nenufar() {
 
       <Barra seccion={seccion} onCambiar={setSeccion} abajo={ins.bottom} />
 
-      {abierta && (
+      {lector && (
         <Detalle
-          key={abierta.id}
-          nota={abierta}
-          guardada={guardados.some((g) => g.id === abierta.id)}
+          notas={lector.notas}
+          indice={lector.indice}
+          onIndice={(i) => setLector((l) => (l ? { ...l, indice: Math.max(0, Math.min(l.notas.length - 1, i)) } : l))}
+          esGuardada={(id) => guardados.some((g) => g.id === id)}
           letraGrande={prefs.letraGrande}
           vozId={prefs.voz}
           velocidad={prefs.velocidad}
-          onCerrar={() => setAbierta(null)}
+          onCerrar={() => setLector(null)}
           onGuardar={alternarGuardado}
-          onLetra={() => cambiarPrefs({ letraGrande: !prefs.letraGrande })}
+          onLetra={() => cambiarPrefs((p) => ({ letraGrande: !p.letraGrande }))}
+          onLeida={marcarLeida}
         />
       )}
     </View>
@@ -197,25 +215,36 @@ type HoyProps = {
   tema: string;
   onTema: (t: string) => void;
   onVista: (v: Prefs['vista']) => void;
-  onAbrir: (n: Nota) => void;
+  onAbrir: (n: Nota, lista: Nota[]) => void;
+  onLeida: (id: string) => void;
   onActualizar: () => void;
 };
 
-function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista, onAbrir, onActualizar }: HoyProps) {
+// En la lista: primero lo que falta leer; lo leído baja a "Ya leídas"
+type Fila = Nota | { separador: true; cantidad: number };
+
+function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista, onAbrir, onLeida, onActualizar }: HoyProps) {
   const ins = useSafeAreaInsets();
   const notas = edicion.notas;
   const temasPresentes = useMemo(() => TEMAS.filter((t) => notas.some((n) => n.tema === t.id)), [notas]);
-  // Destacadas: las primeras con texto completo y foto propia, una por tema
+  const leida = (n: Nota) => prefs.leidas.includes(n.id);
+  // Destacadas: las primeras sin leer con texto completo y foto propia, una por tema
   const destacadas = useMemo(() => {
     const vistos = new Set<string>();
     return notas
-      .filter((n) => n.imagen && n.texto.length > 0)
+      .filter((n) => n.imagen && n.texto.length > 0 && !prefs.leidas.includes(n.id))
       .filter((n) => (vistos.has(n.tema) ? false : (vistos.add(n.tema), true)))
       .slice(0, 5);
-  }, [notas]);
+  }, [notas, prefs.leidas]);
   // En "Todo" la lista no repite las destacadas del carrusel
   const filtradas = tema === 'todo' ? notas.filter((n) => !destacadas.includes(n)) : notas.filter((n) => n.tema === tema);
-  const sinLeer = notas.filter((n) => !prefs.leidas.includes(n.id));
+  const pendientes = filtradas.filter((n) => !leida(n));
+  const yaLeidas = filtradas.filter(leida);
+  const filas: Fila[] = yaLeidas.length ? [...pendientes, { separador: true, cantidad: yaLeidas.length }, ...yaLeidas] : pendientes;
+  // El orden en que se recorren al deslizar dentro de una nota
+  const recorrido = tema === 'todo' ? [...destacadas, ...pendientes, ...yaLeidas] : [...pendientes, ...yaLeidas];
+  const abrir = (n: Nota) => onAbrir(n, recorrido);
+  const sinLeer = notas.filter((n) => !leida(n));
   const minutos = sinLeer.reduce((a, n) => a + n.minutos, 0);
 
   const cabecera = (
@@ -248,7 +277,7 @@ function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista
         <Text style={st.sub}>
           {sinLeer.length === 0
             ? 'Leíste todo. Lo próximo llega ' + proximaEdicion() + '.'
-            : `${sinLeer.length} ${sinLeer.length === 1 ? 'nota' : 'notas'} sin leer · unos ${minutos} min`}
+            : `${sinLeer.length} ${sinLeer.length === 1 ? 'nota' : 'notas'} sin leer · unos ${minutos} min${notas.length - sinLeer.length ? ` · ${notas.length - sinLeer.length} ${notas.length - sinLeer.length === 1 ? 'leída' : 'leídas'}` : ''}`}
         </Text>
         {!esMuestra && <Text style={[st.mono, { marginTop: 6 }]}>Edición de {hace(edicion.generado)}</Text>}
       </View>
@@ -262,7 +291,7 @@ function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista
       {tema === 'todo' && destacadas.length > 0 && (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={ANCHO * 0.78 + 12} decelerationRate="fast" contentContainerStyle={{ paddingHorizontal: 20, gap: 12 }}>
           {destacadas.map((n) => (
-            <Pressable key={n.id} onPress={() => onAbrir(n)} style={{ width: ANCHO * 0.78 }}>
+            <Pressable key={n.id} onPress={() => abrir(n)} onLongPress={() => onLeida(n.id)} style={{ width: ANCHO * 0.78 }}>
               <FotoConPie nota={n} alto={ANCHO * 0.78 * 1.3} radio={30}>
                 <Etiqueta texto={temaDe(n.tema).nombre} punto={temaDe(n.tema).color} />
                 <View style={st.heroTx}>
@@ -292,17 +321,29 @@ function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista
 
       <View style={st.sec}>
         <Text style={st.h3}>Para leer con calma</Text>
-        <Text style={st.mono}>{filtradas.length} notas</Text>
+        <Text style={st.mono}>{pendientes.length ? `${pendientes.length} sin leer` : 'todo leído'}</Text>
       </View>
     </View>
   );
 
   return (
-    <FlatList
-      data={filtradas}
-      keyExtractor={(n) => n.id}
+    <FlatList<Fila>
+      data={filas}
+      keyExtractor={(n) => ('separador' in n ? 'ya-leidas' : n.id)}
       ListHeaderComponent={cabecera}
-      renderItem={({ item }) => <Item nota={item} vista={prefs.vista} leida={prefs.leidas.includes(item.id)} onAbrir={onAbrir} />}
+      renderItem={({ item }) =>
+        'separador' in item ? (
+          <View style={{ paddingHorizontal: 20, marginTop: 28, marginBottom: 12, gap: 4 }}>
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
+              <Text style={st.h3}>Ya leídas</Text>
+              <Text style={st.mono}>{item.cantidad}</Text>
+            </View>
+            <Text style={st.filaMeta}>Se van solas con la próxima edición. Mantené apretada una nota para marcarla como no leída.</Text>
+          </View>
+        ) : (
+          <Item nota={item} vista={prefs.vista} leida={leida(item)} onAbrir={abrir} onLeida={onLeida} />
+        )
+      }
       ItemSeparatorComponent={() => <View style={{ height: prefs.vista === 'tarjetas' ? 14 : 4 }} />}
       ListFooterComponent={<Final />}
       contentContainerStyle={{ paddingBottom: ins.bottom + 120 }}
@@ -319,12 +360,13 @@ function saludo() {
   return 'Para cerrar el día con calma';
 }
 
-function Item({ nota, vista, leida, onAbrir }: { nota: Nota; vista: Prefs['vista']; leida: boolean; onAbrir: (n: Nota) => void }) {
+function Item({ nota, vista, leida, onAbrir, onLeida }: { nota: Nota; vista: Prefs['vista']; leida: boolean; onAbrir: (n: Nota) => void; onLeida: (id: string) => void }) {
   const t = temaDe(nota.tema);
-  const meta = `${nota.fuente} · ${hace(nota.publicada)} · ${nota.minutos} min`;
+  const meta = `${leida ? '✓ Leída · ' : ''}${nota.fuente} · ${hace(nota.publicada)} · ${nota.minutos} min`;
+  const etiquetaAcc = `${nota.titulo}. ${leida ? 'Leída' : 'Sin leer'}. Mantené apretado para marcar como ${leida ? 'no leída' : 'leída'}.`;
   if (vista === 'tarjetas') {
     return (
-      <Pressable onPress={() => onAbrir(nota)} style={({ pressed }) => [{ marginHorizontal: 20, opacity: leida ? 0.6 : 1 }, pressed && { transform: [{ scale: 0.985 }] }]}>
+      <Pressable onPress={() => onAbrir(nota)} onLongPress={() => onLeida(nota.id)} accessibilityLabel={etiquetaAcc} style={({ pressed }) => [{ marginHorizontal: 20, opacity: leida ? 0.6 : 1 }, pressed && { transform: [{ scale: 0.985 }] }]}>
         <FotoConPie nota={nota} alto={340} radio={28}>
           <Etiqueta texto={t.nombre} punto={t.color} />
           <View style={st.cardTx}>
@@ -339,7 +381,7 @@ function Item({ nota, vista, leida, onAbrir }: { nota: Nota; vista: Prefs['vista
     );
   }
   return (
-    <Pressable onPress={() => onAbrir(nota)} style={({ pressed }) => [st.fila, { opacity: leida ? 0.55 : 1 }, pressed && { backgroundColor: color.vidrio }]}>
+    <Pressable onPress={() => onAbrir(nota)} onLongPress={() => onLeida(nota.id)} accessibilityLabel={etiquetaAcc} style={({ pressed }) => [st.fila, { opacity: leida ? 0.55 : 1 }, pressed && { backgroundColor: color.vidrio }]}>
       <FotoTrebol nota={nota} />
       <View style={{ flex: 1, gap: 4 }}>
         <Text style={[st.mono, { color: t.color }]}>{t.nombre.toUpperCase()}</Text>
@@ -366,7 +408,7 @@ function Final() {
 
 // ——— Guardados ———
 
-function Guardados({ notas, vista, leidas, onAbrir }: { notas: Nota[]; vista: Prefs['vista']; leidas: string[]; onAbrir: (n: Nota) => void }) {
+function Guardados({ notas, vista, leidas, onAbrir, onLeida }: { notas: Nota[]; vista: Prefs['vista']; leidas: string[]; onAbrir: (n: Nota, lista: Nota[]) => void; onLeida: (id: string) => void }) {
   const ins = useSafeAreaInsets();
   return (
     <FlatList
@@ -379,7 +421,7 @@ function Guardados({ notas, vista, leidas, onAbrir }: { notas: Nota[]; vista: Pr
           <Text style={st.sub}>{notas.length ? `${notas.length} ${notas.length === 1 ? 'nota' : 'notas'}, se leen aunque no haya conexión.` : 'Tocá el marcador en una nota para guardarla acá.'}</Text>
         </View>
       }
-      renderItem={({ item }) => <Item nota={item} vista={vista} leida={false} onAbrir={onAbrir} />}
+      renderItem={({ item }) => <Item nota={item} vista={vista} leida={leidas.includes(item.id)} onAbrir={(n) => onAbrir(n, notas)} onLeida={onLeida} />}
       ItemSeparatorComponent={() => <View style={{ height: vista === 'tarjetas' ? 14 : 4 }} />}
       contentContainerStyle={{ paddingBottom: ins.bottom + 120 }}
     />
@@ -544,13 +586,13 @@ function VocesNaturales({ vozId, velocidad, onVoz }: { vozId: string; velocidad:
                 r.then(() => {
                   setBajadas((o) => ({ ...o, [v.id]: true }));
                   setProgreso((o) => ({ ...o, [v.id]: 1 }));
-                }).catch(() => {
+                }).catch((e) => {
                   setProgreso((o) => {
                     const n = { ...o };
                     delete n[v.id];
                     return n;
                   });
-                  setError(`No se pudo bajar ${v.nombre}. Probá de nuevo con wifi.`);
+                  setError(`${motivo(e)}. Probá de nuevo con wifi.`);
                 });
             }}
             style={[st.filaVoz, on && { borderColor: color.blush, backgroundColor: 'rgba(233,201,198,0.12)' }]}

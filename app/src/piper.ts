@@ -25,9 +25,9 @@ export function cargarMotor(): Promise<Motor> {
   if (!motor) {
     // import() con una dirección armada en el momento, para que el empaquetador no lo toque
     const importar = new Function('u', 'return import(u)') as (u: string) => Promise<Motor>;
-    motor = importar(`${window.location.origin}/voz/motor.js`).catch((e) => {
+    motor = importar(`${window.location.origin}/voz/motor.js`).catch(() => {
       motor = null;
-      throw e;
+      throw new Error('No se pudo cargar el motor de voz (revisá la conexión)');
     });
   }
   return motor;
@@ -126,4 +126,10 @@ export function enFrases(parrafo: string, max = 220): string[] {
   }
   if (actual.trim()) res.push(actual.trim());
   return res;
+}
+
+// Texto corto para mostrar cuando algo falla con la voz natural
+export function motivo(e: unknown): string {
+  const m = e instanceof Error ? e.message : '';
+  return m && m.length < 140 ? m : 'No se pudo usar la voz natural';
 }
