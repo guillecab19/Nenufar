@@ -1,0 +1,10 @@
+// Configuración para publicar la versión web en Cloudflare (plan gratis).
+// La compila "npm run build:web" en la carpeta dist y se sirve como sitio estático.
+{
+  "name": "nenufar",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
