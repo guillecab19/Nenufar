@@ -1,0 +1,30 @@
+{
+  "generado": "2026-12-09T09:00:00-03:00",
+  "nota": "Nota de ejemplo para mostrar el formato. No es contenido real.",
+  "notas": [
+    {
+      "id": "ejemplo-1",
+      "tema": "neg",
+      "fuente": "Fuente de ejemplo",
+      "url": "https://example.com/nota",
+      "idioma_original": "en",
+      "titulo": "Qué separa a las empresas que escalan la IA de las que se quedan en pilotos",
+      "resumen": [
+        "Las que escalan rediseñan procesos completos en lugar de sumar herramientas sueltas.",
+        "Asignan un responsable de negocio, no solo de tecnología, a cada caso de uso.",
+        "Miden valor en meses, no en años, y cortan rápido lo que no rinde."
+      ],
+      "texto": [
+        "Primer párrafo de la nota traducida.",
+        "Segundo párrafo de la nota traducida."
+      ],
+      "imagen": "https://example.com/imagen.jpg",
+      "publicada": "2026-12-09T07:30:00-03:00",
+      "minutos": 9,
+      "etiquetas": ["IA", "estrategia"],
+      "grupo": [
+        { "fuente": "Otra fuente de ejemplo", "url": "https://example.org/nota", "publicada": "2026-12-09T08:10:00-03:00" }
+      ]
+    }
+  ]
+}

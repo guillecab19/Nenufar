@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nenúfar dirección visual</title>
+<meta name="claude:search" content="Propuesta visual de una app móvil de noticias en español con estética calma: fotos grandes con desenfoque, paneles de vidrio, máscaras en forma de flor y fondo oscuro punteado. Se puede alternar entre feed de tarjetas y lista compacta, y abrir una nota con resumen, lectura completa dentro de la app y cobertura. Inspirada en el estilo de Apple News e invitaciones con fotos a sangre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm: a quiet morning read
+   IDEA a still pond: photos float like lily pads on dark water, glass panes over them
+   PICTURE the app itself, full bleed photos with their own colour bleeding into blur
+   COLOUR night ground #121311 with dot texture, blush #e9c9c6, sage #8f9b6e, white text
+   TYPE Inter Tight titles + Inter body, JetBrains Mono for tiny labels (from the reference)
+   LAYOUT one phone column, 430px max; on wide screens it sits centred on the dotted ground */
+:root{color-scheme:dark;--bg:#121311;--ink:#f3f2ee;--mute:rgba(243,242,238,.62);--glass:rgba(255,255,255,.10);--edge:rgba(255,255,255,.16);--blush:#e9c9c6;--sage:#8f9b6e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.2px);background-size:14px 14px}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
+.mono{font:400 12px/1.4 "JetBrains Mono",ui-monospace,monospace;color:var(--mute)}
+.app{max-width:430px;margin:0 auto;min-height:100%;position:relative;padding-bottom:110px}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:50;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glass{background:var(--glass);border:1px solid var(--edge);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:max(18px,env(safe-area-inset-top)) 20px 6px}
+.brand{display:flex;align-items:center;gap:8px;font:600 17px "Inter Tight"}
+.brand svg{width:22px;height:22px}
+.tools{display:flex;gap:8px}
+.ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.ic svg,.seg svg,.nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.seg{display:flex;border-radius:999px;padding:3px}
+.seg button{height:38px;padding:0 12px;border-radius:999px;display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:rgba(255,255,255,.9);color:#121311}
+.hello{padding:14px 20px 18px}
+.hello h1{font-size:36px;margin-top:4px}
+.hello p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.hero{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 6px;scrollbar-width:none}
+.hcard{flex:0 0 78%;scroll-snap-align:center;aspect-ratio:3/4;border-radius:30px;position:relative;overflow:hidden;text-align:left;padding:0;isolation:isolate}
+.hcard img,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.blurfoot{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:-1;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);mask-image:linear-gradient(transparent,#000 45%);-webkit-mask-image:linear-gradient(transparent,#000 45%);background:linear-gradient(transparent,rgba(10,10,10,.45))}
+.hcard .tx{position:absolute;left:0;right:0;bottom:0;padding:20px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center}
+.hcard h2{font-size:25px;text-wrap:balance;text-shadow:0 1px 12px rgba(0,0,0,.25)}
+.hcard .tx span{font-size:14px;opacity:.9}
+.tag{position:absolute;top:14px;left:14px;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500;display:flex;align-items:center;gap:6px}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--c,var(--blush))}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:22px 20px 8px;scrollbar-width:none}
+.chips button{flex:none;height:40px;padding:0 16px;border-radius:999px;font-size:14px;white-space:nowrap;color:var(--mute)}
+.chips button[aria-pressed=true]{background:var(--blush);color:#2a1f1e;border-color:transparent}
+.sec{display:flex;justify-content:space-between;align-items:baseline;padding:18px 20px 10px}
+.sec h3{font-size:21px}
+.feed{display:flex;flex-direction:column;gap:14px;padding:0 20px}
+.card{position:relative;border-radius:28px;overflow:hidden;min-height:340px;text-align:left;padding:0;isolation:isolate;display:block;width:100%}
+.card .tx{position:absolute;left:0;right:0;bottom:0;padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:22px;text-wrap:balance}
+.card .meta{font-size:13px;opacity:.85;display:flex;gap:8px;flex-wrap:wrap}
+.tr{border-radius:6px;padding:1px 7px;background:rgba(255,255,255,.16)}
+.row{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;text-align:left;padding:10px;border-radius:22px;width:100%}
+.clover{width:76px;height:76px;object-fit:cover;-webkit-mask:var(--clv) center/100% 100% no-repeat;mask:var(--clv) center/100% 100% no-repeat}
+:root{--clv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6c13 0 20 9 20 20 11 0 24 7 24 24s-13 24-24 24c0 11-7 20-20 20S30 85 30 74C19 74 6 67 6 50s13-24 24-24C30 15 37 6 50 6z'/%3E%3C/svg%3E")}
+.row h3{font-size:17px;line-height:1.2;margin-bottom:4px}
+.row .meta{font-size:13px;color:var(--mute);display:flex;gap:8px;flex-wrap:wrap}
+.end{margin:26px 20px 0;padding:28px 20px;border-radius:28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.lily{width:74px;height:74px;border-radius:22px;display:grid;place-items:center;background:#3a3b37;margin-bottom:8px}
+.lily span{width:46px;height:46px;background:radial-gradient(circle,#6b5a5a 0 18%,var(--blush) 60%,#f6e4e2);-webkit-mask:var(--clv) center/100% 100%;mask:var(--clv) center/100% 100%;animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(.86) rotate(12deg)}}
+.end h3{font-size:20px}
+.end p{margin:0;color:var(--mute);font-size:14px}
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:max(14px,env(safe-area-inset-bottom));width:min(390px,calc(100% - 32px));border-radius:999px;display:flex;justify-content:space-around;padding:6px;z-index:10;background:rgba(30,31,28,.55)}
+.nav button{flex:1;height:52px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;color:var(--mute)}
+.nav button[aria-current=true]{color:var(--ink);background:rgba(255,255,255,.12)}
+.note{padding:20px 20px 0;text-align:center}
+.det{position:fixed;inset:0;z-index:20;overflow-y:auto;display:none;isolation:isolate;background:#111}
+.det.open{display:block;animation:rise .35s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.det .bgimg{position:fixed;inset:-40px;z-index:-2;background-size:cover;background-position:center;filter:blur(40px) saturate(1.3) brightness(.62);transform:scale(1.1)}
+.det .wrap{max-width:430px;margin:0 auto;padding-bottom:60px}
+.det .ph{position:relative;height:min(58vh,480px)}
+.det .ph img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.det .bar{position:absolute;top:max(14px,env(safe-area-inset-top));left:14px;right:14px;display:flex;justify-content:space-between}
+.det .hd{margin-top:-90px;position:relative;padding:0 22px;text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
+.det h2{font-size:30px;text-wrap:balance}
+.det .meta{font-size:14px;color:var(--mute)}
+.tabs2{display:flex;border-radius:999px;padding:4px;margin:8px 0 4px;width:100%}
+.tabs2 button{flex:1;height:44px;border-radius:999px;font-size:15px;color:var(--mute)}
+.tabs2 button[aria-pressed=true]{background:#fff;color:#151513;font-weight:600}
+.panel{margin:14px 20px 0;border-radius:24px;padding:18px 20px}
+.panel ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:10px}
+.cov{list-style:none;margin:0;padding:0}
+.cov li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--edge)}
+.cov li:last-child{border:0}
+.cov span:last-child{color:var(--mute);white-space:nowrap;font-size:14px}
+.cta{display:flex;justify-content:center;margin-top:20px}
+.cta a{height:52px;padding:0 28px;border-radius:999px;background:#fff;color:#151513;font-weight:600;display:inline-flex;align-items:center;text-decoration:none}
+.why{margin:14px 20px 0;text-align:center}
+.rd{font:400 19px/1.65 Newsreader,Georgia,serif;color:#f1ece6}
+.rd p{margin:0 0 1em}
+.rd p:first-of-type::first-letter{float:left;font-size:3.3em;line-height:.82;padding:6px 8px 0 0;color:var(--blush)}
+.rd.big{font-size:22px}
+.rdbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.rdbar button{height:40px;padding:0 14px;border-radius:999px;font-size:14px}
+.cta{flex-direction:column;align-items:center;gap:6px}
+.cta .sec2{background:none;padding:0;color:var(--mute);font-size:14px;text-decoration:underline;text-underline-offset:3px;height:44px;display:inline-flex;align-items:center}
+@media(min-width:700px){.app{margin-top:28px;border-radius:44px;border:1px solid var(--edge);background:rgba(18,19,17,.92);overflow:hidden;min-height:auto}}
+@media(prefers-reduced-motion:reduce){.lily span,.det.open{animation:none}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div class="app">
+  <header class="top">
+    <div class="brand"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#e9c9c6" d="M50 6c13 0 20 9 20 20 11 0 24 7 24 24s-13 24-24 24c0 11-7 20-20 20S30 85 30 74C19 74 6 67 6 50s13-24 24-24C30 15 37 6 50 6z"/><circle cx="50" cy="50" r="10" fill="#8f9b6e"/></svg>Nenúfar</div>
+    <div class="tools">
+      <div class="seg glass" role="group" aria-label="Vista del feed">
+        <button id="v-card" aria-pressed="true" aria-label="Tarjetas"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/></svg></button>
+        <button id="v-list" aria-pressed="false" aria-label="Lista"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></svg></button>
+      </div>
+      <button class="ic glass" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button>
+    </div>
+  </header>
+  <section class="hello">
+    <div class="mono" id="today"></div>
+    <h1>Lo que importa hoy, sin apuro</h1>
+    <p>8 historias elegidas para vos · unos 18 min de lectura</p>
+  </section>
+  <div class="hero" id="hero"></div>
+  <nav class="chips" id="chips" aria-label="Temas"></nav>
+  <div class="sec"><h3>Para leer con calma</h3><span class="mono" id="count"></span></div>
+  <div class="feed" id="feed"></div>
+  <div class="end glass"><div class="lily"><span></span></div><h3>Ya estás al día</h3><p>Lo próximo llega a las 18:00. Podés cerrar la app tranquilo.</p></div>
+  <p class="note mono">Propuesta visual · titulares y fotos de ejemplo</p>
+</div>
+<nav class="nav glass" aria-label="Secciones">
+  <button aria-current="true"><svg viewBox="0 0 24 24"><path d="M12 4c2.5 0 3.8 1.8 3.8 3.8 2 0 4.2 1.3 4.2 4.2s-2.2 4.2-4.2 4.2c0 2-1.3 3.8-3.8 3.8s-3.8-1.8-3.8-3.8C6.2 16.2 4 15 4 12s2.2-4.2 4.2-4.2C8.2 5.8 9.5 4 12 4z"/></svg>Hoy</button>
+  <button><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15 9l-2 4-4 2 2-4z"/></svg>Explorar</button>
+  <button><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg>Guardados</button>
+  <button><svg viewBox="0 0 24 24"><path d="M5 7h14M5 17h14"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg>Ajustes</button>
+</nav>
+<div class="det" id="det" role="dialog" aria-modal="true" aria-label="Nota"></div>
+<script>
+{
+const C={ia:['IA','#b9c4ff'],neg:['Negocios y estrategia','#e9c9c6'],dis:['Diseño','#f0b8a8'],mkt:['Marketing y growth','#d8d39a'],psi:['Psicología y vínculos','#e9c9c6'],cine:['Cine y series','#f2a7a7'],nue:['Nuevas formas','#b5c79a']};
+const A=[
+ {id:'n1',c:'neg',img:'neg',src:'McKinsey Insights',en:1,h:2,m:9,t:'Qué separa a las empresas que escalan la IA de las que se quedan en pilotos',s:['Las que escalan rediseñan procesos completos en lugar de sumar herramientas sueltas.','Asignan un responsable de negocio, no solo de tecnología, a cada caso de uso.','Miden valor en meses, no en años, y cortan rápido lo que no rinde.'],x:['Harvard Business Review','MIT Sloan Management Review','BCG']},
+ {id:'n2',c:'psi',img:'psi',src:'Aeon',en:1,h:4,m:12,t:'Familias elegidas: los vínculos que cuidan fuera del parentesco',s:['Amigos y vecinos cumplen funciones de cuidado que antes eran solo familiares.','Los estudios las señalan como clave en la vejez y en ciudades grandes.','Las normas todavía no reconocen bien estos lazos.'],x:['The Conversation','Psychology Today']},
+ {id:'n3',c:'ia',img:'ia',src:'MIT Technology Review',en:1,h:5,m:8,t:'Cómo saber si una herramienta de IA realmente te ahorra tiempo',s:['Comparar una semana con y sin la herramienta en la misma tarea.','El ahorro aparente suele esconder tiempo de revisión.','Tres métricas simples: tiempo total, calidad y rehechos.'],x:['Xataka','The Verge','Genbeta']},
+ {id:'n4',c:'dis',img:'dis',src:'UX Collective · Medium',en:1,h:7,m:6,t:'Diseñar para la IA cuando la respuesta no es predecible',s:['Mostrar el estado "pensando" y permitir detener reduce la frustración.','Fuentes citadas y botones de corrección suben la confianza.','Diseñar el error importa tanto como el caso ideal.'],x:["It's Nice That",'Creative Bloq']},
+ {id:'n5',c:'mkt',img:'mkt',src:"Lenny's Newsletter",en:1,h:9,m:10,t:'Una idea, diez formatos: el loop de contenido de las marcas chicas',s:['Una pieza larga se convierte en hilos, carruseles, clips y un email.','Cada formato debería llevar al siguiente, no solo sumar alcance.','Medir registros, no likes.'],x:['Reforge','Marketing4eCommerce']},
+ {id:'n6',c:'cine',img:'cine',src:'Espinof',en:0,h:11,m:5,t:'Por qué las series cortas vuelven a ganarle a las temporadas largas',s:['Las miniseries cierran su historia y se recomiendan más fácil.','Para las plataformas son más baratas de probar.','La contracara: menos espacio para los personajes.'],x:['IndieWire','Sensacine']},
+ {id:'n7',c:'nue',img:'nue',src:'Bloomberg CityLab',en:1,h:15,m:10,t:'La ciudad de 15 minutos: la idea, las críticas y lo que funciona',s:['Lo básico a una caminata o bici de distancia.','La crítica: puede encarecer los barrios bien servidos.','Funciona cuando combina transporte, vivienda y comercio local.'],x:['El País','Aeon']},
+ {id:'n8',c:'nue',img:'ia',src:'El País',en:0,h:20,m:9,t:'Semana de cuatro días: qué muestran los pilotos y qué sigue abierto',s:['Muchas empresas que la probaron decidieron mantenerla.','Funciona cuando se rediseñan reuniones y procesos.','Quedan dudas en atención al público y turnos.'],x:['The Conversation','Harvard Business Review']}
+];
+const K='remanso-v1';let st={view:'card',cat:null};
+try{Object.assign(st,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ago=h=>'hace '+h+' h';
+const tag=a=>`<span class="tag glass" style="--c:${C[a.c][1]}"><i></i>${C[a.c][0]}</span>`;
+const meta=a=>`<span>${esc(a.src)}</span><span>${ago(a.h)}</span><span>${a.m} min</span>${a.en?'<span class="tr">traducido</span>':''}`;
+const draw=()=>{
+ $('hero').innerHTML=A.slice(0,3).map(a=>`<button class="hcard" data-o="${a.id}"><img src="img/${a.img}.jpg" alt=""><div class="blurfoot"></div>${tag(a)}<div class="tx"><h2>${esc(a.t)}</h2><span>${esc(a.src)} · ${a.m} min</span></div></button>`).join('');
+ $('chips').innerHTML=`<button class="glass" data-c="" aria-pressed="${!st.cat}">Todo</button>`+Object.entries(C).map(([k,v])=>`<button class="glass" data-c="${k}" aria-pressed="${st.cat===k}">${v[0]}</button>`).join('');
+ const L=A.slice(3).concat(A.slice(0,3)).filter(a=>!st.cat||a.c===st.cat);
+ $('count').textContent=L.length+(L.length===1?' nota':' notas');
+ $('feed').innerHTML=L.length?L.map(a=>st.view==='card'
+  ?`<button class="card" data-o="${a.id}"><img src="img/${a.img}.jpg" alt=""><div class="blurfoot"></div>${tag(a)}<div class="tx"><h3>${esc(a.t)}</h3><div class="meta">${meta(a)}</div></div></button>`
+  :`<button class="row glass" data-o="${a.id}"><img class="clover" src="img/${a.img}.jpg" alt=""><div><h3>${esc(a.t)}</h3><div class="meta">${meta(a)}</div></div></button>`).join(''):'<p class="mono" style="text-align:center">Nada en este tema por ahora.</p>';
+ $('v-card').setAttribute('aria-pressed',st.view==='card');$('v-list').setAttribute('aria-pressed',st.view==='list');
+ save()};
+const open=id=>{const a=A.find(x=>x.id===id);if(!a)return;
+ $('det').innerHTML=`<div class="bgimg" style="background-image:url(img/${a.img}.jpg)"></div><div class="wrap"><div class="ph"><img src="img/${a.img}.jpg" alt=""><div class="bar"><button class="ic glass" id="close" aria-label="Volver"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ic glass" aria-label="Guardar"><svg viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg></button></div></div>
+ <div class="hd">${tag(a).replace('class="tag glass"','class="tag glass" style="position:static"')}<h2>${esc(a.t)}</h2><div class="meta">${esc(a.src)} · ${ago(a.h)} · ${a.m} min${a.en?' · traducido del inglés':''}</div>
+ <div class="tabs2 glass" role="group"><button data-p="sum" aria-pressed="true">Resumen</button><button data-p="read" aria-pressed="false">Leer</button><button data-p="cov" aria-pressed="false">Fuentes · ${a.x.length+1}</button></div></div>
+ <div class="panel glass" id="p-sum"><ul>${a.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <div class="panel glass" id="p-read" hidden><div class="rdbar"><span class="mono">${a.m} min${a.en?' · traducido del inglés':''}</span><button class="glass" id="aa" aria-label="Cambiar tamaño de letra">Aa</button></div><div class="rd" id="rd"><p>${esc(a.s[0])} Es el punto de partida de la nota, que recorre casos concretos y lo que dicen quienes lo estudian.</p><p>${esc(a.s[1])} El texto se detiene en los matices: qué funciona, en qué contextos y qué preguntas siguen abiertas.</p><p>${esc(a.s[2])} Hacia el final, propone una forma práctica de aplicarlo y deja algunas lecturas para seguir.</p><p class="mono">Texto de ejemplo. En la app real acá aparece la nota completa, traducida y sin publicidad.</p></div></div>
+ <div class="panel glass" id="p-cov" hidden><ul class="cov"><li><span>${esc(a.src)}</span><span>original</span></li>${a.x.map((s,i)=>`<li><span>${esc(s)}</span><span>${ago(a.h+2+i*3)}</span></li>`).join('')}</ul></div>
+ <div class="cta"><a href="#" id="readhere">Leer completa aquí</a><a href="#" class="sec2" onclick="return false">Abrir original en ${esc(a.src.split(' · ')[0])}</a></div>
+ <p class="why mono">La ves porque seguís ${C[a.c][0]}</p></div>`;
+ $('det').classList.add('open');$('det').scrollTop=0;document.body.style.overflow='hidden';$('close').focus()};
+const tab=k=>{document.querySelectorAll('.tabs2 button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.p===k));for(const q of ['sum','read','cov'])$('p-'+q).hidden=q!==k};
+const close=()=>{$('det').classList.remove('open');document.body.style.overflow=''};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.o){open(b.dataset.o);return}
+ if(b.id==='close'){close();return}
+ if(b.id==='v-card'||b.id==='v-list'){st.view=b.id==='v-card'?'card':'list';draw();return}
+ if(b.dataset.c!==undefined){st.cat=b.dataset.c||null;draw();return}
+ if(b.id==='aa'){$('rd').classList.toggle('big');return}
+ if(b.dataset.p)tab(b.dataset.p)
+});
+document.addEventListener('click',e=>{if(e.target.id==='readhere'){e.preventDefault();tab('read');$('p-read').scrollIntoView({behavior:'smooth',block:'start'})}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const d=new Date();$('today').textContent=d.toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
+draw();
+}
+</script>
+</body>
+</html>

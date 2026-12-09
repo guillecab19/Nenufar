@@ -1,2 +1,49 @@
-# Nen-far
-App para leer magazines y noticias
+# Nenúfar
+
+App personal para leer noticias y magazines en español, con calma.
+
+Junta en un solo feed notas de tecnología, IA, diseño, marketing y growth, negocios y estrategia, cine y series, psicología de los vínculos, e ideas que cuestionan cómo se hacen las cosas. Lo que está en inglés llega traducido, con un resumen en tres puntos y la nota completa para leer dentro de la app.
+
+## Decisiones tomadas
+
+| Tema | Decisión |
+|---|---|
+| Plataforma | App de celular, para uso personal |
+| Idioma | Todo en español; las fuentes en inglés se traducen |
+| Costo | Cero servicios pagos además del plan de Claude |
+| Estética | Calma. Fotos grandes con desenfoque, paneles de vidrio, máscaras en forma de flor, fondo oscuro punteado, rosa empolvado y verde salvia. Referencias: Apple News y Apple Invites |
+| Feed | Dos vistas a elección: tarjetas con imagen o lista compacta |
+| Lectura | La nota completa se lee dentro de la app (modo lectura). El link al original queda como opción secundaria. Las notas con muro de pago muestran solo el resumen |
+| Ritmo | Pocas actualizaciones por día y un "Ya estás al día" al final. Nada de scroll infinito ni urgencias |
+
+## Cómo va a funcionar
+
+```
+fuentes (RSS)  →  tarea programada de Claude  →  data/*.json  →  app en el celular
+                  (2-3 veces por día: trae,      (en este repo)   (Expo Go)
+                   traduce, resume, agrupa)
+```
+
+1. **Fuentes**: [`feeds/fuentes.json`](feeds/fuentes.json) lista los medios por tema.
+2. **Procesamiento**: una tarea programada de Claude Code corre unas pocas veces por día. Trae las notas nuevas, las traduce, escribe el resumen, agrupa las que cuentan la misma historia y guarda el resultado en `data/`. Usa el plan de Claude que ya existe: no hay API paga ni servidor.
+3. **Datos**: archivos JSON en [`data/`](data/). Sin base de datos.
+4. **App**: hecha con Expo (React Native) en [`app/`](app/). Se prueba en el celular con Expo Go, gratis, sin publicar en tiendas.
+
+## Estructura
+
+| Carpeta | Qué hay |
+|---|---|
+| [`design/`](design/) | Prototipos visuales navegables (HTML) |
+| [`app/`](app/) | La app con Expo (por empezar) |
+| [`feeds/`](feeds/) | Fuentes por tema y la tarea que procesa las notas |
+| [`data/`](data/) | Noticias ya procesadas que lee la app |
+
+## Estado
+
+- [x] Análisis de apps de referencia y plan
+- [x] Prototipo 1: estructura del feed
+- [x] Prototipo 2: dirección visual Nenúfar
+- [ ] Verificar las fuentes RSS (la red de la sesión de desarrollo las bloquea; hay que habilitar esos dominios en el entorno)
+- [ ] Tarea de procesamiento: traer, traducir, resumir, agrupar
+- [ ] App con Expo: feed, vistas tarjeta/lista, modo lectura, guardados
+- [ ] Probar en el celular una o dos semanas y ajustar

@@ -1,0 +1,83 @@
+{
+  "nota": "Direcciones RSS sin verificar: la red de la sesión donde se armó esta lista bloquea estos dominios. Revisar cada una antes de la primera corrida y poner verificado en true.",
+  "temas": [
+    {
+      "id": "ia",
+      "nombre": "IA",
+      "fuentes": [
+        { "nombre": "MIT Technology Review", "idioma": "en", "rss": "https://www.technologyreview.com/feed/", "verificado": false },
+        { "nombre": "The Verge · IA", "idioma": "en", "rss": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "verificado": false },
+        { "nombre": "Xataka", "idioma": "es", "rss": "https://www.xataka.com/feedburner.xml", "verificado": false },
+        { "nombre": "Hacker News (más de 200 puntos)", "idioma": "en", "rss": "https://hnrss.org/frontpage?points=200", "verificado": false }
+      ]
+    },
+    {
+      "id": "tec",
+      "nombre": "Tecnología y plataformas",
+      "fuentes": [
+        { "nombre": "Genbeta", "idioma": "es", "rss": "https://www.genbeta.com/feedburner.xml", "verificado": false },
+        { "nombre": "Hipertextual", "idioma": "es", "rss": "https://hipertextual.com/feed", "verificado": false },
+        { "nombre": "Ars Technica", "idioma": "en", "rss": "https://feeds.arstechnica.com/arstechnica/index", "verificado": false }
+      ]
+    },
+    {
+      "id": "dis",
+      "nombre": "Diseño",
+      "fuentes": [
+        { "nombre": "It's Nice That", "idioma": "en", "rss": "https://www.itsnicethat.com/rss", "verificado": false },
+        { "nombre": "Creative Bloq", "idioma": "en", "rss": "https://www.creativebloq.com/feeds/all", "verificado": false },
+        { "nombre": "Dezeen", "idioma": "en", "rss": "https://www.dezeen.com/feed/", "verificado": false },
+        { "nombre": "Gràffica", "idioma": "es", "rss": "https://graffica.info/feed/", "verificado": false },
+        { "nombre": "UX Collective (Medium)", "idioma": "en", "rss": "https://uxdesign.cc/feed", "verificado": false }
+      ]
+    },
+    {
+      "id": "mkt",
+      "nombre": "Marketing y growth",
+      "fuentes": [
+        { "nombre": "Lenny's Newsletter", "idioma": "en", "rss": "https://www.lennysnewsletter.com/feed", "verificado": false },
+        { "nombre": "Marketing4eCommerce", "idioma": "es", "rss": "https://marketing4ecommerce.net/feed/", "verificado": false },
+        { "nombre": "Medium · growth hacking", "idioma": "en", "rss": "https://medium.com/feed/tag/growth-hacking", "verificado": false }
+      ]
+    },
+    {
+      "id": "neg",
+      "nombre": "Negocios y estrategia",
+      "fuentes": [
+        { "nombre": "McKinsey Insights", "idioma": "en", "rss": "https://www.mckinsey.com/insights/rss", "verificado": false },
+        { "nombre": "Harvard Business Review", "idioma": "en", "rss": "https://feeds.hbr.org/harvardbusiness", "verificado": false },
+        { "nombre": "MIT Sloan Management Review", "idioma": "en", "rss": "https://sloanreview.mit.edu/feed/", "verificado": false },
+        { "nombre": "Knowledge at Wharton", "idioma": "en", "rss": "https://knowledge.wharton.upenn.edu/feed/", "verificado": false },
+        { "nombre": "a16z", "idioma": "en", "rss": "https://a16z.com/feed/", "verificado": false }
+      ]
+    },
+    {
+      "id": "cine",
+      "nombre": "Cine y series",
+      "fuentes": [
+        { "nombre": "Espinof", "idioma": "es", "rss": "https://www.espinof.com/feedburner.xml", "verificado": false },
+        { "nombre": "IndieWire", "idioma": "en", "rss": "https://www.indiewire.com/feed/", "verificado": false }
+      ]
+    },
+    {
+      "id": "psi",
+      "nombre": "Psicología y vínculos",
+      "fuentes": [
+        { "nombre": "The Conversation (español)", "idioma": "es", "rss": "https://theconversation.com/es/articles.atom", "verificado": false },
+        { "nombre": "Greater Good (Berkeley)", "idioma": "en", "rss": "https://greatergood.berkeley.edu/site/rss/articles", "verificado": false },
+        { "nombre": "Psychology Today", "idioma": "en", "rss": "https://www.psychologytoday.com/intl/front/feed", "verificado": false },
+        { "nombre": "Medium · psychology", "idioma": "en", "rss": "https://medium.com/feed/tag/psychology", "verificado": false }
+      ]
+    },
+    {
+      "id": "nue",
+      "nombre": "Nuevas formas",
+      "descripcion": "Notas y ensayos que cuestionan normas actuales o proponen otras formas de hacer las cosas.",
+      "fuentes": [
+        { "nombre": "Aeon", "idioma": "en", "rss": "https://aeon.co/feed.rss", "verificado": false },
+        { "nombre": "Noema", "idioma": "en", "rss": "https://www.noemamag.com/feed/", "verificado": false },
+        { "nombre": "Medium · future of work", "idioma": "en", "rss": "https://medium.com/feed/tag/future-of-work", "verificado": false }
+      ]
+    }
+  ]
+}

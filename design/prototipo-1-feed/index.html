@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lupa feed prototipo</title>
+<meta name="claude:search" content="Prototipo navegable de una app de noticias en español que combina tecnología, IA, diseño, marketing y growth, cine, psicología de vínculos e ideas que cuestionan normas. Se scrollea un feed de tarjetas con resúmenes en tres puntos, notas traducidas del inglés, filtros por tema y un panel que muestra y ajusta el algoritmo. Parecido a Feedly, Google News, daily.dev o Particle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a news app you open every morning, calm but with character
+   IDEA a newsstand where every story is a printed card with its own colour stamp per section
+   PICTURE the live feed itself; each card carries a generated cover in its section colour, plus a live "tu algoritmo" meter panel
+   COLOUR white paper, near-black ink, tomato accent for actions; one flat colour per section
+   TYPE Schibsted Grotesk (newspaper grotesque) + Inter
+   LAYOUT laptop: feed column + sticky algorithm panel; phone: header, chips, digest strip, feed, panel at the end */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#121418,#eceff2);--mute:light-dark(#5d636b,#9aa1a9);--line:light-dark(#e6e8eb,#262a2f);--card:light-dark(#ffffff,#181b1f);--soft:light-dark(#f4f5f6,#1d2125);--acc:#ff4d2e}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:12px max(16px,3vw) 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Schibsted Grotesk";font-weight:800;font-size:26px;letter-spacing:-.03em}
+.logo svg{width:30px;height:30px}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs button{border:0;background:none;padding:10px 14px;min-height:44px;border-radius:999px;font-weight:600;color:var(--mute)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.chips{max-width:1240px;margin:0 auto;padding:10px max(16px,3vw) 12px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;font-size:15px;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.chips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chips button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.chips button[aria-pressed=true] i{background:#fff}
+main{max-width:1240px;margin:0 auto;padding:20px max(16px,3vw) 60px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:start}
+.note{font-size:13px;color:var(--mute);margin:0 0 14px}
+.dg h2{font-size:22px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.dg h2 span{font:500 14px Inter;color:var(--mute)}
+.dgw{position:relative}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.mini{flex:0 0 min(78%,260px);scroll-snap-align:start;border-radius:16px;padding:16px;color:#fff;background:var(--c);border:0;text-align:left;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.mini b{font:700 13px Inter;opacity:.9}
+.mini h3{font-size:18px}
+.mini small{font-size:13px;opacity:.9}
+.arrows{display:flex;gap:6px;position:absolute;right:0;top:-46px}
+.arrows button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card)}
+.feed{display:flex;flex-direction:column;gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:200px minmax(0,1fr)}
+.cov{position:relative;background:var(--c);min-height:100%}
+.cov svg{position:absolute;inset:0;width:100%;height:100%}
+.body{padding:16px 18px 12px;display:flex;flex-direction:column;gap:10px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:var(--mute)}
+.meta .src{font-weight:600;color:var(--ink)}
+.tr{background:var(--soft);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.cat{color:var(--c);font-weight:600}
+.card h3{font-size:21px;cursor:pointer}
+.card h3:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.sum{margin:0;padding-left:18px;font-size:15.5px;color:color-mix(in srgb,var(--ink) 86%,var(--bg))}
+.sum li{margin:2px 0}
+.why{font-size:13px;color:var(--mute)}
+.more{border:0;background:none;padding:0;font-size:14px;font-weight:600;color:var(--c);text-align:left;min-height:32px}
+.acts{display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+.acts button{border:0;background:none;border-radius:10px;padding:8px 10px;min-height:40px;font-size:14px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.acts button:hover{background:var(--soft);color:var(--ink)}
+.acts button.on{color:var(--acc);font-weight:600}
+.acts svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.end{text-align:center;padding:30px 10px;color:var(--mute);border:2px dashed var(--line);border-radius:18px}
+.end h3{color:var(--ink);font-size:20px;margin-bottom:4px}
+aside{position:sticky;top:150px;display:flex;flex-direction:column;gap:18px}
+.panel{background:var(--soft);border-radius:18px;padding:18px}
+.panel h2{font-size:20px;margin-bottom:4px}
+.panel p{margin:0 0 12px;font-size:14px;color:var(--mute)}
+.w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 8px;align-items:center;margin-bottom:10px}
+.w span{font-size:14px;font-weight:500}
+.w .ctl{display:flex;gap:4px}
+.w .ctl button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--card);line-height:1}
+.trk{grid-column:1/-1;height:8px;border-radius:9px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden}
+.trk i{display:block;height:100%;background:var(--c);border-radius:9px;transition:width .35s}
+.hid{display:flex;flex-wrap:wrap;gap:6px}
+.hid button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:13px}
+.reset{border:0;background:none;color:var(--acc);font-weight:600;padding:8px 0;min-height:40px}
+.formula{font-size:13px;background:var(--card);border-radius:10px;padding:10px 12px;overflow-wrap:anywhere}
+.ov{position:fixed;inset:0;z-index:20;background:rgba(10,12,14,.5);display:none;justify-content:flex-end}
+.ov.open{display:flex}
+.sheet{background:var(--bg);width:min(560px,100%);height:100%;overflow-y:auto;animation:in .25s ease-out}
+@keyframes in{from{transform:translateX(40px);opacity:0}}
+.sheet .cov{height:200px}
+.sheet .in{padding:22px 24px 40px;display:flex;flex-direction:column;gap:14px}
+.sheet h2{font-size:28px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:22px;z-index:2}
+.cl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.cl li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cl li span:last-child{color:var(--mute);white-space:nowrap}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;align-self:flex-start}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 10px 10px 16px;border-radius:12px;display:none;align-items:center;gap:12px;z-index:30;font-size:14px;max-width:calc(100% - 32px)}
+.toast.show{display:flex}
+.toast button{border:0;background:none;color:var(--acc);font-weight:700;min-height:36px;padding:0 8px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}aside{position:static}}
+@media(max-width:600px){.card{grid-template-columns:minmax(0,1fr)}.cov{height:110px}.tabs{margin-left:0;width:100%}.tabs button{flex:1}.arrows{display:none}.card h3{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.sheet{animation:none}.trk i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="none" stroke="#ff4d2e" stroke-width="4"/><path d="M20 20l8 8" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>Lupa</div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="t-foryou" data-t="foryou" aria-selected="true">Para ti</button>
+      <button role="tab" id="t-recent" data-t="recent" aria-selected="false">Recientes</button>
+      <button role="tab" id="t-saved" data-t="saved" aria-selected="false">Guardados</button>
+    </div>
+  </div>
+  <nav class="chips" id="chips" aria-label="Temas"></nav>
+</header>
+<main>
+  <section>
+    <p class="note">Prototipo: titulares y resúmenes de ejemplo. Los nombres de las fuentes muestran el formato, no son notas reales.</p>
+    <div class="dg">
+      <h2>Tus 5 de hoy <span id="dgdate"></span></h2>
+      <div class="dgw">
+        <div class="arrows"><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Siguiente">›</button></div>
+        <div class="strip" id="strip"></div>
+      </div>
+    </div>
+    <div class="feed" id="feed"></div>
+  </section>
+  <aside>
+    <div class="panel">
+      <h2>Tu algoritmo</h2>
+      <p>Cuánto pesa cada tema en "Para ti". Cambia solo cuando tocás "Más como esto" o "Menos", o desde acá.</p>
+      <div id="weights"></div>
+      <div class="formula">puntaje = peso del tema × calidad de la fuente ÷ (horas + 2)<sup>1,5</sup></div>
+      <button class="reset" id="reset">Restablecer todo</button>
+    </div>
+    <div class="panel">
+      <h2>Fuentes ocultas</h2>
+      <p id="hidnone">Ninguna. Usá "Ocultar fuente" en una tarjeta.</p>
+      <div class="hid" id="hid"></div>
+    </div>
+  </aside>
+</main>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Detalle de la noticia"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" role="status"><span id="tmsg"></span><button id="undo">Deshacer</button></div>
+<script>
+{
+const CATS=[
+ {id:'ia',n:'IA',c:'#3d5afe'},
+ {id:'tec',n:'Tecnología',c:'#0a8f9c'},
+ {id:'dis',n:'Diseño',c:'#ff4d2e'},
+ {id:'mkt',n:'Marketing y growth',c:'#e08a00'},
+ {id:'cine',n:'Cine y series',c:'#d81b60'},
+ {id:'psi',n:'Psicología y vínculos',c:'#7b4fd6'},
+ {id:'nue',n:'Nuevas formas',c:'#2f6b4f'}
+];
+const CM=Object.fromEntries(CATS.map(c=>[c.id,c]));
+const SRC={'Xataka':['https://www.xataka.com',.9],'The Verge':['https://www.theverge.com',.95],'MIT Technology Review':['https://www.technologyreview.com',1],'Genbeta':['https://www.genbeta.com',.85],'Ars Technica':['https://arstechnica.com',.95],"It's Nice That":['https://www.itsnicethat.com',.9],'Gràffica':['https://graffica.info',.85],'Creative Bloq':['https://www.creativebloq.com',.8],"Lenny's Newsletter":['https://www.lennysnewsletter.com',.95],'Reforge':['https://www.reforge.com/blog',.9],'Marketing4eCommerce':['https://marketing4ecommerce.net',.8],'Espinof':['https://www.espinof.com',.85],'IndieWire':['https://www.indiewire.com',.9],'Psychology Today':['https://www.psychologytoday.com',.8],'The Conversation':['https://theconversation.com/es',.95],'Aeon':['https://aeon.co',.95],'El País':['https://elpais.com',.95],'Bloomberg CityLab':['https://www.bloomberg.com/citylab',.9],'Hipertextual':['https://hipertextual.com',.85]};
+const POOL=Object.keys(SRC);
+const A=[
+ {id:'a1',cat:'ia',src:'Xataka',en:0,h:2,m:6,t:'Agentes de IA en equipos chicos: qué tareas conviene delegar primero y cuáles no',s:['Las tareas repetitivas con un resultado fácil de verificar son las mejores candidatas para empezar.','Delegar decisiones con contexto ambiguo suele generar más retrabajo del que ahorra.','Recomiendan medir tiempo ahorrado contra tiempo de revisión antes de ampliar el uso.'],k:['agentes','productividad'],x:5},
+ {id:'a2',cat:'ia',src:'The Verge',en:1,h:5,m:8,t:'Por qué los modelos chicos que corren en el teléfono están ganando terreno',s:['Funcionan sin conexión y no mandan datos a la nube, lo que mejora la privacidad.','Son suficientes para resumir, transcribir y clasificar, aunque no para razonamiento largo.','El reparto típico es local para lo rápido y nube para lo complejo.'],k:['on-device','privacidad'],x:3},
+ {id:'a3',cat:'ia',src:'MIT Technology Review',en:1,h:20,m:11,t:'Cómo saber si una herramienta de IA realmente te ahorra tiempo',s:['Proponen comparar una semana con y sin la herramienta en la misma tarea.','El ahorro aparente suele esconder tiempo de corrección y verificación.','Sugieren métricas simples: tiempo total, calidad percibida y cantidad de rehechos.'],k:['evaluación','método'],x:2},
+ {id:'a4',cat:'tec',src:'Genbeta',en:0,h:3,m:5,t:'Las plataformas empujan el acceso sin contraseña: qué cambia para quien usa la app',s:['Las passkeys reemplazan la contraseña por el desbloqueo del propio dispositivo.','Reducen el phishing, pero exigen pensar cómo recuperar la cuenta si perdés el teléfono.','Para productos digitales implica rediseñar el registro y el inicio de sesión.'],k:['seguridad','UX'],x:4},
+ {id:'a5',cat:'tec',src:'Ars Technica',en:1,h:30,m:9,t:'La vuelta de los aparatos de una sola función',s:['Cámaras, lectores y reproductores dedicados vuelven como respuesta a la distracción constante.','El argumento de venta ya no es la potencia sino la ausencia de notificaciones.','Es un nicho, pero marca una tendencia de diseño de producto "menos es más".'],k:['hardware','foco'],x:2},
+ {id:'a6',cat:'dis',src:"It's Nice That",en:1,h:4,m:7,t:'Interfaces que se adaptan a quien las usa: el fin de la pantalla fija',s:['Con IA, la interfaz puede reordenarse según la tarea en lugar de ser idéntica para todos.','El riesgo es perder previsibilidad: la gente aprende dónde están las cosas.','Proponen adaptar el contenido y mantener estables la navegación y los controles.'],k:['UI generativa','sistemas'],x:3},
+ {id:'a7',cat:'dis',src:'Gràffica',en:0,h:9,m:6,t:'Tipografía variable en marcas: buenos usos y errores comunes',s:['Una sola familia variable puede cubrir titulares, interfaz y señalética.','El error frecuente es usar demasiados pesos y perder la jerarquía.','Funciona mejor con pocos valores definidos como tokens del sistema de diseño.'],k:['tipografía','branding'],x:1},
+ {id:'a8',cat:'dis',src:'Creative Bloq',en:1,h:26,m:8,t:'Diseñar para la IA: patrones de UX cuando la respuesta no es predecible',s:['Mostrar el estado "pensando" y permitir detener la respuesta reduce la frustración.','Las fuentes citadas y los botones de corrección aumentan la confianza.','Diseñar el error es tan importante como diseñar la respuesta ideal.'],k:['UX','IA'],x:4},
+ {id:'a9',cat:'mkt',src:"Lenny's Newsletter",en:1,h:6,m:12,t:'El "loop" de contenido: crecer reutilizando una sola idea en diez formatos',s:['Una pieza larga se convierte en hilos, carruseles, clips y un email.','Cada formato debería llevar a la siguiente pieza, no solo sumar alcance.','Medir qué formato trae registros, no cuál tiene más likes.'],k:['contenido','growth loop'],x:2},
+ {id:'a10',cat:'mkt',src:'Reforge',en:1,h:12,m:10,t:'Onboarding que convierte: siete microcambios que suelen mover la activación',s:['Pedir un solo dato al inicio y el resto cuando hace falta.','Llevar a la persona a su primer resultado útil en minutos, no a un tour.','Usar plantillas precargadas para evitar la pantalla vacía.'],k:['activación','onboarding'],x:3},
+ {id:'a11',cat:'mkt',src:'Marketing4eCommerce',en:0,h:22,m:5,t:'Comunidad antes que producto: lanzar con lista de espera y referidos',s:['La lista de espera sirve para validar demanda antes de construir de más.','Los referidos funcionan si el premio es avanzar en la fila o acceso anticipado.','Clave: mantener el contacto con la lista para que no se enfríe.'],k:['lanzamiento','referidos'],x:2},
+ {id:'a12',cat:'cine',src:'Espinof',en:0,h:7,m:6,t:'Por qué las series cortas vuelven a ganarle a las temporadas largas',s:['Las miniseries cierran su historia y se recomiendan más fácil de boca en boca.','Para las plataformas son más baratas de probar que una temporada larga.','La contracara: menos espacio para que los personajes crezcan.'],k:['streaming','series'],x:3},
+ {id:'a13',cat:'cine',src:'IndieWire',en:1,h:28,m:9,t:'Efectos visuales con IA: qué dicen los equipos de postproducción',s:['Se usa sobre todo en tareas tediosas como rotoscopia y limpieza de planos.','Los equipos piden reglas claras sobre crédito y uso de material de entrenamiento.','El cambio más visible es en tiempos de entrega, no todavía en la estética.'],k:['VFX','industria'],x:2},
+ {id:'a14',cat:'psi',src:'Psychology Today',en:1,h:8,m:7,t:'Amistad adulta: cuántos amigos cercanos necesitamos según la investigación',s:['Los estudios apuntan a que importa más la calidad y la frecuencia que la cantidad.','Las amistades adultas suelen necesitar rutinas compartidas para sostenerse.','Mantener una amistad lleva tiempo de forma deliberada, como cualquier hábito.'],k:['amistad','bienestar'],x:2},
+ {id:'a15',cat:'psi',src:'The Conversation',en:0,h:16,m:8,t:'Apego en el trabajo: por qué los vínculos laborales también nos marcan',s:['Los estilos de apego también se ven en cómo pedimos ayuda o reaccionamos al feedback.','Los equipos con seguridad psicológica reportan más colaboración.','Proponen conversaciones explícitas sobre expectativas en lugar de suponerlas.'],k:['apego','equipos'],x:1},
+ {id:'a16',cat:'psi',src:'Aeon',en:1,h:34,m:14,t:'Familias elegidas: redes de cuidado más allá del parentesco',s:['Amigos, vecinos y comunidades cumplen funciones de cuidado tradicionalmente familiares.','Los estudios muestran que estas redes son clave en la vejez y en ciudades grandes.','Plantean que las normas y leyes todavía no reconocen bien estos vínculos.'],k:['vínculos','cuidado'],x:2},
+ {id:'a17',cat:'nue',src:'El País',en:0,h:10,m:9,t:'Semana laboral de cuatro días: qué muestran los pilotos y qué sigue abierto',s:['Muchas empresas que la probaron decidieron mantenerla.','Funciona mejor cuando se rediseñan reuniones y procesos, no solo se recortan horas.','Quedan preguntas para sectores de atención al público y turnos.'],k:['trabajo','normas'],x:4},
+ {id:'a18',cat:'nue',src:'Aeon',en:1,h:40,m:12,t:'Contra la productividad: medir el trabajo por impacto y no por horas',s:['Critica la cultura de "estar ocupado" como señal de valor.','Propone objetivos claros y menos visibilidad performativa.','Advierte que sin confianza, medir impacto puede volverse más control.'],k:['ensayo','trabajo'],x:1},
+ {id:'a19',cat:'nue',src:'Bloomberg CityLab',en:1,h:46,m:10,t:'La ciudad de 15 minutos: la idea, las críticas y las versiones que funcionan',s:['Busca que lo básico esté a una caminata o bicicleta de distancia.','Las críticas apuntan al riesgo de encarecer barrios bien servidos.','Las versiones exitosas combinan transporte, vivienda y comercio local.'],k:['urbanismo','ciudad'],x:3}
+];
+const KEY='lupa-proto-v1';
+const DEF=()=>({w:Object.fromEntries(CATS.map(c=>[c.id,1])),saved:[],hidden:[],tab:'foryou',cat:null});
+let st=DEF();
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v)st={...st,...v}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const $=id=>document.getElementById(id);
+const score=a=>st.w[a.cat]*SRC[a.src][1]/((a.h+2)**1.5);
+const ago=h=>h<24?'hace '+h+' h':'hace '+Math.floor(h/24)+' d';
+const cover=(a,big)=>{let s=0;for(const ch of a.id)s=s*31+ch.charCodeAt(0);s=s%2147483646+1;const r=()=>(s=s*16807%2147483647)/2147483647;const c=CM[a.cat].c;let g='';for(let i=0;i<7;i++){const x=r()*100,y=r()*100,R=10+r()*28,o=.12+r()*.25;g+=r()>.5?`<circle cx="${x}" cy="${y}" r="${R}" fill="#fff" opacity="${o}"/>`:`<rect x="${x-R/2}" y="${y-R/2}" width="${R}" height="${R*.7}" rx="3" fill="#000" opacity="${o*.6}" transform="rotate(${r()*40-20} ${x} ${y})"/>`}for(let i=0;i<5;i++)g+=`<line x1="0" y1="${70+i*6}" x2="100" y2="${58+i*6}" stroke="#fff" stroke-width=".8" opacity=".25"/>`;return `<div class="cov" style="--c:${c}"${big?' ':''}><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg></div>`};
+const IC={save:'<path d="M6 3h12v18l-6-4-6 4z"/>',up:'<path d="M12 19V5M5 12l7-7 7 7"/>',down:'<path d="M12 5v14M5 12l7 7 7-7"/>',hide:'<path d="M3 3l18 18M10.6 6.1A9 9 0 0 1 21 12a12 12 0 0 1-2.4 3.2M6.6 6.6A12 12 0 0 0 3 12s3.5 6 9 6a8.6 8.6 0 0 0 3.7-.8"/>'};
+const ico=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+let undoFn=null,tt=null;
+const toast=(m,fn)=>{undoFn=fn;$('tmsg').textContent=m;$('undo').style.display=fn?'':'none';$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),4200)};
+const list=()=>{let L=A.filter(a=>!st.hidden.includes(a.src));if(st.tab==='saved')L=L.filter(a=>st.saved.includes(a.id));if(st.cat)L=L.filter(a=>a.cat===st.cat);return st.tab==='recent'?L.sort((a,b)=>a.h-b.h):L.sort((a,b)=>score(b)-score(a))};
+const card=a=>{const c=CM[a.cat],sv=st.saved.includes(a.id);return `<article class="card" style="--c:${c.c}">${cover(a)}<div class="body">
+<div class="meta"><span class="src">${esc(a.src)}</span>${a.en?'<span class="tr">Traducido del inglés</span>':''}<span class="cat">${c.n}</span><span>${ago(a.h)}</span><span>${a.m} min</span></div>
+<h3 data-open="${a.id}" tabindex="0">${esc(a.t)}</h3>
+<ul class="sum">${a.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+${a.x?`<button class="more" data-open="${a.id}">+${a.x} fuentes cubren esto · ver cobertura</button>`:''}
+<div class="why">${st.tab==='foryou'?`Por qué la ves: te interesa ${c.n} (peso ${st.w[a.cat].toFixed(1)}) · ${a.k.map(esc).join(', ')}`:a.k.map(k=>'#'+esc(k)).join(' ')}</div>
+<div class="acts"><button data-a="save" data-id="${a.id}" class="${sv?'on':''}" aria-pressed="${sv}">${ico('save')}${sv?'Guardada':'Guardar'}</button><button data-a="up" data-id="${a.id}">${ico('up')}Más como esto</button><button data-a="down" data-id="${a.id}">${ico('down')}Menos</button><button data-a="hide" data-id="${a.id}">${ico('hide')}Ocultar fuente</button></div>
+</div></article>`};
+const render=()=>{
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===st.tab));
+ $('chips').innerHTML=`<button data-c="" aria-pressed="${!st.cat}" style="--c:#121418"><i></i>Todo</button>`+CATS.map(c=>`<button data-c="${c.id}" aria-pressed="${st.cat===c.id}" style="--c:${c.c}"><i></i>${c.n}</button>`).join('');
+ const top=A.filter(a=>!st.hidden.includes(a.src)).sort((a,b)=>score(b)-score(a)).slice(0,5);
+ $('strip').innerHTML=top.map((a,i)=>`<button class="mini" data-open="${a.id}" style="--c:${CM[a.cat].c}"><b>${i+1} · ${CM[a.cat].n}</b><h3>${esc(a.t)}</h3><small>${esc(a.src)} · ${a.m} min</small></button>`).join('');
+ const L=list();const srcs=new Set(L.map(a=>a.src)).size;
+ $('feed').innerHTML=L.map(card).join('')+(L.length?`<div class="end"><h3>Ya estás al día</h3>${L.length} noticias de ${srcs} fuentes. Las próximas llegan en la siguiente actualización.</div>`:`<div class="end"><h3>${st.tab==='saved'?'Todavía no guardaste nada':'Nada por acá'}</h3>${st.tab==='saved'?'Tocá "Guardar" en cualquier tarjeta para leerla después.':'Probá con otro tema o mostrá fuentes ocultas.'}</div>`);
+ const mx=Math.max(...Object.values(st.w),1);
+ $('weights').innerHTML=CATS.map(c=>`<div class="w" style="--c:${c.c}"><span>${c.n}</span><div class="ctl"><button data-wd="${c.id}" aria-label="Bajar ${c.n}">−</button><button data-wu="${c.id}" aria-label="Subir ${c.n}">+</button></div><div class="trk"><i style="width:${st.w[c.id]/mx*100}%"></i></div></div>`).join('');
+ $('hid').innerHTML=st.hidden.map(s=>`<button data-un="${esc(s)}">${esc(s)} ✕</button>`).join('');
+ $('hidnone').style.display=st.hidden.length?'none':'';
+ save()};
+const bump=(cat,d)=>{st.w[cat]=Math.max(.2,Math.min(3,Math.round((st.w[cat]+d)*10)/10))};
+const open=id=>{const a=A.find(x=>x.id===id);if(!a)return;const c=CM[a.cat];const others=POOL.filter(s=>s!==a.src).sort((p,q)=>(p+a.id).length%3-(q+a.id).length%3).slice(0,a.x);
+ $('sheet').innerHTML=`<div style="position:relative;--c:${c.c}"><button class="x" id="cls" aria-label="Cerrar">×</button>${cover(a,1)}</div><div class="in" style="--c:${c.c}">
+<div class="meta"><span class="src">${esc(a.src)}</span>${a.en?'<span class="tr">Traducido del inglés</span>':''}<span class="cat">${c.n}</span><span>${ago(a.h)} · ${a.m} min</span></div>
+<h2>${esc(a.t)}</h2><h3 style="font-size:17px">Resumen en 3 puntos</h3><ul class="sum">${a.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+${others.length?`<h3 style="font-size:17px">Cobertura completa</h3><ul class="cl"><li><span>${esc(a.src)}</span><span>original</span></li>${others.map((s,i)=>`<li><span>${esc(s)}</span><span>${ago(a.h+3+i*4)}</span></li>`).join('')}</ul>`:''}
+<a class="go" href="${SRC[a.src][0]}" target="_blank" rel="noopener">Leer en ${esc(a.src)}</a>
+<p class="note">En la app real este botón abre el artículo original; acá abre la portada del medio.</p></div>`;
+ $('ov').classList.add('open');$('cls').focus()};
+const close=()=>$('ov').classList.remove('open');
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-open]');if(!t)return;
+ if(t.dataset.t){st.tab=t.dataset.t;render();return}
+ if(t.dataset.c!==undefined){st.cat=t.dataset.c||null;render();return}
+ if(t.dataset.open){open(t.dataset.open);return}
+ if(t.id==='cls'){close();return}
+ if(t.dataset.wu){bump(t.dataset.wu,.2);render();return}
+ if(t.dataset.wd){bump(t.dataset.wd,-.2);render();return}
+ if(t.dataset.un){st.hidden=st.hidden.filter(s=>s!==t.dataset.un);render();return}
+ if(t.id==='undo'){if(undoFn)undoFn();$('toast').classList.remove('show');render();return}
+ if(t.id==='reset'){const prev=JSON.stringify(st);st={...DEF(),tab:st.tab};render();toast('Algoritmo restablecido',()=>{st=JSON.parse(prev)});return}
+ if(t.id==='pv'||t.id==='nx'){$('strip').scrollBy({left:(t.id==='nx'?1:-1)*272,behavior:'smooth'});return}
+ const a=A.find(x=>x.id===t.dataset.id);if(!a)return;const c=CM[a.cat];
+ if(t.dataset.a==='save'){const on=st.saved.includes(a.id);st.saved=on?st.saved.filter(i=>i!==a.id):[...st.saved,a.id];render();toast(on?'Quitada de guardados':'Guardada para después',()=>{st.saved=on?[...st.saved,a.id]:st.saved.filter(i=>i!==a.id)})}
+ if(t.dataset.a==='up'){bump(a.cat,.3);render();toast(`Verás más de ${c.n}`,()=>bump(a.cat,-.3))}
+ if(t.dataset.a==='down'){bump(a.cat,-.3);render();toast(`Verás menos de ${c.n}`,()=>bump(a.cat,.3))}
+ if(t.dataset.a==='hide'){st.hidden=[...st.hidden,a.src];render();toast(`Ocultaste ${a.src}`,()=>{st.hidden=st.hidden.filter(s=>s!==a.src)})}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.open)open(e.target.dataset.open)});
+$('ov').addEventListener('click',e=>{if(e.target.id==='ov')close()});
+const d=new Date();$('dgdate').textContent=d.toLocaleDateString('es',{weekday:'long',day:'numeric',month:'long'});
+render();
+}
+</script>
+</body>
+</html>
