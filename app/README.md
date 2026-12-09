@@ -58,6 +58,8 @@ Configuración del proyecto en Cloudflare Pages:
 
 Con esa última regla, las ediciones de noticias (que solo tocan `data/`) no vuelven a publicar el sitio: la app trae las notas sola desde GitHub. La edición de muestra que va dentro del sitio no lleva los textos completos, solo títulos y resúmenes, porque la dirección del sitio es pública (aunque no aparece en buscadores).
 
+**Voces naturales (Piper).** En la versión web, Ajustes ofrece voces de [Piper](https://github.com/rhasspy/piper) (código abierto, MIT): Daniela (Argentina) y Claude (México). El modelo (~63 MB) se baja una vez desde Hugging Face y queda en el teléfono; el audio se genera en el iPhone, frase por frase. El motor está en `public/voz/` (incluye `onnxruntime-web` 1.18 y el fonetizador de `piper-tts-web`, ambos MIT).
+
 En la web no existen la máscara de trébol ni el pie desenfocado de las fotos; se ven un poco más simples.
 
 ## Estructura

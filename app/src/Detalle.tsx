@@ -129,9 +129,10 @@ export function Detalle({ nota, guardada, letraGrande, vozId, velocidad, onCerra
                   </Pressable>
                 </View>
               </View>
+              {voz.aviso ? <Text style={[st.mono, { marginBottom: 12, color: color.blush }]}>{voz.aviso}</Text> : null}
               {voz.estado !== 'quieto' && (
                 <Text style={[st.mono, { marginBottom: 12, color: color.blush }]}>
-                  {voz.estado === 'pausa' ? 'EN PAUSA' : voz.actual <= 0 ? 'ESCUCHANDO EL TÍTULO' : hayTexto ? `ESCUCHANDO · PÁRRAFO ${voz.actual} DE ${nota.texto.length}` : 'ESCUCHANDO EL RESUMEN'}
+                  {voz.estado === 'cargando' ? (voz.progreso > 0 && voz.progreso < 1 ? `BAJANDO LA VOZ · ${Math.round(voz.progreso * 100)}%` : 'PREPARANDO LA VOZ…') : voz.estado === 'pausa' ? 'EN PAUSA' : voz.actual <= 0 ? 'ESCUCHANDO EL TÍTULO' : hayTexto ? `ESCUCHANDO · PÁRRAFO ${voz.actual} DE ${nota.texto.length}` : 'ESCUCHANDO EL RESUMEN'}
                 </Text>
               )}
               {hayTexto ? (

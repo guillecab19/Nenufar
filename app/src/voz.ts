@@ -1,6 +1,7 @@
 import * as Speech from 'expo-speech';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Platform } from 'react-native';
+import * as piper from './piper';
 
 // Lectura en voz alta con la voz que ya trae el teléfono (gratis, sin servicios externos).
 // Prefiere español de Argentina; si el teléfono no la tiene, usa la más cercana.
@@ -13,7 +14,7 @@ export const VELOCIDADES = [
   { valor: 1.3, nombre: 'Muy rápida' },
 ];
 
-export type EstadoVoz = 'quieto' | 'hablando' | 'pausa';
+export type EstadoVoz = 'quieto' | 'cargando' | 'hablando' | 'pausa';
 
 const esWeb = Platform.OS === 'web';
 const sintetizador = (): SpeechSynthesis | null => (esWeb && typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : null);
@@ -66,8 +67,18 @@ function vozWeb(vozId: string): SpeechSynthesisVoice | undefined {
 }
 
 // Prueba corta para Ajustes (siempre dentro de un toque)
-export function probarVoz(vozId: string, velocidad = VELOCIDAD_BASE) {
+export function probarVoz(vozId: string, velocidad = VELOCIDAD_BASE, alProgreso?: (p: number) => void): Promise<void> | void {
   const texto = 'Hola. Así suena Nenúfar leyendo tus notas.';
+  if (piper.esPiper(vozId)) {
+    if (!piper.hayPiper()) return;
+    piper.destrabar();
+    return piper
+      .cargarMotor()
+      .then(async (m) => {
+        await m.preparar(piper.idPiper(vozId), alProgreso);
+        await piper.sonar(await m.sintetizar(texto), velocidad);
+      });
+  }
   const s = sintetizador();
   if (s) {
     limpiar(s);
@@ -92,12 +103,14 @@ function limpiar(s: SpeechSynthesis) {
 }
 
 export function hayVoz(): boolean {
-  return esWeb ? sintetizador() !== null : true;
+  return esWeb ? sintetizador() !== null || piper.hayPiper() : true;
 }
 
 export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BASE) {
   const [estado, setEstado] = useState<EstadoVoz>('quieto');
   const [actual, setActual] = useState(-1);
+  const [progreso, setProgreso] = useState(0); // descarga de la voz natural, 0 a 1
+  const [aviso, setAviso] = useState('');
   const sesion = useRef(0); // para ignorar eventos de una lectura anterior
   const vozNativa = useRef<string | undefined>(undefined);
 
@@ -112,6 +125,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
 
   const detener = useCallback(() => {
     sesion.current++;
+    piper.cortar();
     const s = sintetizador();
     if (s) limpiar(s);
     else if (!esWeb) Speech.stop();
@@ -126,6 +140,41 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
     const id = ++sesion.current;
     const lista = parrafos.filter((p) => p.trim());
     if (!lista.length) return;
+    setAviso('');
+
+    // Voz natural (Piper): se genera frase por frase y se prepara la siguiente mientras suena
+    if (piper.esPiper(vozId) && piper.hayPiper()) {
+      piper.destrabar(); // dentro del toque
+      setEstado('cargando');
+      setProgreso(0);
+      const frases = lista.flatMap((p, i) => piper.enFrases(p).map((texto) => ({ texto, i })));
+      (async () => {
+        try {
+          const m = await piper.cargarMotor();
+          await m.preparar(piper.idPiper(vozId), (p) => sesion.current === id && setProgreso(p));
+          if (sesion.current !== id) return;
+          let siguiente = m.sintetizar(frases[0].texto);
+          for (let k = 0; k < frases.length; k++) {
+            const audio = await siguiente;
+            if (sesion.current !== id) return;
+            if (k + 1 < frases.length) siguiente = m.sintetizar(frases[k + 1].texto);
+            setActual(frases[k].i);
+            setEstado((e) => (e === 'cargando' ? 'hablando' : e));
+            await piper.sonar(audio, velocidad);
+            if (sesion.current !== id) return;
+          }
+          setEstado('quieto');
+          setActual(-1);
+        } catch (e) {
+          if (sesion.current !== id) return;
+          setEstado('quieto');
+          setActual(-1);
+          setAviso('No se pudo usar la voz natural. Revisá la conexión o elegí otra voz en Ajustes.');
+        }
+      })();
+      return;
+    }
+
     setEstado('hablando');
 
     const s = sintetizador();
@@ -174,6 +223,17 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
   const alternar = useCallback(() => {
     const s = sintetizador();
     if (estado === 'quieto') return empezar();
+    if (estado === 'cargando') return detener();
+    if (piper.esPiper(vozId) && piper.hayPiper()) {
+      if (estado === 'hablando') {
+        piper.pausar();
+        setEstado('pausa');
+      } else {
+        piper.seguir();
+        setEstado('hablando');
+      }
+      return;
+    }
     if (estado === 'hablando') {
       if (s) s.pause();
       else Speech.pause().catch(() => detener());
@@ -183,7 +243,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
     if (s) s.resume();
     else Speech.resume().catch(() => detener());
     setEstado('hablando');
-  }, [estado, empezar, detener]);
+  }, [estado, empezar, detener, vozId]);
 
-  return { estado, actual, alternar, detener };
+  return { estado, actual, progreso, aviso, alternar, detener };
 }

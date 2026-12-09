@@ -42,6 +42,7 @@ import {
 } from './src/datos';
 import { Detalle } from './src/Detalle';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
+import { cargarMotor, hayPiper, PREFIJO, VOCES_PIPER } from './src/piper';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
@@ -467,7 +468,7 @@ function PanelVoz({ vozId, velocidad, onVoz, onVelocidad }: { vozId: string; vel
                 key={v.valor}
                 onPress={() => {
                   onVelocidad(v.valor);
-                  probarVoz(vozId, v.valor);
+                  Promise.resolve(probarVoz(vozId, v.valor)).catch(() => {});
                 }}
                 style={[st.chip, on && st.chipOn]}
               >
@@ -476,7 +477,8 @@ function PanelVoz({ vozId, velocidad, onVoz, onVelocidad }: { vozId: string; vel
             );
           })}
         </View>
-        <Text style={[st.mono, { marginTop: 4 }]}>VOZ</Text>
+        {hayPiper() && <VocesNaturales vozId={vozId} velocidad={velocidad} onVoz={onVoz} />}
+        <Text style={[st.mono, { marginTop: 4 }]}>{hayPiper() ? 'VOCES DEL IPHONE' : 'VOZ'}</Text>
         {voces === null ? (
           <ActivityIndicator color={color.tinta} />
         ) : voces.length === 0 ? (
@@ -489,7 +491,7 @@ function PanelVoz({ vozId, velocidad, onVoz, onVelocidad }: { vozId: string; vel
                 key={v.id || 'auto'}
                 onPress={() => {
                   onVoz(v.id);
-                  probarVoz(v.id, velocidad);
+                  Promise.resolve(probarVoz(v.id, velocidad)).catch(() => {});
                 }}
                 style={[st.filaVoz, on && { borderColor: color.blush, backgroundColor: 'rgba(233,201,198,0.12)' }]}
               >
@@ -505,6 +507,65 @@ function PanelVoz({ vozId, velocidad, onVoz, onVelocidad }: { vozId: string; vel
         )}
       </View>
     </Vidrio>
+  );
+}
+
+// Voces naturales (Piper): se bajan una vez y quedan en el teléfono
+function VocesNaturales({ vozId, velocidad, onVoz }: { vozId: string; velocidad: number; onVoz: (v: string) => void }) {
+  const [bajadas, setBajadas] = useState<Record<string, boolean>>({});
+  const [progreso, setProgreso] = useState<Record<string, number>>({});
+  const [error, setError] = useState('');
+  useEffect(() => {
+    cargarMotor()
+      .then(async (m) => {
+        const r: Record<string, boolean> = {};
+        for (const v of VOCES_PIPER) r[v.id] = await m.descargada(v.id);
+        setBajadas(r);
+      })
+      .catch(() => {});
+  }, []);
+  return (
+    <>
+      <Text style={[st.mono, { marginTop: 4 }]}>VOCES NATURALES</Text>
+      <Text style={st.sub}>Suenan menos robóticas. Se bajan una sola vez (mejor con wifi) y después funcionan sin internet.</Text>
+      {VOCES_PIPER.map((v) => {
+        const id = PREFIJO + v.id;
+        const on = id === vozId;
+        const p = progreso[v.id];
+        const estado = p !== undefined && p < 1 ? `Bajando · ${Math.round(p * 100)}%` : bajadas[v.id] ? 'Lista en el teléfono' : `Toca para bajarla · ${v.mb} MB`;
+        return (
+          <Pressable
+            key={v.id}
+            onPress={() => {
+              setError('');
+              onVoz(id);
+              const r = probarVoz(id, velocidad, (x) => setProgreso((o) => ({ ...o, [v.id]: x })));
+              if (r)
+                r.then(() => {
+                  setBajadas((o) => ({ ...o, [v.id]: true }));
+                  setProgreso((o) => ({ ...o, [v.id]: 1 }));
+                }).catch(() => {
+                  setProgreso((o) => {
+                    const n = { ...o };
+                    delete n[v.id];
+                    return n;
+                  });
+                  setError(`No se pudo bajar ${v.nombre}. Probá de nuevo con wifi.`);
+                });
+            }}
+            style={[st.filaVoz, on && { borderColor: color.blush, backgroundColor: 'rgba(233,201,198,0.12)' }]}
+          >
+            <Icono nombre="escuchar" tam={18} col={on ? color.blush : color.mute} />
+            <View style={{ flex: 1 }}>
+              <Text style={[st.filaTit, { fontSize: 15 }]}>{v.nombre}</Text>
+              <Text style={st.filaMeta}>{v.detalle} · {estado}</Text>
+            </View>
+            {on && <Text style={[st.mono, { color: color.blush }]}>ELEGIDA</Text>}
+          </Pressable>
+        );
+      })}
+      {error ? <Text style={[st.sub, { color: color.blush }]}>{error}</Text> : null}
+    </>
   );
 }
 
