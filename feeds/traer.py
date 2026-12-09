@@ -146,13 +146,31 @@ class Parrafos(HTMLParser):
             self.actual.append(data)
 
 
+# Párrafos que no son parte de la nota: suscripciones, avisos legales, cookies, logins.
+RUIDO = re.compile(
+    r"newsletter|sign up|sign in|subscribe|suscr[ií]b|terms of (use|service)|privacy policy|"
+    r"pol[ií]tica de (cookies|privacidad)|usamos cookies|we use cookies|\blog ?in\b|inicio de sesi[oó]n|contraseña|"
+    r"by providing your information|by submitting your information|no results found|"
+    r"become a (subscribing )?member|^related stories|direcci[oó]n (de )?correo|nuestros socios|tratamiento de datos|"
+    r"plan con anuncios|\.\.\.\s*$|…\s*$|^en (xataka|espinof|genbeta)\s*\|",
+    re.IGNORECASE,
+)
+
+
 def texto_completo(url):
     try:
         p = Parrafos()
         p.feed(bajar(url).decode("utf-8", "replace"))
     except Exception:
         return [], ""
-    parrafos = p.parrafos[:60]
+    vistos, parrafos = set(), []
+    for t in p.parrafos:
+        t = re.split(r"\s*Related Stories\b", t)[0].strip()
+        if len(t) < 60 or t in vistos or RUIDO.search(t):
+            continue
+        vistos.add(t)
+        parrafos.append(t)
+    parrafos = parrafos[:60]
     # Menos de 3 párrafos suele ser un muro de pago o una página que no es la nota.
     return (parrafos if len(parrafos) >= 3 else []), p.og_imagen
 
@@ -183,7 +201,7 @@ def main():
         fuentes = [(args.tema, {"nombre": args.fuente, "idioma": args.idioma, "rss": args.archivo})]
     else:
         temas = cargar(FUENTES, {"temas": []})["temas"]
-        fuentes = [(t["id"], f) for t in temas for f in t["fuentes"]]
+        fuentes = [(t["id"], f) for t in temas for f in t["fuentes"] if f.get("activo", True)]
 
     vistas = set(cargar(VISTAS, []))
     desde = datetime.now(timezone.utc) - timedelta(hours=args.horas)
