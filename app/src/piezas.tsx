@@ -6,7 +6,8 @@ import MaskedViewBase from '@react-native-masked-view/masked-view';
 // Sus tipos todavía no siguen a React 19; la API es la misma
 const MaskedView = MaskedViewBase as unknown as React.ComponentType<React.ComponentProps<typeof View> & { maskElement: React.ReactElement }>;
 import React from 'react';
-import { Pressable, StyleSheet, Text, View, ViewStyle, StyleProp } from 'react-native';
+import * as Haptics from 'expo-haptics';
+import { Platform, Pressable, StyleSheet, Text, View, ViewStyle, StyleProp } from 'react-native';
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { Nota } from './datos';
 import { color, FOTO_TEMA, fuente, TREBOL } from './tema';
@@ -59,9 +60,17 @@ export function Marca({ tam = 22 }: { tam?: number }) {
 
 export const fotoDe = (n: Nota) => (n.imagen ? { uri: n.imagen } : FOTO_TEMA[n.tema] ?? FOTO_TEMA.ia);
 
-// Foto recortada con forma de trébol
+// Vibración suave al tocar (en la web no hay)
+export function vibrar() {
+  if (Platform.OS !== 'web') Haptics.selectionAsync().catch(() => {});
+}
+
+// Foto recortada con forma de trébol. En la web la máscara no existe: queda redondeada.
 export function FotoTrebol({ nota, tam = 76 }: { nota: Nota; tam?: number }) {
   const foto = useFoto(nota);
+  if (Platform.OS === 'web') {
+    return <Image source={foto.src} onError={foto.onError} style={{ width: tam, height: tam, borderRadius: tam * 0.4, backgroundColor: '#2a2b27' }} contentFit="cover" />;
+  }
   return (
     <MaskedView
       style={{ width: tam, height: tam }}

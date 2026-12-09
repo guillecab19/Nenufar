@@ -1,5 +1,4 @@
 import { BlurView } from 'expo-blur';
-import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as WebBrowser from 'expo-web-browser';
@@ -7,7 +6,7 @@ import React, { useState } from 'react';
 import { Dimensions, Modal, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { hace, Nota } from './datos';
-import { Boton, Icono, useFoto, Vidrio } from './piezas';
+import { Boton, Icono, useFoto, vibrar, Vidrio } from './piezas';
 import { color, fuente, temaDe } from './tema';
 
 type Props = {
@@ -153,7 +152,7 @@ export function Detalle({ nota, guardada, letraGrande, onCerrar, onGuardar, onLe
               lleno={guardada}
               etiqueta={guardada ? 'Quitar de guardados' : 'Guardar'}
               onPress={() => {
-                Haptics.selectionAsync();
+                vibrar();
                 onGuardar(nota);
               }}
             />

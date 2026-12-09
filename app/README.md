@@ -42,6 +42,24 @@ npx expo start
 
 3. Escanear el código QR con la cámara (iPhone) o con Expo Go (Android). El celular y la computadora tienen que estar en la misma red Wi‑Fi. Si no, usar `npx expo start --tunnel`.
 
+## Versión web (la que se usa en el iPhone)
+
+La misma app se publica como web app en **Cloudflare Pages** (plan gratis). Se abre en Safari y, con Compartir → "Agregar a inicio", queda con ícono propio y a pantalla completa.
+
+Configuración del proyecto en Cloudflare Pages:
+
+| Campo | Valor |
+|---|---|
+| Rama de producción | `main` |
+| Directorio raíz | `app` |
+| Comando de compilación | `npm run build:web` |
+| Directorio de salida | `dist` |
+| Rutas de compilación (incluir) | `app/*` |
+
+Con esa última regla, las ediciones de noticias (que solo tocan `data/`) no vuelven a publicar el sitio: la app trae las notas sola desde GitHub. La edición de muestra que va dentro del sitio no lleva los textos completos, solo títulos y resúmenes, porque la dirección del sitio es pública (aunque no aparece en buscadores).
+
+En la web no existen la máscara de trébol ni el pie desenfocado de las fotos; se ven un poco más simples.
+
 ## Estructura
 
 | Archivo | Qué hace |

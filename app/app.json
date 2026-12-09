@@ -19,7 +19,13 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Nenúfar",
+      "shortName": "Nenúfar",
+      "themeColor": "#121311",
+      "backgroundColor": "#121311",
+      "display": "standalone",
+      "lang": "es"
     },
     "plugins": [
       "expo-image",

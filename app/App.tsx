@@ -3,7 +3,6 @@ import { InterTight_600SemiBold, InterTight_700Bold } from '@expo-google-fonts/i
 import { JetBrainsMono_400Regular } from '@expo-google-fonts/jetbrains-mono';
 import { Newsreader_400Regular } from '@expo-google-fonts/newsreader';
 import { useFonts } from 'expo-font';
-import * as Haptics from 'expo-haptics';
 import { StatusBar } from 'expo-status-bar';
 import * as WebBrowser from 'expo-web-browser';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
@@ -42,7 +41,7 @@ import {
   traerEdicion,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
-import { Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
+import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
 type Seccion = 'hoy' | 'guardados' | 'ajustes';
@@ -273,7 +272,7 @@ function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista
           <Pressable
             key={t.id}
             onPress={() => {
-              Haptics.selectionAsync();
+              vibrar();
               onTema(t.id);
             }}
             style={[st.chip, tema === t.id && st.chipOn]}

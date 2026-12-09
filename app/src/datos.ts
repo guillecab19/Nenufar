@@ -63,7 +63,6 @@ export async function traerEdicion(token: string): Promise<Edicion> {
       headers: {
         Accept: 'application/vnd.github.raw+json',
         Authorization: `Bearer ${token}`,
-        'X-GitHub-Api-Version': '2022-11-28',
       },
     });
   } catch {
