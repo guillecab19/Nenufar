@@ -189,6 +189,8 @@ function Nenufar() {
         <Biblioteca
           letra={prefs.letra}
           modo={prefs.modoLibro}
+          vozId={prefs.voz}
+          velocidad={prefs.velocidad}
           onLetra={() => cambiarPrefs({ letra: (prefs.letra + 1) % 3 })}
           onModo={(m) => cambiarPrefs({ modoLibro: m })}
         />

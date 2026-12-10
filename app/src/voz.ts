@@ -106,7 +106,11 @@ export function hayVoz(): boolean {
   return esWeb ? sintetizador() !== null || piper.hayPiper() : true;
 }
 
-export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BASE) {
+// alTerminar: se llama solo cuando la lectura llega al final sola (no al detenerla).
+// empezar(lista) permite leer otra lista de párrafos (la usa el lector de libros).
+export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BASE, alTerminar?: () => void) {
+  const terminar = useRef(alTerminar);
+  terminar.current = alTerminar;
   const [estado, setEstado] = useState<EstadoVoz>('quieto');
   const [actual, setActual] = useState(-1);
   const [progreso, setProgreso] = useState(0); // descarga de la voz natural, 0 a 1
@@ -136,9 +140,9 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
   // Al salir de la nota se corta la lectura
   useEffect(() => detener, [detener]);
 
-  const empezar = useCallback(() => {
+  const empezar = useCallback((propia?: string[]) => {
     const id = ++sesion.current;
-    const lista = parrafos.filter((p) => p.trim());
+    const lista = (Array.isArray(propia) ? propia : parrafos).filter((p) => p.trim());
     if (!lista.length) return;
     setAviso('');
 
@@ -165,6 +169,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
           }
           setEstado('quieto');
           setActual(-1);
+          terminar.current?.();
         } catch (e) {
           if (sesion.current !== id) return;
           setEstado('quieto');
@@ -193,6 +198,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
           if (sesion.current === id && i === lista.length - 1) {
             setEstado('quieto');
             setActual(-1);
+            terminar.current?.();
           }
         };
         s.speak(u);
@@ -206,6 +212,7 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
       if (i >= lista.length) {
         setEstado('quieto');
         setActual(-1);
+        terminar.current?.();
         return;
       }
       setActual(i);
@@ -245,5 +252,5 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
     setEstado('hablando');
   }, [estado, empezar, detener, vozId]);
 
-  return { estado, actual, progreso, aviso, alternar, detener };
+  return { estado, actual, progreso, aviso, alternar, detener, empezar };
 }

@@ -1,18 +1,31 @@
 import { BlurView } from 'expo-blur';
-import ePub from 'epubjs';
+import ePub, { EpubCFI } from 'epubjs';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Animated, Dimensions, FlatList, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { actualizarLibro, archivoDe, borrarLibro, elegirArchivo, guardarLibro, hayBiblioteca, Libro, listarLibros, pedirPersistencia, Resaltado } from './biblioteca';
+import { actualizarLibro, archivoDe, borrarLibro, elegirArchivo, guardarLibro, hayBiblioteca, Libro, listarLibros, Marcador, pedirPersistencia, Resaltado } from './biblioteca';
 import { TAM_LETRA } from './datos';
 import { Boton, Icono, vibrar, Vidrio } from './piezas';
 import { color, fuente } from './tema';
+import { hayVoz, useVoz } from './voz';
 
 export type ModoLibro = 'paginas' | 'scroll';
 const web = Platform.OS === 'web';
 const ANCHO = Math.min(Dimensions.get('window').width, 520);
 // Tamaño de letra del libro para cada paso del botón Aa
 const ESCALA = ['119%', '138%', '156%']; // ≈ 19, 22 y 25 px, como en las notas
+const BLOQUES = 'p, h1, h2, h3, h4, h5, h6, li, blockquote, dd, dt, figcaption, pre';
+const compararCfi = (() => {
+  const c = new EpubCFI();
+  return (a: string, b: string) => {
+    try {
+      return c.compare(a, b);
+    } catch {
+      return 0;
+    }
+  };
+})();
+const limpio = (t: string | null | undefined) => (t ?? '').replace(/\s+/g, ' ').trim();
 
 // Portada guardada como Blob → dirección que puede mostrar una imagen
 function usePortada(blob: Blob | null): string | null {
@@ -25,9 +38,9 @@ function usePortada(blob: Blob | null): string | null {
 
 // ——— Biblioteca ———
 
-type BibliotecaProps = { letra: number; modo: ModoLibro; onLetra: () => void; onModo: (m: ModoLibro) => void };
+type BibliotecaProps = { letra: number; modo: ModoLibro; vozId: string; velocidad: number; onLetra: () => void; onModo: (m: ModoLibro) => void };
 
-export function Biblioteca({ letra, modo, onLetra, onModo }: BibliotecaProps) {
+export function Biblioteca({ letra, modo, vozId, velocidad, onLetra, onModo }: BibliotecaProps) {
   const ins = useSafeAreaInsets();
   const [libros, setLibros] = useState<Libro[] | null>(null);
   const [cargando, setCargando] = useState(false);
@@ -170,6 +183,8 @@ export function Biblioteca({ letra, modo, onLetra, onModo }: BibliotecaProps) {
           libro={abierto}
           letra={letra}
           modo={modo}
+          vozId={vozId}
+          velocidad={velocidad}
           onLetra={onLetra}
           onModo={onModo}
           onCerrar={() => {
@@ -259,9 +274,9 @@ function SeguirLeyendo({ libro }: { libro: Libro }) {
 type Capitulo = { label: string; href: string; nivel: number };
 type Seleccion = { cfi: string; texto: string } | null;
 
-type LectorProps = { libro: Libro; letra: number; modo: ModoLibro; onLetra: () => void; onModo: (m: ModoLibro) => void; onCerrar: () => void };
+type LectorProps = { libro: Libro; letra: number; modo: ModoLibro; vozId: string; velocidad: number; onLetra: () => void; onModo: (m: ModoLibro) => void; onCerrar: () => void };
 
-function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorProps) {
+function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, onCerrar }: LectorProps) {
   const ins = useSafeAreaInsets();
   const caja = useRef<React.ComponentRef<typeof View>>(null);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -271,7 +286,8 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
   const [controles, setControles] = useState(true);
   const [indice, setIndice] = useState(false);
   const [capitulos, setCapitulos] = useState<Capitulo[]>([]);
-  const [lugar, setLugar] = useState({ cfi: libro.cfi, porcentaje: libro.porcentaje, capitulo: libro.capitulo });
+  const [lugar, setLugar] = useState({ cfi: libro.cfi, fin: libro.cfi, porcentaje: libro.porcentaje, capitulo: libro.capitulo });
+  const [marcadores, setMarcadores] = useState<Marcador[]>(libro.marcadores ?? []);
   const [resaltados, setResaltados] = useState<Resaltado[]>(libro.resaltados);
   const [seleccion, setSeleccion] = useState<Seleccion>(null);
   const [tocado, setTocado] = useState<string | null>(null); // resaltado tocado, para poder quitarlo
@@ -285,6 +301,113 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
   const modoRef = useRef(modo);
   modoRef.current = modo;
   const ubicaciones = useRef(libro.ubicaciones);
+
+  // ——— Escuchar el libro ———
+  // Se lee desde el primer párrafo de la página que se ve; al terminar el capítulo sigue con el próximo.
+  const bloques = useRef<HTMLElement[]>([]);
+  const leyendo = useRef(false); // true mientras se escucha el libro (para seguir de capítulo)
+  const seguirRef = useRef<() => void>(() => {});
+  const voz = useVoz([], vozId, velocidad, () => seguirRef.current());
+  const vozRef = useRef(voz);
+  vozRef.current = voz;
+
+  const sacarResaltadoVoz = () => bloques.current.forEach((b) => b.classList?.remove('nf-sonando'));
+
+  // Párrafos del capítulo que se ve, desde la página actual (o desde el principio)
+  const tomarParrafos = (desdeElPrincipio = false): string[] => {
+    const c = motor.current?.vista?.getContents?.()[0];
+    if (!c) return [];
+    const doc: Document = c.document;
+    const hojas = (Array.from(doc.body.querySelectorAll(BLOQUES)) as HTMLElement[]).filter((el) => !el.querySelector(BLOQUES) && limpio(el.textContent));
+    let desde = 0;
+    if (!desdeElPrincipio && lugarRef.current.cfi) {
+      try {
+        const nodo = c.range(lugarRef.current.cfi).startContainer as Node;
+        desde = Math.max(0, hojas.findIndex((el) => el.contains(nodo) || !!(el.compareDocumentPosition(nodo) & Node.DOCUMENT_POSITION_PRECEDING)));
+      } catch {
+        desde = 0;
+      }
+    }
+    sacarResaltadoVoz();
+    bloques.current = hojas.slice(desde);
+    return bloques.current.map((el) => limpio(el.textContent));
+  };
+
+  const escuchar = () => {
+    if (voz.estado !== 'quieto') return voz.alternar();
+    const lista = tomarParrafos();
+    if (!lista.length) return;
+    leyendo.current = true;
+    voz.empezar(lista);
+  };
+  const dejarDeEscuchar = useCallback(() => {
+    leyendo.current = false;
+    vozRef.current.detener();
+    sacarResaltadoVoz();
+  }, []);
+
+  // Capítulo terminado: pasa al siguiente y sigue leyendo (salta capítulos vacíos, como la tapa)
+  seguirRef.current = async () => {
+    sacarResaltadoVoz();
+    const m = motor.current;
+    if (!leyendo.current || !m) return;
+    let i = m.vista.location?.start?.index;
+    for (let intentos = 0; intentos < 5 && typeof i === 'number'; intentos++) {
+      const sec = m.libro.spine.get(++i);
+      if (!sec) break;
+      await m.vista.display(sec.href);
+      if (!leyendo.current) return;
+      const lista = tomarParrafos(true);
+      if (lista.length) return vozRef.current.empezar(lista);
+    }
+    leyendo.current = false;
+  };
+
+  // El párrafo que suena se marca y la página lo acompaña
+  useEffect(() => {
+    const el = bloques.current[voz.actual];
+    sacarResaltadoVoz();
+    if (!el || voz.actual < 0) return;
+    el.classList.add('nf-sonando');
+    const c = motor.current?.vista?.getContents?.()[0];
+    if (modoRef.current === 'paginas') {
+      try {
+        motor.current?.vista?.display(c.cfiFromNode(el));
+      } catch {
+        // nada
+      }
+    } else {
+      const marco = el.ownerDocument.defaultView?.frameElement?.getBoundingClientRect();
+      const arriba = (marco?.top ?? 0) + el.getBoundingClientRect().top;
+      if (arriba < 90 || arriba > window.innerHeight * 0.62) el.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    }
+  }, [voz.actual]);
+
+  // ——— Marcadores ———
+  const marcadorAqui = marcadores.find((m) => compararCfi(m.cfi, lugar.cfi) >= 0 && compararCfi(m.cfi, lugar.fin) <= 0);
+  const alternarMarcador = () => {
+    vibrar();
+    let nuevo: Marcador[];
+    if (marcadorAqui) nuevo = marcadores.filter((m) => m !== marcadorAqui);
+    else {
+      let texto = '';
+      try {
+        const c = motor.current?.vista?.getContents?.()[0];
+        const r: Range = c.range(lugar.cfi);
+        texto = limpio((r.startContainer.textContent ?? '').slice(r.startOffset)).slice(0, 160);
+      } catch {
+        texto = '';
+      }
+      nuevo = [...marcadores, { cfi: lugar.cfi, texto, capitulo: lugar.capitulo, porcentaje: lugar.porcentaje, creado: new Date().toISOString() }].sort((a, b) => compararCfi(a.cfi, b.cfi));
+    }
+    setMarcadores(nuevo);
+    actualizarLibro(libro.id, { marcadores: nuevo }).catch(() => {});
+  };
+  const quitarMarcador = (cfi: string) => {
+    const nuevo = marcadores.filter((m) => m.cfi !== cfi);
+    setMarcadores(nuevo);
+    actualizarLibro(libro.id, { marcadores: nuevo }).catch(() => {});
+  };
 
   // Guardado de la posición (cada tanto, y al cerrar)
   const guardar = useCallback(() => {
@@ -329,6 +452,7 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
           a: { color: `${color.blush} !important` },
           img: { 'max-width': '100% !important', height: 'auto !important' },
           '::selection': { background: 'rgba(233,201,198,0.45)' },
+          '.nf-sonando': { background: 'rgba(233,201,198,0.16) !important', 'box-shadow': '0 0 0 6px rgba(233,201,198,0.16)', 'border-radius': '4px' },
         });
         vista.themes.fontSize(ESCALA[letra] ?? ESCALA[0]);
 
@@ -374,12 +498,12 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
           if (texto) acciones.current.setSeleccion({ cfi, texto });
         });
 
-        vista.on('relocated', (pos: { start: { cfi: string; href: string; percentage?: number; index: number } }) => {
+        vista.on('relocated', (pos: { start: { cfi: string; href: string; percentage?: number; index: number }; end: { cfi: string } }) => {
           const nav = lb.navigation?.get?.(pos.start.href);
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           const total = (lb.spine as any)?.length || 1;
           const porcentaje = lb.locations?.length?.() ? lb.locations.percentageFromCfi(pos.start.cfi) : pos.start.index / total;
-          setLugar({ cfi: pos.start.cfi, porcentaje: Math.max(0, Math.min(1, porcentaje || 0)), capitulo: nav?.label?.trim() ?? lugarRef.current.capitulo });
+          setLugar({ cfi: pos.start.cfi, fin: pos.end?.cfi ?? pos.start.cfi, porcentaje: Math.max(0, Math.min(1, porcentaje || 0)), capitulo: nav?.label?.trim() ?? lugarRef.current.capitulo });
           acciones.current.setSeleccion(null);
         });
 
@@ -422,6 +546,7 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
     })();
     return () => {
       vivo = false;
+      dejarDeEscuchar();
       guardar();
       motor.current?.libro?.destroy();
       motor.current = null;
@@ -494,6 +619,15 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
   };
 
   const pct = Math.round(lugar.porcentaje * 100);
+  const sonando = voz.estado !== 'quieto';
+  const estadoVoz =
+    voz.estado === 'cargando'
+      ? voz.progreso > 0 && voz.progreso < 1
+        ? `BAJANDO LA VOZ · ${Math.round(voz.progreso * 100)}%`
+        : 'PREPARANDO LA VOZ…'
+      : voz.estado === 'pausa'
+        ? 'EN PAUSA'
+        : 'ESCUCHANDO';
 
   return (
     <Modal visible transparent animationType="slide" onRequestClose={onCerrar} presentationStyle="overFullScreen" statusBarTranslucent>
@@ -514,13 +648,32 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
         ) : null}
 
         {/* Barra superior */}
-        {controles && (
+        {(controles || sonando) && (
           <View style={[st.barraArriba, { top: ins.top + 8 }]}>
             <Redondo icono="atras" etiqueta="Volver a la biblioteca" onPress={onCerrar} />
-            <Text style={[st.mono, { flex: 1, textAlign: 'center', color: color.tinta }]} numberOfLines={1}>{libro.titulo.toUpperCase()}</Text>
-            <Redondo icono="lista" etiqueta="Índice y resaltados" onPress={() => setIndice(true)} />
+            {sonando ? (
+              <Pressable onPress={dejarDeEscuchar} style={{ flex: 1, alignItems: 'center' }} accessibilityLabel="Dejar de escuchar">
+                <Text style={[st.mono, { color: color.blush, textAlign: 'center' }]} numberOfLines={1}>{estadoVoz}</Text>
+                <Text style={[st.mono, { fontSize: 10, marginTop: 2 }]}>TOCÁ PARA DETENER</Text>
+              </Pressable>
+            ) : (
+              <Text style={[st.mono, { flex: 1, textAlign: 'center', color: color.tinta }]} numberOfLines={1}>{libro.titulo.toUpperCase()}</Text>
+            )}
+            {hayVoz() && (
+              <Redondo
+                icono={voz.estado === 'hablando' ? 'pausa' : voz.estado === 'pausa' ? 'play' : 'escuchar'}
+                etiqueta={voz.estado === 'hablando' ? 'Pausar' : voz.estado === 'pausa' ? 'Seguir escuchando' : 'Escuchar desde esta página'}
+                activo={sonando}
+                onPress={escuchar}
+              />
+            )}
+            {controles && <Redondo icono="guardar" lleno={!!marcadorAqui} etiqueta={marcadorAqui ? 'Quitar marcador' : 'Poner un marcador en esta página'} onPress={alternarMarcador} />}
+            {controles && <Redondo icono="lista" etiqueta="Índice, resaltados y marcadores" onPress={() => setIndice(true)} />}
           </View>
         )}
+        {voz.aviso ? (
+          <Text style={[st.mono, { position: 'absolute', top: ins.top + 60, left: 20, right: 20, textAlign: 'center', color: color.blush }]}>{voz.aviso}</Text>
+        ) : null}
 
         {/* Barra inferior: progreso y ajustes */}
         <View style={[st.barraAbajo, { bottom: ins.bottom + 8 }]} pointerEvents="box-none">
@@ -582,6 +735,8 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
           <Indice
             capitulos={capitulos}
             resaltados={resaltados}
+            marcadores={marcadores}
+            onQuitarMarcador={quitarMarcador}
             actual={lugar.capitulo}
             arriba={ins.top}
             abajo={ins.bottom}
@@ -595,8 +750,8 @@ function LectorLibro({ libro, letra, modo, onLetra, onModo, onCerrar }: LectorPr
   );
 }
 
-function Indice({ capitulos, resaltados, actual, arriba, abajo, onIr, onPreguntar, onCerrar }: { capitulos: Capitulo[]; resaltados: Resaltado[]; actual: string; arriba: number; abajo: number; onIr: (d: string) => void; onPreguntar: (t: string) => void; onCerrar: () => void }) {
-  const [pestana, setPestana] = useState<'capitulos' | 'resaltados'>('capitulos');
+function Indice({ capitulos, resaltados, marcadores, onQuitarMarcador, actual, arriba, abajo, onIr, onPreguntar, onCerrar }: { capitulos: Capitulo[]; resaltados: Resaltado[]; marcadores: Marcador[]; onQuitarMarcador: (cfi: string) => void; actual: string; arriba: number; abajo: number; onIr: (d: string) => void; onPreguntar: (t: string) => void; onCerrar: () => void }) {
+  const [pestana, setPestana] = useState<'capitulos' | 'resaltados' | 'marcadores'>('capitulos');
   return (
     <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(10,10,9,0.55)' }]}>
       <Pressable style={StyleSheet.absoluteFill} onPress={onCerrar} accessibilityLabel="Cerrar el índice" />
@@ -604,11 +759,17 @@ function Indice({ capitulos, resaltados, actual, arriba, abajo, onIr, onPregunta
         <BlurView intensity={50} tint="dark" style={StyleSheet.absoluteFill} />
         <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(24,25,22,0.72)' }]} />
         <View style={{ flexDirection: 'row', padding: 6, gap: 6 }}>
-          {(['capitulos', 'resaltados'] as const).map((p) => (
-            <Pressable key={p} onPress={() => setPestana(p)} style={[st.pestana, pestana === p && st.pestanaOn]}>
-              <Text style={[st.chipTxt, pestana === p && { color: color.oscuro }]}>{p === 'capitulos' ? 'Capítulos' : `Resaltados${resaltados.length ? ` · ${resaltados.length}` : ''}`}</Text>
-            </Pressable>
-          ))}
+          {(['capitulos', 'resaltados', 'marcadores'] as const).map((p) => {
+            const n = p === 'resaltados' ? resaltados.length : p === 'marcadores' ? marcadores.length : 0;
+            return (
+              <Pressable key={p} onPress={() => setPestana(p)} style={[st.pestana, pestana === p && st.pestanaOn]} accessibilityState={{ selected: pestana === p }}>
+                <Text style={[st.chipTxt, pestana === p && { color: color.oscuro }]} numberOfLines={1}>
+                  {p === 'capitulos' ? 'Capítulos' : p === 'resaltados' ? 'Resaltados' : 'Marcadores'}
+                  {n ? ` · ${n}` : ''}
+                </Text>
+              </Pressable>
+            );
+          })}
         </View>
         <ScrollView contentContainerStyle={{ paddingHorizontal: 18, paddingBottom: 30 }}>
           {pestana === 'capitulos' ? (
@@ -620,6 +781,22 @@ function Indice({ capitulos, resaltados, actual, arriba, abajo, onIr, onPregunta
               ))
             ) : (
               <Text style={[st.sub, { paddingVertical: 14 }]}>Este libro no trae índice.</Text>
+            )
+          ) : pestana === 'marcadores' ? (
+            marcadores.length ? (
+              marcadores.map((m) => (
+                <View key={m.cfi} style={st.filaIndice}>
+                  <Pressable onPress={() => onIr(m.cfi)} accessibilityLabel={`Ir al marcador de ${m.capitulo || 'este libro'}`}>
+                    <Text style={[st.mono, { color: color.blush }]}>{m.capitulo ? `${m.capitulo.toUpperCase()} · ` : ''}{Math.round(m.porcentaje * 100)}%</Text>
+                    {m.texto ? <Text style={[st.cuerpo, { fontFamily: fuente.lectura, fontSize: 16, marginTop: 4 }]} numberOfLines={2}>{m.texto}…</Text> : null}
+                  </Pressable>
+                  <Pressable onPress={() => onQuitarMarcador(m.cfi)} hitSlop={6} style={{ marginTop: 6 }} accessibilityLabel="Quitar este marcador">
+                    <Text style={st.mono}>QUITAR</Text>
+                  </Pressable>
+                </View>
+              ))
+            ) : (
+              <Text style={[st.sub, { paddingVertical: 14 }]}>Tocá el marcador de arriba para guardar la página donde estás.</Text>
             )
           ) : resaltados.length ? (
             resaltados.map((r) => (
@@ -641,12 +818,12 @@ function Indice({ capitulos, resaltados, actual, arriba, abajo, onIr, onPregunta
   );
 }
 
-function Redondo({ icono, onPress, etiqueta }: { icono: string; onPress: () => void; etiqueta: string }) {
+function Redondo({ icono, onPress, etiqueta, lleno, activo }: { icono: string; onPress: () => void; etiqueta: string; lleno?: boolean; activo?: boolean }) {
   return (
-    <Pressable onPress={onPress} accessibilityLabel={etiqueta} style={st.redondo}>
+    <Pressable onPress={onPress} accessibilityLabel={etiqueta} style={[st.redondo, activo && { borderColor: color.blush }]}>
       <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />
-      <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(255,255,255,0.10)' }]} />
-      <Icono nombre={icono} />
+      <View style={[StyleSheet.absoluteFill, { backgroundColor: activo ? color.blush : 'rgba(255,255,255,0.10)' }]} />
+      <Icono nombre={icono} lleno={lleno} col={activo ? '#2a1f1e' : lleno ? color.blush : color.tinta} />
     </Pressable>
   );
 }
@@ -673,7 +850,7 @@ const st = StyleSheet.create({
   accion: { fontFamily: fuente.cuerpoMedio, fontSize: 15, color: color.blush },
   accionClara: { fontFamily: fuente.cuerpoMedio, fontSize: 15, color: color.tinta },
   lector: { flex: 1, backgroundColor: '#141513' },
-  barraArriba: { position: 'absolute', left: 14, right: 14, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  barraArriba: { position: 'absolute', left: 14, right: 14, flexDirection: 'row', alignItems: 'center', gap: 8 },
   barraAbajo: { position: 'absolute', left: 14, right: 14 },
   redondo: { width: 44, height: 44, borderRadius: 22, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: color.borde },
   chip: { height: 34, minWidth: 52, paddingHorizontal: 14, borderRadius: 999, justifyContent: 'center', alignItems: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(30,31,28,0.75)' },

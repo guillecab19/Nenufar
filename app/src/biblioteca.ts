@@ -3,6 +3,7 @@
 // para que listar la biblioteca no cargue todos los libros en memoria.
 
 export type Resaltado = { cfi: string; texto: string; creado: string };
+export type Marcador = { cfi: string; texto: string; capitulo: string; porcentaje: number; creado: string };
 
 export type Libro = {
   id: string;
@@ -14,6 +15,7 @@ export type Libro = {
   capitulo: string;
   ubicaciones: string; // índice de posiciones de epub.js, para calcular el porcentaje
   resaltados: Resaltado[];
+  marcadores?: Marcador[]; // agregado después: los libros viejos no lo tienen
   agregado: string;
   abierto: string;
 };
