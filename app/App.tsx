@@ -5,11 +5,13 @@ import { Newsreader_400Regular } from '@expo-google-fonts/newsreader';
 import { useFonts } from 'expo-font';
 import { StatusBar } from 'expo-status-bar';
 import * as WebBrowser from 'expo-web-browser';
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ActivityIndicator,
+  Animated,
   Dimensions,
   FlatList,
+  Platform,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -39,6 +41,7 @@ import {
   proximaEdicion,
   REPO,
   traerEdicion,
+  esDelDia,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
@@ -126,16 +129,33 @@ function Nenufar() {
     setLector(i >= 0 ? { notas: lista, indice: i } : { notas: [n], indice: 0 });
   };
 
-  const marcarLeida = useCallback(
-    (id: string) => cambiarPrefs((p) => (p.leidas.includes(id) ? {} : { leidas: [id, ...p.leidas].slice(0, 600) })),
+  // Marca (o desmarca) una nota como leída
+  const ponerLeida = useCallback(
+    (id: string, valor: boolean) =>
+      cambiarPrefs((p) => {
+        const ya = p.leidas.includes(id);
+        if (ya === valor) return {};
+        return { leidas: valor ? [id, ...p.leidas].slice(0, 600) : p.leidas.filter((x) => x !== id) };
+      }),
     [cambiarPrefs],
   );
+
+  // Aviso abajo con "Deshacer", para lo que se marca desde la lista
+  const [toast, setToast] = useState<{ texto: string; deshacer: () => void; n: number } | null>(null);
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 4500);
+    return () => clearTimeout(t);
+  }, [toast]);
+
   const alternarLeida = useCallback(
     (id: string) => {
       vibrar();
-      cambiarPrefs((p) => ({ leidas: p.leidas.includes(id) ? p.leidas.filter((x) => x !== id) : [id, ...p.leidas].slice(0, 600) }));
+      const era = prefs.leidas.includes(id);
+      ponerLeida(id, !era);
+      setToast({ texto: era ? 'Volvió a sin leer' : 'Marcada como leída', deshacer: () => ponerLeida(id, era), n: Date.now() });
     },
-    [cambiarPrefs],
+    [prefs.leidas, ponerLeida],
   );
 
   const alternarGuardado = (n: Nota) => {
@@ -184,6 +204,7 @@ function Nenufar() {
       )}
 
       <Barra seccion={seccion} onCambiar={setSeccion} abajo={ins.bottom} />
+      {toast && !lector && <Toast key={toast.n} texto={toast.texto} abajo={Math.max(14, ins.bottom) + 78} onDeshacer={() => (toast.deshacer(), setToast(null))} />}
 
       {lector && (
         <Detalle
@@ -191,13 +212,14 @@ function Nenufar() {
           indice={lector.indice}
           onIndice={(i) => setLector((l) => (l ? { ...l, indice: Math.max(0, Math.min(l.notas.length - 1, i)) } : l))}
           esGuardada={(id) => guardados.some((g) => g.id === id)}
-          letraGrande={prefs.letraGrande}
+          esLeida={(id) => prefs.leidas.includes(id)}
+          letra={prefs.letra}
           vozId={prefs.voz}
           velocidad={prefs.velocidad}
           onCerrar={() => setLector(null)}
           onGuardar={alternarGuardado}
-          onLetra={() => cambiarPrefs((p) => ({ letraGrande: !p.letraGrande }))}
-          onLeida={marcarLeida}
+          onLetra={() => cambiarPrefs((p) => ({ letra: (p.letra + 1) % 3 }))}
+          onLeida={ponerLeida}
         />
       )}
     </View>
@@ -220,136 +242,257 @@ type HoyProps = {
   onActualizar: () => void;
 };
 
-// En la lista: primero lo que falta leer; lo leído baja a "Ya leídas"
-type Fila = Nota | { separador: true; cantidad: number };
+const LEIDAS = 'leidas';
+// Para buscar sin importar tildes ni mayúsculas
+const plano = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 function Hoy({ edicion, esMuestra, aviso, cargando, prefs, tema, onTema, onVista, onAbrir, onLeida, onActualizar }: HoyProps) {
   const ins = useSafeAreaInsets();
+  const lista = useRef<FlatList<Nota>>(null);
+  const [verMas, setVerMas] = useState(false);
+  const [buscando, setBuscando] = useState(false);
+  const [consulta, setConsulta] = useState('');
   const notas = edicion.notas;
-  const temasPresentes = useMemo(() => TEMAS.filter((t) => notas.some((n) => n.tema === t.id)), [notas]);
   const leida = (n: Nota) => prefs.leidas.includes(n.id);
-  // Destacadas: las primeras sin leer con texto completo y foto propia, una por tema
+  const delDia = (n: Nota) => esDelDia(n, edicion.generado);
+  const temasPresentes = useMemo(() => TEMAS.filter((t) => notas.some((n) => n.tema === t.id)), [notas]);
+  const cantLeidas = notas.filter(leida).length;
+
+  // Destacadas: del día, sin leer, con texto completo y foto propia, una por tema
   const destacadas = useMemo(() => {
     const vistos = new Set<string>();
     return notas
-      .filter((n) => n.imagen && n.texto.length > 0 && !prefs.leidas.includes(n.id))
+      .filter((n) => n.imagen && n.texto.length > 0 && !prefs.leidas.includes(n.id) && esDelDia(n, edicion.generado))
       .filter((n) => (vistos.has(n.tema) ? false : (vistos.add(n.tema), true)))
       .slice(0, 5);
-  }, [notas, prefs.leidas]);
-  // En "Todo" la lista no repite las destacadas del carrusel
-  const filtradas = tema === 'todo' ? notas.filter((n) => !destacadas.includes(n)) : notas.filter((n) => n.tema === tema);
-  const pendientes = filtradas.filter((n) => !leida(n));
-  const yaLeidas = filtradas.filter(leida);
-  const filas: Fila[] = yaLeidas.length ? [...pendientes, { separador: true, cantidad: yaLeidas.length }, ...yaLeidas] : pendientes;
+  }, [notas, prefs.leidas, edicion.generado]);
+
+  const q = plano(consulta.trim());
+  const enBusqueda = buscando && q.length > 0;
+  let visibles: Nota[];
+  let anteriores: Nota[] = [];
+  if (enBusqueda) {
+    visibles = notas.filter((n) => plano([n.titulo, n.fuente, temaDe(n.tema).nombre, ...n.etiquetas, ...n.resumen, ...n.texto].join(' ')).includes(q));
+  } else if (tema === LEIDAS) {
+    visibles = notas.filter(leida);
+  } else {
+    const delTema = notas.filter((n) => !leida(n) && (tema === 'todo' ? !destacadas.includes(n) : n.tema === tema));
+    visibles = delTema.filter(delDia);
+    anteriores = delTema.filter((n) => !delDia(n));
+  }
+  const mostradas = verMas || enBusqueda ? [...visibles, ...anteriores] : visibles;
   // El orden en que se recorren al deslizar dentro de una nota
-  const recorrido = tema === 'todo' ? [...destacadas, ...pendientes, ...yaLeidas] : [...pendientes, ...yaLeidas];
+  const recorrido = tema === 'todo' && !enBusqueda ? [...destacadas, ...visibles, ...anteriores] : [...visibles, ...anteriores];
   const abrir = (n: Nota) => onAbrir(n, recorrido);
-  const sinLeer = notas.filter((n) => !leida(n));
-  const minutos = sinLeer.reduce((a, n) => a + n.minutos, 0);
+
+  const sinLeerDia = notas.filter((n) => !leida(n) && delDia(n));
+  const minutos = sinLeerDia.reduce((a, n) => a + n.minutos, 0);
+
+  const elegirTema = (id: string) => {
+    vibrar();
+    onTema(id);
+    setVerMas(false);
+  };
+  const cerrarBusqueda = () => {
+    setBuscando(false);
+    setConsulta('');
+  };
 
   const cabecera = (
     <View>
       <View style={[st.top, { paddingTop: ins.top + 10 }]}>
-        <View style={st.marca}>
-          <Marca />
-          <Text style={st.marcaTxt}>Nenúfar</Text>
-        </View>
-        <View style={{ flexDirection: 'row', gap: 8 }}>
-          <Vidrio radio={999}>
-            <View style={{ flexDirection: 'row', padding: 3 }}>
-              {(['tarjetas', 'lista'] as const).map((v) => (
-                <Pressable key={v} onPress={() => onVista(v)} accessibilityLabel={v === 'tarjetas' ? 'Ver como tarjetas' : 'Ver como lista'} style={[st.seg, prefs.vista === v && st.segOn]}>
-                  <Icono nombre={v} col={prefs.vista === v ? color.oscuro : color.mute} />
-                </Pressable>
-              ))}
+        {buscando ? (
+          <Vidrio radio={999} style={{ flex: 1 }}>
+            <View style={st.buscador}>
+              <Icono nombre="buscar" tam={18} col={color.mute} />
+              <TextInput
+                value={consulta}
+                onChangeText={setConsulta}
+                placeholder="Buscar en las notas"
+                placeholderTextColor={color.mute}
+                autoFocus
+                autoCorrect={false}
+                returnKeyType="search"
+                style={st.buscarTxt}
+                accessibilityLabel="Buscar en las notas"
+              />
+              <Pressable onPress={cerrarBusqueda} hitSlop={10} accessibilityLabel="Cerrar la búsqueda">
+                <Text style={st.cancelar}>Cancelar</Text>
+              </Pressable>
             </View>
           </Vidrio>
-          <Pressable onPress={onActualizar} accessibilityLabel="Actualizar" style={st.ic}>
-            <Vidrio radio={22} style={StyleSheet.absoluteFill} />
-            {cargando ? <ActivityIndicator color={color.tinta} /> : <Icono nombre="actualizar" />}
-          </Pressable>
-        </View>
-      </View>
-
-      <View style={st.hola}>
-        <Text style={st.mono}>{fechaLarga().toUpperCase()}</Text>
-        <Text style={st.h1}>{saludo()}</Text>
-        <Text style={st.sub}>
-          {sinLeer.length === 0
-            ? 'Leíste todo. Lo próximo llega ' + proximaEdicion() + '.'
-            : `${sinLeer.length} ${sinLeer.length === 1 ? 'nota' : 'notas'} sin leer · unos ${minutos} min${notas.length - sinLeer.length ? ` · ${notas.length - sinLeer.length} ${notas.length - sinLeer.length === 1 ? 'leída' : 'leídas'}` : ''}`}
-        </Text>
-        {!esMuestra && <Text style={[st.mono, { marginTop: 6 }]}>Edición de {hace(edicion.generado)}</Text>}
-      </View>
-
-      {aviso ? (
-        <Vidrio style={{ marginHorizontal: 20, marginBottom: 14 }} radio={18}>
-          <Text style={[st.sub, { padding: 14, marginTop: 0, color: color.tinta }]}>{aviso}</Text>
-        </Vidrio>
-      ) : null}
-
-      {tema === 'todo' && destacadas.length > 0 && (
-        <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={ANCHO * 0.78 + 12} decelerationRate="fast" contentContainerStyle={{ paddingHorizontal: 20, gap: 12 }}>
-          {destacadas.map((n) => (
-            <Pressable key={n.id} onPress={() => abrir(n)} onLongPress={() => onLeida(n.id)} style={{ width: ANCHO * 0.78 }}>
-              <FotoConPie nota={n} alto={ANCHO * 0.78 * 1.3} radio={30}>
-                <Etiqueta texto={temaDe(n.tema).nombre} punto={temaDe(n.tema).color} />
-                <View style={st.heroTx}>
-                  <Text style={st.heroTit} numberOfLines={4}>{n.titulo}</Text>
-                  <Text style={st.heroMeta}>{n.fuente} · {n.minutos} min</Text>
+        ) : (
+          <>
+            <View style={st.marca}>
+              <Marca />
+              <Text style={st.marcaTxt}>Nenúfar</Text>
+            </View>
+            <View style={{ flexDirection: 'row', gap: 8 }}>
+              <Pressable onPress={() => setBuscando(true)} accessibilityLabel="Buscar" style={st.ic}>
+                <Vidrio radio={22} style={StyleSheet.absoluteFill} />
+                <Icono nombre="buscar" />
+              </Pressable>
+              <Vidrio radio={999}>
+                <View style={{ flexDirection: 'row', padding: 3 }}>
+                  {(['tarjetas', 'lista'] as const).map((v) => (
+                    <Pressable key={v} onPress={() => onVista(v)} accessibilityLabel={v === 'tarjetas' ? 'Ver como tarjetas' : 'Ver como lista'} style={[st.seg, prefs.vista === v && st.segOn]}>
+                      <Icono nombre={v} col={prefs.vista === v ? color.oscuro : color.mute} />
+                    </Pressable>
+                  ))}
                 </View>
-              </FotoConPie>
-            </Pressable>
-          ))}
-        </ScrollView>
-      )}
-
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={st.chips}>
-        {[{ id: 'todo', nombre: 'Todo' }, ...temasPresentes].map((t) => (
-          <Pressable
-            key={t.id}
-            onPress={() => {
-              vibrar();
-              onTema(t.id);
-            }}
-            style={[st.chip, tema === t.id && st.chipOn]}
-          >
-            <Text style={[st.chipTxt, tema === t.id && { color: '#2a1f1e' }]}>{t.nombre}</Text>
-          </Pressable>
-        ))}
-      </ScrollView>
-
-      <View style={st.sec}>
-        <Text style={st.h3}>Para leer con calma</Text>
-        <Text style={st.mono}>{pendientes.length ? `${pendientes.length} sin leer` : 'todo leído'}</Text>
+              </Vidrio>
+              <Pressable onPress={onActualizar} accessibilityLabel="Actualizar" style={st.ic}>
+                <Vidrio radio={22} style={StyleSheet.absoluteFill} />
+                {cargando ? <ActivityIndicator color={color.tinta} /> : <Icono nombre="actualizar" />}
+              </Pressable>
+            </View>
+          </>
+        )}
       </View>
+
+      {enBusqueda ? (
+        <View style={st.sec}>
+          <Text style={st.h3}>{visibles.length ? 'Resultados' : 'Sin resultados'}</Text>
+          <Text style={st.mono}>{visibles.length} {visibles.length === 1 ? 'nota' : 'notas'}</Text>
+        </View>
+      ) : buscando ? (
+        <Text style={[st.sub, { paddingHorizontal: 20, paddingTop: 18 }]}>Buscá por tema, fuente o cualquier palabra del texto. Busca en todas las notas de la edición, también en las leídas.</Text>
+      ) : (
+        <>
+          <View style={st.hola}>
+            <Text style={st.mono}>{fechaLarga().toUpperCase()}</Text>
+            <Text style={st.h1}>{saludo()}</Text>
+            <Text style={st.sub}>
+              {sinLeerDia.length === 0
+                ? 'Leíste todo lo del día. Lo próximo llega ' + proximaEdicion() + '.'
+                : `${sinLeerDia.length} ${sinLeerDia.length === 1 ? 'nota del día' : 'notas del día'} sin leer · unos ${minutos} min`}
+            </Text>
+            {!esMuestra && <Text style={[st.mono, { marginTop: 6 }]}>Edición de {hace(edicion.generado)}</Text>}
+          </View>
+
+          {aviso ? (
+            <Vidrio style={{ marginHorizontal: 20, marginBottom: 14 }} radio={18}>
+              <Text style={[st.sub, { padding: 14, marginTop: 0, color: color.tinta }]}>{aviso}</Text>
+            </Vidrio>
+          ) : null}
+
+          {tema === 'todo' && destacadas.length > 0 && (
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={ANCHO * 0.78 + 12} decelerationRate="fast" contentContainerStyle={{ paddingHorizontal: 20, gap: 12 }}>
+              {destacadas.map((n) => (
+                <Pressable key={n.id} onPress={() => abrir(n)} onLongPress={() => onLeida(n.id)} style={{ width: ANCHO * 0.78 }}>
+                  <FotoConPie nota={n} alto={ANCHO * 0.78 * 1.3} radio={30}>
+                    <Etiqueta texto={temaDe(n.tema).nombre} punto={temaDe(n.tema).color} />
+                    <View style={st.heroTx}>
+                      <Text style={st.heroTit} numberOfLines={4}>{n.titulo}</Text>
+                      <Text style={st.heroMeta}>{n.fuente} · {n.minutos} min</Text>
+                    </View>
+                  </FotoConPie>
+                </Pressable>
+              ))}
+            </ScrollView>
+          )}
+
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={st.chips}>
+            {[{ id: 'todo', nombre: 'Todo' }, ...temasPresentes].map((t) => (
+              <Pressable key={t.id} onPress={() => elegirTema(t.id)} style={[st.chip, tema === t.id && st.chipOn]} accessibilityState={{ selected: tema === t.id }}>
+                <Text style={[st.chipTxt, tema === t.id && { color: '#2a1f1e' }]}>{t.nombre}</Text>
+              </Pressable>
+            ))}
+            <View style={st.chipSep} />
+            <Pressable onPress={() => elegirTema(LEIDAS)} style={[st.chip, st.chipFila, tema === LEIDAS && st.chipOn]} accessibilityState={{ selected: tema === LEIDAS }}>
+              <Icono nombre="check" tam={16} col={tema === LEIDAS ? '#2a1f1e' : color.mute} />
+              <Text style={[st.chipTxt, tema === LEIDAS && { color: '#2a1f1e' }]}>Leídas{cantLeidas ? ` · ${cantLeidas}` : ''}</Text>
+            </Pressable>
+          </ScrollView>
+
+          <View style={st.sec}>
+            <Text style={st.h3}>{tema === LEIDAS ? 'Ya leídas' : 'Del día'}</Text>
+            <Text style={st.mono}>{tema === LEIDAS ? `${visibles.length} ${visibles.length === 1 ? 'nota' : 'notas'}` : `${visibles.length} sin leer`}</Text>
+          </View>
+          {tema === LEIDAS && visibles.length > 0 && <Text style={[st.filaMeta, { paddingHorizontal: 20, marginTop: -4, marginBottom: 10 }]}>Se van con la próxima edición. Mantené apretada una nota para devolverla a sin leer.</Text>}
+        </>
+      )}
     </View>
   );
 
+  // Lo que va al final de la lista
+  let pie: React.ReactElement | null = null;
+  if (enBusqueda) {
+    pie = visibles.length ? null : <Vacio titulo={`No encontré “${consulta.trim()}”`} texto="Probá con otra palabra o con el nombre de una fuente." />;
+  } else if (tema === LEIDAS) {
+    pie = visibles.length ? null : <Vacio titulo="Todavía no leíste ninguna" texto="Cuando termines una nota, aparece acá." />;
+  } else if (anteriores.length && !verMas) {
+    pie = (
+      <View style={{ alignItems: 'center', marginTop: 22, gap: 8 }}>
+        {visibles.length === 0 && <Text style={st.sub}>Leíste todo lo del día.</Text>}
+        <Boton texto={`Ver más · ${anteriores.length} ${anteriores.length === 1 ? 'nota anterior' : 'notas anteriores'}`} onPress={() => setVerMas(true)} />
+      </View>
+    );
+  } else if (visibles.length + anteriores.length === 0 && tema === 'todo' && destacadas.length === 0) {
+    pie = <Final />;
+  } else if (visibles.length + anteriores.length === 0) {
+    pie = <Vacio titulo="Nada pendiente en este tema" texto="Ya leíste todo lo de acá." />;
+  }
+
   return (
-    <FlatList<Fila>
-      data={filas}
-      keyExtractor={(n) => ('separador' in n ? 'ya-leidas' : n.id)}
+    <FlatList<Nota>
+      ref={lista}
+      data={mostradas}
+      keyExtractor={(n) => n.id}
       ListHeaderComponent={cabecera}
-      renderItem={({ item }) =>
-        'separador' in item ? (
-          <View style={{ paddingHorizontal: 20, marginTop: 28, marginBottom: 12, gap: 4 }}>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
-              <Text style={st.h3}>Ya leídas</Text>
-              <Text style={st.mono}>{item.cantidad}</Text>
+      keyboardShouldPersistTaps="handled"
+      keyboardDismissMode="on-drag"
+      renderItem={({ item, index }) => (
+        <>
+          {verMas && !enBusqueda && index === visibles.length && anteriores.length > 0 && (
+            <View style={[st.sec, { marginTop: 18 }]}>
+              <Text style={st.h3}>Anteriores</Text>
+              <Text style={st.mono}>{anteriores.length} sin leer</Text>
             </View>
-            <Text style={st.filaMeta}>Se van solas con la próxima edición. Mantené apretada una nota para marcarla como no leída.</Text>
-          </View>
-        ) : (
+          )}
           <Item nota={item} vista={prefs.vista} leida={leida(item)} onAbrir={abrir} onLeida={onLeida} />
-        )
-      }
+        </>
+      )}
       ItemSeparatorComponent={() => <View style={{ height: prefs.vista === 'tarjetas' ? 14 : 4 }} />}
-      ListFooterComponent={<Final />}
+      ListFooterComponent={pie ?? undefined}
       contentContainerStyle={{ paddingBottom: ins.bottom + 120 }}
       refreshControl={<RefreshControl refreshing={cargando} onRefresh={onActualizar} tintColor={color.blush} colors={[color.blush]} />}
       showsVerticalScrollIndicator={false}
     />
+  );
+}
+
+function Toast({ texto, abajo, onDeshacer }: { texto: string; abajo: number; onDeshacer: () => void }) {
+  const a = useRef(new Animated.Value(0)).current;
+  useEffect(() => {
+    Animated.spring(a, { toValue: 1, useNativeDriver: Platform.OS !== 'web', bounciness: 6 }).start();
+  }, [a]);
+  return (
+    <Animated.View
+      accessibilityLiveRegion="polite"
+      style={[st.toast, { bottom: abajo, opacity: a, transform: [{ translateY: a.interpolate({ inputRange: [0, 1], outputRange: [20, 0] }) }] }]}
+    >
+      <Vidrio radio={999} intensidad={40}>
+        <View style={st.toastIn}>
+          <Icono nombre="check" tam={18} col={color.salvia} />
+          <Text style={[st.cuerpoToast, { flex: 1 }]}>{texto}</Text>
+          <Pressable onPress={onDeshacer} hitSlop={10} accessibilityLabel="Deshacer">
+            <Text style={st.cancelar}>Deshacer</Text>
+          </Pressable>
+        </View>
+      </Vidrio>
+    </Animated.View>
+  );
+}
+
+function Vacio({ titulo, texto }: { titulo: string; texto: string }) {
+  return (
+    <Vidrio style={{ marginHorizontal: 20, marginTop: 10 }} radio={24}>
+      <View style={{ alignItems: 'center', padding: 24, gap: 6 }}>
+        <Text style={[st.h3, { fontSize: 18, textAlign: 'center' }]}>{titulo}</Text>
+        <Text style={[st.sub, { textAlign: 'center', marginTop: 0 }]}>{texto}</Text>
+      </View>
+    </Vidrio>
   );
 }
 
@@ -670,6 +813,14 @@ const st = StyleSheet.create({
   chip: { height: 40, paddingHorizontal: 16, borderRadius: 999, justifyContent: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: color.vidrio },
   chipOn: { backgroundColor: color.blush, borderColor: color.blush },
   chipTxt: { fontFamily: fuente.cuerpo, fontSize: 14, color: color.mute },
+  buscador: { flexDirection: 'row', alignItems: 'center', gap: 10, height: 46, paddingHorizontal: 16 },
+  buscarTxt: { flex: 1, minWidth: 0, width: 10, height: 46, color: color.tinta, fontFamily: fuente.cuerpo, fontSize: 16, outlineStyle: 'none' } as object,
+  cancelar: { fontFamily: fuente.cuerpoMedio, fontSize: 15, color: color.blush },
+  chipSep: { width: 1, marginVertical: 8, backgroundColor: color.borde },
+  chipFila: { flexDirection: 'row', alignItems: 'center', gap: 6 },
+  toast: { position: 'absolute', left: 20, right: 20, alignSelf: 'center', maxWidth: 480 },
+  toastIn: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 18, height: 50, backgroundColor: 'rgba(30,31,28,0.6)' },
+  cuerpoToast: { fontFamily: fuente.cuerpo, fontSize: 15, color: color.tinta },
   sec: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', paddingHorizontal: 20, paddingTop: 18, paddingBottom: 10 },
   cardTx: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 18, paddingTop: 18, paddingBottom: 16, gap: 6 },
   cardTit: { fontFamily: fuente.titulo, fontSize: 22, lineHeight: 25, color: color.tinta, letterSpacing: -0.4 },

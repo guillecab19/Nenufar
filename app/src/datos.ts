@@ -87,12 +87,26 @@ export async function escribirGuardados(n: Nota[]) {
 }
 
 // voz: identificador de la voz elegida para escuchar ('' = automática)
-export type Prefs = { vista: 'tarjetas' | 'lista'; letraGrande: boolean; leidas: string[]; voz: string; velocidad: number };
-export const prefsBase: Prefs = { vista: 'tarjetas', letraGrande: false, leidas: [], voz: '', velocidad: 1 };
+// letra: tamaño de la letra de lectura, de 0 (normal) a 2 (la más grande)
+export type Prefs = { vista: 'tarjetas' | 'lista'; letra: number; leidas: string[]; voz: string; velocidad: number };
+export const prefsBase: Prefs = { vista: 'tarjetas', letra: 0, leidas: [], voz: '', velocidad: 1 };
+export const TAM_LETRA = [19, 22, 25];
 
 export async function leerPrefs(): Promise<Prefs> {
   const s = await AsyncStorage.getItem(CLAVE_PREFS);
-  return s ? { ...prefsBase, ...(JSON.parse(s) as Partial<Prefs>) } : prefsBase;
+  if (!s) return prefsBase;
+  const guardadas = JSON.parse(s) as Partial<Prefs> & { letraGrande?: boolean };
+  const p = { ...prefsBase, ...guardadas };
+  // Antes había solo "letra grande" sí o no
+  if (guardadas.letra === undefined && guardadas.letraGrande) p.letra = 1;
+  delete (p as { letraGrande?: boolean }).letraGrande;
+  return p;
+}
+
+// Notas del día: publicadas hasta 24 horas antes de que se armara la edición
+export function esDelDia(n: Nota, generado: string): boolean {
+  const ref = new Date(generado).getTime() || Date.now();
+  return ref - new Date(n.publicada).getTime() <= 24 * 3600 * 1000;
 }
 
 export async function escribirPrefs(p: Prefs) {

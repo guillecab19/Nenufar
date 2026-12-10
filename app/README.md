@@ -13,7 +13,11 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
   - **Fuentes**: el medio original y otros que contaron lo mismo
 - Si una nota no tiene el texto completo, la original se abre dentro de la app
 - **Guardados**: guarda la nota entera, así se lee aunque no haya conexión
-- Una nota cuenta como leída si queda abierta unos segundos, si la escuchás o si abrís la original. Las leídas bajan a "Ya leídas" (mantener apretada una nota la marca o desmarca) y se van con la próxima edición
+- Hoy muestra las notas del día (publicadas hasta 24 h antes de la edición) sin leer; las anteriores quedan detrás de "Ver más"
+- Una nota queda leída al llegar al final (aparece un check animado con "Deshacer"), al terminar de escucharla o al abrir la original. Las leídas salen de la lista y se ven en el filtro "Leídas"; se van con la próxima edición
+- Mantener apretada una nota la marca o desmarca como leída, con un aviso para deshacer
+- Buscador (lupa): busca en título, resumen, texto, fuente y etiquetas de toda la edición, sin importar tildes
+- Tres tamaños de letra para leer (botón Aa)
 - Dentro de una nota: deslizar a la izquierda o a la derecha pasa a la siguiente o a la anterior; deslizar hacia abajo desde arriba vuelve a la lista
 - Mientras lee en voz alta, la pantalla acompaña el párrafo que suena
 - **Ajustes**: token de GitHub y estado de la edición

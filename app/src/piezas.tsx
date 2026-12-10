@@ -43,6 +43,13 @@ export function Icono({ nombre, tam = 20, col = color.tinta, lleno }: IconoProps
     pausa: <Path d="M9 6v12M15 6v12" {...p} />,
     play: <Path d="M8 5.5v13l10-6.5z" {...p} />,
     cerrar: <Path d="M7 7l10 10M17 7L7 17" {...p} />,
+    buscar: (
+      <>
+        <Circle cx={10.5} cy={10.5} r={6} {...p} />
+        <Path d="M15 15l5 5" {...p} />
+      </>
+    ),
+    check: <Path d="M5 12.5l4.5 4.5L19 7.5" {...p} />,
   };
   return (
     <View style={{ width: tam, height: tam }}>

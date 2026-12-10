@@ -5,90 +5,172 @@ import * as WebBrowser from 'expo-web-browser';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Animated, Dimensions, Modal, PanResponder, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { hace, Nota } from './datos';
+import { hace, Nota, TAM_LETRA } from './datos';
 import { Boton, Icono, useFoto, vibrar, Vidrio } from './piezas';
 import { color, fuente, temaDe } from './tema';
 import { hayVoz, useVoz } from './voz';
 
 type Comunes = {
-  letraGrande: boolean;
+  letra: number;
   vozId: string;
   velocidad: number;
   onGuardar: (n: Nota) => void;
   onLetra: () => void;
-  onLeida: (id: string) => void;
+  onLeida: (id: string, valor: boolean) => void;
 };
 
 type Props = Comunes & {
   notas: Nota[]; // la lista tal como se veía al abrir, para pasar de una a otra
   indice: number;
   esGuardada: (id: string) => boolean;
+  esLeida: (id: string) => boolean;
   onIndice: (i: number) => void;
   onCerrar: () => void;
 };
 
 type Pestana = 'resumen' | 'leer' | 'fuentes';
+type Modo = 'h' | 'v' | 'nada' | null;
 
 const ALTO = Dimensions.get('window').height;
 const ANCHO = Dimensions.get('window').width;
 const nativo = Platform.OS !== 'web';
-// Cuenta como leída si queda abierta este tiempo (así un toque sin querer no cuenta)
-const SEGUNDOS_LEIDA = 6;
 
 // La ventana del lector: maneja los gestos y muestra una nota por vez.
 // Deslizar a la izquierda: la siguiente. A la derecha: la anterior. Hacia abajo desde arriba: volver.
-export function Detalle({ notas, indice, esGuardada, onIndice, onCerrar, ...comunes }: Props) {
+export function Detalle({ notas, indice, esGuardada, esLeida, onIndice, onCerrar, ...comunes }: Props) {
   const nota = notas[indice];
   const dx = useRef(new Animated.Value(0)).current;
   const dy = useRef(new Animated.Value(0)).current;
+  const raiz = useRef<React.ComponentRef<typeof View>>(null);
+  const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const arriba = useRef(true); // la nota está scrolleada hasta arriba
-  const modo = useRef<'h' | 'v' | null>(null);
+  const modo = useRef<Modo>(null);
   const estado = useRef({ indice, total: notas.length });
   estado.current = { indice, total: notas.length };
   const acciones = useRef({ onIndice, onCerrar });
   acciones.current = { onIndice, onCerrar };
 
-  const pan = useMemo(() => {
+  // Lo mismo para el dedo en el iPhone (web) y en la app nativa
+  const gesto = useMemo(() => {
     const volver = () => {
       Animated.spring(dx, { toValue: 0, useNativeDriver: nativo, bounciness: 4 }).start();
       Animated.spring(dy, { toValue: 0, useNativeDriver: nativo, bounciness: 4 }).start();
     };
     const pasar = (dir: 1 | -1) => {
+      vibrar();
       Animated.timing(dx, { toValue: -dir * ANCHO, duration: 180, useNativeDriver: nativo }).start(() => {
         acciones.current.onIndice(estado.current.indice + dir);
         dx.setValue(dir * ANCHO * 0.35);
         Animated.spring(dx, { toValue: 0, useNativeDriver: nativo, bounciness: 2 }).start();
       });
     };
-    return PanResponder.create({
-      onMoveShouldSetPanResponderCapture: (_, g) => {
-        const h = Math.abs(g.dx) > 16 && Math.abs(g.dx) > Math.abs(g.dy) * 1.8;
-        const v = arriba.current && g.dy > 16 && g.dy > Math.abs(g.dx) * 1.8;
-        modo.current = h ? 'h' : v ? 'v' : null;
-        return h || v;
-      },
-      onPanResponderTerminationRequest: () => false,
-      onPanResponderMove: (_, g) => {
-        if (modo.current === 'h') {
-          const { indice: i, total } = estado.current;
-          const tope = (g.dx > 0 && i === 0) || (g.dx < 0 && i === total - 1);
-          dx.setValue(tope ? g.dx * 0.25 : g.dx);
-        } else if (modo.current === 'v') dy.setValue(Math.max(0, g.dy));
-      },
-      onPanResponderRelease: (_, g) => {
+    const mover = (m: Modo, gx: number, gy: number) => {
+      if (m === 'h') {
         const { indice: i, total } = estado.current;
-        if (modo.current === 'h') {
-          if ((g.dx < -70 || g.vx < -0.5) && i < total - 1) return pasar(1);
-          if ((g.dx > 70 || g.vx > 0.5) && i > 0) return pasar(-1);
-        } else if (modo.current === 'v' && (g.dy > 110 || g.vy > 0.8)) {
-          Animated.timing(dy, { toValue: ALTO, duration: 200, useNativeDriver: nativo }).start(() => acciones.current.onCerrar());
-          return;
-        }
-        volver();
-      },
-      onPanResponderTerminate: volver,
-    });
+        const tope = (gx > 0 && i === 0) || (gx < 0 && i === total - 1);
+        dx.setValue(tope ? gx * 0.25 : gx);
+      } else if (m === 'v') dy.setValue(Math.max(0, gy));
+    };
+    const soltar = (m: Modo, gx: number, gy: number, vx: number, vy: number) => {
+      const { indice: i, total } = estado.current;
+      if (m === 'h') {
+        if ((gx < -70 || vx < -0.5) && i < total - 1) return pasar(1);
+        if ((gx > 70 || vx > 0.5) && i > 0) return pasar(-1);
+      } else if (m === 'v' && (gy > 110 || (vy > 0.6 && gy > 30))) {
+        vibrar();
+        Animated.timing(dy, { toValue: ALTO, duration: 220, useNativeDriver: nativo }).start(() => acciones.current.onCerrar());
+        return;
+      }
+      volver();
+    };
+    return { volver, mover, soltar };
   }, [dx, dy]);
+
+  // App nativa: PanResponder
+  const pan = useMemo(
+    () =>
+      PanResponder.create({
+        onMoveShouldSetPanResponderCapture: (_, g) => {
+          const h = Math.abs(g.dx) > 16 && Math.abs(g.dx) > Math.abs(g.dy) * 1.8;
+          const v = arriba.current && g.dy > 16 && g.dy > Math.abs(g.dx) * 1.8;
+          modo.current = h ? 'h' : v ? 'v' : null;
+          return h || v;
+        },
+        onPanResponderTerminationRequest: () => false,
+        onPanResponderMove: (_, g) => gesto.mover(modo.current, g.dx, g.dy),
+        onPanResponderRelease: (_, g) => gesto.soltar(modo.current, g.dx, g.dy, g.vx, g.vy),
+        onPanResponderTerminate: gesto.volver,
+      }),
+    [gesto],
+  );
+
+  // Web (iPhone): eventos de toque directos. Safari arranca su propio scroll elástico
+  // al tirar hacia abajo; hay que frenarlo en el primer movimiento para que el gesto sea nuestro.
+  useEffect(() => {
+    if (nativo) return;
+    const el = raiz.current as unknown as HTMLElement | null;
+    if (!el || !el.addEventListener) return;
+    let x0 = 0, y0 = 0, gx = 0, gy = 0, ultX = 0, ultY = 0, ultT = 0, vx = 0, vy = 0;
+    const alto = () => {
+      const s = scroll.current as unknown as { getScrollableNode?: () => HTMLElement } | null;
+      const nodo = s?.getScrollableNode?.();
+      return !nodo || nodo.scrollTop <= 0;
+    };
+    const inicio = (e: TouchEvent) => {
+      if (e.touches.length !== 1) {
+        modo.current = 'nada';
+        return;
+      }
+      x0 = ultX = e.touches[0].clientX;
+      y0 = ultY = e.touches[0].clientY;
+      ultT = e.timeStamp;
+      gx = gy = vx = vy = 0;
+      modo.current = null;
+    };
+    const mueve = (e: TouchEvent) => {
+      if (modo.current === 'nada' || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      gx = t.clientX - x0;
+      gy = t.clientY - y0;
+      const dt = Math.max(1, e.timeStamp - ultT);
+      vx = (t.clientX - ultX) / dt;
+      vy = (t.clientY - ultY) / dt;
+      ultX = t.clientX;
+      ultY = t.clientY;
+      ultT = e.timeStamp;
+      if (modo.current === null) {
+        const enTope = alto();
+        // Antes de decidir: frenar el rebote de Safari si tira hacia abajo estando arriba
+        if (e.cancelable && ((enTope && gy > 0 && gy >= Math.abs(gx)) || Math.abs(gx) > Math.abs(gy))) e.preventDefault();
+        if (Math.abs(gx) < 8 && Math.abs(gy) < 8) return;
+        if (Math.abs(gx) > Math.abs(gy) * 1.4) modo.current = 'h';
+        else if (gy > 0 && enTope) modo.current = 'v';
+        else modo.current = 'nada';
+      }
+      if (modo.current === 'h' || modo.current === 'v') {
+        if (e.cancelable) e.preventDefault();
+        gesto.mover(modo.current, gx, gy);
+      }
+    };
+    const fin = () => {
+      if (modo.current === 'h' || modo.current === 'v') gesto.soltar(modo.current, gx, gy, vx, vy);
+      modo.current = null;
+    };
+    const cancela = () => {
+      if (modo.current === 'h' || modo.current === 'v') gesto.volver();
+      modo.current = null;
+    };
+    el.addEventListener('touchstart', inicio, { passive: true });
+    el.addEventListener('touchmove', mueve, { passive: false });
+    el.addEventListener('touchend', fin);
+    el.addEventListener('touchcancel', cancela);
+    return () => {
+      el.removeEventListener('touchstart', inicio);
+      el.removeEventListener('touchmove', mueve);
+      el.removeEventListener('touchend', fin);
+      el.removeEventListener('touchcancel', cancela);
+    };
+  }, [gesto]);
 
   if (!nota) return null;
   const escala = dy.interpolate({ inputRange: [0, ALTO], outputRange: [1, 0.85], extrapolate: 'clamp' });
@@ -96,15 +178,18 @@ export function Detalle({ notas, indice, esGuardada, onIndice, onCerrar, ...comu
   return (
     <Modal visible transparent animationType="slide" onRequestClose={onCerrar} presentationStyle="overFullScreen" statusBarTranslucent>
       <Animated.View
-        {...pan.panHandlers}
+        ref={raiz}
+        {...(nativo ? pan.panHandlers : {})}
         style={[st.raiz, { borderRadius: radio, overflow: 'hidden', transform: [{ translateX: dx }, { translateY: dy }, { scale: escala }] }]}
       >
         <Lector
           key={nota.id}
           nota={nota}
+          scroll={scroll}
           posicion={`${indice + 1} de ${notas.length}`}
           siguiente={notas[indice + 1]}
           guardada={esGuardada(nota.id)}
+          leida={esLeida(nota.id)}
           onArriba={(a) => (arriba.current = a)}
           onSiguiente={() => onIndice(indice + 1)}
           onCerrar={onCerrar}
@@ -117,18 +202,19 @@ export function Detalle({ notas, indice, esGuardada, onIndice, onCerrar, ...comu
 
 type LectorProps = Comunes & {
   nota: Nota;
+  scroll: React.RefObject<React.ComponentRef<typeof ScrollView> | null>;
   posicion: string;
   siguiente?: Nota;
   guardada: boolean;
+  leida: boolean;
   onArriba: (a: boolean) => void;
   onSiguiente: () => void;
   onCerrar: () => void;
 };
 
-function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, velocidad, onGuardar, onLetra, onLeida, onArriba, onSiguiente, onCerrar }: LectorProps) {
+function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, vozId, velocidad, onGuardar, onLetra, onLeida, onArriba, onSiguiente, onCerrar }: LectorProps) {
   const [pestana, setPestana] = useState<Pestana>('resumen');
   const ins = useSafeAreaInsets();
-  const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const yLeer = useRef(0);
   const yParrafos = useRef<number[]>([]);
   // Lo que se escucha: el título y después el texto completo (o el resumen si no hay texto)
@@ -136,22 +222,50 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
   const voz = useVoz(paraEscuchar, vozId, velocidad);
   const foto = useFoto(nota);
 
-  // Leída: si queda abierta unos segundos, si la escuchás o si abrís la original
-  const marcada = useRef(false);
+  // Leída: cuando llegás al final, cuando termina de escucharla o si abrís la original.
+  // Se marca una sola vez por visita: si la desmarcás, no se vuelve a marcar sola.
+  const marcada = useRef(leida);
+  const [recien, setRecien] = useState(false); // para animar el check solo cuando se marca ahora
   const marcar = () => {
     if (marcada.current) return;
     marcada.current = true;
-    onLeida(nota.id);
+    setRecien(true);
+    vibrar();
+    onLeida(nota.id, true);
   };
+  const yFin = useRef(0);
+  const revisarFinal = (y: number, alto = ALTO) => {
+    if (yFin.current > 0 && y + alto >= yFin.current + 70) marcar();
+  };
+  // En la web se escucha el scroll de la página directamente (el de React Native Web no siempre avisa)
   useEffect(() => {
-    const t = setTimeout(marcar, SEGUNDOS_LEIDA * 1000);
-    return () => clearTimeout(t);
+    if (nativo) return;
+    const s = scroll.current as unknown as { getScrollableNode?: () => HTMLElement } | null;
+    const nodo = s?.getScrollableNode?.();
+    if (!nodo) return;
+    const alMover = () => {
+      onArriba(nodo.scrollTop <= 4);
+      revisarFinal(nodo.scrollTop, nodo.clientHeight || ALTO);
+    };
+    nodo.addEventListener('scroll', alMover, { passive: true });
+    return () => nodo.removeEventListener('scroll', alMover);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // Si termina de escucharla entera, cuenta como leída y baja hasta el final
+  const ultimo = useRef(-1);
   useEffect(() => {
-    if (voz.estado !== 'quieto') marcar();
+    if (voz.estado !== 'quieto') {
+      ultimo.current = voz.actual;
+      return;
+    }
+    if (ultimo.current === paraEscuchar.length - 1) {
+      marcar();
+      scroll.current?.scrollTo({ y: Math.max(0, yFin.current - ALTO * 0.4), animated: true });
+    }
+    ultimo.current = -1;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [voz.estado]);
+  }, [voz.estado, voz.actual]);
 
   // Mientras escucha, la pantalla acompaña: el párrafo que suena queda arriba
   const sonando = voz.estado === 'hablando' || voz.estado === 'pausa';
@@ -165,7 +279,8 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
   const hayTexto = nota.texto.length > 0;
   const abrirOriginal = () => (marcar(), WebBrowser.openBrowserAsync(nota.url, { presentationStyle: WebBrowser.WebBrowserPresentationStyle.PAGE_SHEET }));
   const fuentes = [{ fuente: nota.fuente, url: nota.url, publicada: nota.publicada }, ...nota.grupo];
-  const tamLetra = letraGrande ? 22 : 19;
+  const tamLetra = TAM_LETRA[letra] ?? TAM_LETRA[0];
+  const tamCuerpo = 16 + letra * 2;
 
   return (
     <View style={StyleSheet.absoluteFill}>
@@ -178,7 +293,11 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
           contentContainerStyle={{ paddingBottom: ins.bottom + 60 }}
           showsVerticalScrollIndicator={false}
           scrollEventThrottle={32}
-          onScroll={(e) => onArriba(e.nativeEvent.contentOffset.y <= 4)}
+          onScroll={nativo ? (e) => {
+            const { contentOffset, layoutMeasurement } = e.nativeEvent;
+            onArriba(contentOffset.y <= 4);
+            revisarFinal(contentOffset.y, layoutMeasurement.height || ALTO);
+          } : undefined}
         >
           <View style={{ height: Math.min(ALTO * 0.55, 480) }}>
             <Image source={foto.src} onError={foto.onError} style={StyleSheet.absoluteFill} contentFit="cover" transition={250} />
@@ -212,7 +331,7 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
                   {nota.resumen.map((r, i) => (
                     <View key={i} style={{ flexDirection: 'row', gap: 10 }}>
                       <View style={[st.vineta, { backgroundColor: t.color }]} />
-                      <Text style={st.cuerpo}>{r}</Text>
+                      <Text style={[st.cuerpo, { fontSize: tamCuerpo, lineHeight: tamCuerpo * 1.5 }]}>{r}</Text>
                     </View>
                   ))}
                 </View>
@@ -257,8 +376,13 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
                       />
                     </Pressable>
                   )}
-                  <Pressable onPress={onLetra} style={st.aa} accessibilityLabel="Cambiar tamaño de letra">
-                    <Text style={{ color: color.tinta, fontFamily: fuente.cuerpoMedio, fontSize: letraGrande ? 13 : 16 }}>Aa</Text>
+                  <Pressable onPress={onLetra} style={st.aa} accessibilityLabel={`Tamaño de letra: ${letra + 1} de ${TAM_LETRA.length}. Tocá para cambiarlo`}>
+                    <Text style={{ color: color.tinta, fontFamily: fuente.cuerpoMedio, fontSize: 14 + letra * 2 }}>Aa</Text>
+                    <View style={st.puntosLetra}>
+                      {TAM_LETRA.map((_, i) => (
+                        <View key={i} style={[st.puntoLetra, i <= letra && { backgroundColor: color.blush }]} />
+                      ))}
+                    </View>
                   </Pressable>
                 </View>
               </View>
@@ -309,11 +433,23 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
             </Vidrio>
           )}
 
+          <View onLayout={(e) => {
+            yFin.current = e.nativeEvent.layout.y;
+            revisarFinal(0);
+          }}>
+            <FinDeNota leida={leida} animar={recien} onAlternar={() => {
+              marcada.current = true;
+              setRecien(!leida);
+              if (!leida) vibrar();
+              onLeida(nota.id, !leida);
+            }} />
+          </View>
+
           {siguiente && (
             <Pressable onPress={onSiguiente} style={st.siguiente} accessibilityLabel={`Siguiente nota: ${siguiente.titulo}`}>
               <Vidrio radio={24}>
                 <View style={{ padding: 18, gap: 6 }}>
-                  <Text style={st.mono}>SIGUIENTE · O DESLIZÁ A LA IZQUIERDA</Text>
+                  <Text style={st.mono}>SIGUIENTE · O DESLIZÁ HACIA LA IZQUIERDA</Text>
                   <Text style={st.sigTit} numberOfLines={2}>{siguiente.titulo}</Text>
                   <Text style={st.meta}>{siguiente.fuente} · {siguiente.minutos} min</Text>
                 </View>
@@ -341,6 +477,40 @@ function Lector({ nota, posicion, siguiente, guardada, letraGrande, vozId, veloc
             />
           </View>
         </View>
+    </View>
+  );
+}
+
+// Final de la nota: check que se dibuja cuando queda leída, con "Deshacer" por si acaso
+function FinDeNota({ leida, animar, onAlternar }: { leida: boolean; animar: boolean; onAlternar: () => void }) {
+  const a = useRef(new Animated.Value(leida && !animar ? 1 : 0)).current;
+  useEffect(() => {
+    if (!leida) {
+      a.setValue(0);
+      return;
+    }
+    if (!animar) {
+      a.setValue(1);
+      return;
+    }
+    a.setValue(0);
+    Animated.spring(a, { toValue: 1, useNativeDriver: nativo, friction: 5, tension: 70 }).start();
+  }, [leida, animar, a]);
+  const escala = a.interpolate({ inputRange: [0, 1], outputRange: [0.4, 1] });
+  const giro = a.interpolate({ inputRange: [0, 1], outputRange: ['-90deg', '0deg'] });
+  return (
+    <View style={st.fin} accessibilityLiveRegion="polite">
+      <View style={st.finCirculo}>
+        <Animated.View style={[StyleSheet.absoluteFill, st.finLleno, { opacity: a, transform: [{ scale: escala }] }]} />
+        <Animated.View style={{ opacity: a, transform: [{ scale: escala }, { rotate: giro }] }}>
+          <Icono nombre="check" tam={30} col="#1d2016" />
+        </Animated.View>
+      </View>
+      <Text style={st.finTit}>{leida ? 'Leída' : 'Llegaste al final'}</Text>
+      <Text style={st.meta}>{leida ? 'Pasa a la sección Leídas.' : 'La dejaste como no leída.'}</Text>
+      <Pressable onPress={onAlternar} hitSlop={10} style={st.finBoton} accessibilityLabel={leida ? 'Deshacer: marcar como no leída' : 'Marcar como leída'}>
+        <Text style={st.finBotonTxt}>{leida ? 'Deshacer' : 'Marcar como leída'}</Text>
+      </Pressable>
     </View>
   );
 }
@@ -375,7 +545,15 @@ const st = StyleSheet.create({
   aa: { height: 40, minWidth: 52, borderRadius: 999, borderWidth: 1, borderColor: color.borde, backgroundColor: color.vidrio, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 14 },
   lectura: { fontFamily: fuente.lectura, color: color.lectura, marginBottom: 16 },
   filaFuente: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 13 },
-  siguiente: { marginHorizontal: 20, marginTop: 34 },
+  siguiente: { marginHorizontal: 20, marginTop: 18 },
+  fin: { alignItems: 'center', marginTop: 40, gap: 6 },
+  finCirculo: { width: 64, height: 64, borderRadius: 32, borderWidth: 1.5, borderColor: color.salvia, alignItems: 'center', justifyContent: 'center', marginBottom: 6 },
+  finLleno: { borderRadius: 32, backgroundColor: color.salvia },
+  finTit: { fontFamily: fuente.titulo, fontSize: 20, color: color.tinta },
+  finBoton: { marginTop: 6, paddingHorizontal: 16, paddingVertical: 8, borderRadius: 999, borderWidth: 1, borderColor: color.borde },
+  finBotonTxt: { fontFamily: fuente.cuerpoMedio, fontSize: 14, color: color.blush },
+  puntosLetra: { flexDirection: 'row', gap: 3, marginTop: 2 },
+  puntoLetra: { width: 4, height: 4, borderRadius: 2, backgroundColor: color.borde },
   sigTit: { fontFamily: fuente.titulo, fontSize: 19, lineHeight: 23, color: color.tinta },
   posicion: { alignSelf: 'center', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 999, backgroundColor: 'rgba(14,14,13,0.45)' },
   barra: { position: 'absolute', left: 14, right: 14, flexDirection: 'row', justifyContent: 'space-between' },
