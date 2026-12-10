@@ -21,10 +21,19 @@
       "imagen": "https://example.com/imagen.jpg",
       "publicada": "2026-12-09T07:30:00-03:00",
       "minutos": 9,
-      "etiquetas": ["IA", "estrategia"],
+      "etiquetas": [
+        "IA",
+        "estrategia"
+      ],
       "grupo": [
-        { "fuente": "Otra fuente de ejemplo", "url": "https://example.org/nota", "publicada": "2026-12-09T08:10:00-03:00" }
-      ]
+        {
+          "fuente": "Otra fuente de ejemplo",
+          "url": "https://example.org/nota",
+          "publicada": "2026-12-09T08:10:00-03:00"
+        }
+      ],
+      "breve": false,
+      "consulta": "IA estrategia"
     }
   ]
 }

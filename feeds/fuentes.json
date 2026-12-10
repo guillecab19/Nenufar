@@ -1,5 +1,5 @@
 {
-  "nota": "Direcciones verificadas el 2026-12-09. Las fuentes con activo en false no tienen RSS que responda; quedan anotadas para buscar alternativa.",
+  "nota": "Direcciones verificadas el 2026-12-09. Las que tienen verificado en false se sumaron el 2026-12-10 y se confirman con el reporte de la próxima edición. Las fuentes con activo en false no tienen RSS que responda; quedan anotadas para buscar alternativa.",
   "temas": [
     {
       "id": "ia",
@@ -28,6 +28,12 @@
           "idioma": "en",
           "rss": "https://hnrss.org/frontpage?points=200",
           "verificado": true
+        },
+        {
+          "nombre": "TechCrunch · IA",
+          "idioma": "en",
+          "rss": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "verificado": false
         }
       ]
     },
@@ -52,6 +58,42 @@
           "idioma": "en",
           "rss": "https://feeds.arstechnica.com/arstechnica/index",
           "verificado": true
+        },
+        {
+          "nombre": "Google · The Keyword",
+          "idioma": "en",
+          "rss": "https://blog.google/rss/",
+          "verificado": false
+        },
+        {
+          "nombre": "Google Search Central",
+          "idioma": "en",
+          "rss": "https://feeds.feedburner.com/blogspot/amDG",
+          "verificado": false
+        },
+        {
+          "nombre": "Search Engine Land",
+          "idioma": "en",
+          "rss": "https://searchengineland.com/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "idioma": "en",
+          "rss": "https://www.seroundtable.com/index.rdf",
+          "verificado": false
+        },
+        {
+          "nombre": "Social Media Today",
+          "idioma": "en",
+          "rss": "https://www.socialmediatoday.com/feeds/news/",
+          "verificado": false
+        },
+        {
+          "nombre": "Meta Newsroom",
+          "idioma": "en",
+          "rss": "https://about.fb.com/feed/",
+          "verificado": false
         }
       ]
     },
@@ -114,6 +156,30 @@
           "idioma": "en",
           "rss": "https://medium.com/feed/tag/growth-hacking",
           "verificado": true
+        },
+        {
+          "nombre": "Adweek",
+          "idioma": "en",
+          "rss": "https://www.adweek.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Digiday",
+          "idioma": "en",
+          "rss": "https://digiday.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Marketing Directo",
+          "idioma": "es",
+          "rss": "https://www.marketingdirecto.com/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "PuroMarketing",
+          "idioma": "es",
+          "rss": "https://www.puromarketing.com/rss",
+          "verificado": false
         }
       ]
     },
@@ -203,6 +269,54 @@
           "idioma": "en",
           "rss": "https://medium.com/feed/tag/psychology",
           "verificado": true
+        },
+        {
+          "nombre": "Psyche",
+          "idioma": "en",
+          "rss": "https://psyche.co/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "Ethic",
+          "idioma": "es",
+          "rss": "https://ethic.es/feed/",
+          "verificado": false
+        }
+      ]
+    },
+    {
+      "id": "gen",
+      "nombre": "Masculinidades y diversidad",
+      "fuentes": [
+        {
+          "nombre": "Agencia Presentes",
+          "idioma": "es",
+          "rss": "https://agenciapresentes.org/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Revista Anfibia",
+          "idioma": "es",
+          "rss": "https://www.revistaanfibia.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Pikara Magazine",
+          "idioma": "es",
+          "rss": "https://www.pikaramagazine.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "LatFem",
+          "idioma": "es",
+          "rss": "https://latfem.org/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Them",
+          "idioma": "en",
+          "rss": "https://www.them.us/feed/rss",
+          "verificado": false
         }
       ]
     },

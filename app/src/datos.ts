@@ -16,6 +16,8 @@ export type Nota = {
   minutos: number;
   etiquetas: string[];
   grupo: { fuente: string; url: string; publicada?: string }[];
+  breve?: boolean; // el texto es una versión breve de una nota más larga
+  consulta?: string; // búsqueda sugerida para "Saber más"
 };
 
 export type Edicion = { generado: string; notas: Nota[] };
@@ -30,7 +32,6 @@ const CLAVE_EDICION = 'nenufar.edicion';
 const CLAVE_GUARDADOS = 'nenufar.guardados';
 const CLAVE_PREFS = 'nenufar.prefs';
 
-export const muestra: Edicion = require('../assets/muestra.json');
 
 // SecureStore no existe en web; ahí alcanza con AsyncStorage (solo para probar)
 export async function leerToken(): Promise<string> {
@@ -47,9 +48,45 @@ export async function guardarToken(t: string) {
   v ? await SecureStore.setItemAsync(CLAVE_TOKEN, v) : await SecureStore.deleteItemAsync(CLAVE_TOKEN);
 }
 
+// La edición la escribe otra sesión de Claude: si a una nota le falta un campo
+// (pasó con "grupo"), se completa acá para que la app nunca se rompa al abrirla.
+const lista = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x) => typeof x === 'string' && x.trim()) : typeof v === 'string' && v.trim() ? [v] : []);
+export function normalizarNota(n: Partial<Nota> & Record<string, unknown>): Nota | null {
+  if (!n || typeof n.titulo !== 'string' || typeof n.url !== 'string') return null;
+  return {
+    id: String(n.id ?? n.url),
+    tema: typeof n.tema === 'string' ? n.tema : 'tec',
+    fuente: typeof n.fuente === 'string' ? n.fuente : '',
+    url: n.url,
+    idioma_original: typeof n.idioma_original === 'string' ? n.idioma_original : 'es',
+    titulo: n.titulo,
+    resumen: lista(n.resumen),
+    texto: lista(n.texto),
+    imagen: typeof n.imagen === 'string' ? n.imagen : '',
+    publicada: typeof n.publicada === 'string' ? n.publicada : new Date().toISOString(),
+    minutos: Math.max(1, Number(n.minutos) || 1),
+    etiquetas: lista(n.etiquetas),
+    grupo: Array.isArray(n.grupo) ? n.grupo.filter((g) => g && typeof g.url === 'string') : [],
+    breve: n.breve === true,
+    consulta: typeof n.consulta === 'string' ? n.consulta : '',
+  };
+}
+export function normalizarEdicion(e: unknown): Edicion {
+  const ed = (e ?? {}) as { generado?: unknown; notas?: unknown };
+  const notas = (Array.isArray(ed.notas) ? ed.notas : []).map(normalizarNota).filter((n): n is Nota => n !== null);
+  return { generado: typeof ed.generado === 'string' ? ed.generado : new Date().toISOString(), notas };
+}
+
+export const muestra: Edicion = normalizarEdicion(require('../assets/muestra.json'));
+
 export async function edicionGuardada(): Promise<Edicion | null> {
   const s = await AsyncStorage.getItem(CLAVE_EDICION);
-  return s ? (JSON.parse(s) as Edicion) : null;
+  if (!s) return null;
+  try {
+    return normalizarEdicion(JSON.parse(s));
+  } catch {
+    return null;
+  }
 }
 
 export class ErrorEdicion extends Error {}
@@ -71,7 +108,12 @@ export async function traerEdicion(token: string): Promise<Edicion> {
   if (r.status === 401) throw new ErrorEdicion('GitHub no aceptó el token. Revisalo en Ajustes.');
   if (r.status === 404) throw new ErrorEdicion('El token no tiene acceso al repo nenufar.');
   if (!r.ok) throw new ErrorEdicion(`GitHub respondió ${r.status}. Probá de nuevo en un rato.`);
-  const ed = (await r.json()) as Edicion;
+  let ed: Edicion;
+  try {
+    ed = normalizarEdicion(await r.json());
+  } catch {
+    throw new ErrorEdicion('La edición llegó dañada. Probá de nuevo en un rato.');
+  }
   await AsyncStorage.setItem(CLAVE_EDICION, JSON.stringify(ed));
   return ed;
 }
@@ -79,7 +121,12 @@ export async function traerEdicion(token: string): Promise<Edicion> {
 // Guardados: se guarda la nota entera para poder leerla aunque salga de la edición
 export async function leerGuardados(): Promise<Nota[]> {
   const s = await AsyncStorage.getItem(CLAVE_GUARDADOS);
-  return s ? (JSON.parse(s) as Nota[]) : [];
+  if (!s) return [];
+  try {
+    return (JSON.parse(s) as Nota[]).map((n) => normalizarNota(n as Partial<Nota> & Record<string, unknown>)).filter((n): n is Nota => n !== null);
+  } catch {
+    return [];
+  }
 }
 
 export async function escribirGuardados(n: Nota[]) {

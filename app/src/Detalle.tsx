@@ -3,7 +3,7 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as WebBrowser from 'expo-web-browser';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Animated, Dimensions, Modal, PanResponder, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { Animated, Dimensions, Linking, Modal, PanResponder, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { hace, Nota, TAM_LETRA } from './datos';
 import { Boton, Icono, useFoto, vibrar, Vidrio } from './piezas';
@@ -190,6 +190,8 @@ export function Detalle({ notas, indice, esGuardada, esLeida, onIndice, onCerrar
           siguiente={notas[indice + 1]}
           guardada={esGuardada(nota.id)}
           leida={esLeida(nota.id)}
+          relacionadas={relacionadasDe(notas, indice)}
+          onIr={onIndice}
           onArriba={(a) => (arriba.current = a)}
           onSiguiente={() => onIndice(indice + 1)}
           onCerrar={onCerrar}
@@ -200,6 +202,18 @@ export function Detalle({ notas, indice, esGuardada, esLeida, onIndice, onCerrar
   );
 }
 
+// Notas de la misma lista que comparten etiquetas (o tema), sin repetir la siguiente
+const plano = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function relacionadasDe(notas: Nota[], indice: number) {
+  const n = notas[indice];
+  const mias = new Set(n.etiquetas.map(plano));
+  return notas
+    .map((x, i) => ({ nota: x, indice: i, puntos: x.etiquetas.filter((e) => mias.has(plano(e))).length * 2 + (x.tema === n.tema ? 1 : 0) }))
+    .filter((x) => x.indice !== indice && x.indice !== indice + 1 && x.puntos >= 1)
+    .sort((a, b) => b.puntos - a.puntos)
+    .slice(0, 3);
+}
+
 type LectorProps = Comunes & {
   nota: Nota;
   scroll: React.RefObject<React.ComponentRef<typeof ScrollView> | null>;
@@ -207,12 +221,14 @@ type LectorProps = Comunes & {
   siguiente?: Nota;
   guardada: boolean;
   leida: boolean;
+  relacionadas: { nota: Nota; indice: number }[];
+  onIr: (i: number) => void;
   onArriba: (a: boolean) => void;
   onSiguiente: () => void;
   onCerrar: () => void;
 };
 
-function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, vozId, velocidad, onGuardar, onLetra, onLeida, onArriba, onSiguiente, onCerrar }: LectorProps) {
+function Lector({ nota, scroll, posicion, siguiente, guardada, leida, relacionadas, onIr, letra, vozId, velocidad, onGuardar, onLetra, onLeida, onArriba, onSiguiente, onCerrar }: LectorProps) {
   const [pestana, setPestana] = useState<Pestana>('resumen');
   const ins = useSafeAreaInsets();
   const yLeer = useRef(0);
@@ -270,13 +286,15 @@ function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, voz
   // Mientras escucha, la pantalla acompaña: el párrafo que suena queda arriba
   const sonando = voz.estado === 'hablando' || voz.estado === 'pausa';
   useEffect(() => {
-    if (!sonando || pestana !== 'leer' || !nota.texto.length) return;
+    if (!sonando || pestana !== 'leer') return;
     const y = voz.actual <= 0 ? yLeer.current : yLeer.current + (yParrafos.current[voz.actual - 1] ?? 0);
     scroll.current?.scrollTo({ y: Math.max(0, y - ins.top - 90), animated: true });
-  }, [voz.actual, sonando, pestana, nota.texto.length, ins.top]);
+  }, [voz.actual, sonando, pestana, ins.top]);
 
   const t = temaDe(nota.tema);
   const hayTexto = nota.texto.length > 0;
+  // Lo que se lee en la pestaña Leer: el texto, o el resumen si no se pudo traer
+  const parrafos = hayTexto ? nota.texto : nota.resumen;
   const abrirOriginal = () => (marcar(), WebBrowser.openBrowserAsync(nota.url, { presentationStyle: WebBrowser.WebBrowserPresentationStyle.PAGE_SHEET }));
   const fuentes = [{ fuente: nota.fuente, url: nota.url, publicada: nota.publicada }, ...nota.grupo];
   const tamLetra = TAM_LETRA[letra] ?? TAM_LETRA[0];
@@ -356,7 +374,7 @@ function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, voz
           {pestana === 'leer' && (
             <View style={{ paddingHorizontal: 22, paddingTop: 8 }} onLayout={(e) => (yLeer.current = e.nativeEvent.layout.y)}>
               <View style={st.barraLectura}>
-                <Text style={st.mono}>{hayTexto ? `${nota.minutos} min de lectura` : 'Sin texto completo'}</Text>
+                <Text style={st.mono}>{!hayTexto ? 'SOLO RESUMEN' : nota.breve ? 'VERSIÓN BREVE' : `${nota.minutos} min de lectura`}</Text>
                 <View style={{ flexDirection: 'row', gap: 8 }}>
                   {voz.estado !== 'quieto' && (
                     <Pressable onPress={voz.detener} style={st.aa} accessibilityLabel="Dejar de escuchar">
@@ -389,11 +407,15 @@ function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, voz
               {voz.aviso ? <Text style={[st.mono, { marginBottom: 12, color: color.blush }]}>{voz.aviso}</Text> : null}
               {voz.estado !== 'quieto' && (
                 <Text style={[st.mono, { marginBottom: 12, color: color.blush }]}>
-                  {voz.estado === 'cargando' ? (voz.progreso > 0 && voz.progreso < 1 ? `BAJANDO LA VOZ · ${Math.round(voz.progreso * 100)}%` : 'PREPARANDO LA VOZ…') : voz.estado === 'pausa' ? 'EN PAUSA' : voz.actual <= 0 ? 'ESCUCHANDO EL TÍTULO' : hayTexto ? `ESCUCHANDO · PÁRRAFO ${voz.actual} DE ${nota.texto.length}` : 'ESCUCHANDO EL RESUMEN'}
+                  {voz.estado === 'cargando' ? (voz.progreso > 0 && voz.progreso < 1 ? `BAJANDO LA VOZ · ${Math.round(voz.progreso * 100)}%` : 'PREPARANDO LA VOZ…') : voz.estado === 'pausa' ? 'EN PAUSA' : voz.actual <= 0 ? 'ESCUCHANDO EL TÍTULO' : `ESCUCHANDO · PÁRRAFO ${voz.actual} DE ${parrafos.length}`}
                 </Text>
               )}
-              {hayTexto ? (
-                nota.texto.map((p, i) => (
+              {nota.breve && hayTexto && (
+                <Text style={[st.aviso, { marginBottom: 16 }]}>
+                  La nota original es larga: esto es una versión breve traducida, fiel a lo que dice. La completa está en “Ver la original”.
+                </Text>
+              )}
+              {parrafos.map((p, i) => (
                   <Text
                     key={i}
                     onLayout={(e) => (yParrafos.current[i] = e.nativeEvent.layout.y)}
@@ -401,13 +423,11 @@ function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, voz
                     {i === 0 ? <Text style={{ color: color.blush, fontSize: tamLetra * 1.5 }}>{p.slice(0, 1)}</Text> : null}
                     {i === 0 ? p.slice(1) : p}
                   </Text>
-                ))
-              ) : (
-                <Vidrio>
-                  <Text style={[st.cuerpo, { padding: 20 }]}>
-                    Esta nota es larga o está detrás de un muro de pago, así que no la traje entera. El resumen está en la primera pestaña, y podés abrir la original sin salir de Nenúfar.
-                  </Text>
-                </Vidrio>
+              ))}
+              {!hayTexto && (
+                <Text style={[st.aviso, { marginTop: 4 }]}>
+                  Esta vez no pude traer el texto completo (la nota es muy larga o tiene muro de pago), así que te dejo el resumen. La original se abre sin salir de Nenúfar.
+                </Text>
               )}
               <View style={[st.cta, { marginTop: 10 }]}>
                 <Boton texto="Ver la original" icono="afuera" onPress={abrirOriginal} />
@@ -444,6 +464,8 @@ function Lector({ nota, scroll, posicion, siguiente, guardada, leida, letra, voz
               onLeida(nota.id, !leida);
             }} />
           </View>
+
+          <SaberMas nota={nota} relacionadas={relacionadas} onIr={onIr} />
 
           {siguiente && (
             <Pressable onPress={onSiguiente} style={st.siguiente} accessibilityLabel={`Siguiente nota: ${siguiente.titulo}`}>
@@ -515,6 +537,45 @@ function FinDeNota({ leida, animar, onAlternar }: { leida: boolean; animar: bool
   );
 }
 
+// "Quiero saber más": preguntarle a Claude, buscar en la web o seguir con notas parecidas
+function SaberMas({ nota, relacionadas, onIr }: { nota: Nota; relacionadas: { nota: Nota; indice: number }[]; onIr: (i: number) => void }) {
+  const consulta = nota.consulta?.trim() || nota.titulo;
+  const preguntar = () => {
+    const pedido =
+      `Leí esta nota: «${nota.titulo}» (${nota.fuente}, ${nota.url}). ` +
+      'Contame más sobre el tema en español, con fuentes recientes: contexto, qué cambia y por qué importa para alguien que trabaja en diseño y marketing en Argentina, y qué conviene seguir mirando.';
+    Linking.openURL(`https://claude.ai/new?q=${encodeURIComponent(pedido)}`);
+  };
+  const buscar = () => WebBrowser.openBrowserAsync(`https://www.google.com/search?q=${encodeURIComponent(consulta)}`);
+  return (
+    <Vidrio style={st.saber} radio={24}>
+      <View style={{ padding: 18, gap: 12 }}>
+        <Text style={st.mono}>¿QUERÉS SABER MÁS?</Text>
+        <View style={{ gap: 10 }}>
+          <Pressable onPress={preguntar} style={[st.saberBtn, st.saberBtnOn]} accessibilityLabel="Preguntarle a Claude sobre este tema">
+            <Text style={[st.saberTxt, { color: '#2a1f1e' }]}>Preguntarle a Claude</Text>
+          </Pressable>
+          <Pressable onPress={buscar} style={st.saberBtn} accessibilityLabel={`Buscar en la web: ${consulta}`}>
+            <Icono nombre="buscar" tam={16} />
+            <Text style={st.saberTxt}>Buscar en Google</Text>
+          </Pressable>
+        </View>
+        {relacionadas.length > 0 && (
+          <View style={{ gap: 2, marginTop: 4 }}>
+            <Text style={st.mono}>EN ESTA EDICIÓN</Text>
+            {relacionadas.map((r) => (
+              <Pressable key={r.nota.id} onPress={() => onIr(r.indice)} style={st.relacionada}>
+                <Text style={[st.cuerpo, { fontSize: 15, lineHeight: 21 }]} numberOfLines={2}>{r.nota.titulo}</Text>
+                <Text style={st.meta}>{r.nota.fuente} · {r.nota.minutos} min</Text>
+              </Pressable>
+            ))}
+          </View>
+        )}
+      </View>
+    </Vidrio>
+  );
+}
+
 function Redondo({ icono, onPress, etiqueta, lleno }: { icono: string; onPress: () => void; etiqueta: string; lleno?: boolean }) {
   return (
     <Pressable onPress={onPress} accessibilityLabel={etiqueta} style={st.redondo}>
@@ -545,7 +606,13 @@ const st = StyleSheet.create({
   aa: { height: 40, minWidth: 52, borderRadius: 999, borderWidth: 1, borderColor: color.borde, backgroundColor: color.vidrio, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 14 },
   lectura: { fontFamily: fuente.lectura, color: color.lectura, marginBottom: 16 },
   filaFuente: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 13 },
-  siguiente: { marginHorizontal: 20, marginTop: 18 },
+  siguiente: { marginHorizontal: 20, marginTop: 14 },
+  aviso: { fontFamily: fuente.cuerpo, fontSize: 14, lineHeight: 20, color: color.mute, borderLeftWidth: 2, borderLeftColor: color.blush, paddingLeft: 12 },
+  saber: { marginHorizontal: 20, marginTop: 26 },
+  saberBtn: { minHeight: 46, borderRadius: 999, borderWidth: 1, borderColor: color.borde, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingHorizontal: 12 },
+  saberBtnOn: { backgroundColor: color.blush, borderColor: color.blush },
+  saberTxt: { fontFamily: fuente.cuerpoMedio, fontSize: 14, color: color.tinta, textAlign: 'center' },
+  relacionada: { paddingVertical: 10, borderTopWidth: 1, borderTopColor: color.borde, gap: 2 },
   fin: { alignItems: 'center', marginTop: 40, gap: 6 },
   finCirculo: { width: 64, height: 64, borderRadius: 32, borderWidth: 1.5, borderColor: color.salvia, alignItems: 'center', justifyContent: 'center', marginBottom: 6 },
   finLleno: { borderRadius: 32, backgroundColor: color.salvia },

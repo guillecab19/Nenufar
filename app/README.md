@@ -18,6 +18,9 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
 - Mantener apretada una nota la marca o desmarca como leída, con un aviso para deshacer
 - Buscador (lupa): busca en título, resumen, texto, fuente y etiquetas de toda la edición, sin importar tildes
 - Tres tamaños de letra para leer (botón Aa)
+- Al final de cada nota, "¿Querés saber más?": abre Claude con la pregunta ya escrita, busca el tema en Google o sugiere notas parecidas de la misma edición
+- Si una nota no trae el texto completo, la pestaña Leer muestra el resumen y lo avisa; las notas largas en inglés llegan como versión breve traducida
+- La app completa los campos que le falten a una nota al cargar la edición, para que nunca quede una pantalla en blanco
 - Dentro de una nota: deslizar a la izquierda o a la derecha pasa a la siguiente o a la anterior; deslizar hacia abajo desde arriba vuelve a la lista
 - Mientras lee en voz alta, la pantalla acompaña el párrafo que suena
 - **Ajustes**: token de GitHub y estado de la edición
