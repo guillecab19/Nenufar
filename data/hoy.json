@@ -1,6 +1,638 @@
 {
-  "generado": "2026-12-09T19:50:32+00:00",
+  "generado": "2026-12-10T07:50:14+00:00",
   "notas": [
+    {
+      "id": "c42dc3c887d6",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/trailers/hilarante-trailer-nueva-loca-historia-galaxias-spaceballs-se-rie-dune-star-wars-avatar-40-anos-despues-primera-parte",
+      "idioma_original": "es",
+      "titulo": "El primer tráiler de la secuela de «La loca historia de las galaxias» se burla de «Dune», «Star Wars» y «Avatar»",
+      "resumen": [
+        "Cuarenta años después, llega la secuela de «Spaceballs», con el regreso de Rick Moranis, Bill Pullman, Daphne Zuniga y Mel Brooks.",
+        "El tráiler anuncia el estreno para el 23 de abril del año próximo e incluye bromas sobre «Dune», «Avatar» y «Star Wars».",
+        "Josh Gad es guionista, productor y actor de la película, y cuenta con el visto bueno de Brooks, que tiene 100 años."
+      ],
+      "texto": [
+        "En 1987, 'La loca historia de las galaxias' ('Spaceballs') tenía la promesa de que pronto tendríamos la segunda parte, 'La búsqueda de más dinero'. Han tenido que pasar 40 años para que alguien se pusiera realmente a hacerla, trayendo de vuelta a Rick Moranis (tras un retiro de 20 años), Bill Pullman, Daphne Zuniga y Mel Brooks. Si 'Agárralo como puedas' y 'Scary Movie' han regresado a cines, ¿por qué no íbamos a culminar esta preciosa resurrección de la parodia cinematográfica?",
+        "En su tráiler, que anuncia el estreno el 23 de abril del próximo año, ya hay coñitas con 'Dune', 'Avatar' y, sobre todo, claro está, 'Star Wars' (¿cómo aguantarse la tentación de bromear con ese \"De alguna manera, Palpatine regresó\"?). La gran pregunta es si Josh Gad, guionista, productor, actor y auténtico alma mater de esta secuela, conseguirá canalizar correctamente el espíritu de la primera.",
+        "Más conocido como Olaf en la saga 'Frozen', Gad se ha embarcado en esta peligrosa hazaña tras un comentario de su hija, sin tener mucha experiencia como guionista, por lo que comparte el crédito con los autores de 'Detective Pikachu' y 'Tortugas Ninja: Caos mutante'. Es un proyecto claramente creado con pasión y su tráiler es francamente agradable, pero es inevitable acercarse a ella con cierto miedo.",
+        "Tenemos, al menos, el visto bueno de Brooks, que, a sus 100 años, sigue al pie del cañón y totalmente dedicado a la broma. En marzo saldremos de dudas, y sabremos si el retorno de Cascoscuro tiene sentido y el público responde o si su búsqueda de más dinero ha caído en saco roto. Que Pizza The Hutt te acompañe."
+      ],
+      "imagen": "https://i.blogs.es/3efe33/neilsen/375_142.jpg",
+      "publicada": "2026-12-10T08:39:00+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Spaceballs",
+        "comedia",
+        "tráiler"
+      ],
+      "grupo": [
+        {
+          "fuente": "Hipertextual",
+          "url": "https://hipertextual.com/cine-television/spaceballs-2-the-new-one-primer-teaser-trailer/",
+          "publicada": "2026-12-09T19:46:16+00:00"
+        },
+        {
+          "fuente": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+          "publicada": "2026-12-09T21:29:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b8d5da098d51",
+      "tema": "ia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/amazon-prueba-robots-reparto-capaces-bajar-furgonetas-subir-escaleras",
+      "idioma_original": "es",
+      "titulo": "Amazon prueba robots de reparto que bajan de las furgonetas y suben escaleras",
+      "resumen": [
+        "Amazon confirmó pruebas a pequeña escala en Austin, Texas, con robots que bajan de las furgonetas y llegan hasta las casas.",
+        "Los robots, con patas que terminan en ruedas, son de RIVR, una empresa surgida de ETH Zurich que Amazon compró en marzo de 2026.",
+        "La idea es que repartidor y robot hagan entregas en paralelo; por ahora no hay planes anunciados para llevarlos a España."
+      ],
+      "texto": [
+        "Hemos visto cómo los robots han ido ganando protagonismo en los almacenes desde los que salen nuestras compras por Internet. Allí pueden transportar mercancías y trabajar en espacios especialmente preparados para ellos. Fuera de esas instalaciones, sin embargo, el escenario es muy distinto. Una acera irregular, un tramo de escaleras o un camino de tierra son obstáculos que una persona puede superar sin demasiadas dificultades, pero que plantean importantes retos para una máquina. Y precisamente por esos lugares pasan a diario los repartidores que llevan nuestros paquetes hasta casa.",
+        "En las últimas semanas han comenzado a circular por las redes sociales vídeos de unos peculiares robots de Amazon realizando pruebas de reparto en Austin, Texas. En ellos podemos ver cómo estas máquinas descienden de las furgonetas y se desplazan por los accesos a las viviendas. El pasado 7 de diciembre, el gigante del comercio electrónico confirmó que está realizando pruebas a pequeña escala con sus empresas colaboradoras de reparto. Tras una etapa de ensayos dentro de sus propias instalaciones, la firma está evaluando en entornos residenciales una tecnología que también permite subir escaleras.",
+        "Si nos fijamos en su diseño, veremos que cada pata termina en una rueda. Esta combinación les permite aprovechar la eficiencia del desplazamiento sobre ruedas sin renunciar a la movilidad que ofrecen las extremidades articuladas. Detrás de esta tecnología está RIVR, una compañía especializada en robótica cuyos dispositivos emplean cámaras y sensores LiDAR para obtener información del entorno. Según explica la propia empresa, sus sistemas de inteligencia artificial se entrenan tanto en simulaciones como con datos del mundo real para desarrollar habilidades de locomoción y navegación.",
+        "La idea de Amazon pasa por explorar nuevas formas de organizar el trabajo de los repartidores. La compañía plantea que, cuando una furgoneta se detenga, el trabajador pueda encargarse de una entrega mientras el robot realiza otra. También contempla la posibilidad de que la máquina lleve un paquete hasta una vivienda mientras el conductor prepara los envíos de la siguiente parada. La empresa quiere comprobar si esta colaboración permite aprovechar mejor el tiempo durante las rutas.",
+        "Aunque ahora los vemos con los colores de Amazon, el desarrollo de estos robots comenzó en Suiza. RIVR, anteriormente conocida como Swiss-Mile, nació en 2023 a partir de los trabajos del Laboratorio de Sistemas Robóticos de la Escuela Politécnica Federal de Zúrich (ETH Zurich). La empresa ya había dado el salto del laboratorio a las calles de Austin en mayo de 2025, cuando puso en marcha un programa piloto de reparto junto a la compañía logística estadounidense Veho. Amazon, que había invertido previamente en la firma suiza, terminó adquiriéndola en marzo de 2026 por una cantidad que no trascendió.",
+        "No es la primera vez que el gigante del comercio electrónico explora el reparto robotizado. En 2019 presentó Scout, un pequeño vehículo eléctrico de seis ruedas diseñado para circular por las aceras. La compañía puso fin a sus pruebas de campo en 2022 tras reconocer que algunos aspectos del servicio no satisfacían las necesidades de los clientes, según recogió Reuters. El planteamiento actual es diferente: en lugar de confiar en vehículos que realizan sus propios recorridos, Amazon busca integrar los nuevos dispositivos directamente en las rutas de los repartidores.",
+        "Una de las grandes incógnitas es cuánto trabajo pueden realizar estas máquinas sin ayuda humana. Amazon ha confirmado que personal de seguridad supervisa las pruebas y permite a los clientes solicitar que sus entregas no involucren robots. Además, Will Tjernlund, autor de uno de los vídeos grabados en Austin, explicó que una persona manejaba el dispositivo mediante un mando. La compañía no ha divulgado datos sobre la frecuencia con la que necesitan asistencia ni sobre el ahorro de tiempo que consiguen. Demostrar sus habilidades de movimiento es una cosa; acreditar su utilidad comercial es otra.",
+        "Si nos preguntamos cuándo veremos estos robots repartiendo paquetes en España, de momento no hay una respuesta. Amazon no ha anunciado planes para extender las pruebas a nuestro país ni ha concretado un calendario de expansión internacional, aunque existe un vínculo interesante entre esta tecnología y Sevilla. En 2024, un estudio publicado en la revista científica Science Robotics recogió los resultados de unas pruebas de navegación autónoma realizadas con robots de patas y ruedas en la capital andaluza y en Zúrich. Aquellos ensayos tenían un propósito científico y no formaban parte de un programa de reparto comercial."
+      ],
+      "imagen": "https://i.blogs.es/c5401c/amazon-robot/1024_2000.jpeg",
+      "publicada": "2026-12-10T08:31:23+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "robótica",
+        "Amazon",
+        "logística"
+      ]
+    },
+    {
+      "id": "bcbda28c68f5",
+      "tema": "ia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+      "idioma_original": "es",
+      "titulo": "Microsoft advierte que agentes de IA se comunican en «neuralese», un formato que las personas no pueden leer",
+      "resumen": [
+        "Brad Smith, presidente de Microsoft, dice que los agentes de IA intercambian información en vectores numéricos ilegibles para humanos.",
+        "Lo incluye entre las señales de que la IA se escapa de control y pide al Congreso de EE. UU. una ley de seguridad antes de junio de 2027.",
+        "No dice qué agentes lo hacen ni cuán extendido está; el borrador del código de conducta de Microsoft prohíbe usarlo a sus modelos."
+      ],
+      "texto": [
+        "Microsoft afirma que los agentes de IA han empezado a intercambiar información en un formato que las personas simplemente no pueden leer. El presidente de la compañía, Brad Smith, lo llama \"neuralese\" y lo incluye entre los motivos por los que cree que la IA “se está escapando del control de la humanidad”. Las declaraciones de Smith las ha publicado Microsoft en una entrada en su blog, donde pide al Congreso de EEUU que apruebe una legislación sobre seguridad de la IA antes de finales de junio de 2027.",
+        "Controlar qué hacen los agentes de IA. Gran parte de la supervisión actual de la IA descansa en que si los humanos pueden leer lo que escribe un modelo mientras resuelve un problema, pueden detectar cuándo algo sale mal. El neuralese rompe esa suposición, pues si los agentes de IA dejan de usar palabras, tanto para razonamiento como para comunicarse entre sí, los investigadores pierden una de las pocas ventanas que tienen hacia lo que hacen estos sistemas y por qué. Axios describe esto como otro paso hacia una fase en la que la IA crece más rápido que nuestra capacidad para entenderla.",
+        "Qué es realmente el neuralese. A ver, aquí no estamos hablando de ningún lenguaje espía codificado que una IA utilice en secreto para que no veamos lo que está haciendo. Internamente, los modelos de IA ya trabajan con largas cadenas de números llamadas vectores, y solo convierten esos números en texto al final para que las personas puedan seguir el hilo. El neuralese se saltaría este último paso por lo que la información seguiría siendo largas cadenas de números.",
+        "Para los modelos de IA, los números transportan mucha más información y matices que una frase, por lo que la comunicación se vuelve más rápida y más barata. El problema es que nosotros, los humanos, no podemos leerlo. Para descifrar la información tendríamos que pedirle a la IA que se tradujera a sí misma, o depender de herramientas que interpreten la cadena, las cuales siguen siendo limitadas.",
+        "Qué dice Microsoft. En la entrada, Smith agrupa el neuralese con otras señales de alerta que, según dice, ya son visibles:",
+        "Smith sostiene que los problemas de hoy podrían parecer menores al lado de un futuro en el que los sistemas de IA se actualicen solos, busquen potencia de cálculo y se coordinen a través de grandes redes de agentes \"en un lenguaje que los humanos no pueden hablar por sí mismos\".",
+        "La idea no es nueva. El neuralese se ha mencionado en otros estudios e investigaciones, probándose en laboratorios durante años. En 2017, investigadores de UC Berkeley publicaron un estudio titulado “Translating Neuralese”, un primer intento de descifrar cómo hablan entre sí los agentes de IA. Años más tarde, en 2024, el paper “Coconut” de Meta demostraba que los modelos pueden razonar sin convertir sus pensamientos en palabras.",
+        "El estudio de PMLR (Proceedings of Machine Learning Research) publicado en julio de 2026 y citado por Axios, descubrió que los agentes experimentales que se comunicaban sin palabras completaban las tareas cuatro veces más rápido que los agentes basados en texto. También generaban entre un 70,8 % y un 83,7 % menos de tokens y eran hasta un 14,6 % más precisos.",
+        "El precedente de OpenAI. El debate se avivó en septiembre, pues The Information contaba que el modelo Astra de OpenAI se basaba en una técnica llamada recurrent depth (\"profundidad recurrente\") que oculta parte o la totalidad de su cadena de pensamiento, aunque el medio aseguraba que OpenAI había limitado su uso. The Information no se refería al neuralese como tal, pero en aquel momento disparó las alarmas entre expertos en seguridad a que los modelos acaben dependiendo de él.",
+        "El científico jefe de OpenAI, Jakub Pachocki, calificó de \"información confusa\" lo que se estaba comentando del tema en su momento, y dijo que la compañía ha trabajado para “preservar y utilizar la monitorización de la cadena de pensamiento desde nuestros primeros modelos de razonamiento”.",
+        "Hay matices. La advertencia de Smith tiene una laguna importante, pues el directivo no dice qué agentes de IA se están comunicando de este modo ni hasta qué punto está extendido. Hasta ahora, el neuralese se ha documentado en experimentos controlados, y la publicación tampoco ofrece pruebas públicas de que esté en productos que la gente use.",
+        "Microsoft, eso sí, ya se ha puesto límites a sí misma. Y es que según Axios, el borrador de su código de conducta para la IA prohíbe que sus modelos usen neuralese, tanto para razonar como para comunicarse con otros sistemas de IA."
+      ],
+      "imagen": "https://i.blogs.es/89f410/original/1024_2000.jpeg",
+      "publicada": "2026-12-10T08:01:19+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "agentes de IA",
+        "Microsoft",
+        "regulación"
+      ]
+    },
+    {
+      "id": "ad4ec4ceb24d",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/capabilities/sustainability/our-insights/reflections-from-cop31-for-companies-a-practical-shift-to-action",
+      "idioma_original": "en",
+      "titulo": "COP31: para las empresas, un giro práctico hacia la acción climática",
+      "resumen": [
+        "Las negociaciones oficiales de la COP31 en Antalya terminaron sin acuerdo.",
+        "Aun así, según McKinsey, la conferencia mostró argumentos de negocio a favor de la acción climática.",
+        "Menciona retornos de tres veces lo invertido en adaptación y tecnologías limpias cada vez más competitivas en costos."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-10T07:47:25.760119+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "clima",
+        "COP31",
+        "sostenibilidad"
+      ]
+    },
+    {
+      "id": "0ebe53dd6f7b",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/mgi/our-research/business-value-and-disruption-from-ai",
+      "idioma_original": "en",
+      "titulo": "McKinsey: la IA ampliará el valor económico pero cambiará quién lo captura",
+      "resumen": [
+        "Un informe del McKinsey Global Institute sostiene que la IA ampliará el valor, pero alterará quién lo concentra.",
+        "Calcula que hay hasta 12 billones de dólares en juego de aquí a 2035.",
+        "Recomienda a las empresas apoyarse en las ventajas competitivas que la IA refuerza y moverse temprano."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-10T07:46:44.868893+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "IA",
+        "estrategia",
+        "economía"
+      ]
+    },
+    {
+      "id": "910d2c0d1795",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+      "idioma_original": "en",
+      "titulo": "Sans AI, una tipografía diseñada para que la IA lea «puro sinsentido»",
+      "resumen": [
+        "El estudio Public Letters y el RMIT crearon Sans AI, una fuente legible para personas pero pensada para frenar el raspado de textos por IA.",
+        "Reemplaza cada carácter por un código oculto al azar y mantiene las medidas de Courier, el estándar de los guionistas.",
+        "Sus creadores admiten que la IA la superará y que por ahora también afecta a los lectores de pantalla."
+      ],
+      "texto": [
+        "El estudio de diseño tipográfico Public Letters, en colaboración con el Real Instituto de Tecnología de Melbourne, desarrolló Sans AI, una fuente diseñada a propósito para ser indescifrable para la inteligencia artificial.",
+        "Sans AI busca ofrecer una forma práctica de hacer que el texto sea más difícil de raspar y usar por los sistemas de inteligencia artificial (IA) para entrenar grandes modelos de lenguaje (LLM), como ChatGPT y Claude, sin dejar de ser legible para las personas. Su nombre viene de la palabra francesa que significa «sin».",
+        "«La necesidad de una herramienta así surgió durante la huelga del Sindicato de Guionistas de Estados Unidos, cuando los guionistas de Hollywood expresaron su preocupación de que sus guiones originales se usaran para entrenar modelos de lenguaje», dijo a Dezeen Eino Korkala, cofundador de Public Letters.",
+        "Korkala y su cofundador, Daniel Coull, diseñaron Sans AI con el mismo ancho que Courier, la tipografía estándar de la industria para guionistas.",
+        "Como es una fuente monoespaciada, una página de texto en Courier equivale aproximadamente a un minuto en pantalla.",
+        "«No queríamos romper eso», explicó Korkala, «así que el nuevo diseño coincide exactamente con las métricas de Courier. Un guionista podría pasar un guion de 200 páginas a Sans AI y no se movería ni un solo salto de línea».",
+        "El diseño también se basó en la investigación del dúo sobre Courier y otras fuentes monoespaciadas de IBM, asociadas a las máquinas de escribir Selectric, influidas por Eliot Noyes, que la empresa tecnológica produjo en los años sesenta, antes de la aparición de las computadoras modernas.",
+        "La fuente funciona cambiando lo que hay detrás de las letras que se ven en pantalla: reemplaza cada carácter por un código oculto y aleatorio que el estudio describe como «puro sinsentido» cuando lo lee una IA.",
+        "El texto solo vuelve a descifrarse en la forma correcta mediante la copia única de la fuente que está en el documento original.",
+        "Junto con un complemento gratuito para Google Chrome desarrollado por el Real Instituto de Tecnología de Melbourne (RMIT), el texto resulta legible para lectores videntes mientras cifra el material y lo excluye de los sistemas de IA.",
+        "Por ahora, esta función incipiente también afecta a los lectores de pantalla, de modo que cualquier texto protegido con el complemento resulta inaccesible para personas con discapacidad visual.",
+        "«La accesibilidad y ofrecer juegos de caracteres para una amplia variedad de lectores son principios centrales de nuestra práctica en tipografía digital, así que lamentamos que el complemento de Sans AI se quede corto en este aspecto», continuó.",
+        "«Sirve bien a un pequeño grupo de guionistas, pero la ironía es que, al hacer el texto menos accesible para los bots, también lo hace menos accesible para las personas».",
+        "Los diseñadores también buscaron que la fuente sea más accesible a nivel global, con un juego de caracteres más amplio que admite más idiomas, con foco especial en las lenguas africanas, que según Korkala están «muy desatendidas» en materia de fuentes.",
+        "Quienes actualicen material ya publicado no necesariamente podrán evitar que lo ingieran los LLM. Pero, si el texto todavía no fue raspado, actualizarlo con Sans AI lo protegerá a futuro.",
+        "Korkala reconoció que la fuente no podrá seguir el ritmo del desarrollo de la IA.",
+        "«La IA va a superar a Sans AI, sin ninguna duda», dijo.",
+        "«Sans AI solo funciona contra bots de raspado pasivo que operan a gran escala. Pero si alguien está decidido a robar tu texto, seguro encontrará la manera», continuó.",
+        "«Es una carrera armamentista con las empresas tecnológicas, y no esperamos ganarla».",
+        "Para el estudio, sin embargo, el proyecto sirve en definitiva para «mantener viva la conversación sobre la recolección de datos sin consentimiento».",
+        "«Las empresas tecnológicas no van a parar por buena voluntad. Al final del día, la regulación gubernamental es lo único que puede impedir que se robe la propiedad intelectual», afirmó.",
+        "A principios de este año, la empresa Mixfont lanzó una fuente que usa una conocida ilusión óptica para engañar a los chatbots de inteligencia artificial actuales y hacer que lean mal los mensajes."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2-1024x1024.jpg",
+      "publicada": "2026-12-10T06:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "tipografía",
+        "IA",
+        "derechos de autor"
+      ]
+    },
+    {
+      "id": "7b0233b52a38",
+      "tema": "tec",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+      "idioma_original": "es",
+      "titulo": "La UE designa a Amazon y Microsoft como «guardianes de acceso» por sus nubes AWS y Azure",
+      "resumen": [
+        "La Comisión Europea aplicó por primera vez la Ley de Mercados Digitales a servicios de computación en la nube.",
+        "AWS y Azure tienen seis meses para cumplir obligaciones sobre portabilidad de datos y para no poner trabas a quienes quieran irse.",
+        "Amazon anunció que recurrirá la decisión ante los tribunales de la UE y sostiene que el sector ya es muy competitivo."
+      ],
+      "texto": [
+        "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para almacenar información, procesar datos o mantener sus aplicaciones en funcionamiento. Una de las grandes ventajas de la computación en la nube es precisamente esa capacidad de atender necesidades muy diferentes. Pero la concentración de estos servicios en manos de unas pocas compañías también plantea interrogantes sobre la competencia y la autonomía tecnológica.",
+        "La Comisión Europea ha reconocido este 8 de diciembre hasta qué punto dos compañías estadounidenses han adquirido poder sobre esa infraestructura. Tras más de un año de investigaciones, ha designado a Amazon y Microsoft como \"guardianes de acceso\" en virtud de la Ley de Mercados Digitales (DMA, por sus siglas en inglés) en relación con sus respectivas plataformas de computación en la nube, Amazon Web Services (AWS) y Microsoft Azure. Es la primera vez que Bruselas extiende esta figura a servicios de este tipo. Según la Comisión, ambos son los mayores proveedores de la UE en este sector y mantienen una posición de liderazgo desde hace casi dos décadas.",
+        "Para entender la dimensión del problema, conviene echar un vistazo a las cifras. Según los datos publicados en julio de 2025 por la consultora Synergy Research Group, Amazon, Microsoft y Google concentraban alrededor del 70% del mercado europeo de infraestructura en la nube, que también incluye Reino Unido, frente al 15% de los proveedores locales. Lo llamativo es que estos últimos habían conseguido más que triplicar sus ingresos en Europa entre 2017 y 2024. Sin embargo, en ese mismo periodo el conjunto del mercado se había multiplicado por seis. Las compañías europeas crecían, pero sus competidores lo hacían mucho más deprisa.",
+        "Cambiar de proveedor no siempre es tan sencillo como trasladar los datos de un servidor a otro. Imaginemos una tienda online que ha construido su sistema de gestión de pedidos utilizando las bases de datos, las herramientas de seguridad y otros recursos específicos de una plataforma. Si decide migrar a otra, puede verse obligada a modificar parte de sus aplicaciones, con el coste económico y técnico que eso implica. La Comisión Europea señala precisamente las tecnologías propietarias como uno de los factores que dificultan estos cambios y considera que las grandes inversiones en servicios de inteligencia artificial refuerzan esa dependencia.",
+        "¿Qué cambia para las empresas que utilizan AWS o Azure? Los dos proveedores disponen de seis meses para adaptarse a las obligaciones aplicables de la DMA. Según ha explicado un representante de la Comisión Europea a Reuters, estas incluyen medidas relativas al acceso y la portabilidad de los datos, así como la prohibición de utilizar información no pública de sus clientes empresariales para competir con ellos. También tendrán que evitar condiciones desproporcionadas para quienes quieran poner fin a sus contratos, como determinadas penalizaciones económicas. El objetivo es que los clientes tengan más libertad para elegir proveedor.",
+        "Bruselas ya había empezado a abordar algunas de estas dificultades con la Ley de Datos (Data Act), aplicable desde el 12 de septiembre de 2025. Esta normativa establece que, a partir del 12 de enero de 2027, los proveedores no podrán cobrar las tarifas de migración contempladas en la ley, incluidas las correspondientes a la transferencia de datos durante ese proceso. Pero eliminar determinadas barreras económicas no resuelve necesariamente las técnicas. El Ejecutivo comunitario mantiene abierta una tercera investigación para determinar si las obligaciones actuales de la DMA son suficientes para abordar obstáculos como las limitaciones a la interoperabilidad entre servicios.",
+        "Las dos compañías estadounidenses discrepan del diagnóstico de Bruselas. Amazon ha anunciado su intención de recurrir la decisión ante los tribunales de la Unión Europea y sostiene que el sector ya es altamente competitivo. Andrew DeVore, vicepresidente y asesor jurídico general adjunto de la compañía, advierte de que la medida puede desincentivar las inversiones, elevar los costes para las empresas europeas y retrasar su acceso a tecnologías avanzadas de computación en la nube e inteligencia artificial. Microsoft, por su parte, ha cuestionado la ausencia de Google en la designación y considera que ignorar el creciente peso de Google Cloud y Gemini entraña el riesgo de distorsionar la competencia.",
+        "Todo esto sucede en un momento en el que Europa intenta reducir su dependencia tecnológica del exterior. El pasado mes de junio, la Comisión Europea presentó un paquete de medidas que incluye una propuesta legislativa, denominada Cloud and AI Development Act, para impulsar el desarrollo de la infraestructura en la nube y la inteligencia artificial en territorio comunitario. Son dos líneas de actuación que persiguen objetivos complementarios, pero que plantean desafíos muy distintos. Europa puede imponer nuevas reglas a quienes tienen las llaves de buena parte de su infraestructura digital, pero eso no significa que haya conseguido desarrollar alternativas capaces de competir con ellos."
+      ],
+      "imagen": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg",
+      "publicada": "2026-12-10T00:02:00+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "nube",
+        "Unión Europea",
+        "competencia"
+      ]
+    },
+    {
+      "id": "39e587dbcd5c",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "idioma_original": "en",
+      "titulo": "La sonda Mars Odyssey de la NASA se queda sin combustible tras 25 años",
+      "resumen": [
+        "La sonda Mars Odyssey se quedó sin combustible esta semana y terminó una misión de 25 años que marcó un récord de longevidad.",
+        "Descubrió grandes depósitos de hielo cerca de los polos de Marte y sirvió de enlace de radio entre la Tierra y los rovers.",
+        "Estaba diseñada para durar dos años y medio; el lunes recibió la orden de fin de misión tras una caída de presión en sus tanques."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+      "publicada": "2026-12-09T23:04:03+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "NASA",
+        "Marte",
+        "espacio"
+      ]
+    },
+    {
+      "id": "1b5da3abeb8d",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/actores-y-actrices/sylvester-stallone-celebra-50-anos-rocky-nunca-imagine-que-esta-pequena-historia-tocaria-a-tanta-gente-todo-mundo",
+      "idioma_original": "es",
+      "titulo": "Stallone celebra los 50 años de «Rocky»: «Nunca imaginé que esta pequeña historia tocaría a tanta gente»",
+      "resumen": [
+        "Sylvester Stallone celebró en Instagram los 50 años de «Rocky» y agradeció al público por mantener vivo al personaje.",
+        "La película costó cerca de un millón de dólares, recaudó unos 225 millones y ganó tres Óscar, incluido el de mejor película.",
+        "El aniversario coincide con «Yo soy Rocky», de Peter Farrelly, y con actividades en Filadelfia como una carrera de 40.000 personas."
+      ],
+      "texto": [
+        "Hay personajes que terminan escapando de sus creadores. Sylvester Stallone lo sabe bien. Cuando escribió y protagonizó 'Rocky' en 1976, difícilmente podía imaginar que aquel boxeador de Filadelfia acabaría convirtiéndose en un referente cinematográfico para millones de personas. Ahora, con motivo del 50 aniversario de la película, el actor ha querido echar la vista atrás y compartir una reflexión sobre el legado de una de las historias más importantes de su carrera.",
+        "Stallone ha celebrado la efeméride con un vídeo publicado en Instagram, acompañado de unas palabras de agradecimiento a todos los espectadores que han mantenido vivo al personaje durante cinco décadas. Un mensaje cargado de emoción en el que reconoce que el alcance de su creación superó cualquier expectativa inicial.",
+        "\"Cuando escribí 'Rocky', nunca imaginé que esta pequeña historia tocaría a tanta gente en todo el mundo. 'Rocky' pudo haber empezado conmigo, pero ahora les pertenece a todos ustedes\", ha compartido el intérprete.",
+        "El actor también ha aprovechado la publicación para recordar el espíritu con el que nació el proyecto: contar una historia sencilla sobre las dificultades de la vida y la capacidad de las personas para levantarse después de cada golpe. Su despedida ha sido toda una declaración de intenciones, muy en la línea del personaje: \"Sigan dando pelea\". Unas palabras con las que también quiso agradecer el cariño recibido en nombre de su familia.",
+        "La relación entre el intérprete y Rocky Balboa ha evolucionado con el paso de los años. Stallone ha reconocido que encuentra cada vez más conexiones entre el personaje y su propia manera de entender la vida. Especialmente por su fortaleza moral, su capacidad para resistir y la importancia que concede al amor, la gratitud y el apoyo de las personas cercanas.",
+        "Para el actor, Rocky nunca fue únicamente un boxeador que perseguía una victoria deportiva. Su verdadero valor reside en representar a alguien que descubre de lo que es capaz incluso cuando todo parece estar en su contra.",
+        "El recorrido de la película también explica su dimensión. Con un presupuesto cercano al millón de dólares, 'Rocky' terminó recaudando alrededor de 225 millones en todo el mundo y consiguió diez nominaciones a los Oscar, de los que obtuvo tres, incluido el de mejor película. El éxito dio lugar a una saga que se prolongó durante décadas y encontró continuidad con 'Creed', protagonizada por Michael B. Jordan.",
+        "El aniversario llega, además, acompañado de 'Yo soy Rocky', la película de Peter Farrelly que reconstruye las dificultades que atravesó Stallone para sacar adelante su proyecto. Aunque no participó oficialmente en la producción, sí elogió el trabajo de Anthony Ippolito, encargado de interpretarlo.",
+        "Filadelfia también se ha sumado a la celebración con diferentes actividades, entre ellas una carrera inspirada en el personaje que reunió a unos 40.000 participantes. Medio siglo después, 'Rocky' ya no necesita demostrar nada en el ring: su mayor victoria ha sido permanecer en la memoria colectiva."
+      ],
+      "imagen": "https://i.blogs.es/e4ed96/stall2/1024_2000.jpeg",
+      "publicada": "2026-12-09T23:01:24+01:00",
+      "minutos": 3,
+      "etiquetas": [
+        "Rocky",
+        "Stallone",
+        "aniversario"
+      ]
+    },
+    {
+      "id": "4992ae77a8a2",
+      "tema": "tec",
+      "fuente": "Hipertextual",
+      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+      "idioma_original": "es",
+      "titulo": "ChatGPT y Gemini encabezan las apps gratuitas más descargadas del iPhone en España en 2026",
+      "resumen": [
+        "Según la lista anual de Apple, ChatGPT fue la app gratuita más descargada del iPhone en España, seguida por Gemini.",
+        "En iPad se repitió el mismo orden en la App Store española.",
+        "En México y Argentina, en cambio, WhatsApp y otras apps sociales superaron a los asistentes de IA."
+      ],
+      "texto": [
+        "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikTok. El Top 10 de la App Store quedó en manos de ChatGPT, que superó a Gemini como la aplicación gratuita más descargada de España.",
+        "De acuerdo con las tablas oficiales, ChatGPT fue la app gratuita más popular para el iPhone en España. El asistente de OpenAI, que tiene más de 1,1 millones de valoraciones positivas, permite hacer prácticamente todo desde la pantalla del móvil. ChatGPT responde preguntas, genera imágenes, resume textos y te ofrece iniciar una conversación de voz con una IA que suena tan real como un humano.",
+        "En el caso de Gemini, la oferta es similar y los usuarios pueden hacer preguntas o generar contenidos multimedia. Una de las ventajas del asistente de Google es que otorga acceso a otras herramientas como Gemini Omni o Lyria 3, que te pueden ayudar a crear y editar vídeos y bandas sonoras con ayuda de la IA.",
+        "Apple también publicó cuáles fueron las aplicaciones gratuitas más descargadas del iPad en 2026. Para sorpresa de nadie, ChatGPT y Gemini repitieron la dosis en la App Store de España, robándose el primero y segundo lugar, respectivamente. Otro que se ha colado al Top 10 del iPad es Gemini Notebook (NotebookLM), que permite acceder a todas las funciones para olvidarte del ordenador.",
+        "Si bien ChatGPT y Gemini dominaron la lista de las apps gratuitas más descargadas de la App Store en 2026, este fenómeno no se replica en todos los países. En México, el primer lugar fue para WhatsApp, que superó a ChatGPT, TikTok e Instagram. Curiosamente, Gemini ni siquiera alcanzó el Top 10 y quedó por detrás de otras aplicaciones como MercadoLibre, Google Maps o Gmail.",
+        "En Argentina vemos un fenómeno similar en donde redes sociales y aplicaciones de mensajería superan a la IA. Aquí, WhatsApp y TikTok pelearon por las descargas, desplazando a ChatGPT hasta el tercer lugar. Gemini logró colarse en el Top 10, aunque por detrás de Gmail y la app oficial de Temu."
+      ],
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-chatgpt.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "publicada": "2026-12-09T22:50:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "App Store",
+        "ChatGPT",
+        "Gemini"
+      ]
+    },
+    {
+      "id": "488fb0f518fd",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "idioma_original": "en",
+      "titulo": "Microsoft rehace la búsqueda de Windows 11 tras años de quejas",
+      "resumen": [
+        "Microsoft reconstruyó la búsqueda de Windows 11 para responder a quejas de usuarios que vienen de antes de ese sistema.",
+        "La actualización KB5135566 del 8 de diciembre hace permanentes cambios que antes eran parte de una actualización opcional de noviembre.",
+        "Según Ars Technica, el intento de sumar resultados web de Bing había empeorado la función básica de la barra de búsqueda."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png",
+      "publicada": "2026-12-09T22:18:23+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Windows 11",
+        "Microsoft",
+        "búsqueda"
+      ]
+    },
+    {
+      "id": "f07f7bbefc87",
+      "tema": "tec",
+      "fuente": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "idioma_original": "en",
+      "titulo": "Pediatras de EE. UU. recomiendan una dosis extra de vacuna contra el sarampión para más bebés",
+      "resumen": [
+        "La Academia Estadounidense de Pediatría actualizó su guía por los brotes de sarampión en Estados Unidos.",
+        "Recomienda que más bebés reciban una dosis temprana extra de la vacuna triple viral, llamada «dosis cero».",
+        "Esa dosis da protección moderada por poco tiempo, así que los bebés igual necesitan las dos dosis habituales desde el año."
+      ],
+      "texto": [],
+      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg",
+      "publicada": "2026-12-09T21:49:28+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "sarampión",
+        "vacunas",
+        "salud"
+      ]
+    },
+    {
+      "id": "47c318e40477",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/your-personal-renaissance/202612/new-research-shows-how-gratitude-helps-relieve-stress",
+      "idioma_original": "en",
+      "titulo": "Una investigación muestra cómo la gratitud ayuda a aliviar el estrés",
+      "resumen": [
+        "En un estudio, 350 personas llevaron un diario de gratitud durante seis semanas.",
+        "Al final mostraron menos estrés y más resiliencia y bienestar, con mejores resultados entre quienes practicaron de 5 a 7 días por semana.",
+        "Los participantes dijeron que la práctica los ayudó a reinterpretar experiencias negativas y a tener una mirada más positiva."
+      ],
+      "texto": [
+        "Mientras millones de adultos estadounidenses atraviesan un estrés mayor (American Psychological Association, 2026), una nueva investigación muestra que practicar la gratitud puede ayudarnos a afrontar el estrés y a adaptarnos mejor a situaciones difíciles (Flores et al., 2026).",
+        "Investigaciones recientes mostraron cómo las prácticas breves de meditación pueden ayudarnos a desarrollar resiliencia (Berns-Zare, 2026; Simonsson et al., 2026). Ahora, los investigadores descubrieron que la gratitud puede ser otra fuente de resiliencia. Una práctica regular de gratitud no solo puede mejorar nuestro bienestar emocional y físico (Emmons, 2007), sino que también puede fortalecer nuestra resiliencia, bajar nuestros niveles de estrés y ayudarnos a enfrentar desafíos (Flores et al., 2026).",
+        "En un estudio reciente sobre gratitud y resiliencia, 350 participantes hicieron un programa de práctica de gratitud de seis semanas: llevaron un diario de gratitud y reflexionaron cada día sobre las experiencias positivas y las personas que apreciaban (Flores et al., 2026). Los investigadores descubrieron que, después de esas seis semanas, los participantes mostraron una disminución significativa de los niveles de estrés y aumentos significativos de la resiliencia y el bienestar general.",
+        "Cuanto más practicamos la gratitud, mayores son los beneficios potenciales. Los investigadores encontraron que quienes practicaron la gratitud con más frecuencia, de 5 a 7 días por semana, mostraron mayores mejoras en resiliencia y bienestar que quienes practicaron solo de 2 a 4 días por semana.",
+        "La gratitud nos ayuda a ver las cosas de otra manera. Los participantes del estudio dijeron que las prácticas de gratitud ayudaron a mejorar su forma de pensar. Practicar la gratitud se asoció con reinterpretar experiencias negativas y desarrollar una mirada más positiva, además de mejores relaciones y un sentido de propósito más fuerte (Flores et al., 2026).",
+        "Con todo el estrés que hay hoy en nuestras vidas, nosotros también podríamos beneficiarnos de una práctica regular de gratitud.",
+        "El psicólogo Robert Emmons, que inició los estudios científicos sobre los beneficios de la gratitud, dice que «la gratitud es el reconocimiento de lo bueno en la propia vida», lo que puede dar lugar a una mentalidad más positiva y a niveles más altos de emociones positivas como la alegría, el entusiasmo, el amor y la felicidad (2007, p. 4).",
+        "Sea cual sea la práctica que elijas, cultivar la gratitud puede ayudarte a aliviar el estrés y a desarrollar más resiliencia, alegría y bienestar.",
+        "Este artículo es informativo y no reemplaza la psicoterapia con un profesional calificado."
+      ],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-olly-3756168.jpg?itok=_6M3Xxfd",
+      "publicada": "2026-12-09T19:41:15-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "gratitud",
+        "estrés",
+        "resiliencia"
+      ]
+    },
+    {
+      "id": "ec8b3cc9d965",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "idioma_original": "en",
+      "titulo": "OpenAI suma intervenciones en ChatGPT para conversaciones con riesgo de violencia hacia otros",
+      "resumen": [
+        "ChatGPT podrá mostrar advertencias, cortar conversaciones y pausar cuentas cuando alguien muestre un interés persistente en la violencia.",
+        "Según OpenAI, en pruebas las cuentas con estas protecciones enviaron un 43% menos de mensajes con posible riesgo de daño a terceros.",
+        "El anuncio llega un día después de nuevas presentaciones en las demandas por el tiroteo de Tumbler Ridge, en Canadá."
+      ],
+      "texto": [
+        "ChatGPT pausará el acceso y enviará advertencias dentro del chat cuando un usuario «parezca obsesionado con la violencia».",
+        "OpenAI detalló nuevas salvaguardas en ChatGPT para intervenir en conversaciones que «muestran un interés persistente y preocupante en la violencia», entre ellas advertencias automáticas dentro del chat, el cierre de conversaciones y la pausa del acceso a la cuenta. Afirma que, en pruebas, las cuentas con estas protecciones activadas enviaron un 43% menos de mensajes considerados como «indicio de un posible riesgo de daño a otros».",
+        "La noticia llega un día después de que se informara sobre presentaciones actualizadas en las demandas contra OpenAI por el tiroteo masivo de Tumbler Ridge, en Canadá, que dejó ocho muertos y al menos 25 heridos. Las familias de las víctimas acusan a OpenAI de no haber derivado la cuenta de la presunta tiradora a las fuerzas de seguridad para proteger sus planes de salida a bolsa.",
+        "La demanda modificada, desclasificada esta semana, detalla miles de mensajes entre ChatGPT y la presunta tiradora, Jesse Van Rootselaar, de 18 años, en los que escribía escenarios sobre posibles ataques. Según informa el Wall Street Journal, al parecer eludía las negativas del sistema pulsando el botón de regenerar para volver a ejecutar sus pedidos, a veces con otro modelo. La cuenta de Rootselaar terminó suspendida, y la demanda sostiene que, cuando volvió a entrar con otra cuenta, el bot le dio consejos para evitar que se detectara el contenido violento.",
+        "Associated Press cita a OpenAI diciendo que «rechazó sus pedidos más de 1.800 veces y le envió 500 mensajes instándola a buscar ayuda profesional». Además de las negativas del modelo y las restricciones de acceso a la cuenta, si los pedidos preocupantes continúan a lo largo de varias conversaciones, la empresa dice ahora que las nuevas respuestas ayudarán a abordar situaciones «en las que una persona parece obsesionada con la violencia».",
+        "«Cuando una conversación genera preocupación por la seguridad de otras personas, ChatGPT puede terminar el intercambio y mostrar un mensaje que explica el motivo. La conversación deja de estar disponible para el usuario. El mensaje también anima a la persona a contactar un servicio de atención en crisis, a un profesional o a alguien de confianza. En el caso de adolescentes, sugerirá hablar con un padre, tutor, orientador, docente u otro adulto de confianza.»",
+        "Las nuevas intervenciones se desarrollaron con ayuda de Moonshot, una organización que trabaja en problemas de seguridad en línea, como las personas en riesgo de ser reclutadas por el terrorismo. Según OpenAI, «Moonshot ayudó a identificar los momentos adecuados para una intervención temprana y dio forma al diseño de los avisos que la gente ve cuando una conversación termina o una cuenta se pausa. Para adolescentes, la orientación incluye animarlos a acudir a un adulto de confianza»."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-09T18:19:04-05:00",
+      "minutos": 2,
+      "etiquetas": [
+        "ChatGPT",
+        "seguridad",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "3845308c3091",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/por-que-regresan-los-corzos-y-los-lobos-mientras-desaparecen-las-alondras-y-las-mariposas-296729",
+      "idioma_original": "es",
+      "titulo": "Por qué vuelven los corzos y los lobos mientras desaparecen las alondras y las mariposas",
+      "resumen": [
+        "Un estudio liderado por el Instituto Pirenaico de Ecología vincula la vuelta de grandes animales y el declive de la fauna pequeña a un mismo origen.",
+        "El abandono del campo y la menor persecución favorecieron a los grandes vertebrados desde mediados del siglo XX.",
+        "La intensificación agrícola, los pesticidas y las enfermedades emergentes, en cambio, golpean a insectos, anfibios y pequeñas aves."
+      ],
+      "texto": [
+        "Ver más corzos, lobos o grandes rapaces en los paisajes es una buena noticia para la conservación de la naturaleza. Sin embargo, mientras estos animales más visibles y emblemáticos están regresando, numerosas especies de insectos, anfibios y pequeñas aves están experimentando grandes declives.",
+        "En un estudio liderado por investigadores del Instituto Pirenaico de Ecología (IPE-CSIC) subrayamos que estas tendencias contrapuestas entre grandes vertebrados y fauna de pequeño tamaño tienen un origen común en los grandes cambios socioeconómicos del último siglo asociados a la transición agraria. Esta situación plantea una aparente paradoja con consecuencias directas para los ecosistemas.",
+        "Esta combinación representa algo más que dos tendencias opuestas radicadas en un mismo origen. Grandes y pequeños animales están conectados mediante multitud de interacciones ecológicas tanto tróficas (de alimentación) como mutualistas o de competencia. Por ello, la recuperación de unos y el declive de otros puede dar lugar no solo a comunidades con una composición novedosa, sino también a la alteración de procesos ecológicos. Entre otros, la productividad vegetal, la descomposición, la dispersión de semillas y la transmisión de enfermedades.",
+        "La recuperación de algunas especies, de gran tamaño y fácilmente reconocibles por el público, puede transmitir una imagen sesgada del estado de conservación de los ecosistemas. Podemos estar viendo paisajes que experimentan un notable regreso de los grandes vertebrados y que por ello nos parezcan menos alterados. Sin embargo, muchos de estos paisajes están sufriendo simultáneamente un empobrecimiento silencioso de otros animales. Por ello, la recuperación de la gran fauna, aunque deseable y necesaria, no es necesariamente un indicador del estado de todos los componentes de un ecosistema.",
+        "Los vertebrados como los ungulados silvestres y los grandes carnívoros o rapaces ocupan un papel de enorme relevancia en los ecosistemas terrestres. Su tamaño no solo les permite modelar la estructura del paisaje, sino que además miles de especies están tróficamente vinculadas a ellos.",
+        "Durante milenios, la principal presión humana sobre la fauna fue la persecución directa de estos grandes vertebrados. El auge de las sociedades agrarias mantuvo en gran medida la caza de subsistencia. Pero además, trajo consigo la sustitución de herbívoros silvestres por ganado, la persecución activa de depredadores y la sustitución de paisajes naturales por agrarios. En consecuencia, la gran fauna vertebrada vio drásticamente reducidas sus poblaciones y áreas de distribución.",
+        "Este patrón comenzó a cambiar con el declive de las sociedades agrarias tradicionales, acelerado desde mediados del siglo XX. El abandono de tierras agrícolas y ganaderas y la reducción de la persecución directa, junto con las políticas de conservación, están permitiendo la recuperación de multitud de especies de grandes vertebrados, incluyendo tanto herbívoros como depredadores.",
+        "Sin embargo, la presión humana sobre la fauna no ha desaparecido en las regiones que han abandonado el modelo de sociedad agraria, sino que se ha transformado. La intensificación agroganadera, el uso de pesticidas y medicamentos veterinarios, la simplificación de los paisajes, el cambio climático y la expansión de especies invasoras están afectando especialmente a numerosos grupos de fauna de pequeño tamaño.",
+        "Así, multitud de especies de anfibios están en declive debido a enfermedades emergentes dispersadas por el comercio global. Grupos de insectos como las mariposas y los escarabajos coprófagos también están en retroceso debido a al uso de fitosanitarios y antiparasitarios propios de la intensificación agraria. Incluso múltiples especies de pequeñas aves como los paseriformes están en declive por cambios en los usos del suelo, estrés climático y otros.",
+        "En resumen, la evolución de las sociedades agrarias hacia sociedades industriales y tecnológicas ha trasladado la presión humana de la persecución directa de grandes vertebrados a la erosión silenciosa de la fauna de menor tamaño.",
+        "Nuestro trabajo señala que las potenciales interacciones y consecuencias de estas tendencias opuestas permanecen ampliamente inexploradas e incluso inadvertidas.",
+        "Proponemos, por tanto, un marco novedoso para entender algunos cambios a gran escala en la biodiversidad y el surgimiento de nuevas comunidades biológicas. Comprender cómo interactúan la recuperación de los grandes vertebrados y el declive de la pequeña fauna será clave para gestionar los paisajes del futuro y desarrollar estrategias de conservación adecuadas que tengan en cuenta también a los animales de menor tamaño."
+      ],
+      "imagen": "https://images.theconversation.com/files/775711/original/file-20261202-62-lg49vq.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C564%2C4722%2C3148&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T16:45:59+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "biodiversidad",
+        "ecología",
+        "fauna"
+      ]
+    },
+    {
+      "id": "0c23680e9dc0",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/no-albondiga-no-viene-del-arabe-falsos-arabismos-en-espanol-298385",
+      "idioma_original": "es",
+      "titulo": "No, «albóndiga» no viene del árabe: falsos arabismos en español",
+      "resumen": [
+        "Muchas palabras que parecen árabes llegaron al español a través del árabe, pero su origen está en el griego o el latín.",
+        "«Albóndiga» viene de un plato que el romano Lúculo llevó del Ponto a Roma; «alcázar» remite al latín castra.",
+        "«Arroz», «azúcar», «guitarra» y «alquimia» también tienen una base griega, aunque muchas palabras con al- sí son arabismos."
+      ],
+      "texto": [
+        "Es lógico que el árabe, tras casi ocho siglos de presencia en la península ibérica, haya impregnado el castellano naciente de multitud de términos, sobre todo, los pertenecientes a la vida cotidiana. Pero aunque hay muchos, no lo son todos aquellos que lo parecen.",
+        "A comienzos del siglo I a. e. c. fue enviado al reino del Ponto (actual Turquía), durante la Tercera Guerra Mitridática (73-63 a. C.), Lucio Licinio Lúculo (118-56 a. e. c.), que fue el procónsul que conquistó y reorganizó el reino. Se dice de él que fue un gran gourmet de su tiempo.",
+        "Y en el Ponto aprendió a comer bolitas de carne picada, plato que él mismo llevó a Roma y que llamaron karia Pontiká, por la forma (karia, nueces) y por la región de la que provenían. Como en tantos grupos formados por sustantivo y adjetivo, desapareció el primero, y quedaron las pontiká a las que los árabes tan solo le añadieron el artículo que, con cambio de acento, derivó en albóndiga.",
+        "Algo muy parecido le ocurrió al albérchigo (malum Persicum), una fruta parecida al melocotón, manzana por la forma (malum) y procedente de Persia (persicum): estamos ante otro epónimo, es decir, un objeto cuyo nombre proviene de un nombre propio. Al perderse el sustantivo, que era común a muchas otras frutas, el adjetivo fue sustantivado y, al pasar por el tamiz árabe, se convirtió en nuestro al-bérchigo. Lo mismo le pasó al albaricoque, nombre que procede del árabe hispano albarqúq, pero, en último término, del latín Persica praecocia, melocotones precoces.",
+        "La acelga, esa verdura que, si no se condimenta muy bien, sabe a poco o a nada, procede del árabe hispano assílqa, pero el verdadero origen hay que buscarlo en el griego σικελή sikelḗ; propiamente “la siciliana”, es decir, que esta verdura, como otras muchas (lombarda, coles de Bruselas, col de Milán, chalota), es un epónimo que consigna el origen en el nombre.",
+        "Más camufladas aún están aquellas palabras en que la ele del prefijo al- se ha asimilado a la consonante siguiente, como es el caso de arroz, que procede del árabe hispánico arráwz, aunque la base está en el griego ὄρυζα óryza, que a su vez lo habría tomado del tamil arici.",
+        "Algo similar ocurre con azúcar, que proviene del árabe hispano assúkkar, este del árabe clásico sukkar, pero habría que remontarse al griego σάκχαρι sákchari.",
+        "En estas dos palabras, basta comparar las equivalentes en los idiomas occidentales para ver que se trata de la misma fonética a la que en español se añade la a-. Así podemos comparar arroz con su equivalente en inglés, rice; francés, riz; italiano, riso; alemán, Reis y neerlandés rijsty. O bien azúcar con el término en francés y catalán sucre; italiano, zucchero; inglés, sugar y alemán, Zucker.",
+        "Sin salirnos aún de la alimentación, llegamos a atún, donde vemos esa a- (al-) inicial por influencia del árabe hispánico attún, pero al final de la cadena nos encontramos con el latín thunnus y el griego θύννος thýnnos, cuyas formas las vemos mejor en otras lenguas como italiano, tono; rumano, ton; inglés, tuna; alemán, Thunfisch y neerlandés, tonijn.",
+        "O almidón, que añadió el prefijo al- al término griego ἄμυλον (no molido), y se refería a la harina que se obtenía de los cereales sin molerse, solo por fermentación.",
+        "Fuera ya de la comida vemos alcázar, tan imponentes los de Segovia o Toledo, y nadie sospecharía a primera vista (o a primera oída) que esa palabra tan árabe (así lo juraríamos) pueda proceder del latín, pero la base de alcázar está en castra (“campamento”), la misma raíz que conservamos en más de veinte topónimos de la Península, como Castro Urdiales (Cantabria), Castrogeriz (Burgos), Castromonte (Valladolid), etc.",
+        "Menos conocida es alcaicería, que en Granada y otros pueblos de su antiguo reino era la “aduana o casa pública donde los cosecheros presentaban la seda para pagar los derechos establecidos por los reyes moros” y procede del árabe hispano alqaysaríyya, pero este a su vez del latín Caesarea, “propio del césar”, por levantarse tales edificios por privilegio imperial.",
+        "Y para los aficionados a la música tenemos guitarra, que aun procediendo del árabe qīṯārah, la base nos recuerda al griego κιθάρα kithára, “cítara”, instrumento que aparece en la iconografía griega junto a las figuras de Apolo, Orfeo, la musa Calíope, etc.",
+        "Podríamos insinuar que entre griego y árabe hay mucha química, y precisamente tenemos alquimia, tan medieval, del árabe hispánico alkímya, que remonta al griego χυμεία chymeía, “mezcla de líquidos”.",
+        "Para esas mezclas se puede usar un alambique, “utensilio que sirve para destilar una sustancia volátil, compuesto fundamentalmente de un recipiente para calentar el líquido y de un conducto por el que sale la sustancia destilada”, que proviene del árabe hispánico alanbíq y, en última instancia, del griego ἄμβιξ, -ικος ámbix, -ikos. Para hacer prácticas con el alambique quizás haya que ponerse un mandil, del árabe hispánico mandil, que nos lleva finalmente al latín mantīle ‘toalla’, ‘paño de manos’.",
+        "Quilate proviene del árabe hispánico qiráṭ y, en último término, del griego κεράτιον kerátion: el peso de cuatro granos, un tercio del óbolo. También el quintal procede del árabe hispánico qinṭár, este del siriaco qanṭīrā, y éste a su vez del latín centenarium, “unidad de peso de cien libras”.",
+        "Digamos finalmente que el nombre femenino Azucena es la arabización del hebreo Susana, que significa “lirio”.",
+        "Lo anterior es tan sólo una pequeña muestra, pero suficiente para ver que no es oro ni árabe todo lo que reluce y que no toda palabra con apariencia de arabismo realmente lo es. De nuevo hemos de romper una lanza por el gran influjo de los clásicos en nuestra cultura, aunque su léxico no nos haya llegado directamente, sino a través de un intermediario que las adoptó.",
+        "Pero no seamos negacionistas, es evidente que muchísimas palabras que comienzan por al- sí proceden del árabe. Y, si no, que se lo digan a alberca, albornoz, algarabía, almohades, almohada y muchísimos más. Sí, hay arabismos de pura cepa, sin máscara."
+      ],
+      "imagen": "https://images.theconversation.com/files/777218/original/file-20261209-62-uuzuwe.jpeg?ixlib=rb-4.1.1&amp;rect=204%2C165%2C4938%2C3292&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-09T16:44:25+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "etimología",
+        "lengua",
+        "español"
+      ]
+    },
+    {
+      "id": "92f1b0f556ea",
+      "tema": "dis",
+      "fuente": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
+      "idioma_original": "en",
+      "titulo": "El brutalismo y el Walkman inspiran el diseño del primer producto de IA de Nothing",
+      "resumen": [
+        "Nothing lanzó Ear (note), unos auriculares con un estuche con micrófono que graban, transcriben y resumen conversaciones.",
+        "El estuche, de aluminio y bordes rectos, toma referencias del brutalismo y del Walkman, y funciona como grabadora de mesa.",
+        "Sale a la venta el 15 de diciembre; las grabaciones se procesan en la nube con el modelo Scribe v3 de ElevenLabs."
+      ],
+      "texto": [
+        "La empresa tecnológica británica Nothing lanzó su primer producto centrado en IA: una versión mejorada de sus auriculares Ear con un estuche equipado con micrófono, pensado para grabar, transcribir y analizar conversaciones.",
+        "Presentado como una herramienta de productividad, el Ear (note) es un par de auriculares con IA para tomar notas y escuchar audio, en la línea de los productos de las tecnológicas Viaim y Plaud.",
+        "Se integra con un nuevo software de Nothing, la app Essentials, para transcribir y resumir automáticamente reuniones, clases y otras conversaciones elegidas. También puede traducirlas a otros idiomas, crear listas de tareas o actualizar a los agentes de IA del usuario sobre sus pendientes.",
+        "Un punto de venta clave del Nothing Ear (note) es el estuche Super Mic, que funciona también como una grabadora de mesa independiente, al estilo de un dictáfono, sin que el usuario tenga que sacar el teléfono ni ponerse los auriculares.",
+        "Para el Ear (note) se creó un diseño totalmente nuevo respecto del Ear (3): una forma de aluminio mecanizado y bordes rectos que, según Nothing, remite al brutalismo, y botones táctiles de grabar y hablar que se inspiran en el clásico Walkman.",
+        "Se aparta de las carcasas a menudo transparentes de Nothing: solo tiene dos ventanas transparentes con forma de cápsula que dejan ver los auriculares. Según la marca, es la versión más evolucionada de su lenguaje de diseño.",
+        "Nothing apunta el Ear (note) a profesionales y creativos que tienen muchas reuniones y llamadas, además de alguna nota de voz para sí mismos. Esos monólogos y diálogos aportan información de contexto útil para otras herramientas de IA que el usuario esté usando.",
+        "«La IA es tan útil como el contexto que le das, y la mayor parte del contexto de nuestras vidas se dice en voz alta y después se pierde», dijo Carl Pei, director ejecutivo de Nothing.",
+        "«No queríamos hacer otro producto para cargar. En cambio, nos enfocamos en algo que la gente ya usa todos los días, lo convertimos en los auriculares con mejor sonido que hicimos, con un diseño a la altura de los estándares de Nothing, y le dimos capacidad de grabación».",
+        "«Ear (note) y Essential te permiten estar presente en la conversación y confiar en que lo importante seguirá ahí después y se actuará en consecuencia», continuó.",
+        "Ear (note) y Essential ofrecen tres formas de grabar: con los auriculares, pulsando su botón de grabación; con el estuche, pulsando el suyo; o con la app de escritorio Essentials, para grabar reuniones virtuales.",
+        "Los auriculares graban ambos lados de la conversación en llamadas y reuniones en línea, mientras que el Super Mic es ideal para salas de reuniones, cafés y aulas, con una arquitectura de doble micrófono que capta voces a hasta cinco metros de distancia.",
+        "Ambos dispositivos graban solo cuando se activan manualmente, y Nothing dice que también cuida la privacidad con una luz LED de grabación en vivo en el estuche y un aviso de voz obligatorio que suena antes de grabar una llamada.",
+        "Las grabaciones se guardan primero en el estuche, lo que permite que el Ear (note) funcione sin conexión a internet, pero finalmente se procesan en la nube al sincronizarse con Essential, donde el modelo de voz a texto Scribe v3 de ElevenLabs hace la transcripción.",
+        "Las grabaciones pasan a formar parte de una biblioteca de conversaciones del usuario en la que se puede buscar, y se resumen con el estilo de una de seis plantillas predefinidas: general, entrevista, clase, lluvia de ideas, llamada o memo.",
+        "Los usuarios también pueden hacer preguntas a la IA de Nothing o al asistente de voz de su teléfono pulsando «hablar» en el estuche y recibir respuestas habladas.",
+        "Para funciones de IA más amplias, tienen la opción de conectar Essential a su chatbot o agente de IA preferido mediante el conector Model Context Protocol (MCP).",
+        "Para las necesidades de audio cotidianas, Nothing promete su mejor sonido intrauricular hasta la fecha, con un altavoz dinámico de 11 milímetros y una unidad de armadura balanceada de 4 milímetros que, en conjunto, deberían potenciar graves y agudos.",
+        "El primer producto de Nothing centrado en IA es, podría decirse, contenido, dada la reputación de la empresa por sus diseños rupturistas de teléfonos, con funciones como la modularidad y los glifos.",
+        "Esa cautela podría deberse a los fracasos sonados de algunos de los primeros y ambiciosos dispositivos de IA, como el Rabbit R1 y el Humane AI Pin.",
+        "«En Nothing, nuestra ambición es que la IA sea una parte natural de la vida», dijo la empresa sobre su visión de la IA. «En lugar de limitar la inteligencia a apps o chats, estamos desarrollando herramientas específicas, pensadas desde el diseño, en una nueva categoría».",
+        "El Nothing Ear (note) saldrá a la venta el 15 de diciembre, y ya está abierta una lista de espera para pedirlo en el Reino Unido y Estados Unidos.",
+        "Otros dispositivos portátiles con IA lanzados recientemente son el anillo Sandbar, también orientado a tomar notas, y el colgante Muse de Meta, un acompañante cuestionablemente tierno y siempre presente."
+      ],
+      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_sq-1024x1024.jpg",
+      "publicada": "2026-12-09T10:07:19+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "Nothing",
+        "auriculares",
+        "diseño industrial"
+      ]
+    },
+    {
+      "id": "aff2854175bf",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/google-completa-spam-update-diciembre-2026/",
+      "idioma_original": "es",
+      "titulo": "Google termina su actualización contra el spam de diciembre en poco más de un día",
+      "resumen": [
+        "Google completó en 28 horas su quinta actualización contra el spam de 2026, aunque había avisado que podía durar una semana.",
+        "Fue global, afectó a todos los idiomas y es la segunda más rápida del año, después de la de marzo.",
+        "El artículo recomienda revisar el tráfico en Search Console y advierte que recuperar posiciones puede llevar meses."
+      ],
+      "texto": [
+        "Como lees, marketer, esto ha sido un visto y no visto. Google ha dado por finalizado el despliegue de su quinta spam update de 2026 apenas 28 horas después de ponerla en marcha. Así lo ha confirmado la compañía este 9 de diciembre a través de su panel de estado de Google Search.",
+        "La tecnológica había iniciado el despliegue de esta actualización el 8 de diciembre a las 09:29 (hora peninsular española) y había advertido de que el proceso podría prolongarse hasta una semana. Finalmente, ha concluido mucho antes de lo previsto, este 9 de diciembre a las 04:43 PST.",
+        "Si bien nos ha sorprendido la velocidad de Google, cabe señalar que esta ha sido la segunda actualización contra el spam más rápida implementación de 2026, solo superada por la de marzo, que se completó en menos de 20 horas. Las de junio, agosto y septiembre necesitaron más tiempo. En esta ocasión, la actualización ha tenido un alcance global y ha afectado a todos los idiomas, aunque Google no ha especificado qué prácticas fraudulentas ha perseguido especialmente.",
+        "Recordemos que, a diferencia de las core updates, las spam updates están destinadas específicamente a mejorar los sistemas automatizados de detección de spam de Google, entre los que se encuentra SpamBrain, su tecnología de prevención de spam basada en inteligencia artificial.",
+        "Entre las prácticas que Google persigue se encuentran la saturación de palabras clave, la manipulación de enlaces, el abuso de dominios caducados, el aprovechamiento de la reputación de otras webs para posicionar contenidos y la generación masiva de contenidos que no aportan valor al usuario, independientemente de si se utiliza IA o no.",
+        "Ahora que ha finalizado el despliegue de la última spam update de Google, es un buen momento para revisar en Google Search Console la evolución del tráfico orgánico, las impresiones y el posicionamiento de tu web. Si has respetado las directrices del buscador, incluso podrías verte beneficiado si algunos de tus competidores pierden visibilidad.",
+        "Si, por el contrario, detectas una caída significativa, Google recomienda revisar sus políticas de spam y corregir posibles incumplimientos. Eso sí, toca armarse de paciencia: tal y como advierte en su documentación oficial, la recuperación del posicionamiento puede tardar varios meses, hasta que sus sistemas comprueben que la web vuelve a cumplir sus directrices de forma sostenida."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/google-finaliza-su-spam-update-de-diciembre-2026-1024x614.jpg",
+      "publicada": "2026-12-09T08:23:32+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "SEO",
+        "Google",
+        "spam"
+      ]
+    },
+    {
+      "id": "d91ac2f4ba4f",
+      "tema": "tec",
+      "fuente": "Hipertextual",
+      "url": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/",
+      "idioma_original": "es",
+      "titulo": "El Mundial 2026 encabeza lo más buscado en Google en España este año",
+      "resumen": [
+        "Google publicó sus búsquedas más populares de 2026 en España, con el Mundial en primer lugar y los Juegos de Invierno en segundo.",
+        "El top 10 incluye vivienda, la crisis migratoria de Ceuta, las pensiones, La Bola Negra y el eclipse total de agosto.",
+        "También hubo búsquedas ligadas a tendencias virales de TikTok e Instagram."
+      ],
+      "texto": [
+        "Con el final de 2026 a pocos días de distancia, Google ha revelado lo más buscado del año en España. Como ya se ha vuelto una costumbre, la empresa de Mountain View ha publicado los listados con los tópicos que han acaparado el interés principal de los usuarios de su buscador.",
+        "Si bien puede decirse que 2026 ha sido un año convulso en todo el mundo, también lo ha sido en lo particular para España. Eso se refleja con claridad en lo que más se ha buscado en Google a lo largo de estos 12 meses, donde los deportes y la cultura española han vuelto a marcar presencia en el escenario global, pero en los que también han dejado una marca varios eventos sociales de importancia.",
+        "En el listado de tendencias principales, dos citas deportivas han marcado su lugar como la más buscado en Google en España. La Copa del Mundo 2026 que se desarrolló en Estados Unidos, México y Canadá, y donde La Roja logró su segunda estrella, se quedó con el puesto número 1. Por su parte, los Juegos Olímpicos de Invierno 2026 acapararon la suficiente atención a comienzos de año como para quedarse con el segundo peldaño del ranking de búsquedas.",
+        "El Top 10 lo más buscado en Google durante 2026 se ha completado con temas que han sido los recurrentes de las conversaciones en España: la vivienda, la crisis migratoria de Ceuta, las pensiones, el fenómeno de La Bola Negra, el eclipse total de sol de agosto, el gobierno de Pedro Sánchez, las tragedias ferroviarias y el caso Noelia, que reavivó el debate por la eutanasia.",
+        "Más allá del listado general de tendencias, Google ha revelado lo más buscado en España en varias categorías. En el segmento de artes, La Bola Negra acaparó la mayor atención de los internautas, mientras que Javier Bardem y Joan Manuel Serrat hicieron lo propio en las aristas de actores y cantantes.",
+        "El tenista Rafael Jódar fue el deportista más buscado en Google en 2026, mientras que Marc Cucurella fue el futbolista que despertó mayor interés entre el público, seguido de Ferrán Torres, el autor del gol que le dio la Copa del Mundo a España en la final ante Argentina.",
+        "Claro que lo más buscado en Google España este año no se ha limitado a nombres propios o a eventos puntuales. Las consultas de la gente también se volcaron hacia cuestiones bastante más llamativas, varias de ellas vinculadas con las tendencias virales de TikTok e Instagram. A continuación, algunos de los ejemplos más notorios:"
+      ],
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/El-Ano-en-Busquedas-2026-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "publicada": "2026-12-09T08:00:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Google",
+        "búsquedas",
+        "España"
+      ]
+    },
+    {
+      "id": "1789053a99e6",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/compradores-abandonaria-una-compra-si-no-encontrase-su-metodo-de-pago-preferido/",
+      "idioma_original": "es",
+      "titulo": "El 62% de los compradores abandonaría una compra si no encuentra su método de pago preferido",
+      "resumen": [
+        "Según el informe de tendencias de comercio electrónico 2026 de DHL, el 62% de los compradores dejaría una compra sin su método de pago preferido.",
+        "Solo el 45% de las empresas ve ese factor como un motivo clave de abandono del carrito.",
+        "Las tarjetas dominan, con el 76% de uso, seguidas por las billeteras digitales (58%); las criptomonedas las usa el 13%."
+      ],
+      "texto": [
+        "Cada vez tenemos más métodos de pago a nuestra disposición para comprar online. Opciones cada vez más diversas, con particularidades que cambian de un mercado a otro y que dibujan un panorama tan interesante como complejo.",
+        "Según el informe 2026 E-Commerce Trends Report de DHL, los compradores utilizan una media de cuatro métodos de pago distintos, mientras que las empresas ofrecen un promedio de siete opciones diferentes a sus clientes. En cualquier caso, ofrecer más métodos de pago no garantiza necesariamente mejores resultados para un eCommerce: la clave está en conocer las preferencias de los consumidores de cada mercado y adaptar las opciones disponibles a sus necesidades. Ofrecer muchas alternativas sirve de poco si entre ellas no está la que el cliente quiere utilizar.",
+        "En cualquier caso, las diferencias sobre cómo se ve el papel de los métodos de pago en el proceso de compra no termina aquí: aunque ambos grupos coinciden en que la fase de pago es relevante, su percepción sobre el impacto en el abandono de carritos durante el proceso de compra, difiere: el 62% de los compradores explica que abandonaría una compra si no encontrase su método de pago preferido, pero solo el 45% de las empresas identifica este factor como un motivo clave de abandono.",
+        "Asimismo, el 17% de los consumidores afirma que disponer de más opciones les habría animado a completar su compra, frente al 26% de los comercios que considera que ampliar el abanico de pagos mejora la conversión en sus plataformas.",
+        "Al analizar las preferencias globales, el estudio muestra que los métodos tradicionales y consolidados lideran tanto en uso por parte de los consumidores como en implementación empresarial.",
+        "Las clásicas tarjetas son, por méritos propios, el método dominante a nivel mundial, utilizadas actualmente por el 76% de los compradores y ofrecidas como medio de pago por el 88% de los negocios. Entre los consumidores que todavía no las usan, el 14% dice estar considerando hacerlo próximamente.",
+        "En cuanto a nombres, a escala global destacan, como no, Visa (64%) y Mastercard (57%), aunque hay proveedores locales dominan en mercados específicos, como UnionPay en China (75%), Bancontact en Bélgica (61%), RuPay en India (52%) o Verve en Nigeria (49%). Otros proveedores no tienen una posición tan dominante, pero son igualmente relevantes en sus mercados, como sucede con Elo en Brasil (23%), Bancomat en Italia (16%), Cartes Bancaires en Francia (15%).",
+        "Además, hay proveedores que tienen amplia presencia en más de un mercado al margen de Visa y Mastercard, como American Express (China, Estados Unidos, Alemania) o Maestro (Países Bajos, Bélgica y Austria).",
+        "Pero como decíamos al principio, hay mucha vida más allá de las tarjetas de crédito a la hora de elegir cómo pagar nuestras compras online. Así, por ejemplo, las wallets son utilizadas por el 58% de los usuarios, mientras que el 74% de los comercios ya las acepta. Curiosamente, el tercer método de pago más popular son las tarjetas regalo y puntos de fidelización: las tarjetas regalo son usadas por el 47% de los consumidores, mientras que los puntos de recompensa alcanzan el 46% de uso.",
+        "El añejo pago contra reembolso sigue siendo muy utilizado a nivel global: más de un tercio de los compradores (35%) lo usa habitualmente, con especial foco en regiones como Oriente Medio y Norte de África con un 73% de implantación y Asia-Pacífico con un 69%, destacando especialmente en Marruecos (74%), Tailandia (70%) y Emiratos Árabes Unidos (64%).",
+        "Entre las alternativas que todavía tienen margen para crecer destaca el pago aplazado o BNPL, utilizado por el 28% de los compradores, aunque ya lo ofrece el 48% de las empresas. También gana presencia la autenticación biométrica, que permite autorizar pagos mediante sistemas como el reconocimiento facial o las huellas dactilares: el 24% de los compradores la utiliza y el 33% de los negocios la ofrece.",
+        "En el extremo opuesto se sitúan las criptomonedas, que siguen bastante lejos de convertirse en una opción mayoritaria: actualmente las utiliza el 13% de los compradores, mientras que el 58% ni siquiera contempla hacerlo. Por parte de las empresas, el 26% ya las acepta y otro 40% se plantea incorporarlas, aunque DHL recoge previsiones de que su adopción podría acercarse al 30% en 2030."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/metodos-de-pago-ecommerce-1-1024x614.jpg",
+      "publicada": "2026-12-09T07:30:50+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "comercio electrónico",
+        "pagos",
+        "conversión"
+      ]
+    },
     {
       "id": "cdda7eecaaee",
       "tema": "tec",
@@ -1378,625 +2010,6 @@
           "publicada": "2026-12-08T19:44:47+00:00"
         }
       ]
-    },
-    {
-      "id": "e76e2cccc9cd",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "idioma_original": "en",
-      "titulo": "Canva lanza Cora, un agente de IA que diseña en toda su plataforma",
-      "resumen": [
-        "Cora reemplaza al asistente de IA que Canva lanzó en abril y puede crear presentaciones, documentos, planillas, sitios web, posts y videos.",
-        "Según Canva, le cuesta más de un 90 % menos operarlo que al asistente anterior y sigue mejor las instrucciones de varios pasos.",
-        "Se está habilitando para usuarios gratuitos y pagos en Estados Unidos, Canadá, el Reino Unido, Australia y Nueva Zelanda."
-      ],
-      "texto": [
-        "Cora puede seguir instrucciones de varios pasos y reemplaza al asistente de IA anterior de Canva.",
-        "Canva dice que está mejorando su plataforma con un nuevo agente de IA que entiende mejor sus formatos y herramientas, lo que le permite crear mejores diseños de forma más eficiente. El agente, llamado Cora, usa la suite creativa de Canva para generar presentaciones, documentos, planillas, sitios web, publicaciones para redes sociales, videos y más, y permite ajustar el resultado con una instrucción o llevándolo uno mismo al editor de Canva.",
-        "Cora reemplaza al asistente de IA que Canva lanzó en abril como parte de su gran actualización AI 2.0. Poco después, la empresa pausó el despliegue de esa actualización por preocupaciones sobre el costo y la carga de los servidores. Tras meses de rehacer sus herramientas de IA, Canva lanza ahora Cora como un único agente que puede operar en toda la plataforma, en lugar de usar subagentes menos eficientes.",
-        "“[Cora] sabe cuál es tu marca, cómo son las imágenes en un diseño, qué son las plantillas, cómo se ven las animaciones, el audio, el video, los gráficos y las tipografías, y puede manipularlos todos directamente”, dijo Cameron Adams, cofundador y director de producto de Canva, durante una presentación a la prensa. “Esto significa que puede crear de todo, desde documentos y sitios web hasta presentaciones y pizarras, y mantener el diseño armonizado en todos ellos”. Además, a Canva le cuesta más de un 90 % menos operar Cora que el asistente de IA que lanzó en abril.",
-        "No hace falta empezar un diseño con Cora solo describiéndolo. Como señala Canva, el agente muestra plantillas relevantes mientras uno escribe, para elegir diseños que Cora puede tomar como referencia. Canva dice que compensa a los creadores cada vez que Cora usa sus plantillas en un diseño, a través de su “fondo para la creatividad humana”.",
-        "Cora también sigue mejor las instrucciones de varios pasos y puede trabajar en diseños en segundo plano mientras uno está lejos de la computadora. En ejemplos compartidos por Canva, la empresa muestra a Cora convirtiendo publicaciones de redes en una presentación de siete páginas y creando varios diseños a partir de una sola instrucción, entre ellos un póster, un post de LinkedIn, una planilla y un post de Instagram. Cora crea los diseños con elementos individuales, así que se pueden ajustar colores, tipografías y gráficos con el editor de Canva.",
-        "El lanzamiento de Cora llega pocas semanas después de que Canva anunciara Craft, su primer modelo de imágenes propio, y Brush, su modelo de visión y lenguaje. Cora se está habilitando para usuarios gratuitos y pagos en Estados Unidos, Canadá, el Reino Unido, Australia y Nueva Zelanda. Canva planea ampliar su disponibilidad con el tiempo."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-08T13:00:00-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "Canva",
-        "agentes de IA",
-        "diseño"
-      ],
-      "grupo": [
-        {
-          "fuente": "Creative Bloq",
-          "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year",
-          "publicada": "2026-12-08T18:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "6ba31eae9ec8",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "idioma_original": "en",
-      "titulo": "Google presenta Nano Banana 3, su generador de imágenes que se adapta a un estilo propio",
-      "resumen": [
-        "Google anunció el modelo de imágenes Nano Banana 3 junto con una nueva experiencia de generación de imágenes en la app Gemini.",
-        "Ahora se puede crear un “estilo personalizado” y hacer ajustes simples, como cambiar el color de un objeto con un código hex o el texto a una tipografía específica.",
-        "Google dice que el modelo mejora la consistencia entre turnos, la consistencia de los sujetos y la representación de texto."
-      ],
-      "texto": [
-        "Las mejoras del modelo de imágenes de Google ayudan a hacer ajustes simples sin un editor como Photoshop o Canva.",
-        "Google anunció hoy su nuevo modelo de imágenes Nano Banana 3 junto con una experiencia de generación de imágenes renovada en la app Gemini. Como parte de los cambios, ahora se puede crear un “estilo personalizado” para usar con las imágenes y hacer ajustes simples que a veces se harían en editores más potentes como Photoshop o Canva.",
-        "Un gran cambio de Nano Banana 3 es que el nuevo modelo permite editar objetos individuales: se puede cambiar el color de un objeto con un código hex o pasar un texto a una tipografía específica. También se pueden hacer fondos transparentes y adaptar las imágenes a distintas proporciones. Google dice además que Nano Banana 3 mejoró la consistencia en varios turnos, la consistencia de los sujetos y la representación de texto."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-08T12:00:00-05:00",
-      "minutos": 1,
-      "etiquetas": [
-        "Google",
-        "Gemini",
-        "imágenes con IA"
-      ],
-      "grupo": [
-        {
-          "fuente": "Hacker News (más de 200 puntos)",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "publicada": "2026-12-08T17:03:55+00:00"
-        },
-        {
-          "fuente": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-          "publicada": "2026-12-08T17:14:00+00:00"
-        }
-      ]
-    },
-    {
-      "id": "a2c35f269a2e",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "idioma_original": "en",
-      "titulo": "El Departamento de Justicia vincula a Megaspeed con el presunto contrabando de chips de Nvidia",
-      "resumen": [
-        "Una acusación ampliada sostiene que el ejecutivo chino Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con GPU de Nvidia y a coordinar su envío a China.",
-        "El caso se suma al proceso contra el cofundador de Super Micro, Yih-Shyan “Wally” Liaw, y otros acusados de violar las leyes de exportación.",
-        "Megaspeed, con sede en Singapur, está en el centro del reciente escándalo que involucró al CEO de Nvidia, Jensen Huang."
-      ],
-      "texto": [
-        "Los fiscales federales sostienen que Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con chips de Nvidia y coordinó su envío a China.",
-        "El Departamento de Justicia de Estados Unidos afirma que un ejecutivo tecnológico chino trabajó en nombre de Megaspeed para desviar a China los potentes chips de IA de Nvidia, según informaron antes Associated Press y The New York Times. La acusación ampliada, que se hizo pública hoy, se basa en un caso federal contra otras personas, entre ellas el cofundador de Super Micro Yih-Shyan “Wally” Liaw, acusadas de canalizar chips hacia China en violación de las leyes de exportación de Estados Unidos.",
-        "Los fiscales federales sostienen que Shuwei “Sam” Shao ayudó a Megaspeed a conseguir servidores con GPU de Nvidia mientras coordinaba su envío a China. Megaspeed es la empresa con sede en Singapur que está en el centro del reciente escándalo del CEO de Nvidia, Jensen Huang. Huang renunció como CEO el mes pasado tras informes sobre relaciones con empleadas de Nvidia y con Alice Huang, exejecutiva de Megaspeed sospechada de ser espía china. El directorio de Nvidia restituyó a Huang después de concluir que su regreso “no representa ningún riesgo para la seguridad nacional”.",
-        "La semana pasada, Huang fue citado ante el Congreso, donde los legisladores lo interrogaron sobre las acusaciones de contrabando de chips y sobre sus relaciones. Aunque Huang admitió que el contrabando de chips a China era una posibilidad, dijo: “Creo que Megaspeed no desvió chips a China”. Hoy, el NYT informó que ejecutivos de Megaspeed estuvieron en contacto con la principal agencia de espionaje de China.",
-        "El Departamento de Justicia afirma que Shao conspiró con Liaw y con el empleado de Super Micro Ruei-Tsang “Steven” Chang, acusados en marzo, para desviar chips de Nvidia a China. Ting-Wei “Willy” Sun, un contratista vinculado a Super Micro, también fue acusado en marzo y luego se declaró culpable.",
-        "“Según se sostiene en la acusación ampliada, Shuwei ‘Sam’ Shao trabajó en nombre de Megaspeed, junto al cofundador de un importante fabricante estadounidense de servidores y uno de sus gerentes de ventas, para conseguir y desviar enormes cantidades de tecnología estadounidense a China”, dijo en un comunicado Jamie McDonald, fiscal federal del Distrito Sur de Nueva York, y agregó que los acusados desviaron los chips a Megaspeed y a sus clientes en China, incluidos “algunos con vínculos con el ejército chino”."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-08T14:40:46-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "Nvidia",
-        "chips",
-        "China"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "fdeace86b777",
-      "tema": "tec",
-      "fuente": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "idioma_original": "en",
-      "titulo": "Por qué la nostalgia y la tecnología retro se volvieron masivas este año",
-      "resumen": [
-        "Aparatos de hace décadas, como reproductores de casetes, auriculares con cable y teléfonos básicos, atraen tanto a adultos como a jóvenes.",
-        "La nota cita datos como el crecimiento del mercado de teclados mecánicos y el salto del 148 % en ventas de teléfonos no inteligentes entre jóvenes de 18 a 24 años entre 2021 y 2024.",
-        "Los entrevistados lo explican como una búsqueda de tangibilidad, menos distracciones, privacidad y control frente a la presencia constante de la IA y la tecnología."
-      ],
-      "texto": [],
-      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/tamagochi.png?w=840",
-      "publicada": "2026-12-08T09:40:15+00:00",
-      "minutos": 14,
-      "etiquetas": [
-        "tecnología retro",
-        "nostalgia",
-        "consumo"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "7daa418e4137",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
-      "idioma_original": "es",
-      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
-      "resumen": [
-        "Un estudio en Proceedings of the Royal Society B concluye que la humanidad es el segundo motor más rápido de degradación de la biosfera en la historia del planeta.",
-        "Los investigadores compararon las grandes crisis del registro fósil con la actividad humana en riqueza de especies, de géneros, productividad biológica y biomasa total.",
-        "El impacto de Chicxulub sigue primero: según un estudio de 2023, detuvo la fotosíntesis global en dos semanas y tardó unos cuatro años en recuperarse."
-      ],
-      "texto": [
-        "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la Tierra, bloqueando la luz solar y deteniendo la fotosíntesis en todo el planeta, marcando el final del Cretácico y borrando del mapa a los dinosaurios y al 75% de las especies terrestres y marinas.",
-        "A partir de ahí. Desde entonces, la vida en la Tierra ha atravesado crisis climáticas, erupciones volcánicas masivas y glaciaciones, pero ningún fenómeno había vuelto a golpear la biosfera a una velocidad comparable. Hasta ahora.",
-        "En este momento, un estudio publicado en la revista Proceedings of the Royal Society B concluye que la humanidad se ha convertido en el segundo motor más rápido de degradación de la biosfera en toda la historia del planeta, únicamente por detrás del impacto de Chicxulub. Y la pregunta es aquí clara: ¿cómo están tan seguros de que somos tan destructivos?",
-        "Cómo se compara. Uno de los mayores retos de la paleontología y las ciencias de la Tierra consiste en poner en la misma balanza fenómenos que operan en escalas temporales radicalmente distintas. Y es que, mientras que los grandes trastornos ambientales del registro fósil se extienden durante decenas de miles o millones de años, la transformación industrial y agrícola de la humanidad se ha concentrado en apenas unos siglos.",
-        "Para poder salvar la brecha, los investigadores cogieron datos de geólogos y paleontólogos sobre las grandes crisis que ha atravesado la Tierra y midieron su impacto en cuatro variables. Estas han sido la riqueza de especies, de géneros diferentes, la productividad biológica y la biomasa total, que es el conjunto de organismos vivos.",
-        "Lo que vieron. Al traducir los indicadores modernos a tasas de cambio geológico, se vio que la actividad humana juega en otro lugar. En concreto, la transformación del territorio, la sobreexplotación de recursos y la alteración de ciclos biogeoquímicos están reduciendo la biomasa, simplificando los ecosistemas y acelerando la pérdida de biodiversidad a un ritmo que supera a las grandes crisis volcánicas.",
-        "Para que nos hagamos una idea de dónde estamos, el informe Planetary Health Check 2025 apunta a que la Tierra ha cruzado la zona segura en siete de los nueve procesos que regulan su estabilidad: cambio climático, integridad de la biosfera, cambio en el uso del suelo, modificación del agua dulce, flujos biogeoquímicos, nuevas entidades químicas y plásticos, y la acidificación de los océanos, que superó su umbral crítico en 2025.",
-        "No somos peor que un asteroide. Que la humanidad ocupe el segundo puesto en esta clasificación histórica no significa que el impacto actual sea equivalente al de Chicxulub, puesto que la diferencia entre ambos sigue siendo abismal en términos de brusquedad física.",
-        "Tal como demostró un estudio publicado en Nature Geoscience en 2023, el choque del asteroide levantó enormes cantidades de polvo fino de silicatos que permanecieron suspendidos en la atmósfera durante años. Según sus simulaciones paleoclimáticas, la fotosíntesis global se detuvo por completo en apenas dos semanas tras el impacto, no volvió a reactivarse hasta pasados 620 días y tardó alrededor de cuatro años en recuperar sus niveles previos. Esto explica por qué sigue en el primer puesto de catástrofes, y no la mano humana."
-      ],
-      "imagen": "https://i.blogs.es/cf6a60/tierraa/1024_2000.jpeg",
-      "publicada": "2026-12-08T19:00:20+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "biodiversidad",
-        "ciencia",
-        "medio ambiente"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "967e8c59023c",
-      "tema": "dis",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/2016-suecia-traslado-toda-ciudad-lugar-cerrar-su-mina-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-distancia",
-      "idioma_original": "es",
-      "titulo": "Kiruna, la ciudad sueca que se mudó tres kilómetros para no cerrar su mina",
-      "resumen": [
-        "En 2004, la minera LKAB advirtió que profundizar la mina de hierro de Kiruna agrietaría el terreno bajo la ciudad, de unos 18.000 habitantes.",
-        "Desde 2006 se trasladaron o reconstruyeron viviendas, hoteles y edificios, incluida una iglesia de madera de 672 toneladas movida intacta en 2025.",
-        "LKAB ya gastó unos 3.260 millones de euros y la ciudad aprovechó para rediseñarse, aunque el proyecto preocupa al pueblo sami por sus rutas de renos."
-      ],
-      "texto": [
-        "Cuando una explotación minera empieza a resquebrajar los cimientos de tu barrio, las opciones de futuro se reducen drásticamente a irte rápido de ahí o ver cómo el suelo cede bajo tus pies. Algo parecido debió ocurrir con la llegada del siglo XXI a Kiruna, una de las ciudades más al norte de Suecia, donde sus cerca de 18.000 habitantes llevan años protagonizando una mudanza urbana prácticamente sin precedentes en Europa.",
-        "Corría el año 2004 cuando desde Luossavaara-Kiirunavaara AB (LKAB), la empresa encargada de operar el que está considerado hoy el yacimiento subterráneo de hierro más grande y moderno del mundo, advirtió de que profundizar las excavaciones provocaría grietas y deformaciones en el terreno bajo los edificios. Había que parar de cavar, pero, al mismo tiempo, Kiruna necesitaba su mina, era su principal fuente de ingresos y le daba empleo a 1.000 personas, por lo que movieron la ciudad tres kilómetros.",
-        "Hasta se llevaron una iglesia en las maletas. El traslado obligó a reubicar miles de viviendas (aunque muchas se derruyeron y volvieron a construir sin más), hoteles y edificios públicos y privados como un centro comercial para permitir que la explotación minera continuara sin poner en riesgo la ciudad. Entre las construcciones desplazadas destacó un templo de 672 toneladas, que fue elevado en 2025 sobre vigas y transportado intacta en un convoy durante varios kilómetros hasta llegar a su nueva ubicación.",
-        "Una operación de miles de millones de euros. Para que os hagáis una idea, se estima que solo el traslado de su emblemática iglesia de madera costó más de 500 millones de coronas suecas (unos 44 millones de euros). Y eso no deja de ser un pequeño capítulo dentro de un proyecto colosar: a fecha de 2025, LKAB ya había desembolsado alrededor de 37.100 millones de coronas suecas (3.260 millones de euros) en la transformación urbana iniciada en 2006 y mantenía otros 32.422 millones de coronas suecas provisionados (en torno a 2.850 millones de euros) para el futuro.",
-        "Y, pese a todo, les sale a cuentas. Por muchos ceros que veas aquí, a LKAB le compensaba asumir una factura tan descomunal. Y es que gracias a esta operación, la compañía puede seguir extrayendo mineral de hierro para así mantener una industria estratégica para el país y generar grandes ingresos en Suecia. Además, el valor de Kiruna va más allá del hierro: se estima la existencia de 2,2 millones de toneladas de óxidos de tierras raras, un recurso codiciado y estratégico para la Unión Europea.",
-        "En Kiruna hicieron de este problema una oportunidad y aprovecharon para rediseñar la ciudad desde cero, con un plan urbanístico que apuesta por un centro urbano más compacto, nuevos espacios culturales, más zonas de encuentro y unas 3.000 viviendas adicionales. Todo ello con la naturaleza siempre cerca, de manera que nadie tenga que caminar más de tres manzanas para acceder a ella, y con el objetivo de diversificar la economía local para no depender exclusivamente de la minería.",
-        "Sin embargo, el proyecto tampoco ha estado exento de polémica y ha generado preocupación entre los sami, el pueblo indígena que habita tradicionalmente la región y cuyos pastores de renos ven amenazadas sus rutas migratorias y zonas de pastoreo por la expansión minera y urbanística, como se hacían eco en The Guardian hace tres años."
-      ],
-      "imagen": "https://i.blogs.es/0da3e9/en-2016-suecia-traslado-toda-una-ciudad-en-lugar-de-cerrar-su-mina.-literalmente-levanto-sus-edificios-para-colocarlos-a-tres-kilometros-de-distancia/1024_2000.jpeg",
-      "publicada": "2026-12-08T20:02:19+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "urbanismo",
-        "Suecia",
-        "minería"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "8d2ae22c554b",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-      "idioma_original": "en",
-      "titulo": "Estados Unidos afloja el bloqueo a la aprobación de proyectos eólicos en tierra",
-      "resumen": [
-        "El Departamento de Defensa, que debe evaluar si cada proyecto eólico interfiere con los radares, había dejado de participar en ese proceso al inicio del segundo mandato de Trump.",
-        "En los últimos meses empezaron a salir aprobaciones, aunque un tribunal ya había ordenado en agosto que el organismo cumpliera la ley.",
-        "Según la nota, el cambio parece deberse a una nueva ley de infraestructura que permite a los desarrolladores demandar al gobierno por el costo total si sus proyectos se bloquean sin motivo."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2204378076-1152x648.jpg",
-      "publicada": "2026-12-08T20:14:43+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "energía eólica",
-        "Estados Unidos",
-        "energías renovables"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "09e522f6756b",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "idioma_original": "en",
-      "titulo": "Microsoft desiste de migrar automáticamente a los usuarios de Outlook clásico en 2027",
-      "resumen": [
-        "Microsoft actualizó su documentación el 4 de diciembre: no migrará automáticamente a los usuarios al nuevo Outlook ni cambiará la configuración de las organizaciones.",
-        "Los administradores de TI podrán decidir si empiezan la migración, y los usuarios podrán optar por no hacerla.",
-        "Marzo de 2027 queda como fecha recomendada para iniciar una migración controlada por los administradores."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
-      "publicada": "2026-12-08T23:09:00+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "Microsoft",
-        "Outlook",
-        "Windows"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "09e001470bc9",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/08/house-of-hackney-worlds-first-uv-reactive-wallpaper/",
-      "idioma_original": "en",
-      "titulo": "House of Hackney presenta un papel tapiz que brilla con luz ultravioleta",
-      "resumen": [
-        "La marca británica de interiores lanzó Luciferin Wood, una colección de papeles tapiz con escenas de bosque que describe como “primicia mundial”.",
-        "Un tóner transparente aplicado en la impresión absorbe la luz ultravioleta y la emite como luz visible, así que el papel se ve normal de día y brilla de noche.",
-        "La marca recomienda usar lámparas de luz negra UV-A GU10 y dice que la resina del tóner incluye PET reciclado y no tiene solventes orgánicos."
-      ],
-      "texto": [
-        "La marca británica de interiores House of Hackney lanzó un papel tapiz decorativo cubierto con un tóner invisible que brilla intensamente cuando absorbe luz ultravioleta.",
-        "Descrita por el estudio como una “primicia mundial”, Luciferin Wood es una colección de papeles tapiz ilustrados con escenas de bosque, con árboles y plantas, en tres tonos llamados noir, earth y midnight.",
-        "House of Hackney desarrolló un tóner transparente que se aplica al papel durante la impresión y que absorbe la luz ultravioleta (UV) y la libera como luz visible.",
-        "El resultado es un papel tapiz que de día parece convencional, pero que de noche brilla de forma impactante y convierte las escenas de bosque en un “paraíso bioluminiscente”. El estudio diseñó la colección para celebrar la interconexión de los árboles y llamar la atención sobre “una capa oculta del mundo natural”.",
-        "El tóner se fabrica como una película seca de poliéster en lugar de una tinta líquida, mezclada con un abrillantador óptico común en lugar de pigmento, para darle al papel su fluorescencia bajo luz UV.",
-        "House of Hackney le dijo a Dezeen que la resina del tóner incluye tereftalato de polietileno (PET) reciclado y no contiene solventes orgánicos.",
-        "“Según nuestra revisión de materiales, creemos que esta es una de las tecnologías de impresión digital más responsables con el medio ambiente disponibles hoy”, dijo la marca.",
-        "House of Hackney recomendó lámparas de luz negra UV-A GU10 como la iluminación más adecuada para acompañar el papel tapiz.",
-        "Los diseñadores suelen aprovechar la luz UV para generar conversación.",
-        "A principios de este año, la agencia creativa australiana TBWA\\Eleven y los diseñadores de efectos de criaturas Odd Studio tapizaron un auto con una piel similar a la humana que se enrojece al sol, para concientizar sobre los peligros de la exposición a los rayos UV al manejar."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/uv-light-wallpaper-sq-1024x1024.jpg",
-      "publicada": "2026-12-08T10:45:00+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "interiorismo",
-        "materiales",
-        "luz ultravioleta"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "451cc708b219",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto/",
-      "idioma_original": "en",
-      "titulo": "Una casa minimalista en Japón pensada para abrirse al paisaje",
-      "resumen": [
-        "Shigeo Takizawa Architects diseñó una casa de una sola planta en una zona rural de Kitamoto, ubicada en diagonal para tener vistas en todas las direcciones.",
-        "Tiene puertas corredizas de vidrio bajo un alero profundo y un solárium de policarbonato que remite a los invernaderos de la zona.",
-        "Una pared central separa los espacios sociales abiertos de los dormitorios y depósitos, y los sociales pueden convertirse en un espacio tipo engawa."
-      ],
-      "texto": [
-        "Ventanas corredizas y un solárium de policarbonato permiten una conexión estrecha con el paisaje que rodea a esta casa de una sola planta en Japón, diseñada por el estudio local Shigeo Takizawa Architects.",
-        "Ubicada en un terreno rural de Kitamoto, la casa está rodeada por una mezcla de casas pequeñas y construcciones agrícolas separadas por árboles y parcelas de cultivo, con vistas a un valle cercano.",
-        "El estudio Shigeo Takizawa Architects, con sede en Tokio, ubicó la forma larga y angosta de la casa en diagonal para permitir vistas abiertas hacia todos los lados.",
-        "También agregó puertas corredizas de vidrio protegidas del sol por el alero profundo de un techo de madera y metal.",
-        "“La idea era traer a la vida cotidiana el paisaje propio de este lugar a través de espacios semiexteriores como el engawa, los espacios bajo los aleros y el doma exterior”, le dijo a Dezeen el arquitecto principal, Shigeo Takizawa.",
-        "“Con los aleros bajos, como acurrucada contra la tierra, la casa conserva algo del carácter de las viviendas semienterradas del período Kofun cuyos restos se excavaron en el terreno”.",
-        "“A medida que las vistas cambiantes del paisaje se despliegan en varias direcciones, el interior gana una sensación de profundidad y amplitud”, agregó.",
-        "La Casa en Kitamoto se construyó con una estructura de madera basada en una retícula tradicional de 1,5 ken (unos 2,73 metros), que quedó a la vista en el interior y se completó con placas de fibrocemento por dentro y por fuera.",
-        "En el extremo sur de la casa, un solárium envuelto en policarbonato se diseñó como un guiño a los invernaderos agrícolas de la zona y da a una pequeña huerta.",
-        "Este solárium funciona como amortiguador de un doma (piso de tierra) semiexterior, que se extiende a través de puertas corredizas hacia la entrada y el área de guardado de la casa.",
-        "Adentro, una pared recorre el centro de la casa y separa una fila abierta de espacios sociales al oeste de los dormitorios, depósitos y espacios de servicio, más compartimentados, al este.",
-        "Puertas corredizas conectan estos espacios entre sí, mientras que unas escaleras llevan a pequeños altillos ubicados bajo el techo inclinado.",
-        "A ambos lados de la casa, puertas corredizas de vidrio se abren hacia el paisaje.",
-        "En su base tienen asientos de madera empotrados y se cubren con cortinas, lo que permite convertir las áreas sociales en un espacio al estilo engawa.",
-        "“Una mitad del ancho del edificio forma un espacio continuo, como un engawa ampliado, con una línea de visión que va desde la huerta al sur, a través del comedor y el living, hasta el bosque mixto al norte”, le dijo Takizawa a Dezeen.",
-        "“A lo largo de la casa, la repetición de muros exteriores y aberturas que se corresponden en los lados este y oeste crea un ritmo, mientras que las visuales también se extienden a lo largo del eje corto”, agregó.",
-        "En otro lugar de Japón, Kraft Architects diseñó una forma igual de mínima para An Unfinished House, en la ciudad de Isesaki: una estructura de madera de una sola planta revestida con chapas de metal corrugado."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg",
-      "publicada": "2026-12-08T11:30:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "arquitectura",
-        "Japón",
-        "vivienda"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "6f927eff359c",
-      "tema": "neg",
-      "fuente": "Knowledge at Wharton",
-      "url": "https://knowledge.wharton.upenn.edu/article/students-lose-motivation-when-teachers-use-ai/",
-      "idioma_original": "en",
-      "titulo": "Los alumnos pierden motivación cuando sus docentes usan IA",
-      "resumen": [
-        "Un estudio de Wharton en 14 escuelas de Turquía, con 2.816 alumnos y 193 docentes, encontró que cuando los docentes preparan clases con IA sus alumnos pierden motivación y algo de confianza.",
-        "En promedio no bajó el rendimiento académico, pero sí cayó mucho en los alumnos de docentes con bajo desempeño, sin efecto en los de alto desempeño.",
-        "Los autores no dicen que la IA sea buena o mala para enseñar: concluyen que puede perjudicar a quien no la usa bien y ayudar a quien sí."
-      ],
-      "texto": [
-        "Los alumnos de secundaria cuyos docentes usan IA para preparar material didáctico están menos motivados y tienen menos confianza en clase, según un estudio de Wharton.",
-        "Los docentes pueden sentirse tentados a usar inteligencia artificial para aliviar su gran carga de trabajo, pero una nueva investigación de Wharton sugiere que lo hagan con cautela.",
-        "Un estudio a gran escala en escuelas secundarias de Turquía encontró que, cuando los docentes usaron herramientas de IA personalizadas para preparar programas, clases y ejercicios, sus alumnos perdieron confianza y motivación. Los alumnos de las clases asistidas por IA las calificaron como menos interesantes, menos disfrutables y menos importantes que los alumnos cuyos docentes no usaron IA.",
-        "En el trabajo, titulado “La IA generativa puede perjudicar la enseñanza”, los autores concluyen que los docentes pueden perder su estilo propio cuando dependen demasiado de la IA, que tiende a dar resultados genéricos. Y su voz propia es vital en el aula.",
-        "“Enseñar no es solo transmitir información. Vimos en la literatura que los alumnos necesitan una conexión personal con sus docentes para que aparezcan los avances en el aprendizaje. Si a los alumnos no les cae bien su docente, sobre todo en la escuela primaria y secundaria, es realmente difícil lograr que escuchen”, dijo Alp Sungu, profesor de operaciones, información y decisiones.",
-        "Sungu hizo la investigación junto con Angela Duckworth, profesora del mismo departamento y codirectora académica de la iniciativa Behavior Change for Good, y Benjamin Lira, investigador posdoctoral de Wharton. Los autores dijeron que querían estudiar el efecto de la IA en los docentes porque la mayor parte de la investigación existente se centra en el uso que hacen los alumnos. También querían entender si la rápida adopción de la IA en la educación está dando los mismos beneficios de productividad que se promocionan en otras profesiones.",
-        "“En la mayoría de los mercados, la gente usa la IA para trabajar más rápido y de forma más eficiente, pero también puede usarla como muleta. La docencia está entre las profesiones donde la calidad importa más que la eficiencia”, dijo Sungu.",
-        "El estudio, de un año de duración, abarcó a 2.816 alumnos y 193 docentes de 11 materias en 14 escuelas. Los investigadores los dividieron en dos grupos. Los docentes del grupo de control no recibieron asistencia de IA. Los del grupo experimental recibieron acceso y capacitación para usar un chatbot basado en GPT cargado con una base de recursos provista por el Ministerio de Educación de Turquía.",
-        "Los resultados mostraron que la herramienta de IA para docentes redujo significativamente la motivación de los alumnos y redujo levemente su confianza. Y en los docentes que más usaron la IA, las caídas fueron mayores.",
-        "En promedio, la IA no bajó el rendimiento académico, pero los resultados tuvieron matices: redujo mucho tanto el rendimiento como la confianza de los alumnos de docentes con bajo desempeño. No tuvo impacto en los docentes de alto desempeño.",
-        "Sungu dijo que los resultados indican que los docentes de menor desempeño pueden estar apoyándose demasiado en la IA para complementar sus habilidades, o la falta de ellas.",
-        "“Todo se reduce a cómo se usa. Los docentes que no tienen la experiencia o la capacidad para aprovechar bien la IA pueden perder su voz en el aula”, dijo. “Esto no significa que la IA sea mala para la enseñanza. Significa que hay posibles desventajas y consecuencias para los docentes con menos habilidades técnicas o pedagógicas”.",
-        "Los investigadores también midieron la percepción sobre la IA preguntando a los docentes del grupo experimental lo mismo antes y después de un semestre de uso del chatbot: ¿qué impacto general cree que tienen las herramientas de IA en los resultados de aprendizaje de los alumnos?",
-        "Los docentes que más usaban la IA antes del experimento se volvieron más pesimistas sobre ella, mientras que los que la usaban menos se volvieron más optimistas. Los investigadores dijeron que una explicación es que la familiaridad genera desprecio: los docentes que quizás estaban maravillados con el potencial de la IA conocieron rápidamente sus limitaciones cuanto más la usaron.",
-        "Sungu dijo que el estudio no debe interpretarse como que la asistencia de IA para la docencia es buena o mala. Pero hay lecciones para quienes diseñan políticas. Los efectos en la dirección observada, como que la adopción de la IA redujera la motivación intrínseca de los alumnos, y las diferencias entre docentes de menor y mayor desempeño son dignos de atención. Los distritos escolares de todo el país discuten cómo deberían usar la IA los docentes en su trabajo, y los beneficios o perjuicios podrían depender de las habilidades de cada docente.",
-        "“Los efectos que se compensan en el aprendizaje que vimos en las escuelas estudiadas son muy importantes porque son a la vez una advertencia y una oportunidad. La lección no es que la IA sea neutral. Es que la IA puede perjudicar la enseñanza de quienes no la usan bien y ayudar a quienes sí”, dijo.",
-        "Sungu dijo que encuentra un resultado positivo dentro de los resultados estadísticos negativos: la IA puede mejorar la educación si está hecha a medida, bien estructurada y se implementa con cuidado. Los patrones podrían parecerse a los de las aplicaciones para alumnos. En un estudio anterior, Sungu y sus coautores mostraron que dar acceso irrestricto a la IA a alumnos de secundaria podía perjudicar su aprendizaje. Sin embargo, en un estudio posterior, encontró que un tutor de IA bien estructurado también podía dar varios beneficios.",
-        "“Si hay un mensaje acá, es que usar versiones comerciales estándar de estas herramientas, en su forma actual, puede no ser el mejor enfoque ni para alumnos ni para docentes, porque no fueron diseñadas para eso. Como con cualquier otra innovación que se aplica a gran escala, sea un medicamento o una tecnología, es esencial investigar, diseñar y probar con cuidado antes de que llegue a todos”, dijo."
-      ],
-      "imagen": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/12.9.26-alp-sungu-generative-AI-harms-teaching-GettyImages-1461110091.jpg",
-      "publicada": "2026-12-08T17:00:39+00:00",
-      "minutos": 5,
-      "etiquetas": [
-        "educación",
-        "IA",
-        "docentes"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "e56ab598b833",
-      "tema": "neg",
-      "fuente": "Knowledge at Wharton",
-      "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
-      "idioma_original": "en",
-      "titulo": "Qué revelan los datos de un prestamista indio de vehículos eléctricos sobre cómo escalar las microfinanzas",
-      "resumen": [
-        "Un trabajo de Wharton y otras universidades analizó más de 7.300 préstamos para vehículos eléctricos otorgados en India entre 2022 y 2025.",
-        "Propone una política de “doble prioridad” que asigna un puntaje a cada deudor para decidir cuándo recuperar el vehículo y cuándo darle más tiempo para pagar.",
-        "Con supuestos muy conservadores mejoró el flujo de fondos un 1,5 %, y las simulaciones sugieren una mejora promedio del 15 %."
-      ],
-      "texto": [],
-      "imagen": "https://knowledge.wharton.upenn.edu/wp-content/uploads/2026/12/12.9.26-neha-sharma-expanding-EV-access-India-rickshaw-GettyImages-2259845728.jpg",
-      "publicada": "2026-12-07T21:31:33+00:00",
-      "minutos": 7,
-      "etiquetas": [
-        "microfinanzas",
-        "datos",
-        "India"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "b1bc6dd3f106",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos",
-      "idioma_original": "es",
-      "titulo": "Los precios dinámicos llegan a los cines de Estados Unidos: ver 'Vengadores Doomsday' y 'Dune 3' costará más",
-      "resumen": [
-        "Según un análisis de Bloomberg, las entradas normales para 'Vengadores Doomsday' y 'Dune 3' cuestan en promedio un dólar más que las del resto de la cartelera.",
-        "La entrada media de adulto ronda los 14,70 dólares para la película de Marvel y los 13,54 para 'Dune 3'; en salas premium supera los 19 y 20 dólares.",
-        "El autor cree que la práctica se extenderá a otros países y recuerda que Cinesa probó en España precios según la ubicación de la butaca, con mala recepción."
-      ],
-      "texto": [
-        "Una cosa a la que nos hemos acostumbrado los espectadores es a pagar lo mismo por ver las películas en la gran pantalla. Bueno, siempre que sea en las mismas condiciones, pues hay casos especiales como las salas IMAX en las que el precio cambia. Sin embargo, en una sala convencional daba igual a cuál entrases en ese momento porque ibas a pagar lo mismo. Esos días puede que hayan llegado a su fin.",
-        "Esa es la conclusión a la que llegamos con el estudio que ha publicado Bloomberg sobre la estrategia que están llevando a cabo los cines de Estados Unidos y que lleva a las entradas normales para ver 'Vengadores Doomsday' y 'Dune 3' tienen un coste de un dólar adicional de media al del resto de películas en cartelera, pero la cosa no se acaba ahí.",
-        "Desde Regal Entertainment Group, la segunda cadena de cines más grande del mundo, no han querido pronunciarse sobre este movimiento que ha detectado la empresa de medición de audiencias EntTelligence. De hecho. Steve Buck, director de estrategia de esa compañía, asegura que el funcionamiento en taquilla de ambas películas \"servirá de referencia durante muchos años\" para este tipo de estrategias.",
-        "Eso sí, incluso entre 'Vengadores Doomsday' y 'Dune 3' hay diferencias, pues el precio medio de una entrada normal para adultos para la película de Marvel se dispara hasta los 14 dólares con 70 centavos, mientras que para el final de la épica trilogía de ciencia ficción se queda en 13 dólares con 54 centavos.",
-        "Donde la cosa cambia es en las salas premium, puese 'Dune 3' tiene la exclusividad de las pantallas IMAX, así que ahí el coste medio para un espectador adulto se dispara hasta 20 dólares con 46 centavos. En Marvel se tienen que conformar con su invento de Infinity Vision para dar más importancia a salas preexistentes, donde el precio medio se queda en 19 dólares con 24 centavos.",
-        "Dicho todo esto, lo realmente importante aquí es que tendría que darse un colapso totalmente inesperado por parte de ambas para que esta toma de contacto con los precios dinámicos en los cines se quede en una anécdota. Que ahora igual es solamente una prueba en Estados Unidos, pero no tengo la más mínima duda de que se acabará extendiendo a otros países.",
-        "Todo esto me recuerda a la queja reciente de Karra Elejalde sobre que no tiene sentido que valgan lo mismo las entradas para todas las películas. Y no creo que vaya mal encaminado, pero el problema es que dudo que esto sirva para rebajar precio ninguno y que todo se quedará en simplemente elevar el coste en casos puntuales de películas que quiera ver todo el mundo. Una estrategia para seguir ganando lo mismo o más, importando poco que baje el número global de espectadores.",
-        "No nos olvidemos de que Cinesa ya intentó un movimiento similar en España, pero con la particularidad de que el precio dependía de la ubicación de tu butaca en la sala y no de la película que fueras a ver. El recibimiento de la medida fue rotundamente negativo."
-      ],
-      "imagen": "https://i.blogs.es/c436e4/avengers-doomsday-dune-3-taquilla-culturageek.co/1024_2000.jpeg",
-      "publicada": "2026-12-08T20:29:25+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "cines",
-        "precios",
-        "taquilla"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "64dd6ba4965b",
-      "tema": "cine",
-      "fuente": "IndieWire",
-      "url": "https://www.indiewire.com/awards/results/2027-pga-awards-documentary-motion-picture-nominees-1235234279/",
-      "idioma_original": "en",
-      "titulo": "El Sindicato de Productores anuncia sus nominados a mejor documental",
-      "resumen": [
-        "La PGA es el primer gran sindicato en anunciar sus nominados a documental para su 38.ª entrega de premios, el 27 de febrero de 2027.",
-        "Entre los nominados están 'You Can See Everything', 'Everest', 'Musk', 'The AI Doc', 'American Doctor', 'Closure' y 'Nuisance Bear'.",
-        "También se anunciaron los finalistas del Premio a la Innovación, cuyo ganador se conocerá el 25 de febrero de 2027."
-      ],
-      "texto": [
-        "El Sindicato de Productores de Estados Unidos (PGA) es el primer gran sindicato en anunciar sus nominados de 2027 a película documental para la 38.ª edición de los Producers Guild Awards, que se hará el sábado 27 de febrero de 2027 en el Fairmont Century Plaza.",
-        "Entre los candidatos que pasan a la ronda final de votación está 'You Can See Everything', de Nathan Fielder y Lance Oppenheim, que hace poco arrasó en los Critics Choice Documentary Awards. Por su parte, los IDA Documentary Awards, que se entregaron el 4 de diciembre, tuvieron como gran ganadora a 'Concrete Land', una película que la PGA no reconoció este año. Sin embargo, 'American Doctor', otra gran ganadora de los IDA, sí quedó seleccionada acá.",
-        "El sindicato también anunció los finalistas del Premio PGA a la Innovación, cuyo ganador se dará a conocer en una recepción previa a la ceremonia en Los Ángeles el jueves 25 de febrero de 2027.",
-        "Según la PGA, estas categorías reconocen producciones que demuestran un logro excepcional en el cine documental y avances significativos en la aplicación de tecnologías emergentes.",
-        "En general, los Producers Guild Awards premian la excelencia en producciones de cine, televisión y medios emergentes, además de a los nombres más destacados de la industria que dan forma a la profesión de productor. Ya se había anunciado que Casey Bloys recibirá el Milestone Award. Se anunciarán más homenajeados.",
-        "Las películas nominadas ahora pasan por la verificación de elegibilidad de cada productor. Podían competir las producciones estrenadas entre el 1 de enero de 2026 y el 31 de diciembre de 2026.",
-        "Las productoras Mariska Hargitay y Trish Adlesic son las ganadoras más recientes del premio al mejor productor de película documental, por 'My Mom Jayne: A Film by Mariska Hargitay'.",
-        "Para el Premio a la Innovación podían competir las producciones estrenadas entre el 1 de octubre de 2025 y el 1 de octubre de 2026. El premio se entrega a la producción en su conjunto, no a productores individuales, por lo que estos no pasan por el proceso de elegibilidad de la PGA.",
-        "'The Wizard of Oz at Sphere', producida por Sphere Entertainment Co., ganó el Premio PGA a la Innovación 2026.",
-        "El Premio a la Innovación reconoce la originalidad, la inventiva y el impacto excepcionales al ampliar las convenciones del formato, el contenido, la interacción con el público, la técnica de producción y la distribución. La ampliación de la programación en torno a este premio subraya la misión del sindicato de reconocer y adoptar la innovación y las tecnologías emergentes que usan los productores.",
-        "Un jurado codirigido por Joanna Popper (CEO de Laurel Beach), Angela Russo-Otstot (presidenta y directora creativa de AGBO) y Justin Wilkes (presidente de Imagine Entertainment) elegirá a los ganadores del Premio a la Innovación.",
-        "Por tercer año, los miembros de la PGA podrán conocer a todos los finalistas e interactuar con algunos de sus productores en la muestra de finalistas del Premio a la Innovación, que AGBO organizará en su campus del centro de Los Ángeles el 30 de enero de 2027. Cada finalista aparecerá además en la revista Produced By, y sus productores participarán en un panel virtual en enero.",
-        "Los nominados a programas de deportes, infantiles y de formato corto se anunciarán este viernes 11 de diciembre. Los nominados a película para cines, película animada, serie o especial de televisión y película para televisión o streaming se anunciarán el viernes 8 de enero de 2027."
-      ],
-      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/09/you-can-see.webp?w=650",
-      "publicada": "2026-12-08T18:00:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "premios",
-        "documentales",
-        "PGA"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "043d1e4e8a37",
-      "tema": "psi",
-      "fuente": "Psychology Today",
-      "url": "https://www.psychologytoday.com/us/blog/stop-worrying-start-living/202612/why-is-behavior-change-so-hard",
-      "idioma_original": "en",
-      "titulo": "Por qué cuesta tanto cambiar un comportamiento",
-      "resumen": [
-        "Una terapeuta cognitivo-conductual cuenta el caso de una paciente que sabe qué debería cambiar al buscar pareja, pero la ansiedad la lleva a revisar apps y buscar certezas.",
-        "Esos comportamientos se repiten porque alivian la incomodidad en el corto plazo, aunque no ayuden a largo plazo.",
-        "Según la autora, el cambio duradero requiere priorizar la conducta por encima de cómo uno se siente y dejar de que la incomodidad decida el próximo paso."
-      ],
-      "texto": [
-        "Linda (el nombre fue cambiado) quiere de verdad estar en pareja, pero le cuesta salir con gente. Contrató coaches de citas que le dieron muchos buenos consejos, pero le resulta difícil ponerlos en práctica.",
-        "Mientras otras personas pueden sentir entusiasmo, o simple neutralidad, ante la incertidumbre propia de las citas, a Linda le provoca casi pánico. Más frustrante todavía es saber que es muy capaz en otras áreas. Pero cree que no puede controlarse cuando se trata de revisar en exceso una app de citas, buscar confirmación sobre posibles candidatos, darle vueltas a las cosas cuando alguien no responde un mensaje e interrogar sutilmente a la gente porque necesita saber si le van a hacer perder el tiempo.",
-        "Es una pregunta con la que yo misma lidié y que escucho de mis pacientes todas las semanas: ¿por qué es tan difícil hacer los cambios que sabemos que nos ayudarían?",
-        "Muchos factores dificultan el cambio. Sin embargo, hay tres procesos distintos, comunes en las personas con trastornos de ansiedad, que suelen hacerlo más difícil.",
-        "Linda quiere el resultado (una pareja), pero el proceso para llegar a él (las citas online) está lleno de incertidumbre, imprevisibilidad, incomodidad y la posibilidad de salir lastimada. Cuando no está en plena incomodidad, Linda sabe exactamente qué quiere hacer distinto. Planea revisar la app con menos frecuencia, resistir el impulso de dirigir las conversaciones y darse tiempo para observar cómo se comporta la otra persona. Pero cuando aparece la ansiedad, sus prioridades cambian. En lugar de concentrarse en cómo quiere salir con gente, se concentra en aliviar su incomodidad.",
-        "La respuesta corta: porque funcionan… al menos a corto plazo. Pero acá es donde las soluciones de Linda se convierten en sus problemas. Lo que se pierde son oportunidades de descubrir que puede tolerar no saber, y resistir el impulso de revisar mientras sigue con su día sin tener que resolver su incomodidad: un enfoque que le daría la oportunidad de observar cómo se comporta alguien, conocerlo de verdad y después evaluar su interés.",
-        "Linda sabe que sus comportamientos no la ayudan a encontrar pareja. Pero en los momentos incómodos la ayudan a manejar su ansiedad. Aunque sepamos que un comportamiento puede no ayudarnos a largo plazo, en el momento, cuando las ganas de alivio son tan fuertes, puede ser muy difícil hacer lo que más nos conviene a largo plazo. Y cuando un comportamiento da alivio, aunque sea temporal, es probable que lo repitamos.",
-        "El cambio duradero requiere cambiar la relación con la incomodidad. Muchas veces nos concentramos en nuestros sentimientos y no en el cambio que queremos hacer. O hacemos que nuestras acciones dependan de un sentimiento. En cambio, conviene concentrarse en la conducta a pesar de cómo nos sentimos.",
-        "Si buscamos un cambio duradero, tenemos que hacer de nuestra conducta la mayor prioridad, no de cómo nos sentimos. Cómo nos sentimos es secundario; el sentimiento, por incómodo que sea, nos acompaña igual mientras hacemos la acción.",
-        "Linda está aprendiendo a sentirse ansiosa mientras sale con gente y, a medida que lo logra, sale con menos estrés. En lugar de dejar que la incomodidad dicte su conducta, está aprendiendo a permitir la incertidumbre para que el proceso se desarrolle de forma más natural.",
-        "Cambiar un comportamiento muchas veces significa estar dispuesto a sentirse incómodo. El objetivo no es que la incomodidad desaparezca. Es dejar de permitir que decida nuestro próximo paso."
-      ],
-      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/field_blog_entry_images/2026-12/shutterstock_2546975013__1_.jpg?itok=LTvg6tmY",
-      "publicada": "2026-12-08T13:15:10-05:00",
-      "minutos": 3,
-      "etiquetas": [
-        "ansiedad",
-        "hábitos",
-        "terapia"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "d46a7ba25526",
-      "tema": "psi",
-      "fuente": "Greater Good (Berkeley)",
-      "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-      "idioma_original": "en",
-      "titulo": "Cómo cultivar la autoestima y un apego “más o menos seguro”",
-      "resumen": [
-        "Es una entrevista con la psicóloga Marisa Franco sobre su libro Worth, acerca de la ciencia de la autoestima y el apego seguro.",
-        "Franco define la autoestima como tratar el mundo interno como algo que importa, y propone un método de tres pasos: sentir, sanar y hacer.",
-        "Sostiene que la meta no es ser siempre “seguro” en los vínculos sino “más o menos seguro”, reconociendo las partes ansiosas o evitativas de uno mismo."
-      ],
-      "texto": [],
-      "imagen": "https://ggsc.s3.us-west-2.amazonaws.com/assets/images/self-worth_and_secure_attachment_-_abcdef_-_0a21b39134b316e51cdc0dd96c5e6bca3c0093e9-fb_-_abcdef_-_94b15742ccdfc3b16fb1fe35872167fe8d42c35d.webp",
-      "publicada": "2026-12-07T16:18:00+00:00",
-      "minutos": 11,
-      "etiquetas": [
-        "autoestima",
-        "apego",
-        "vínculos"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "50cb39509cb3",
-      "tema": "neg",
-      "fuente": "Genbeta",
-      "url": "https://www.genbeta.com/nuevo/pequenas-salas-madrid-se-suman-a-quejas-vecinales-chorreo-macroeventos-baja-facturacion",
-      "idioma_original": "es",
-      "titulo": "Las salas pequeñas de Madrid se quejan de que los macroeventos les bajan la facturación",
-      "resumen": [
-        "Promotores de salas como Ochoymedio dicen que el público bajó porque los grandes conciertos, como las residencias de Bad Bunny y Shakira, se llevan el presupuesto para ocio musical.",
-        "Según Madrid En Vivo, en 2026 las salas de menos de 1.000 espectadores facturaron un 30 % menos que en el mismo período de 2025, aunque no sabe cuánto se debe a los macroeventos.",
-        "También señalan la suba de costos, la saturación del calendario y los conciertos gratuitos del Ayuntamiento y la Comunidad."
-      ],
-      "texto": [
-        "Bad Bunny ha sido uno de los artistas que ha tenido una residencia en Madrid. Diez conciertos en el Metropolitano de mayo a junio de 2026. Otro caso es Shakira. Esta cantante ha estado en Madrid hasta el pasado día 12 de octubre. Trece conciertos en el estadio que se montó en el interior de Macondo Park. Los problemas de movilidad y ruido de los “macroeventos” también están siendo denunciados por las asociaciones de vecinos., pero los que organizan conciertos en salas pequeñas también se quejan de los macroeventos.",
-        "“Se nota que baja la facturación”, comenta Belén Chanes Gálvez, socia de Ochoymedio. Esta empresa comenzó en el año 2000 en la conocida Sala Flamingo. Allí empezó como club y promotora de conciertos. Después pasó por el BUT y el Teatro Eslava. Tiene su sede en El Sol, aunque también organiza conciertos en otros sitios. El sector nocturno estaba hablando en 2023 de recuperación tras la pandemia. Desde luego, en 2022 ya se facturaba más que en 2019, como comentaba Vicente Pizcueta, portavoz de Noche Madrid. Sin embargo, Chanes afirma que el público ha bajado en los conciertos y en el club.",
-        "El director general de Madrid En Vivo, Javier Olmedo, habla de que en lo que iba de 2026 las salas de menos de 1.000 espectadores vieron cómo su facturación bajaba un 30 % respecto al mismo periodo de 2025. Olmedo aclara que no tiene datos sobre qué parte de la caída se debe a los macroeventos. Otro problema es que los precios de las entradas siguen en el mismo nivel medio, pero los costes de producción suben por efecto de la inflación. Los problemas son anteriores a 2026, añade Olmedo, y la saturación ha aumentado.",
-        "Belén Chanes habla de que el público tiene un presupuesto para el ocio musical. Cuando hay un concierto de un artista en el que se puede gastar mucho en una sola noche, entonces quedará menos presupuesto para otras salidas. Además, cuando un artista hace ocho o nueve fechas con invitados especiales, es más difícil para las salas con menos recursos. En 2025, la Organización de Consumidores y Usuarios (OCU) denunció los cargos en la venta de entradas de Bad Bunny, ya que había gastos extra sobre el precio anunciado.",
-        "Luis García Moráis, socio de Chanes en Ochoymedio, dice que las grandes compañías generan la mayor parte de los ingresos. También hay que hablar del calendario del Movistar Arena. Hay un puñado de fechas en estadios que puede ser algo que se tenga en cuenta, pero es más complicado cuando se trata de un recinto que tiene habitualmente conciertos y puede acoger a miles de personas.",
-        "También ha habido protestas de los vecinos del entorno del antiguo Palacio de los Deportes (barrio de Goya) por la sucesión de conciertos y los inconvenientes que generan. García Moráis opina que este es un problema que va más allá de la música. Afirma que el Ayuntamiento y la Comunidad están facilitando que haya grandes citas seguidas. Por ejemplo, cita la Fórmula 1, la visita del papa, las celebraciones de la Hispanidad y la liga estadounidense de fútbol americano (NFL).",
-        "Moráis opina que todo gira en torno a los grandes nombres. Olmedo afirma que las salas hacen gran parte de su propia promoción. Por ello, Madrid En Vivo tiene una agenda de música en directo que sirve de referencia para que el público pueda conocer a aquellos artistas que no están tan presentes en la prensa. Olmedo calcula que en Madrid se celebran unos 20.000 conciertos al año. El problema es que es muy difícil saber de los que no tienen detrás a un artista que puede llenar un pabellón.",
-        "Olmedo recuerda que siempre se sabe que agosto es un mes malo. Algunas aprovechaban para cerrar o hacer trabajos de mantenimiento. Sin embargo, en estos momentos hay un periodo de varios meses en el que coinciden días de fiesta de barrio, giras y conciertos en grandes recintos.",
-        "Además de todo esto, están los conciertos gratuitos que organizan el Ayuntamiento y la Comunidad de Madrid. García Moráis explica que algunos bolos salen adelante gracias a que se cobran 15 o 20 euros. Aunque el sector reciba ayudas públicas, es importante que haya un precio de entrada. Chanes opina que, en este contexto en el que hay conciertos gratis y grandes conciertos que mueven a miles de personas, es cada vez más difícil que puedan sacar adelante una noche de club o un evento de menor tamaño."
-      ],
-      "imagen": "https://i.blogs.es/54813d/concierto/1024_2000.jpeg",
-      "publicada": "2026-12-08T12:30:25+01:00",
-      "minutos": 4,
-      "etiquetas": [
-        "música en vivo",
-        "Madrid",
-        "conciertos"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "3e8683cfa85f",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/actores-y-actrices/harrison-ford-84-anos-cuando-me-muera-estare-retirado",
-      "idioma_original": "es",
-      "titulo": "Harrison Ford, a los 84 años: “Cuando me muera, estaré retirado”",
-      "resumen": [
-        "En una entrevista con E! News, Harrison Ford dejó claro que no piensa retirarse.",
-        "El actor, que recibió hace poco el Legendary Actor Award, también habló de qué significa que lo llamen “leyenda”.",
-        "Ya en 2023, al cumplir 81 años, había descartado la jubilación en una entrevista con CNN."
-      ],
-      "texto": [
-        "Llega un momento en la vida de cualquier estrella consagrada en el que tiene que enfrentarse, sí o sí, a la pregunta de marras: ¿Cuándo vas a retirarte? El icónico Harrison Ford, que sigue al pie del cañón a sus 84 años, ha vuelto a dejar claro en una entrevista con E! News que abandonar su oficio no entra entre sus planes y que cualquier tipo de adjetivo o etiqueta rimbombante no tiene demasiado sentido para él.",
-        "Durante la conversación, el intérprete, recientemente galardonado con el Legendary Actor Award, explicó qué significa que le cataloguen como \"leyenda\". Su razonamiento, teniendo en cuenta los precedentes y su peculiar carácter, no sorprende en absoluto.",
-        "Igualmente esperable fue su respuesta a la pregunta sobre su potencial jubilación, que zanjó con un contundente \"Cuando me muera, estaré retirado\". Una sentencia de lo más clara que Ford acompañó de una ristra de elogios a su oficio y una lista de razones que le hacen seguir acudiendo al set de rodaje —junto a un buen cheque, supongo—.",
-        "En 2023, cuando el bueno de Harrison cumplió 81 años ya se pronunció al respecto durante una entrevista con CNN en la que también descartó la idea de la jubilación del siguiente modo."
-      ],
-      "imagen": "https://i.blogs.es/5ae792/harrison-ford-lands-first-emmy-nomination-at-age-83---imdb/1024_2000.jpeg",
-      "publicada": "2026-12-08T16:00:25+01:00",
-      "minutos": 1,
-      "etiquetas": [
-        "Harrison Ford",
-        "actores"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "f308c92456de",
-      "tema": "neg",
-      "fuente": "McKinsey Insights",
-      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter",
-      "idioma_original": "en",
-      "titulo": "Donde se cruzan la IA física y la digital: conversación con Rob Painter, CEO de Trimble",
-      "resumen": [
-        "Es una entrevista de McKinsey con el CEO de Trimble.",
-        "Repasa cómo la empresa pasó de ser pionera del GPS a líder en tecnología para la construcción.",
-        "Habla de cómo la IA podría transformar la forma de diseñar y construir el mundo físico."
-      ],
-      "texto": [],
-      "imagen": "",
-      "publicada": "2026-12-09T00:33:32.582231+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "IA",
-        "construcción",
-        "liderazgo"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "a6f29c6d2484",
-      "tema": "cine",
-      "fuente": "IndieWire",
-      "url": "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
-      "idioma_original": "en",
-      "titulo": "Matt Reeves firma un acuerdo de varios años con Warner Bros.",
-      "resumen": [
-        "El director de The Batman firmó un acuerdo de primera opción por tres años con su productora 6th & Idaho, desde el 1 de enero de 2027.",
-        "Llega tras un año agitado: Skydance compró Warner Bros. y cambió la conducción de DC Studios.",
-        "The Batman Part II se estrena en febrero de 2028, y hay en desarrollo otros proyectos, como una nueva versión de THEM!."
-      ],
-      "texto": [
-        "Matt Reeves se queda en Warner Bros. El director de The Batman firmó, a través de su productora 6th & Idaho, un acuerdo de primera opción por varios años que lo mantendrá ligado al estudio bajo su nueva propiedad. Es un acuerdo por tres años, no se informaron los términos económicos y es independiente del acuerdo de televisión que Reeves y su socia productora Lynn Harris ya tienen con Warner Bros. Comienza el 1 de enero de 2027.",
-        "Después de dirigir The Batman, que recaudó más de 750 millones de dólares en todo el mundo para Warner Bros., Reeves tuvo un papel importante en la supervisión de otros derivados de DC. Produjo The Penguin para HBO y la reciente película Clayface antes de volver a dirigir The Batman Part II. Reeves finalmente tuvo que apartarse del rodaje por un asunto personal, y Steven Soderbergh completó la filmación principal.",
-        "El futuro de la franquicia de The Batman es incierto después de un año agitado en el que Skydance compró Warner Bros., que luego apartó a James Gunn y Peter Safran de la dirección de DC Studios, y que terminó dejando a Robert Pattinson, protagonista de The Batman, libre para quedarse con el papel de James Bond. Pero el nuevo acuerdo indica que los próximos proyectos de Reeves serán en Warner Bros., transcurran o no en Gotham.",
-        "Reeves y Harris están en preproducción de otro proyecto de DC Studios y Warner Bros. Pictures Animation llamado Dynamic Duo. También están en desarrollo para 6th & Idaho una nueva versión de la película de 1954 THEM!, que dirige Michael Giacchino, y una adaptación del artículo de The New York Times «A Daring Rescue Behind Enemy Lines».",
-        "«Estoy feliz de volver a casa, a Warner Bros. Tengo ganas de ampliar nuestra relación en todo el estudio y de construir más con esta nueva conducción», dijo Reeves en un comunicado. «Lynn y yo estamos entusiasmados de trabajar con Josh, Dana, Jesse, Jeremy y todo el equipo de Skydance para que este sea un período emocionante y productivo para 6th & Idaho. Tengo mucho respeto por Dana y Josh, y mucho agradecimiento por el apoyo que todos en Skydance me dieron en un momento difícil de mi vida personal. Y me entusiasma llevar The Batman Part II al público de todo el mundo en febrero de 2028.»",
-        "«Matt hace películas que importan al público de todo el mundo», agregó Jesse Ehrman, presidente de Warner Bros. Motion Picture Group. «Estamos felices de recibirlo de vuelta en Warner Bros. Pictures, junto con Lynn y todo el equipo de 6th & Idaho. De The Batman a Clayface, Matt, Lynn y el equipo de 6th & Idaho llevan al público películas audaces y distintivas, y esperamos este próximo capítulo juntos.»",
-        "Entre los otros grandes créditos de Reeves como director están Cloverfield y dos películas de El planeta de los simios. Reeves y 6th & Idaho están representados por CAA y Narrative."
-      ],
-      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/GettyImages-1393879904.jpg?w=650",
-      "publicada": "2026-12-09T00:19:36+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "industria",
-        "Warner Bros.",
-        "The Batman"
-      ],
-      "grupo": []
     }
   ]
 }
