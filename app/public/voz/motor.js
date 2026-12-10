@@ -1,8 +1,10 @@
 // Motor de voz natural de Nenúfar: Piper (código abierto, licencia MIT) corriendo dentro del navegador.
 // Se carga solo en la versión web y fuera del empaquetador de la app.
 //
-// - Las voces se bajan una vez desde Hugging Face (repositorio oficial de Piper, con una
-//   réplica de respaldo) y quedan guardadas en el teléfono (Cache Storage).
+// - Las voces se bajan una vez y quedan guardadas en el teléfono (Cache Storage).
+//   Primero se buscan en este mismo sitio (scripts/voces.mjs las copia al publicar,
+//   partidas en pedazos); si no están, desde Hugging Face (repositorio oficial de Piper
+//   y una réplica de respaldo).
 // - Todo lo demás vive en esta carpeta y se sirve desde el mismo sitio:
 //   piper_phonemize.js        de @mintplex-labs/piper-tts-web 1.0.5 (MIT)
 //   piper_phonemize.wasm/.data de @diffusionstudio/piper-wasm 1.0.0 (MIT; datos de espeak-ng, GPL-3.0)
@@ -106,6 +108,74 @@ async function guardar(cache, clave, buf) {
 }
 
 const urlsModelo = (id, ext = '') => ORIGENES.map((o) => `${o}/${VOCES[id].ruta}${ext}`);
+const LOCAL = AQUI + 'modelos/';
+
+// JSON de este sitio, o null si no está (el sitio devuelve la página de la app para lo que no existe)
+async function jsonLocal(url) {
+  try {
+    const r = await fetch(url, { cache: 'no-cache' });
+    if (!r.ok || (r.headers.get('Content-Type') || '').includes('html')) return null;
+    const buf = await r.arrayBuffer();
+    return { buf, datos: JSON.parse(new TextDecoder().decode(buf)) };
+  } catch {
+    return null;
+  }
+}
+
+// La voz copiada en este sitio, en partes. null si no está.
+async function modeloLocal(id, que, alProgreso) {
+  const indice = await jsonLocal(`${LOCAL}${id}.partes.json`);
+  if (!indice || !indice.datos.partes) return null;
+  const { partes, bytes } = indice.datos;
+  const todo = new Uint8Array(bytes);
+  let recibido = 0;
+  for (let i = 0; i < partes; i++) {
+    const res = await pedir(`${LOCAL}${id}.onnx.${i}`, que);
+    const lector = res.body.getReader();
+    for (;;) {
+      let paso;
+      try {
+        paso = await lector.read();
+      } catch (e) {
+        throw falla(que, 'se cortó la descarga');
+      }
+      if (paso.done) break;
+      if (recibido + paso.value.length > bytes) throw falla(que, 'llegó dañada');
+      todo.set(paso.value, recibido);
+      recibido += paso.value.length;
+      if (alProgreso) alProgreso(recibido / bytes);
+    }
+  }
+  if (recibido !== bytes) throw falla(que, 'llegó incompleta');
+  return todo.buffer;
+}
+
+// Busca primero lo guardado, después este sitio, después Hugging Face
+async function bajarVoz(id, que, alProgreso) {
+  const cache = await caches.open(CACHE);
+  const clave = claveModelo(id);
+  const guardada = await cache.match(clave);
+  if (guardada) return guardada.arrayBuffer();
+  const local = await modeloLocal(id, que, alProgreso);
+  if (local) {
+    await guardar(cache, clave, local);
+    return local;
+  }
+  return bajar(clave, urlsModelo(id), que, alProgreso);
+}
+
+async function bajarConfig(id, que) {
+  const cache = await caches.open(CACHE);
+  const clave = claveModelo(id) + '.json';
+  const guardada = await cache.match(clave);
+  if (guardada) return guardada.arrayBuffer();
+  const local = await jsonLocal(`${LOCAL}${id}.onnx.json`);
+  if (local) {
+    await guardar(cache, clave, local.buf);
+    return local.buf;
+  }
+  return bajar(clave, urlsModelo(id, '.json'), que);
+}
 
 export async function descargada(id) {
   try {
@@ -135,14 +205,14 @@ export function preparar(id, alProgreso) {
   const promesa = (async () => {
     const nombre = VOCES[id].nombre;
     // Primero lo chico: si algo falla, se sabe enseguida
-    const configBuf = await bajar(claveModelo(id) + '.json', urlsModelo(id, '.json'), `No encontré la voz ${nombre}`);
+    const configBuf = await bajarConfig(id, `No encontré la voz ${nombre}`);
     const [wasm, data] = await Promise.all([
       piperWasm || bajar(PIPER_WASM + '.wasm', PIPER_WASM + '.wasm', 'No se pudo bajar el lector de español'),
       piperData || bajar(PIPER_WASM + '.data', PIPER_WASM + '.data', 'No se pudo bajar el diccionario de español'),
     ]);
     piperWasm = wasm;
     piperData = data;
-    const modelo = await bajar(claveModelo(id), urlsModelo(id), `No se pudo bajar la voz ${nombre}`, alProgreso);
+    const modelo = await bajarVoz(id, `No se pudo bajar la voz ${nombre}`, alProgreso);
     let config;
     try {
       config = JSON.parse(new TextDecoder().decode(configBuf));

@@ -71,6 +71,8 @@ Configuración del proyecto en Cloudflare Pages:
 | Directorio de salida | `dist` |
 | Rutas de compilación (incluir) | `app/*` |
 
+Las voces naturales (Daniela y Claude, unos 63 MB cada una) se copian dentro del sitio al compilar: `scripts/voces.mjs` las baja de Hugging Face y las parte en pedazos de 20 MB (Cloudflare acepta hasta 25 MB por archivo). El teléfono las baja del propio sitio la primera vez y después quedan guardadas. Si la copia falla, la compilación sigue igual y la app las busca en Hugging Face como antes.
+
 Con esa última regla, las ediciones de noticias (que solo tocan `data/`) no vuelven a publicar el sitio: la app trae las notas sola desde GitHub. La edición de muestra que va dentro del sitio no lleva los textos completos, solo títulos y resúmenes, porque la dirección del sitio es pública (aunque no aparece en buscadores).
 
 **Voces naturales (Piper).** En la versión web, Ajustes ofrece voces de [Piper](https://github.com/rhasspy/piper) (código abierto, MIT): Daniela (Argentina) y Claude (México). El modelo (~63 MB) se baja una vez desde Hugging Face (repositorio oficial, con una réplica de respaldo) y queda en el teléfono; el audio se genera en el iPhone, frase por frase. El resto del motor se sirve desde el mismo sitio, en `public/voz/`: `onnxruntime-web` 1.18 (MIT) y el fonetizador de `piper-tts-web` / `piper-wasm` (MIT, con datos de espeak-ng, GPL-3.0). Si algo falla, la app dice qué archivo y por qué.
