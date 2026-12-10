@@ -1,6 +1,688 @@
 {
-  "generado": "2026-12-10T07:50:14+00:00",
+  "generado": "2026-12-10T16:50:42-03:00",
   "notas": [
+    {
+      "id": "f85277cb2d32",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "idioma_original": "en",
+      "titulo": "Noah Feldman, el profesor que diseñó la inusual estructura corporativa de Anthropic",
+      "resumen": [
+        "Noah Feldman, profesor de Derecho en Harvard, ayudó a diseñar la estructura de gobierno de Anthropic.",
+        "Un fideicomiso sin acciones en la empresa elige a la mayoría del directorio para poder frenar decisiones peligrosas.",
+        "Feldman lo compara con los casos de OpenAI y NVIDIA y admite que se trata de un experimento."
+      ],
+      "texto": [
+        "En una entrevista del pódcast Decoder, de The Verge, Nilay Patel conversa con Noah Feldman, profesor de Derecho en Harvard que ayudó a diseñar la estructura corporativa de Anthropic. Esa estructura incluye un Fideicomiso de Beneficio a Largo Plazo (LTBT) que puede nombrar y remover a la mayoría del directorio, una única acción en manos de los siete fundadores a través de una LLC y un mecanismo de seguridad que permite a los empleados anular todo el sistema con un voto mayoritario. Todo fue pensado para que la misión de seguridad de la empresa no quedara absorbida por el afán de lucro, y ahora que Anthropic cotiza en bolsa se verá si resiste la presión.",
+        "Feldman viene del diseño constitucional: asesoró en las constituciones de Irak y Túnez. Hace unos diez años, durante un paseo en bicicleta en Silicon Valley, se le ocurrió que Facebook necesitaba algo parecido a una Corte Suprema para sus decisiones más difíciles sobre contenido, y así nació su Consejo de Supervisión. Su idea es llevar al mundo corporativo las preguntas sobre legitimidad pública que se hacen las constituciones: quién tiene el poder y qué le impide abusar de él.",
+        "Según Feldman, a la mayoría de las empresas no le interesan estos diseños, porque su objetivo es ganar dinero. Hace falta otra motivación: en Facebook fue la escala de su influencia; en Anthropic, la idea de que la IA puede hacer cosas muy buenas pero también muy malas, lo que vuelve la responsabilidad pública más importante que la ganancia.",
+        "Explica que los fundadores de Anthropic dejaron OpenAI porque veían que se movía hacia el lucro, en parte porque el cómputo que necesitan estos laboratorios es carísimo y obliga a salir a buscar capital. La idea central fue darle el poder de \"romper el vidrio\" y frenar todo a personas sin interés financiero en la empresa, porque quien tiene mucho dinero para ganar tiende a subestimar la probabilidad de un desastre.",
+        "El fideicomiso tiene cinco miembros, que no pueden tener acciones de Anthropic, y elige a cuatro de los siete integrantes del directorio. Esos directores responden al fideicomiso y, si detectan que la empresa está por tomar una decisión desastrosa, pueden usar su mayoría para despedir a la gerencia. Para evitar que los propios miembros del fideicomiso busquen ganancias, se eligen personas reconocidas en sus campos, cuyo incentivo es cuidar su prestigio.",
+        "Patel plantea el caso reciente de NVIDIA: Jensen Huang renunció como CEO, el directorio recibió un llamado del presidente de Estados Unidos y lo restituyó. Feldman sostiene que esos directores probablemente pensaron en el precio de sus acciones, y que en Anthropic la mayoría del directorio no tendría ese incentivo financiero y, como sociedad de beneficio público de Delaware, debería servir a los intereses de largo plazo de la humanidad.",
+        "Sobre OpenAI, donde el directorio de la organización sin fines de lucro despidió a Sam Altman y luego tuvo que dar marcha atrás, Feldman dice que ese directorio estaba por encima de la empresa con fines de lucro y lejos de lo que pasaba adentro. Cuando casi todos los empleados amenazaron con irse con Altman, el directorio se vio superado.",
+        "En Anthropic, en cambio, los directores elegidos por el fideicomiso comparten la mesa con otros que representan a los accionistas y están más cerca de la vida de la empresa. Feldman aclara que nada garantiza que no ocurra algo similar, pero cree que la legitimidad del proceso sería muy distinta y que el fideicomiso tendría que explicar públicamente sus razones.",
+        "Feldman reconoce que tanto el Consejo de Supervisión de Facebook como el fideicomiso de Anthropic son experimentos, y que es bueno que haya escepticismo público sobre si funcionarán en la práctica."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-10T10:00:00-05:00",
+      "minutos": 23,
+      "etiquetas": [
+        "Anthropic",
+        "IA",
+        "gobierno corporativo"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "Anthropic fideicomiso beneficio largo plazo gobierno"
+    },
+    {
+      "id": "986614317a63",
+      "tema": "tec",
+      "fuente": "Hipertextual",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+      "idioma_original": "es",
+      "titulo": "Gemini para el hogar podrá recordar datos de la casa y ayudar a encontrar objetos",
+      "resumen": [
+        "Google Home sumará la función Saved Info, que permite a Gemini recordar detalles de la casa y de la familia.",
+        "Con las cámaras conectadas, la IA podrá ayudar a ubicar objetos, personas o mascotas dentro del hogar.",
+        "Llega primero a Estados Unidos para suscriptores de Home Premium, sin fecha para América Latina."
+      ],
+      "texto": [
+        "Google sigue añadiendo funciones de IA en todas sus aplicaciones y servicios y la más reciente tiene que ver con el hogar conectado. Gemini for Home recibirá una función que te ayudará a recordar información personal y localizar objetos o personas dentro de la casa. Si olvidas con frecuencia las cosas o no recuerdas dónde dejaste las llaves, podrás preguntarle a la IA para que te indique en dónde están.",
+        "De acuerdo con Android Police, Google Home lanzará una actualización que integra nuevas funciones para los suscriptores de Home Premium. Entre ellas se encuentra una llamada Saved Info (o información guardada), la cual permite a Gemini recordar detalles específicos de la casa y de los miembros de la familia. Con esta función, los usuarios pueden decirle a la IA las cosas que consideran importantes para que se guarden en la memoria.",
+        "Si usas Gemini, esta implementación sería parecida a cuando guardamos un dato o instrucción con la palabra \"Recuerda\". La diferencia con Google Home es que la IA aprovechará otros dispositivos para recuperar la información. Por ejemplo, si le pides que recuerde el nombre de tu mascota y quieres saber más tarde en dónde está, basta con dictar la instrucción para que la encuentre usando las cámaras que tienes configuradas en tu sistema.",
+        "Gemini aprovechará el contexto de los datos guardados para responder a consultas de forma más natural. La actualización también simplificará algunas tareas de configuración, como modificar las aplicaciones multimedia preferidas o las unidades de temperatura a través de comandos de voz. El usuario no tendrá que entrar manualmente a la aplicación de Google Home, ya que la IA se encargará de realizar los ajustes.",
+        "La nueva función Saved Info debutará en Estados Unidos para los usuarios de Google Home Premium, aunque las búsquedas personalizadas a través de la cámara requerirán una suscripción a Premium Advanced. Por el momento no existen detalles sobre su despliegue en España, México y el resto de América Latina, aunque es probable que no tarden mucho en llegar.",
+        "Además de Gemini, la actualización de diciembre de Google Home también incorpora otras mejoras, como una nueva estimación del dinero que te ahorras al usar un termostato Nest. También se añadirán alertas en caso de que el sistema de climatización pierda alimentación eléctrica o si el termostato pasa automáticamente a modo Eco porque no hay nadie en casa. Por último, Google mejoró las transmisiones de vídeo en directo y la navegación por grabaciones de cámaras."
+      ],
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/altavoz-google.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "publicada": "2026-12-10T18:10:45+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Gemini",
+        "Google",
+        "hogar conectado"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Gemini for Home Saved Info Google Home"
+    },
+    {
+      "id": "59b6da046898",
+      "tema": "tec",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "idioma_original": "en",
+      "titulo": "Criptografía para no especialistas: qué se sabe de las fallas que habría encontrado la IA",
+      "resumen": [
+        "El gobierno de Estados Unidos dijo que empresas de IA hallaron debilidades en parte de la criptografía que protege internet, sin dar detalles.",
+        "Los avisos apuntan a algoritmos asimétricos como RSA y curvas elípticas, no a todo lo cifrado.",
+        "Los expertos consultados dicen que no hay señales de un colapso y que la transición a la criptografía poscuántica ya está en marcha."
+      ],
+      "texto": [
+        "La semana pasada, el gobierno de Estados Unidos dijo que empresas de inteligencia artificial habían encontrado debilidades en parte de la criptografía que protege internet. Los detalles son escasos, y entre comunicados, noticias y rumores es difícil no sentir ansiedad. The Verge arma un curso rápido con la terminología básica para entender de qué hablan los criptógrafos.",
+        "Hay dos grandes categorías de criptografía: simétrica y asimétrica. En la simétrica se usa la misma clave secreta para cifrar y descifrar; es la que protege bases de datos, archivos, discos y el tráfico wifi, y su estándar más usado, AES, resiste bien los ataques cuánticos. Los reportes conocidos hasta ahora solo apuntan a algoritmos asimétricos, así que los hallazgos probablemente no afecten a todo lo que está cifrado.",
+        "La criptografía asimétrica usa un par de claves, una pública y una privada, y sirve para firmas digitales, autenticación y para acordar claves secretas en una red abierta. Ejemplos conocidos son RSA, DSA y la criptografía de curva elíptica (ECC), que usa claves más cortas y es la que emplea Bitcoin para firmar transacciones. Los nuevos algoritmos poscuánticos, como ML-KEM y ML-DSA, buscan reemplazar a RSA y ECC.",
+        "Jack Doerner, de la Universidad de Virginia, aclara que hay distintos tipos de fallas, desde problemas inmediatos hasta riesgos futuros, y que los criptógrafos piensan a largo plazo: les importa que lo que se usa hoy siga siendo seguro dentro de 50 o 100 años. Hasta ahora no hay señales de un colapso generalizado. El comunicado conjunto del 2 de diciembre de la ONCD, la NSA y la CISA dijo que los avances \"no representan una amenaza inmediata y generalizada\".",
+        "Nicky Mouha, especialista en criptografía, explica que, si romper una clave exige mucho cómputo, un atacante solo podría apuntar a unas pocas claves de alto valor, no a todas. Las computadoras cuánticas existen pero solo hacen cálculos muy simples; la amenaza sería una futura \"computadora cuántica criptográficamente relevante\", que no se sabe si llegará a construirse. Aun así, también podría ocurrir que computadoras clásicas rompan algoritmos viejos por otras vías.",
+        "Qué algoritmos están afectados no está claro. El comunicado oficial no los nombró; el CEO de Cloudflare mencionó RSA y ECC, y un artículo del New York Times con fuentes anónimas señaló a la criptografía de curva elíptica y dijo que no haría falta una computadora cuántica. Mouha advierte que, sin información consistente, cualquier especulación probablemente sea errónea.",
+        "La nota explica también la idea de fuerza en bits que usa el NIST: por ejemplo, una clave AES de 128 bits equivale a 128 bits de fuerza, mientras que en RSA hace falta una clave de 3072 bits para lo mismo. Las curvas más usadas en internet, como P-256, Curve25519 y secp256k1, ofrecen 128 bits de fuerza. Y menciona el riesgo de \"cosechar ahora, descifrar después\": guardar datos cifrados hoy para leerlos en el futuro.",
+        "Doerner ve una lectura positiva: antes uno se enteraba de que su cifrado fallaba cuando alguien leía sus mensajes, y hoy se descubren los problemas antes de que hagan daño. Como la transición poscuántica ya está en marcha, los usuarios comunes no necesitan hacer mucho: el 72,9 % del tráfico humano de Cloudflare ya usa cifrado poscuántico, y alcanza con mantener actualizados el navegador y el sistema operativo. Quien desarrolla productos que usan criptografía, en cambio, debería saber qué estándares usa."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-10T12:37:01-05:00",
+      "minutos": 8,
+      "etiquetas": [
+        "criptografía",
+        "seguridad",
+        "IA"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "IA vulnerabilidades criptografía curva elíptica diciembre 2026"
+    },
+    {
+      "id": "55f9258bc3b2",
+      "tema": "mkt",
+      "fuente": "Medium · growth hacking",
+      "url": "https://medium.com/@csz1035984229/beyond-fishing-and-webpages-why-geo-fails-in-the-agent-era-e73e8660da50?source=rss------growth_hacking-5",
+      "idioma_original": "en",
+      "titulo": "Por qué el GEO se queda corto en la era de los agentes de IA",
+      "resumen": [
+        "El artículo sostiene que el GEO falla cuando quienes buscan información son agentes de IA.",
+        "Plantea que esos agentes valoran datos del mundo real y verifican hechos de forma aislada.",
+        "Propone ir más allá de entregar conocimiento pensado primero para páginas web."
+      ],
+      "texto": [],
+      "imagen": "https://cdn-images-1.medium.com/max/1672/1*o8uJEH_c-FZ-UkNlmDQdpQ.png",
+      "publicada": "2026-12-10T11:26:54+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "GEO",
+        "SEO",
+        "agentes de IA"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "GEO agentes de IA visibilidad marcas"
+    },
+    {
+      "id": "32c1e66345db",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/amazon-cambiara-sus-comisiones-y-tarifas-logisticas-en-europa/",
+      "idioma_original": "es",
+      "titulo": "Amazon cambia sus comisiones y tarifas logísticas en Europa para 2027",
+      "resumen": [
+        "Amazon amplía su tarifa FBA de bajo precio a siete categorías nuevas, pero la encarece para quienes ya la usaban.",
+        "Habrá descuentos por vender multipacks y rebajas para productos voluminosos, ropa de cama y alfombras.",
+        "Desde abril de 2027 también cambian las tarifas de almacenamiento, en perjuicio del stock de baja rotación."
+      ],
+      "texto": [
+        "Amazon ha presentado toda una batería de novedades que entrarán en vigor en el nuevo año, y que afectarán a las comisiones que pagan los vendedores de sus marketplaces en Europa. Como verás, se trata de una amplia lista de cambios, que favorecerán a algunos tipos de productos y vendedores, pero que también perjudicarán a otros, me temo.",
+        "En el ámbito de los envíos de productos económicos y de tamaño reducido se produce un doble movimiento. Por un lado, Amazon abre por fin su programa de tarifas FBA de bajo precio (Low-Price FBA) a todos los productos con un precio igual o inferior a 20 euros de siete categorías que hasta ahora estaban excluidas: Alimentación y productos gourmet; Belleza, salud y cuidado personal; Suministros comerciales, industriales y científicos; Productos de oficina; Libros; Accesorios para dispositivos Amazon; y Cocina. Para los vendedores de estos verticales, el cambio supone un alivio real muy importante, ya que dejan de pagar la tarifa logística estándar para pasar a beneficiarse de la tarifa reducida.",
+        "Sin embargo, para quienes ya operaban dentro de esa modalidad de bajo precio, el escenario es distinto: Amazon encarece la tabla base de este programa en una media de +0,10 € por unidad en toda Europa continental (con la única excepción de Suecia, donde se congelan los precios).",
+        "A esto se suma una subida generalizada en la gestión de sobres y paquetes pequeños estándar, que aumentan +0,11 € y +0,05 € por unidad respectivamente en las tiendas de la eurozona, incluida España. En la práctica, esto significa que quienes vendan artículos pequeños y baratos de forma individual en categorías que ya tenían descuento verán cómo se estrecha ligeramente su margen neto. Estos cambios entrarán en vigor el 15 de enero de 2027.",
+        "Respondiendo a una petición histórica de los vendedores para abaratar los envíos de mayor volumen, la compañía reducirá la tarifa de gestión logística en 0,44 € por unidad cada vez que un cliente compre dos o más unidades del mismo artículo.",
+        "Para acceder a esta rebaja, la venta debe realizarse a través de un multipack virtual o mediante una promoción de “Compra X, llévate Y”, ofreciendo al comprador un descuento mínimo del 5 % sobre el precio unitario. En productos de precio bajo o medio, ceder ese 5% queda compensado en gran medida por el ahorro logístico, convirtiéndose en la palanca más directa para neutralizar el encarecimiento de la paquetería pequeña.",
+        "Más allá de los paquetes pequeños, Amazon ha introducido recortes específicos para impulsar determinadas categorías y simplificar su operativa. En el caso de los productos denominados “oversize” (aquellos que superan los límites establecidos por Amazon para los paquetes de tamaño estándar), la compañía simplificará sus categorías logísticas de cinco a cuatro e introducirá rangos de peso fijos, lo que según Amazon se traducirá en una rebaja media de 0,13 € por unidad vendida.",
+        "También salen ganando quienes venden ropa de cama y alfombras con un precio igual o inferior a 20 euros, cuya comisión por referencia cae casi a la mitad, pasando del 15% al 8%, en línea con la reducción aplicada anteriormente en productos para el hogar. Por su parte, el recargo por combustible y logística FBA se mantiene sin cambios en el 2 % actual, tras haberse implantado en abril de 2026.",
+        "Las novedades no terminan en enero. A partir del 1 de abril de 2027, Amazon también modificará las tarifas de almacenamiento de FBA, con el objetivo de simplificar su estructura y facilitar la previsión de costes.",
+        "Para ello, eliminará el recargo por utilización de almacenamiento e integrará el recargo por inventario antiguo en una tarifa mensual única, calculada en función de la antigüedad de las existencias. Según Amazon, esto permitirá reducir los costes de los productos de alta rotación que permanezcan almacenados menos de seis meses.",
+        "Además, la compañía modificará el recargo por inventario bajo, que se aplicará cuando las existencias representen menos de 28 días de suministro. También revisará cómo calcula esa disponibilidad, teniendo en cuenta los envíos reales de las cuatro semanas anteriores y posteriores a la fecha de evaluación.",
+        "En general, los vendedores más perjudicados serán aquellos que operan con FBA vendiendo artículos pequeños, ligeros y baratos de forma individual, así como quienes acumulan stock de baja rotación durante más de medio año.",
+        "En el lado opuesto, los grandes beneficiados serán las marcas de consumibles o productos recurrentes capaces de agrupar ventas mediante multipacks virtuales, los vendedores de las siete nuevas categorías admitidas en Low-Price FBA, los vendedores de artículos voluminosos y aquellos que operan con logística propia (FBM), que quedan al margen de todas las subidas logísticas y solo notarán las rebajas de comisión si operan en ámbitos como el de la ropa de cama.",
+        "“En 2026, implementamos una de las mayores reducciones de comisiones en nuestras tiendas europeas, y los vendedores lograron ventas récord. Si bien los costes operativos aumentaron en todo el sector ese año, seguimos impulsando la innovación y la eficiencia en su beneficio”, ha explicado la compañía en un comunicado en su foro Seller Central."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/amazon-tarifas-logisticas-1024x614.jpg",
+      "publicada": "2026-12-10T15:43:18+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "Amazon",
+        "ecommerce",
+        "marketplaces"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Amazon comisiones FBA Europa 2027 vendedores"
+    },
+    {
+      "id": "91e32834d050",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/compradores-ha-abandonado-una-compra-online-sostenibilidad/",
+      "idioma_original": "es",
+      "titulo": "El 35 % de los compradores abandona el carrito si la tienda no muestra compromiso con la sostenibilidad",
+      "resumen": [
+        "Según un informe de DHL, el 35 % de los compradores dejó una compra online por falta de referencias a la sostenibilidad.",
+        "El 32 % de las empresas dice haber perdido carritos por ese motivo, y muchas ya usan IA para informarse sobre el tema.",
+        "Aun así, pocos consumidores aceptan entregas más lentas o pagar más por opciones sostenibles."
+      ],
+      "texto": [
+        "La palabra “sostenibilidad” ha entrado en una cierta fase de descrédito en los últimos tiempos. Por un lado, cada vez más voces dentro de los movimientos ecologistas consideran que es un término equívoco, que da pie a pensar que ciertas actividades (o el crecimiento económico en sí) son sostenibles en base a parámetros establecidos en el pasado, mientras lo “sostenible” no deja de ser un eufemismo de lo “insostenible pero menos”. Por otro, hay también algunas voces que impugnan todo el discurso en sí mismo y la necesidad de buscar una contención en el impacto de las actividades económica sobre el planeta, echando por tierra décadas de discurso ambientalista.",
+        "Me temo que en cualquiera de los dos casos, a los consumidores, a la mayor parte de la ciudadanía, (y a las empresas también) sí les sigue importando el concepto mismo de sostenibilidad.",
+        "De acuerdo con los datos del reciente informe E-Commerce Trends Report de DHL, tanto los consumidores como las empresas reconocen el impacto ambiental como un motor de negocio y un posible punto de ruptura en la conversión. De hecho, el 35% de los compradores afirma haber abandonado una compra online por la falta de referencias al compromiso con la sostenibilidad en la tienda, una cifra que encuentra su reflejo en el ámbito empresarial, donde el 32% de los negocios manifiesta haber registrado pérdidas de carritos por este mismo motivo.",
+        "¿Y a qué se refiere el estudio con esa falta de referencias o credenciales de sostenibilidad?",
+        "No se explica claramente, pero podemos entender que hablamos de visibilizar información clara sobre entregas y devoluciones, que se muestren opciones de logística sostenible, haya iniciativas de reciclaje, que se diga si los artículos están fabricados con materiales reciclados o de origen ético, que se muestren sellos de certificaciones en esta materia o que se aporten datos verificables sobre el impacto ambiental.",
+        "En este contexto, la evolución hacia una logística verde se perfila como el estándar del sector en los próximos cinco años, una expectativa compartida por el 30% de los usuarios y el 42% de las compañías. Para responder a esta demanda, la inteligencia artificial emerge como un aliado estratégico: el 46% de las empresas ya emplea IA para obtener información sobre sostenibilidad (y otro 27% planea hacerlo), mientras que el 22% de los compradores la utiliza con el mismo fin y un 47% desea hacerlo en el futuro.",
+        "Y claro, esta sensibilidad hacia el impacto del eCommerce en nuestro entorno está haciendo variar algunos hábitos de compra. Así, el 23% de los consumidores prefiere los puntos de recogida por razones ecológicas, y el 35% de las empresas considera “importante” el compromiso ambiental a la hora de elegir a sus socios logísticos.",
+        "Si ponemos el foco en las diferencias regionales, vemos que los mercados emergentes lideran sorprendentemente la adopción sostenible frente a las economías tradicionales. Mientras regiones como Europa (59% de compradores y 48% de vendedores “sostenibles”) y Norteamérica (63% y 45%, respectivamente) muestran cifras moderadas, África Subsahariana encabeza el ranking global con un 91% de compradores y un 69% de vendedores comprometidos, seguida de cerca por Oriente Medio y Norte de África (MENA) y Asia-Pacífico. Países como Nigeria, India, Malasia, Emiratos Árabes Unidos y Arabia Saudí marcan el ritmo de esta transición, impulsados principalmente por los millennials y las medianas empresas.",
+        "En cualquier caso, aunque prácticas como la compra de artículos reciclados o de “origen ético” (46%) o el aportar información sobre una posible reparación (50%) gozan de buena acogida, aún hay mucho margen de crecimiento en cuanto a hábitos de compra más respetuosos.",
+        "Como señala el experto Tom Cheesewright en el informe, los consumidores necesitan facilidad de uso y paridad de costes para tomar decisiones sostenibles de manera constante. Por ejemplo, aunque el 31% de los usuarios asegura comprar únicamente a minoristas con entregas y devoluciones sostenibles, solo un 20% acepta tiempos de entrega más largos y apenas un 10% está dispuesto a pagar más por ello."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/ecommerce-sostenibilidad-1-1024x614.jpg",
+      "publicada": "2026-12-10T14:55:56+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "ecommerce",
+        "sostenibilidad",
+        "consumo"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "DHL E-Commerce Trends Report sostenibilidad compradores"
+    },
+    {
+      "id": "128547e0eac6",
+      "tema": "dis",
+      "fuente": "Gràffica",
+      "url": "https://graffica.info/euipo-comprobar-marcas-registradas-tmview/",
+      "idioma_original": "es",
+      "titulo": "La EUIPO lanza una herramienta para automatizar la búsqueda de marcas registradas",
+      "resumen": [
+        "La Oficina de Propiedad Intelectual de la Unión Europea lanzó una herramienta para automatizar consultas a su base de marcas.",
+        "Estudios de diseño y consultoras de branding podrán integrar esos datos en sus propios sistemas.",
+        "La idea es agilizar el naming y detectar posibles conflictos legales desde el inicio de un proyecto."
+      ],
+      "texto": [
+        "La Oficina de Propiedad Intelectual de la Unión Europea (EUIPO) lanzó una nueva herramienta que permite automatizar las consultas a su base de datos de marcas registradas.",
+        "Según Gràffica, los estudios de diseño y las consultoras de branding podrán integrar esa información en sus propios sistemas de trabajo, agilizar los procesos de naming y detectar posibles conflictos legales desde las primeras fases de un proyecto."
+      ],
+      "imagen": "https://graffica.ams3.digitaloceanspaces.com/2026/12/fJXtkh8X-filters_quality75-768x432.webp",
+      "publicada": "2026-12-10T12:41:31+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "branding",
+        "naming",
+        "marcas"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "EUIPO TMview búsqueda marcas registradas"
+    },
+    {
+      "id": "56d24c32e1f7",
+      "tema": "dis",
+      "fuente": "Noema",
+      "url": "https://www.noemamag.com/noemas-top-artwork-of-2026",
+      "idioma_original": "en",
+      "titulo": "Las mejores ilustraciones de Noema en 2026",
+      "resumen": [
+        "La revista Noema reunió las ilustraciones que más destacó de su año.",
+        "Incluye trabajos de Jim Linear, Brindha Kumar, Rob Farmer, Vartika Sharma, Isabel Seliger y Joanna Blémont, entre otros.",
+        "Cada imagen acompañó un ensayo, sobre temas como la conciencia en la IA, Marte o la pobreza creativa."
+      ],
+      "texto": [],
+      "imagen": "https://noemamag.imgix.net/2026/12/2026-Noema-Top-10-Card-Display.jpg?fm=pjpg&ixlib=php-3.3.1&s=b13058ce7055bca6aeed56191802f96d",
+      "publicada": "2026-12-10T18:41:50+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "ilustración",
+        "editorial"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Noema ilustración editorial 2026"
+    },
+    {
+      "id": "2fdd47eaa98d",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/jerkology/202611/when-both-sides-appoint-themselves-the-judge",
+      "idioma_original": "en",
+      "titulo": "Cuando las dos partes se nombran jueces de la discusión",
+      "resumen": [
+        "Muchas discusiones no tratan del tema sino de quién tiene derecho a ser árbitro.",
+        "Cada parte se presenta como neutral y racional y acusa a la otra de parcial.",
+        "El autor propone desconfiar de quien se autocertifica y no hablar como si uno se conociera por completo."
+      ],
+      "texto": [
+        "Imaginá un debate acalorado. No importa el contenido ni de qué lado estés. Apuesto a que te va a sonar conocido, sean quienes sean los participantes y discutan lo que discutan: \"Gano yo, porque lo digo yo\".",
+        "Es una competencia entre autoridades autocertificadas que hacen valer su rango y sienten la necesidad de hablar como si representaran la moral y la realidad objetivas.",
+        "Sea lo que sea que haya empezado la discusión, enseguida escala a una pelea por quién hace de árbitro o juez supremo. Los dos son parte, pero cada uno intenta convencer al otro de que está más capacitado para presidir como juez neutral, que inevitablemente fallará a su propio favor.",
+        "Cada uno insiste en que el otro es parcial y, por lo tanto, queda descalificado. Cada uno está emocionalmente comprometido con insistir en que es racional, no emocional.",
+        "Nos preguntamos cómo hacen los absolutistas para atraer seguidores. Lo que solemos pasar por alto es una postura de autoridad recta y racional.",
+        "Llamamos autoritarios a los seguidores sin notar que el atractivo del absolutismo es que permite a cada seguidor sentirse la autoridad suprema.",
+        "Paso tiempo en internet con trolls absolutistas. Es casualidad que en inglés troll rime con toll (peaje), pero el troll del cuento de los tres chivitos custodia un puente, y los trolls de internet también hacen de cobradores de peaje. Sus estándares son absolutos. Si no estás de acuerdo, no pasás. En mi experiencia, rara vez dan una opinión. En cambio, hablan como emperadores del universo moral y rechazan el intercambio de persona a persona.",
+        "Es el mismo círculo que algunos trazan alrededor de las escrituras. Es la palabra infalible de Dios. ¿Cómo lo sabemos? Porque lo dice, y eso tiene que ser cierto, porque es la palabra infalible de Dios.",
+        "Las insignias de autoridad también pueden funcionar así: un título, un uniforme, un libro sagrado. Cada una puede usarse para asociar a quien la porta con una fuente última de autoridad, reclamando toda virtud contra todo vicio: fe, pensamiento crítico, ciencia, dureza, valores familiares.",
+        "Para las posturas de autoridad absoluta, la coherencia no importa mientras uno sea quien impone las reglas. Los dobles estándares incluso ayudan. La hipocresía se vuelve prueba de rango. Los abusadores hacen las reglas y las cambian cuando quieren. Actuá como uno y sos el juez.",
+        "Es un potencial humano universal. La fuente de autoridad que se reclama varía según la época y la cultura: Dios, la ciencia, la tradición, la experiencia o la simple corazonada.",
+        "Sea cual sea la marca de estilo de vida, religiosa, espiritual, atea, lógica o emocional, es la misma postura autocertificada. Y podría ser nuestra perdición si no encontramos mejores maneras de manejarla.",
+        "Un punto de partida: desconfiá mucho de cualquiera que esté absolutamente seguro de ser la solución. Bien podría ser el problema.",
+        "Después, afiná el oído para el sonido de la autocertificación. Confiá en mí, soy buena persona. Confiá en mí, odio a los mentirosos. Creeme, soy el experto en mi propia naturaleza. No me digas cómo soy. Me duele mucho que no me creas.",
+        "No hables como si te conocieras por completo, y no dejes que otros te hablen así. El gaslighting no es solo engañar o sostener que la realidad es distinta de como la ves. Es la capacidad de quien lo ejerce para convencer a los demás de que es absolutamente creíble porque lo dice él."
+      ],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-liza-summer-6383195.jpg?itok=4rcmjO4i",
+      "publicada": "2026-12-10T14:23:13-05:00",
+      "minutos": 3,
+      "etiquetas": [
+        "discusiones",
+        "autoridad",
+        "vínculos"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "discusiones autoridad moral psicología del absolutismo"
+    },
+    {
+      "id": "d8f6133e32ce",
+      "tema": "psi",
+      "fuente": "Medium · psychology",
+      "url": "https://medium.com/@AlternativePerspectives/do-you-get-intrusive-thoughts-too-42c3079637ab?source=rss------psychology-5",
+      "idioma_original": "en",
+      "titulo": "¿A vos también te pasan los pensamientos intrusivos?",
+      "resumen": [
+        "Es una exploración personal sobre los pensamientos no deseados.",
+        "Parte de una publicación de Reddit que alguien compartió.",
+        "Reflexiona sobre cómo nos relacionamos con esos pensamientos."
+      ],
+      "texto": [],
+      "imagen": "https://cdn-images-1.medium.com/max/1536/1*u3WqbMyQ6YsO_volhKYedg.png",
+      "publicada": "2026-12-10T19:39:24+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "pensamientos intrusivos",
+        "salud mental"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "pensamientos intrusivos qué son cómo manejarlos"
+    },
+    {
+      "id": "c57046b48aae",
+      "tema": "gen",
+      "fuente": "Medium · future of work",
+      "url": "https://medium.com/@naviramdeen_27655/the-work-the-machines-cant-take-ae9f9c482a6e?source=rss------future_of_work-5",
+      "idioma_original": "en",
+      "titulo": "El trabajo que las máquinas no pueden quitar: una guía para hombres jóvenes",
+      "resumen": [
+        "Alguien que ejerce la medicina escribe una guía para hombres jóvenes que eligen carrera en la era de la IA.",
+        "Se publicó en la revista Notable Men, en Medium.",
+        "Plantea qué trabajos siguen siendo difíciles de reemplazar por las máquinas."
+      ],
+      "texto": [],
+      "imagen": "https://cdn-images-1.medium.com/max/1920/1*R9g1dd9KhVFg8mQC0wrRbQ.jpeg",
+      "publicada": "2026-12-10T19:38:53+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "hombres jóvenes",
+        "trabajo",
+        "IA"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "hombres jóvenes elegir carrera era de la IA"
+    },
+    {
+      "id": "b527bd61649d",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/la-seleccion-un-dia-para-reflexionar-297683",
+      "idioma_original": "es",
+      "titulo": "La selección de The Conversation: un día para pensar",
+      "resumen": [
+        "El texto aprovecha la jornada de reflexión antes de las elecciones en España para invitar a pensar con calma.",
+        "Propone preguntas sobre carteles hechos con IA, GTA VI, el cine de otoño, las emociones y la música en vivo.",
+        "Cierra con una invitación a hablar con uno mismo, siempre con educación."
+      ],
+      "texto": [
+        "Me gustaría tratar la jornada de reflexión antes de las elecciones generales. No se preocupen que no voy a hablarles de política. Voy a hablarles de la idea de poder tener una jornada entera a nuestra disposición para darle al coco. Y voy a invitar también a los lectores ajenos a los comicios a que se tomen, si no 24 horas, sí un ratito para estar con la mente despejada… y pensar. Porque nos pasamos la vida preguntándonos de dónde sacar tiempo para ello y aquí está: el Estado español ha dispuesto un día entero para hacerlo. Podemos cavilar sobre lo que nos dé la gana. Nadie está en nuestra cabeza. No saben a qué le estamos dando vueltas.",
+        "Intentemos alejarnos de la ironía y de verdad aprovechar el momento. Hoy es un día tan interesante como cualquier otro para buscar respuestas sobre el mundo que nos rodea.",
+        "Por ejemplo, una duda común si usted pasea con frecuencia: ¿por qué todos los carteles colgados en las tiendas y bares de la ciudad (hechos con IA) parecen el mismo? Es una cuestión pequeña y, a la vez, de gran calado, porque el derecho a la belleza estética debería permear todos los espacios de nuestra vida.",
+        "También podemos atender al fenómeno de la semana, el GTA VI, la intriga de su historia, las posibilidades de su mundo abierto, y abrumarnos ante la tarea de esos guionistas que tienen que crear un número casi infinito de narrativas. Ante semejante trabajo, ¿podríamos plantearnos que en el futuro esos escritores puedan merecer un Nobel de Literatura?",
+        "Otro asunto al que prestarle atención serían los tsunamis cinematográficos del otoño. El que ya nos ha arrasado, La bola negra, ofrece una nueva perspectiva a la eterna pregunta de si se han hecho ya demasiadas películas en España sobre la guerra civil. Tal vez no, si seguimos hallando en ella historias nuevas. El que llega ola a ola, el documental Puedes verlo todo, presenta un juego de espejos para cuestionar en qué punto de la realidad se encuentra la verdad.",
+        "También es posible hoy poner en duda, en un mundo que cada vez premia más los sentimientos frente a la inteligencia, si los seres humanos siempre nos hemos rendido ante las mismas emociones o si la historia y la sociedad han dado prioridad a unas u otras. Y precisamente, en un tobogán hacia ese sentir más extático, reflexionemos sobre la razón de que, a pesar de tener toda la música del mundo al alcance de los dedos, sigamos yendo a conciertos.",
+        "De cara al día de mañana –y al futuro en general– podemos preguntarnos qué consideramos nosotros un buen gobernante y acudir a quienes tan bien lo expresaron hace siglos. Y también, en un mundo globalizado, analizar lingüísticamente qué significa otorgarle a algo “prioridad nacional”.",
+        "Tras esta retahíla de interrogantes que les tendrán, como diría mi abuela, hablando solos, les dejo precisamente analizando las virtudes de charlar con nosotros mismos. Pero si quieren tratarlo en voz alta, no se olviden de dirigirse a su reflejo siempre con educación."
+      ],
+      "imagen": "https://images.theconversation.com/files/777815/original/file-20261210-62-8gzohh.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C2999%2C1999&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-10T18:32:24+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "reflexión",
+        "cultura"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "jornada de reflexión pensar tiempo libre"
+    },
+    {
+      "id": "23e6893cbe3e",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/suplemento-cultural-como-retratar-una-plaga-298312",
+      "idioma_original": "es",
+      "titulo": "Suplemento cultural: cómo retratar una plaga",
+      "resumen": [
+        "Repasa cómo artistas LGTBI+ retrataron el sida, de Larry Kramer a Pepe Espaliú, y cómo cambió ese arte 45 años después.",
+        "También analiza el Spotify Wrapped, la vida en GTA VI y el arquetipo de la bruja en el cine.",
+        "Cierra con el uso de «calladita» en un debate electoral y el centenario del Lyceum Club Femenino."
+      ],
+      "texto": [
+        "En un momento del documental de 2012 How to survive a plague, en medio de una reunión del grupo activista ACT UP para valorar cómo abordar la epidemia de sida, cuando todos discuten en voz alta sobre diferentes caminos que se deben tomar, el dramaturgo Larry Kramer, desesperado, alza la voz y grita: “¡Plaga! ¡Es una plaga! ¡40 millones de infectados es una plaga!”.",
+        "La aparición y propagación del VIH afectó a muchísimos sectores de la población, y también reverberó en muchos de ellos. Dentro del colectivo LGTBI+, es destacado el papel que tuvieron los artistas en el retrato de la enfermedad y sus consecuencias, desde escritores como el propio Kramer, que llevó a los escenarios la obra The Normal Heart, hasta fotógrafos como Robert Mapplethorpe, pasando por creadores como David Wojnarowicz o Felix Gonzalez-Torres.",
+        "En España, una de las acciones más recordadas de los años 90 es Carrying, una performance del cordobés Pepe Espaliú. En ella diferentes personas cruzaban la ciudad llevando al propio Espaliú en brazos, sin que este tocase el suelo, para simbolizar el cuidado y el sostén colectivo frente al sida.",
+        "Pero, ahora que la enfermedad ha cambiado, que ya no hay tantos contagios, que en Occidente podemos decir que no vivimos en una plaga, ¿dónde queda el arte que habla sobre ello? El 1 de diciembre, con motivo del Día Mundial de la Lucha contra el Sida, Rut Martín Hernández y Samuel Perea-Díaz nos explicaron cómo han evolucionado los temas 45 años después de que se iniciase la epidemia.",
+        "Rosalía, Rodrigo Cuevas, Glen Hansard, Patti Smith y Max Richter. Según Spotify, este es el resumen de mi música en 2026. Y, aunque reconozco mucho de lo que dice, también sé que mi año musical, mi curiosidad, mis inquietudes van mucho más allá del sumario que hace el algoritmo.",
+        "En uno más de sus excelentes análisis, Guillermo Sánchez Ungidos y José Ángel Baños Saldaña se introducen en las tripas del Wrapped y nos explican dónde está el truco, muy en consonancia con los tiempos, y por qué, no obstante, no dejamos de compartir lo que la plataforma nos cuenta sobre nosotros mismos.",
+        "Después de todo, como le pasó a una de mis amigas asturianas, que Spotify nos diga que tenemos un alma gemela musical en Italia que también escucha a Llan de Cubel es, cuanto menos, motivo de conversación.",
+        "Ha pasado tanto desde hace dos semanas que parece que nos hemos olvidado ya del GTA VI pero, si todo sigue como se espera, será el juego de las navidades y será, también, motivo de entretenimiento para muchas personas en años venideros. Como demuestran las ediciones anteriores, meterse en el mundo GTA no es cuestión de unos pocos días.",
+        "De hecho, numerosos usuarios, al margen de los objetivos que puedan tener los personajes de Jason y Lucía, acuden a Vice City simplemente con el objetivo de ser otra versión de sí mismos: maestros del crimen, novios amantísimos o incluso taxistas.",
+        "La bruja es un arquetipo claro y uno de los que mejor ha delimitado sus características ha sido el estudio de animación Disney. Pero el mundo cambia y los arquetipos se subvierten… hasta un punto. Así queda patente en la nueva película Hechizo: bienvenidos a Hexe.",
+        "Alguien que se ha movido entre diferentes arquetipos o, más bien, estereotipos ha sido Elizabeth Holmes, un personaje que, auguro, va a salir más en este suplemento en meses venideros a propósito del documental Puedes verlo todo.",
+        "En los análisis a su figura, la fundadora de Theranos –condenada por fraude– pasó de ser una fuerte emprendedora a una seductora en cuestión de años. Desglosar los fallos de la cobertura mediática no pretende excusar su actitud, pero sí que revela la forma simplista que tenemos a veces de retratar a personajes complejos, especialmente cuando son mujeres.",
+        "Alberto Núñez-Feijóo, candidato del Partido Popular y probablemente el próximo presidente español, se dirigió el otro día, en el debate a cuatro anterior a las elecciones, a la líder del Frente Amplio, Ada Colau, mientras hacía referencia a un evento pasado y dijo: “Y usted, calladita”. En realidad quería decir “Y usted estuvo calladita”, pero por un momento mucha gente lo interpretó como un mandato de silencio.",
+        "¿Y por qué se dio esa interpretación? Porque, como bien explicó Olga Cruz Moya, aunque la intención de la frase era una, hay un marco cultural muy reconocible y arraigado que hace su aparición en el subconsciente y nos lleva directamente al otro significado. No en vano, como señaló Lola Pons, la tendencia a lo largo de gran parte de la historia ha sido mantener a las mujeres en silencio el máximo tiempo posible.",
+        "Quienes nunca se callaron y, más aún, decidieron reunirse para conversar –entre otras cosas– fueron las fundadoras del Lyceum Club Femenino de Madrid. En este 2026 estamos celebrando el centenario de su apertura y, entre otras cosas, la Fundación Ortega-Marañón ha organizado una exposición que estará abierta hasta finales de enero."
+      ],
+      "imagen": "https://images.theconversation.com/files/777812/original/file-20261210-76-xxjt8r.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C2999%2C1999&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-10T18:24:03+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "arte",
+        "LGTBI+",
+        "cultura"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "arte sida colectivo LGTBI memoria"
+    },
+    {
+      "id": "db43a89ef0c9",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/why-openais-chief-economist-is-bullish-on-humans",
+      "idioma_original": "en",
+      "titulo": "Por qué Ronnie Chatterji, economista principal de OpenAI, confía en las personas",
+      "resumen": [
+        "Ronnie Chatterji, economista principal de OpenAI, conversa con McKinsey.",
+        "Explica por qué algunos proyectos de IA funcionan y otros fracasan.",
+        "Sostiene que el criterio humano es clave para convertir la inversión en IA en crecimiento."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-10T19:46:20.306429+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "IA",
+        "OpenAI",
+        "trabajo"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Ronnie Chatterji OpenAI IA productividad empresas"
+    },
+    {
+      "id": "4f368fedcb39",
+      "tema": "tec",
+      "fuente": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "idioma_original": "en",
+      "titulo": "Si avanza el auto eléctrico, ¿qué pasa con las estaciones de servicio?",
+      "resumen": [
+        "Un estudio simuló en ciudades de Alberta, Canadá, cuántas estaciones de servicio se podrían cerrar a medida que crecen los autos eléctricos.",
+        "Se podría eliminar el 70 a 80 % sin grandes molestias, pero después el desvío para cargar combustible crece rápido.",
+        "El equipo pide planificar antes de ese punto, porque los más afectados serían quienes manejan autos viejos."
+      ],
+      "texto": [
+        "A medida que los conductores se pasan a los autos eléctricos, se puede cerrar buena parte de la infraestructura de carga de combustible y aun así abastecer a los vehículos a nafta, según un nuevo estudio.",
+        "Imaginemos un futuro en el que la mayoría de los conductores ya se pasó a los eléctricos y quedan apenas unos pocos autos a nafta circulando por la ciudad. Esos rezagados todavía van a necesitar cargar combustible, pero seguro no van a necesitar todas las estaciones de servicio que funcionan hoy.",
+        "Como encontraron investigadores en un nuevo estudio, probablemente se pueda cerrar muchas de esas estaciones antes de que los conductores de autos a nafta se vean realmente perjudicados.",
+        "Ese futuro todavía está bastante lejos: solo alrededor del 3 % de los autos en circulación no tiene tanque de combustible, y los eléctricos son apenas el 20 % de las ventas de vehículos nuevos en el mundo. Pero vale la pena pensar cómo planificar a medida que crecen sus ventas, sobre todo en mercados que los adoptaron temprano, como China y Noruega. Y mirar lo fácil que es hoy encontrar una estación de servicio también ayuda a entender por qué cuesta tanto sacarse la ansiedad por la autonomía y la carga de los eléctricos.",
+        "Pensé mucho en cómo reguladores y empresas pueden trabajar juntos para instalar cargadores para la flota eléctrica que crece. Pero no había considerado tanto la otra cara: mucha infraestructura de combustible podría volverse obsoleta en pocas décadas. Algunas estaciones seguramente se transformarán en centros de carga eléctrica, pero a medida que avance la transición energética dejarán de vender combustible.",
+        "Para entender cómo vivirían los conductores la reducción de la red de combustible, los investigadores tomaron ubicaciones reales de estaciones de servicio y simularon viajes urbanos en Alberta, Canadá. Los resultados se publicaron en un nuevo estudio en Communications Earth & Environment.",
+        "Encontraron que achicar la red de combustible tendrá sus propios desafíos. \"No es simplemente la historia de los eléctricos al revés\", dice Sara Hastings-Simon, de la Universidad de Calgary, que firma el estudio.",
+        "Los investigadores definieron una \"distancia de conveniencia\": cuánto tiene que desviarse un conductor para cargar el tanque. Si el recorrido normal es de seis kilómetros y el viaje total con la parada para cargar es de siete, la distancia de conveniencia es de un kilómetro.",
+        "Observaron la distancia de conveniencia promedio mientras simulaban el cierre de estaciones. Y resulta que se puede sacar una cantidad bastante grande antes de que la situación se complique para los conductores. En la mayoría de las ciudades, la distancia crece bastante despacio hasta que se elimina entre el 70 y el 80 % de las estaciones. A partir de ahí, todo se vuelve mucho más incómodo, mucho más rápido.",
+        "Pero en las ciudades de Alberta se podría eliminar prácticamente el 94 % de las estaciones y aun así abastecer a los conductores. \"La red mínima que realmente se necesita es bastante chica comparada con la cantidad de estaciones que hay\", dice Hastings-Simon.",
+        "Eso no quiere decir que se puedan cerrar hoy todas esas estaciones sin consecuencias: con la cantidad de autos a nafta que circulan, probablemente se formarían filas bastante largas. El estudio se ocupó de la distancia a recorrer, no de cuántas personas podría atender cada estación.",
+        "(Un detalle técnico, para quien le interese: los investigadores definieron ese mínimo en relación con lo que existe hoy en cada ciudad. La red mínima es aquella cuya mayor distancia de conveniencia no supera en más de 0,5 kilómetros a la mayor distancia de la red anterior. Es decir, el peor caso de cuánto hay que manejar para cargar combustible no debería empeorar, o al menos no mucho.)",
+        "La conclusión es que hay muchas estaciones de servicio y se pueden sacar muchas sin que los conductores tengan que desviarse demasiado para cargar.",
+        "Según Hastings-Simon, estos resultados podrían tener implicancias para las políticas públicas. Una es que será importante planificar antes de que las ciudades lleguen a ese punto de inflexión en el que todo empeora rápido para los conductores. Además, esta etapa tardía de la transición afectará sobre todo a quienes manejan autos más viejos, que en promedio tienen ingresos más bajos. Si cargar combustible lleva más tiempo y cuesta más, probablemente perjudique a quienes menos pueden pagarlo.",
+        "Un dato que me resultó fascinante: algunas estaciones podrían ser especialmente importantes para la red. La ciudad de Spruce Grove tiene 35.000 habitantes y 37 estaciones de servicio (datos de 2016). En el modelo, la ciudad necesitaría unas siete estaciones en su red mínima. Todas las redes mínimas que simularon incluían cuatro estaciones específicas, así que esas podrían ser las prioritarias para mantener abiertas.",
+        "Esto es solo el comienzo de este tipo de investigación, dice Hastings-Simon. Estudios futuros podrían tener en cuenta dónde es más alta la adopción de eléctricos para tener un panorama local más preciso. Y aunque cree que los resultados probablemente se puedan generalizar a otros lugares, podrían ser distintos en otros países o si se incluyeran más zonas rurales.",
+        "Estos resultados también podrían explicar en parte tanta ansiedad por la autonomía y la carga de los eléctricos, agrega. En muchas ciudades del mundo hay muchas más estaciones de servicio de las estrictamente necesarias, pero nos acostumbramos a que estén en todas partes. Así que aunque un modelo diga que cierto nivel de cargadores alcanza para todos los vehículos eléctricos, puede no sentirse así, porque estamos malacostumbrados a la abundancia de estaciones de servicio."
+      ],
+      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
+      "publicada": "2026-12-10T11:00:00+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "autos eléctricos",
+        "energía",
+        "ciudades"
+      ],
+      "grupo": [
+        {
+          "fuente": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "publicada": "2026-12-10T13:10:00+00:00"
+        }
+      ],
+      "breve": false,
+      "consulta": "autos eléctricos cierre estaciones de servicio estudio"
+    },
+    {
+      "id": "9c8eb06c0eac",
+      "tema": "nue",
+      "fuente": "Aeon",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "idioma_original": "en",
+      "titulo": "Nuestros sistemas vitales: por qué los países deberían conocer sus ecosistemas",
+      "resumen": [
+        "Nathalie Pettorelli sostiene que el mundo depende de los ecosistemas, pero la mayoría de los países no sabe cuáles tiene ni en qué estado están.",
+        "Explica que la conservación se centró durante décadas en especies y propone adoptar un pensamiento sistémico.",
+        "Pide tratar a los ecosistemas como infraestructura crítica y darles voz en presupuestos y parlamentos."
+      ],
+      "texto": [
+        "En 1935, el botánico Arthur Tansley acuñó la palabra \"ecosistema\" para describir a plantas y animales unidos al suelo, el agua y el clima en intercambio constante. Casi un siglo después, los ecosistemas son reconocidos como la base de nuestro sustento y bienestar, y están en el centro de la Década de la ONU sobre la Restauración de Ecosistemas, del Marco Mundial de Biodiversidad de Kunming-Montreal y de la Agenda 2030. Sin embargo, la mayoría de los 196 países firmantes del Convenio sobre la Diversidad Biológica todavía no identificó qué ecosistemas tiene, ni los mapeó, ni evaluó su estado.",
+        "Para la autora, Nathalie Pettorelli, una de las principales barreras es que la atención estuvo puesta en las especies. Cuenta que en los años 90 le dijeron que los ecosistemas eran demasiado difíciles de estudiar, y por eso empezó investigando corzos en el sur de Francia. La conservación centrada en especies, desde el panda del logo de WWF hasta la Lista Roja de la UICN, logró avances, como el aumento de tigres en India o la recuperación de algunas ballenas jorobadas.",
+        "En aquella época, además, faltaban herramientas: no había tipologías funcionales de ecosistemas, la ciencia de la complejidad recién se consolidaba, había poco poder de cómputo y acceso limitado a datos satelitales. Hoy el mundo cambió, y según la autora nuestro bienestar dependerá de que los sistemas ecológicos complejos funcionen de manera resiliente. Pone como ejemplo de colapso al mar de Aral, que perdió cerca del 90 % de su agua y dejó a pueblos pesqueros aislados.",
+        "Propone adoptar un pensamiento sistémico, que entienda a la humanidad como parte de la red de interacciones y no solo como una amenaza. Las bases ya existen: la Tipología Global de Ecosistemas y la Lista Roja de Ecosistemas de la UICN, y el Atlas Global de Ecosistemas del Grupo de Observaciones de la Tierra. Reconoce que el enfoque tiene riesgos, como dejar de ver especies que influyen poco en el funcionamiento del ecosistema, pero señala que las acciones por especie a veces dañan a otras, como cuando los demonios de Tasmania trasladados a la isla María eliminaron colonias de pingüinos.",
+        "El rewilding, que busca restituir procesos naturales en ecosistemas degradados, podría integrar ambas miradas. Cita el proyecto Knepp, en el Reino Unido, donde en una zona se pasó de 55 aves de 22 especies en 2007 a 559 aves de 51 especies en 2025.",
+        "Entre las prioridades científicas enumera estandarizar los marcos de monitoreo, entender mejor las reglas que gobiernan los ecosistemas para poder predecir, tratar la complejidad como un rasgo y no como un obstáculo, colaborar con otras disciplinas, evaluar los riesgos que los cambios de ecosistemas implican para las personas y estudiar los ecosistemas creados por humanos, como campos y plantaciones.",
+        "La autora aclara que el enfoque de ecosistemas no resuelve todo: muchas fuerzas que los afectan están afuera, como los subsidios a combustibles fósiles, la dieta, la obsolescencia programada o la falta de derechos sobre la tierra de pueblos indígenas y comunidades locales. También invita a sumarse a las agendas de acción vinculadas a las convenciones de la ONU, que movilizan a ciudades, empresas y ciudadanos.",
+        "Concluye que toda economía depende de la naturaleza y que los ecosistemas deberían considerarse infraestructura crítica nacional, como las redes eléctricas o el agua. Critica que la contabilidad registre las ganancias de talar un bosque pero no lo que se pierde, y pregunta si sabemos qué ecosistemas nos rodean, en qué estado están y quién habla por ellos donde se toman decisiones."
+      ],
+      "imagen": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
+      "publicada": "2026-12-10T11:00:00+00:00",
+      "minutos": 19,
+      "etiquetas": [
+        "ecosistemas",
+        "naturaleza",
+        "ensayo"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "ecosistemas infraestructura crítica pensamiento sistémico"
+    },
+    {
+      "id": "e75a09f68d15",
+      "tema": "nue",
+      "fuente": "Aeon",
+      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "idioma_original": "en",
+      "titulo": "«Ani»: la vida de las monjas budistas tibetanas en un monasterio del Himalaya",
+      "resumen": [
+        "Es un corto documental dirigido por Olivia Gorham, de Estados Unidos, y publicado por Aeon.",
+        "Muestra a las monjas del monasterio de Thupten Choling, en Nepal, que rezan y hacen ritos por los muertos.",
+        "Lo narra Nawong Diki, una joven que llegó a regañadientes y encontró allí una inesperada satisfacción."
+      ],
+      "texto": [
+        "En el budismo tibetano, a las monjas se las llama ani, una palabra que también significa \"tía\". La propia tía de Buda, Mahāprajāpatī, es considerada tradicionalmente la primera monja budista. Para el corto observacional «Ani», Olivia Gorham, de Estados Unidos, visitó Thupten Choling, un monasterio budista tibetano en lo alto del Himalaya, en Nepal, donde viven cientos de ani.",
+        "Gorham documenta cómo las ani dedican sus días a la oración, incluidos los ritos por los muertos, una práctica que pasa de una generación de monjas a la siguiente. El film lo narra Nawong Diki, una joven que llegó al monasterio a regañadientes pero encontró una satisfacción inesperada en una vida de devoción, que se practica tanto en las tareas cotidianas, como cocinar y limpiar, como en la oración.",
+        "Combinando los sonidos de la vida diaria con amplias vistas del monasterio y del paisaje que lo rodea, Gorham crea una pieza inmersiva en la que lo espiritual y lo material se sienten como un todo continuo."
+      ],
+      "imagen": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
+      "publicada": "2026-12-10T11:01:00+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "documental",
+        "budismo",
+        "espiritualidad"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "monjas budistas tibetanas Thupten Choling documental"
+    },
+    {
+      "id": "593de6e16a4e",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/featured-insights/muffet-mcgraw-on-winning-let-the-team-own-the-goal",
+      "idioma_original": "en",
+      "titulo": "Muffet McGraw sobre ganar: que el equipo se apropie del objetivo",
+      "resumen": [
+        "McGraw, del Salón de la Fama del básquet, habla con McKinsey sobre liderazgo.",
+        "Dice que ganar tiene que ver con el proceso y con aprender de cada derrota.",
+        "También comparte las que considera las cuatro palabras más importantes que puede decir un líder."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-10T19:46:40.690070+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "liderazgo",
+        "equipos"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Muffet McGraw liderazgo equipos"
+    },
+    {
+      "id": "87fd40d7e47e",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/",
+      "idioma_original": "en",
+      "titulo": "James Cameron firma con Skydance tras criticar la compra de Warner Bros. que planeaba Netflix",
+      "resumen": [
+        "James Cameron y su productora Lightstorm firmaron un acuerdo de cine y televisión con Skydance, el estudio de David Ellison.",
+        "Desarrollará, escribirá y producirá contenido original, incluidas dos grandes películas para cines.",
+        "Es el tercer acuerdo de Skydance con figuras de peso en tres días, después de Matt Reeves y Leonardo DiCaprio."
+      ],
+      "texto": [
+        "James Cameron vuelve a trabajar con Skydance: él y su productora Lightstorm Entertainment firmaron un acuerdo de cine y televisión con el conglomerado de estudios de David Ellison. Ellison anunció la alianza en X el jueves.",
+        "Cameron fue uno de los grandes creadores de primera línea que apoyaron la fusión entre Paramount y Warner Bros. y se opuso con firmeza a los planes de Netflix de comprar WB. Que el cineasta vuelva a Paramount, el estudio que ayudó a dar vida a las películas de \"Terminator\" y a concretar \"Titanic\", es una gran incorporación.",
+        "Con el acuerdo, Cameron desarrollará, escribirá y producirá contenido original y franquicias para cine y televisión. También estará a cargo de dos grandes estrenos para salas. En televisión, es el acuerdo más importante de Cameron desde que cocreó \"Dark Angel\" a comienzos de los 2000.",
+        "El acuerdo llega después de que Cameron dirigiera \"Hit Me Hard and Soft\", una película de concierto en 3D de Billie Eilish que codirigió con la cantante. Cameron sigue trabajando en la cuarta y la quinta películas de \"Avatar\" en 20th Century, de Disney, pero los enormes costos de esas películas alimentaron especulaciones de que la franquicia quedará en pausa por un tiempo.",
+        "Para Skydance, es el tercer gran acuerdo de cine y televisión con figuras de renombre en tres días. El martes, Matt Reeves volvió a Warner Bros., y el miércoles Paramount se asoció con Leonardo DiCaprio y su productora Appian Way. El comunicado que anuncia el acuerdo con Cameron destaca su habilidad técnica y cómo cosas como las cámaras submarinas, el 3D estereoscópico y los primeros personajes modernos generados por computadora, entre muchas otras, influyeron en el cine después de que Lightstorm fuera pionera en ellas. Encaja con la imagen que Skydance busca dar de ser el estudio más avanzado en tecnología.",
+        "\"Tengo una gran relación de trabajo y una larga amistad con David Ellison, y hace tiempo que venimos hablando de que me instale en Skydance\", dijo Cameron en un comunicado. \"Creo en la visión de David para un nuevo Hollywood, de un alcance impresionante y guiada por la innovación técnica avanzada por un lado y por los principios atemporales del relato por el otro. Lo que planea hacer no se parece a nada que haya visto en mi vida, y quiero ser parte. Creo que será un entorno creativo y técnico en el que mis historias van a prosperar. David y yo compartimos un compromiso absoluto con hacer películas para las salas de cine y con crear historias profundamente humanas que conmuevan al mundo.\"",
+        "Cameron continuó: \"En Lightstorm planeamos un período de productividad en la próxima década como no se veía desde los primeros años de mi carrera. Con la alianza con David, Lightstorm hará no solo películas que dirija yo, sino también las que escriba y produzca, al servicio de la visión de otros cineastas, tanto para cine premium como para series de streaming de gran evento. Mi empresa de tecnología está innovando con fuerza en todas las tecnologías nuevas, y planeamos estar a la vanguardia en combinar nuevos flujos de trabajo con la producción tradicional de imagen real. Esto encaja perfectamente con la hoja de ruta de David para hacer más y mejores películas. Compartimos la visión de usar la tecnología al servicio de actores y artistas, y preservar su lugar central en el proceso de hacer cine, mientras damos recursos a cineastas emergentes para ampliar el alcance de su visión. Nunca le temí al cambio, siempre lo abracé, y creo que el futuro está lleno de promesas si se lo enfrenta de lleno. Esta nueva relación con Skydance es la máxima expresión de esa filosofía personal.\"",
+        "David Ellison, presidente y CEO de Skydance, dijo en un comunicado: \"James Cameron es un talento generacional detrás de algunas de las películas más icónicas de nuestro tiempo. De 'Terminator' a 'Titanic' y 'Avatar', le dio al público experiencias inolvidables y, una y otra vez, redefinió lo posible en la pantalla. Estamos felices y honrados de que James haga de Skydance su casa exclusiva en cine y televisión, y que apueste todo con nosotros. Su imaginación sin límites, su búsqueda sin miedo de lo imposible y su talento para construir mundos originales de los que el público nunca quiere irse son extraordinarios. Una convicción compartida detrás de esta alianza es que una empresa de medios y entretenimiento de nueva generación debe construir las herramientas del mañana y ponerlas en manos de los artistas. James pasó su carrera mostrando lo que se vuelve posible cuando eso pasa. Estamos orgullosos de que haya elegido Skydance como su casa creativa y no vemos la hora de ayudar a dar vida a sus historias.\""
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2025/06/2136248622.jpg?w=650",
+      "publicada": "2026-12-10T18:44:22+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "James Cameron",
+        "Hollywood",
+        "estudios"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "James Cameron Skydance acuerdo Paramount"
+    },
+    {
+      "id": "bfaee4051f4f",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/features/interviews/nashville-screenwriter-altman-1975-movie-pissed-people-off-1235235226/",
+      "idioma_original": "en",
+      "titulo": "La guionista de «Nashville», a los 90 años: por qué el clásico de Altman enojó al público y qué ve en «Digger»",
+      "resumen": [
+        "Joan Tewkesbury, guionista de «Nashville» (1975), repasa cómo escribía diálogos superpuestos para Robert Altman.",
+        "Sostiene que la película molestó por no ser lineal y que hoy vivimos recibiendo varias cosas a la vez.",
+        "Elogia «Digger», de Iñárritu, y cuenta cómo enseña a escribir desde la escucha en su taller de Santa Fe."
+      ],
+      "texto": [
+        "Más de 50 años después de que «Nashville», de Robert Altman, mostrara a un Estados Unidos que habla sin escucharse, la mujer que la escribió dice que el problema empeoró. Joan Tewkesbury tiene 90 años, y Criterion acaba de lanzar una nueva edición en 4K de aquella película de 1975.",
+        "Una vez por mes, Tewkesbury da un taller de un día entero en Santa Fe en el que sus estudiantes escriben a mano un personaje, leen en voz alta y el resto escucha, sin computadoras, sin teléfonos y sin críticas. Cuenta el caso de un alumno que escribía siempre la misma novia hasta que una consigna sobre su madre lo destrabó.",
+        "Bailarina y actriz formada con el coreógrafo Jerome Robbins, era madre a tiempo completo a comienzos de los 70 cuando le pidió trabajo a Altman. Él la contrató como supervisora de guion en «McCabe & Mrs. Miller», coescribió «Thieves Like Us» y luego escribió «Nashville» después de que Altman la mandara a observar la ciudad. La idea de superponer escenas le vino del escenario, viendo cómo sus compañeros de baile se entretenían por su cuenta mientras actuaban.",
+        "Con Altman, que trataba a los actores como colaboradores, escribía \"en capas\": a menudo con tres columnas de diálogo y una situación de fondo. \"Es como cocinar\", dice. Su trabajo era darle todo el material posible para que él lo combinara.",
+        "Según Tewkesbury, el público se enojó mucho con «Nashville» porque estaba acostumbrado a las historias lineales. Hoy, dice, la vida cotidiana alcanzó a la película: \"Vivimos con tres o cuatro cosas que nos llegan a la vez todos los días\".",
+        "En esa línea destaca dos películas de este otoño que desarman el relato: «Digger», de Alejandro G. Iñárritu, y el documental «You Can See Everything», de Nathan Fielder y Lance Oppenheim. De «Digger» dice que cuenta dos o tres historias al mismo tiempo, \"lo que Altman hacía mejor\", que captura cómo nos sentimos todos ahora y que las críticas se equivocaron.",
+        "A partir de «You Can See Everything», empezó a pedirles a sus alumnos que escriban desde adentro del personaje más despreciable de su obra, algo que según ella los libera. Su enfoque es primero el personaje y después la estructura, y lo vincula con la voz: quien conoce bien a su personaje puede defenderlo en una reunión y aun así escuchar al otro.",
+        "Fuera del aula, ve un país parecido al que retrató en 1975, pero mucho más impredecible, y una falta de escucha que pasó de la política a las conversaciones diarias. Propone buscar la neutralidad para poder escuchar a ambas partes. En su taller no hay críticas ni resultados, y a veces obliga a los estudiantes a defender el punto de vista opuesto.",
+        "Hoy trabaja en una novela inédita, «The Unexpected Murmuration of Emmett Stroud», y en una obra de teatro, pero dice que el taller es probablemente lo más creativo que está haciendo."
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/MMDNASH_EC003.jpg?w=650",
+      "publicada": "2026-12-10T19:15:00+00:00",
+      "minutos": 8,
+      "etiquetas": [
+        "Robert Altman",
+        "guion",
+        "cine clásico"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "Nashville Robert Altman Joan Tewkesbury guion"
+    },
+    {
+      "id": "2002afd4c183",
+      "tema": "cine",
+      "fuente": "Espinof",
+      "url": "https://www.espinof.com/trailers/como-entrenar-a-tu-dragon-2-presenta-primer-trailer-reencuentro-hipo-su-madre-cate-blanchett",
+      "idioma_original": "es",
+      "titulo": "Primer tráiler de «Cómo entrenar a tu dragón 2» en acción real, con Cate Blanchett como la madre de Hipo",
+      "resumen": [
+        "Universal publicó el primer avance de la secuela en acción real, que se estrena el 11 de junio.",
+        "La historia transcurre cinco años después y muestra el reencuentro de Hipo con su madre, Valka, interpretada por Cate Blanchett.",
+        "Vuelven el elenco principal y el director Dean DeBlois."
+      ],
+      "texto": [
+        "La familia de Hipo está a punto de crecer y los problemas de Berk también. Universal Pictures ha publicado el primer tráiler de 'Cómo entrenar a tu dragón 2', la continuación de la adaptación de acción real estrenada en 2025, que permite ver por primera vez a Cate Blanchett como Valka, la madre del protagonista. Un regreso familiar que llega acompañado de una amenaza de dimensiones mucho mayores.",
+        "La película, cuyo estreno está previsto para el 11 de junio, sitúa la acción cinco años después de los acontecimientos de la primera entrega. Hipo, que ahora tiene 20 años, ha conseguido cambiar por completo la relación entre los habitantes de Berk y los dragones gracias a su vínculo con Desdentao. Sin embargo, su nueva etapa estará marcada por dos acontecimientos importantes: el esperado encuentro con su madre, a quien creía perdida, y la aparición de un enemigo dispuesto a conquistar el mundo con un ejército de dragones.",
+        "Precisamente, uno de los momentos más destacados del avance es el primer cara a cara entre Hipo y Valka. La mujer reconoce inmediatamente a su hijo, aunque él no parece tener tan claro quién tiene delante. \"¡Estás vivo, Hipo!\", exclama el personaje de Blanchett. La respuesta del joven no podría ser más desconcertante: \"¿Nos conocemos?\".",
+        "Valka intenta explicarle entonces lo que para ella resulta evidente: \"No. Pero una madre jamás olvida\". Un breve intercambio que sirve para presentar la relación entre ambos y adelantar uno de los principales conflictos emocionales de la secuela.",
+        "En el reparto regresan Mason Thames como Hipo, Nico Parker como Astrid y Gerard Butler como Estoico. También repiten Julian Dennison, Gabriel Howell, Bronwyn James y Harry Trevaldwyn. La gran incorporación es Cate Blanchett, que ya puso voz a Valka en las películas de animación y ahora interpreta al personaje en imagen real.",
+        "Detrás de las cámaras vuelve a estar Dean DeBlois, responsable de las películas animadas originales y de la primera adaptación de acción real. Marc Platt Productions participa también en la producción.",
+        "Las expectativas comerciales son considerables. La película de 2025 arrancó con 197,8 millones de dólares en todo el mundo durante su primer fin de semana, sumando 83 millones en Estados Unidos y 114 millones en los mercados internacionales. Su recorrido en salas terminó con una recaudación global de 636 millones de dólares.",
+        "Con esos antecedentes, Universal vuelve a apostar por una de sus franquicias más exitosas. Esta vez, además de ampliar el universo de Berk, la historia pondrá a Hipo frente a un reencuentro familiar que llevaba años esperando y a una amenaza capaz de poner en peligro todo lo que ha conseguido construir."
+      ],
+      "imagen": "https://i.blogs.es/071117/dragon2/1024_2000.jpeg",
+      "publicada": "2026-12-10T20:15:00+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "tráiler",
+        "Universal",
+        "acción real"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Cómo entrenar a tu dragón 2 acción real estreno"
+    },
     {
       "id": "c42dc3c887d6",
       "tema": "cine",
@@ -38,7 +720,8 @@
           "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
           "publicada": "2026-12-09T21:29:30+00:00"
         }
-      ]
+      ],
+      "breve": false
     },
     {
       "id": "b8d5da098d51",
@@ -69,7 +752,9 @@
         "robótica",
         "Amazon",
         "logística"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "bcbda28c68f5",
@@ -104,7 +789,9 @@
         "agentes de IA",
         "Microsoft",
         "regulación"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "ad4ec4ceb24d",
@@ -126,7 +813,9 @@
         "clima",
         "COP31",
         "sostenibilidad"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "0ebe53dd6f7b",
@@ -148,7 +837,9 @@
         "IA",
         "estrategia",
         "economía"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "910d2c0d1795",
@@ -193,7 +884,9 @@
         "tipografía",
         "IA",
         "derechos de autor"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "7b0233b52a38",
@@ -224,7 +917,9 @@
         "nube",
         "Unión Europea",
         "competencia"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "39e587dbcd5c",
@@ -246,7 +941,9 @@
         "NASA",
         "Marte",
         "espacio"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "1b5da3abeb8d",
@@ -278,7 +975,9 @@
         "Rocky",
         "Stallone",
         "aniversario"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "4992ae77a8a2",
@@ -307,7 +1006,9 @@
         "App Store",
         "ChatGPT",
         "Gemini"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "488fb0f518fd",
@@ -329,7 +1030,9 @@
         "Windows 11",
         "Microsoft",
         "búsqueda"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "f07f7bbefc87",
@@ -351,7 +1054,9 @@
         "sarampión",
         "vacunas",
         "salud"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "47c318e40477",
@@ -383,7 +1088,9 @@
         "gratitud",
         "estrés",
         "resiliencia"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "ec8b3cc9d965",
@@ -413,7 +1120,9 @@
         "ChatGPT",
         "seguridad",
         "OpenAI"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "3845308c3091",
@@ -448,7 +1157,9 @@
         "biodiversidad",
         "ecología",
         "fauna"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "0c23680e9dc0",
@@ -490,7 +1201,9 @@
         "etimología",
         "lengua",
         "español"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "92f1b0f556ea",
@@ -536,7 +1249,9 @@
         "Nothing",
         "auriculares",
         "diseño industrial"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "aff2854175bf",
@@ -566,7 +1281,9 @@
         "SEO",
         "Google",
         "spam"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "d91ac2f4ba4f",
@@ -596,7 +1313,9 @@
         "Google",
         "búsquedas",
         "España"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "1789053a99e6",
@@ -631,7 +1350,9 @@
         "comercio electrónico",
         "pagos",
         "conversión"
-      ]
+      ],
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "cdda7eecaaee",
@@ -674,7 +1395,8 @@
           "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
           "publicada": "2026-12-09T05:08:06+00:00"
         }
-      ]
+      ],
+      "breve": false
     },
     {
       "id": "05cea0677172",
@@ -702,7 +1424,8 @@
         "agentes de IA",
         "Workspace"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "6de4709edc95",
@@ -733,7 +1456,8 @@
         "gobierno",
         "regulación"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "b098f669c844",
@@ -756,7 +1480,8 @@
         "pronósticos",
         "seguridad"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "5d93c3fbfd5a",
@@ -779,7 +1504,8 @@
         "rastreo",
         "nube"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "c816306ff227",
@@ -802,7 +1528,8 @@
         "genética",
         "historia"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "89d4ec53a88a",
@@ -827,7 +1554,8 @@
         "migración",
         "desiertos"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "da99b8ab281a",
@@ -858,7 +1586,8 @@
         "Paramount",
         "Hollywood"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "573d26e6e0c3",
@@ -888,7 +1617,8 @@
         "identidad visual",
         "música"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "fb11f675ffdc",
@@ -932,7 +1662,8 @@
         "madera",
         "Vancouver"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "a626e65862f5",
@@ -961,7 +1692,8 @@
         "Android",
         "Apple"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "918820118901",
@@ -993,7 +1725,8 @@
         "videojuegos",
         "formato físico"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "9bc811c57630",
@@ -1030,7 +1763,8 @@
         "OLED",
         "durabilidad"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "f091c4d985e6",
@@ -1061,7 +1795,8 @@
         "Hans Zimmer",
         "bandas sonoras"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "a0cdd344f540",
@@ -1100,7 +1835,8 @@
         "voto hispano",
         "Estados Unidos"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "44baab292b82",
@@ -1151,7 +1887,8 @@
         "obesidad",
         "nutrición"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "f227ccf96894",
@@ -1180,7 +1917,8 @@
         "epigenética",
         "ciencia"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "d6142b613ec4",
@@ -1215,7 +1953,8 @@
         "búsquedas",
         "tendencias"
       ],
-      "grupo": []
+      "grupo": [],
+      "breve": false
     },
     {
       "id": "77b425487996",
@@ -1254,762 +1993,8 @@
         "premios",
         "eficacia"
       ],
-      "grupo": []
-    },
-    {
-      "id": "7b4e1ebeb4e4",
-      "tema": "tec",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/how-tsunamis-redraw-coastlines-rivers-and-borders-298634",
-      "idioma_original": "es",
-      "titulo": "Cómo los tsunamis redibujan costas, ríos y fronteras",
-      "resumen": [
-        "Además de su poder destructivo, los tsunamis son fuerzas geológicas que erosionan costas y depositan sedimentos tierra adentro.",
-        "El terremoto de Lisboa de 1755 llegó a cambiar el curso del río Guadiana y la frontera natural entre España y Portugal.",
-        "Sus huellas en los sedimentos permiten reconstruir eventos antiguos e identificar zonas vulnerables."
-      ],
-      "texto": [
-        "Los efectos devastadores de los tsunamis son bien conocidos. Pero además de causar enormes pérdidas de vidas y destruir infraestructuras costeras, también son fuerzas geológicas poderosas que pueden alterar drásticamente el paisaje costero, tanto hoy como hace miles de años.",
-        "La enorme energía que liberan los tsunamis puede desencadenar intensos procesos de erosión y sedimentación que redibujan las costas. Entre sus efectos están la erosión de playas y dunas, y la formación de flechas y barras litorales. También pueden modificar y ensanchar los cauces de los ríos y llevar grandes cantidades de sedimento tierra adentro.",
-        "Parte del material desplazado se deposita lejos de la costa y forma depósitos que pueden permanecer intactos durante miles de años. Gracias a ellos es posible reconstruir tsunamis ocurridos mucho antes de que empezaran los registros históricos.",
-        "Este tipo de evidencia se encontró incluso en el sur de la península ibérica, que no se considera una zona de alto riesgo de tsunamis.",
-        "Los estudios de los sedimentos en torno a la desembocadura del Guadalquivir, en el oeste de Andalucía, revelaron depósitos asociados a dos grandes eventos: uno en época romana, entre el 218 y el 209 a. C., en la bahía de Cádiz, y otro causado por el terremoto que devastó Lisboa en 1755.",
-        "Este último produjo cambios importantes en la costa. Incluso alteró el curso del río Guadiana y, con él, la configuración de la frontera natural entre España y Portugal.",
-        "Fuera de Europa, otros tsunamis recientes provocaron cambios importantes en las costas. En la isla de Bonaire, frente a Venezuela, hay pruebas de varios eventos que dejaron depósitos sedimentarios —el más antiguo documentado data de hace 3.500 años y el más reciente, de hace 500— que solo pueden explicarse por la energía de un tsunami.",
-        "La energía liberada en esos eventos bastó para desplazar y acumular grandes bloques de coral y otros materiales, y dejó barreras de depósitos sedimentarios que alteraron el paisaje costero.",
-        "El tsunami del 26 de diciembre de 2004 devastó Indonesia, Tailandia y Sri Lanka, igual que el de 2011 en Japón. Además de las enormes pérdidas humanas y materiales, también produjeron cambios geográficos importantes.",
-        "La fuerza del agua causó erosión y se perdieron grandes extensiones de tierra y de costa. En otras zonas, depositó grandes cantidades de sedimento y otros materiales desplazados.",
-        "En las regiones tropicales, este tipo de pérdida y alteración de la costa implica la destrucción de extensas zonas de manglares. Estos ecosistemas son muy importantes para la biodiversidad. Además, protegen naturalmente las costas y capturan y almacenan carbono.",
-        "Más recientemente, la erupción de 2022 del volcán Hunga Tonga-Hunga Ha’apai, en el Pacífico Sur, provocó el colapso y la destrucción de gran parte de la isla volcánica. La isla se había formado en 2015, cuando dos islas preexistentes se unieron en una sola.",
-        "La erupción desencadenó un tsunami que se propagó por el océano Pacífico y llegó a América.",
-        "Tras la erupción, las dos islas volvieron a separarse: otro ejemplo del extraordinario poder de la actividad volcánica y de los tsunamis para remodelar la geografía de las regiones insulares.",
-        "El colapso de islas volcánicas es una de las fuerzas capaces de generar megatsunamis. Cuando se derrumba una parte importante de un volcán, arroja al mar enormes cantidades de material. Eso puede provocar olas de una magnitud extraordinaria.",
-        "Este tipo de tsunami también deja en el fondo marino depósitos sedimentarios similares a avalanchas, que permiten identificar y reconstruir eventos pasados.",
-        "Las islas Canarias ofrecen ejemplos especialmente interesantes. A lo largo de su historia geológica, las islas vivieron episodios importantes de colapso de edificios volcánicos que alteraron drásticamente su geografía.",
-        "La geología y la geografía de El Hierro son un ejemplo especialmente claro de lo que ocurre cuando grandes movimientos de material provocan tsunamis.",
-        "Los tsunamis son mucho más que fenómenos naturales poderosos y destructivos. También son fuerzas geológicas que ayudaron a dar forma a las costas a lo largo de la historia del planeta.",
-        "Entender sus efectos y reconocer las huellas que dejaron en el registro sedimentario es fundamental, no solo para reconstruir el pasado geológico, sino también para identificar zonas vulnerables y prepararse para eventos futuros."
-      ],
-      "imagen": "https://images.theconversation.com/files/776925/original/file-20261130-62-o992gb.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C5616%2C3743&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T17:54:21+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "tsunamis",
-        "geología",
-        "costas"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "f5057674b758",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "idioma_original": "en",
-      "titulo": "The New York Times demanda a SpaceX por usar sus noticias en Grok",
-      "resumen": [
-        "The New York Times demandó a SpaceX, la empresa de Elon Musk, por infracción de derechos de autor.",
-        "Sostiene que Grok usó sus artículos para entrenarse y funcionar, y que reproduce textos casi literales que le quitan tráfico y suscripciones.",
-        "Es su última acción legal contra empresas de IA, después de las demandas a OpenAI, Microsoft y Perplexity."
-      ],
-      "texto": [
-        "La última ofensiva legal del diario contra empresas de IA llega después de las demandas contra OpenAI, Microsoft y Perplexity.",
-        "The New York Times demanda a SpaceX, la empresa de Elon Musk, por infracción de derechos de autor: afirma que la compañía usó ilegalmente sus artículos para entrenar y hacer funcionar a su chatbot de IA, Grok.",
-        "La demanda, presentada el lunes en un tribunal federal de San Francisco, dice que SpaceX promociona a Grok como fuente de noticias y asegura que el chatbot regurgita o “parafrasea de cerca” contenido del Times. Incluye ejemplos de Grok reproduciendo fragmentos textuales de artículos del diario, lo que, según el Times, desvía tráfico de su sitio y reduce la demanda de suscripciones.",
-        "Si las personas pueden acceder a su contenido sin pagar ni visitar directamente el sitio, “muchas lo harán”, sostiene la demanda.",
-        "Pese a que existe un “mercado bien establecido” de licencias de contenido que le genera al grupo millones de dólares por año, el Times afirma que SpaceX no pidió permiso ni lo compensó por usar su material. La “infracción sistemática amenaza a The Times y a toda la industria editorial de noticias”, dice la demanda.",
-        "Es la más reciente de una serie de acciones legales de The New York Times contra empresas de IA por el uso de su material protegido para entrenar y hacer funcionar modelos. En 2023 demandó a Microsoft y OpenAI por infracción de derechos de autor, y hace un año demandó a Perplexity por producir copias “textuales” de su trabajo. El mes pasado, junto con otras publicaciones, demandó a la empresa que desarrolla el navegador Brave por extraer contenido con IA y saltear muros de pago.",
-        "El caso se suma a una ola más amplia de reclamos de titulares de derechos —autores, editoriales musicales y medios— contra empresas de IA que usan su material para entrenar modelos. La mayoría de los casos sigue en curso, aunque el año pasado Anthropic aceptó pagar 1.500 millones de dólares a autores en un acuerdo histórico, sin admitir culpa."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-08T06:35:34-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "derechos de autor",
-        "Grok",
-        "medios"
-      ],
-      "grupo": [
-        {
-          "fuente": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-          "publicada": "2026-12-08T19:22:29+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2856f9b624bb",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "idioma_original": "en",
-      "titulo": "Los autos nuevos subirán de precio porque los centros de datos de IA acaparan los chips",
-      "resumen": [
-        "Según la consultora Mobility Global, citada por The Wall Street Journal, un auto nuevo costará en promedio 300 dólares más en 2027.",
-        "Las automotrices compiten con las tecnológicas por chips escasos, sobre todo de memoria, y los proveedores priorizan a los centros de datos.",
-        "Subaru tuvo que frenar su fábrica en Estados Unidos varios días en octubre y noviembre."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
-      "publicada": "2026-12-08T17:53:05+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "chips",
-        "autos",
-        "centros de datos"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "27eba2d9ee06",
-      "tema": "dis",
-      "fuente": "Creative Bloq",
-      "url": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
-      "idioma_original": "en",
-      "titulo": "Cómo hizo Disney el corto Lilo & Scratch con una nueva técnica de animación híbrida",
-      "resumen": [
-        "Lilo & Scratch, el primer corto de cine de Walt Disney Animation Studios en cinco años, se proyecta antes de la película Hexed.",
-        "Los personajes son modelos 3D con aspecto 2D, combinados con fondos pintados en acuarela, algunos reutilizados del filme de 2002.",
-        "Videos de pruebas internas muestran cómo se animaron las expresiones de Lilo y la transformación de Stitch."
-      ],
-      "texto": [
-        "Mientras Hexed fracasa en taquilla, la película también nos da una primera muestra de una prometedora técnica de animación de Disney que podría ayudar al estudio a evitar futuras acusaciones de que sus personajes sufren el “síndrome de la misma cara”.",
-        "Antes de la película principal se proyecta, junto con Hexed, Lilo & Scratch, el primer cortometraje para cines de Walt Disney Animation Studios en cinco años. Escrito y dirigido por Fawn Veerasunthorn y Malcon Pierce, muestra al querido alienígena azul Stitch teniendo que lidiar con la llegada de un gato travieso llamado Scratch.",
-        "El corto se parece mucho al Lilo & Stitch original de 2002, pero Disney usó un nuevo enfoque de animación híbrida. Algunos elementos, incluidos parte de los fondos, se pintaron a mano como en aquella época, pero los personajes principales, entre ellos Lilo y Stitch, son modelos 3D, como se ve en el material detrás de escena.",
-        "Hector Abraham es rigger de personajes en Walt Disney Animation Studios y antes trabajó en la saga Spider-Verse de Sony. En una publicación de Instagram comparte una prueba temprana de expresiones faciales de Lilo, que se usó para explorar su rango de movimiento y las formas estilizadas de su boca.",
-        "Como los largometrajes de animación de Disney de los últimos 15 años, Lilo & Scratch se hizo con animación por computadora a partir de modelos 3D, pero estos se combinan con elementos dibujados a mano, como en Gatto, de Pixar.",
-        "Hector también compartió una prueba aún más temprana de Stitch, que explora su transformación a su forma alienígena. El modelo de Stitch lo creó Nicole Padilha, y el supervisor de animación Henry Sanchez animó la prueba en Maya.",
-        "Disney dice que alrededor del 25 % de los fondos de Lilo & Scratch son pinturas en acuarela reutilizadas del Lilo & Stitch original, mientras que artistas como Tia Kratter y Larry Wu crearon más de una docena de fondos nuevos. Algunos se pintaron digitalmente en Photoshop para que parecieran acuarelas y otros se pintaron a mano sobre papel.",
-        "Este nuevo proceso permite a los animadores de Disney aplicar distintos estilos artísticos a modelos 3D, reemplazando el estilo realista 3D que popularizó Pixar sin perder la eficiencia de la animación por computadora basada en modelos 3D, que permite ajustar e intercambiar escenarios, personajes y objetos cuando hay cambios, algo que en la animación tradicional dibujada a mano podría requerir redibujar todo.",
-        "El director creativo Jared Bush dijo que, a partir de Clay en 2028, todas las nuevas películas originales de animación de Disney se verán “radicalmente distintas” entre sí. Eso podría convertir a Hexed en la última película original con el aspecto 3D de Disney que conocemos. Mientras respeten los principios de animación de Disney, a mí me parece bien.",
-        "Lilo & Scratch se proyecta ahora en cines junto con Hexed. Maia Kealoha pone la voz de Lilo, repitiendo su papel de la versión live action de Lilo & Stitch de 2025, mientras que Chris Sanders, como siempre, le pone la voz a Stitch."
-      ],
-      "imagen": "https://cdn.mos.cms.futurecdn.net/ZvngBkB6mDzWDdgGuhbwgS-1920-80.jpg",
-      "publicada": "2026-12-08T09:00:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "animación",
-        "Disney",
-        "3D"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "cb8e3cafb7a6",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/09/spazio-leone-replicates-venetian-gallery-in-london-for-exhibition-of-saws/",
-      "idioma_original": "en",
-      "titulo": "Spazio Leone replica una galería veneciana en Londres para una muestra de serruchos",
-      "resumen": [
-        "La galería Spazio Leone y Jasper Morrison Studio presentan en Londres una exposición de 11 serruchos antiguos que se vio antes en Venecia.",
-        "Para mostrarla, construyeron dentro del local una réplica exacta de la galería de Giorgio Mastinu, con las mismas medidas, pintura y clavos.",
-        "El título homenajea una muestra de hoces que curó Enzo Mari en 1989; se puede visitar del 5 al 19 de diciembre."
-      ],
-      "texto": [
-        "La galería de diseño coleccionable Spazio Leone y Jasper Morrison Studio presentaron ¿Por qué una exposición de serruchos?, una instalación de serruchos de mano dentro de una galería en miniatura montada en el showroom londinense de Spazio Leone.",
-        "La exposición se mostró por primera vez en la Giorgio Mastinu Gallery de Venecia en febrero de este año y presenta 11 serruchos antiguos.",
-        "Entre las piezas exhibidas hay un serrucho con forma de pistola y un serrucho en miniatura que parece un pincel.",
-        "Titulada en italiano Perché una mostra di seghe? (¿Por qué una exposición de serruchos?), la instalación es un guiño a una exposición del diseñador italiano Enzo Mari.",
-        "En 1989, Mari curó una exposición de unas cuarenta hoces, titulada Perchè una mostra di falci?, en la Danese Gallery de Milán.",
-        "Junto con Jasper Morrison Studio y el estudio creativo veneciano Lorenzo Mason Studio, el fundador de Spazio Leone, Gennaro Leone, llevó a Londres la exposición de la Giorgio Mastinu Gallery.",
-        "“¿Por qué una exposición de serruchos? Creo que es una forma de intentar reconectar a la gente con el uso de las herramientas”, dijo Leone a Dezeen.",
-        "“Visité la galería de Giorgio Mastinu y estaba mostrando esto. Durante años estuvo coleccionando serruchos; me encantó y quise traerlo a Londres.”",
-        "Sin embargo, presentar los serruchos fue un problema dentro de Spazio Leone, un espacio que no fue pensado para exhibir muestras en sus paredes.",
-        "En cambio, Leone decidió crear una réplica directa del espacio de exposición de Venecia, con una galería duplicada diseñada y producida por Jasper Morrison Studio.",
-        "“Esta es en realidad la galería [de Giorgio Mastinu]”, explicó Leone. “Tomamos el plano y la construimos exactamente como es en Venecia: las mismas medidas, la misma altura, la misma pintura, los mismos clavos.”",
-        "“Permite que el visitante se transporte realmente a Venecia”, agregó.",
-        "Como la de Venecia, la galería dentro de la galería de Londres también tiene una mesa celeste pálido, un tono que eligió la diseñadora Nathalie du Pasquier para una exposición de su obra en Venecia.",
-        "Además de replicar la galería, los creadores duplicaron el catálogo de la muestra de Venecia, que incluía aportes de diseñadores como Morrison y Martino Gamper.",
-        "“El catálogo también es una reproducción del catálogo original de la muestra”, dijo a Dezeen Simone Spinazzè, de Lorenzo Mason Studio.",
-        "“Lo imprimimos con la plancha original del catálogo original.”",
-        "Además de la muestra de serruchos, Spazio Leone presenta una selección de piezas de archivo que, según la galería, “comparten el espíritu y los principios de diseño de los artistas cuyas ideas inspiran la exposición”.",
-        "“Es realmente la misma sensación que en Venecia y, además, la comunidad se parece mucho a la que tenemos en Venecia”, concluyó.",
-        "Las exposiciones centradas en un solo tipo de producto o herramienta se volvieron populares en los últimos años. A comienzos de este año, la galería de diseño danesa Tableau curó una exposición de tazas, mientras que estudiantes del RCA diseñaron asientos para One Tool, One Stool durante el London Design Festival.",
-        "¿Por qué una exposición de serruchos? se presenta del 5 al 19 de diciembre en Spazio Leone, Londres."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/why-an-exhibition-of-saws-spazio-leone-gallery_dezeen_2364_col_sq-1024x1024.jpg",
-      "publicada": "2026-12-09T06:00:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "exposiciones",
-        "diseño",
-        "herramientas"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "e5ff0522b066",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/08/christopher-joshua-benton-miami-art-week-2026-lore-supreme-disco-ball/",
-      "idioma_original": "en",
-      "titulo": "Lore Supreme, la bola de disco gigante que se volvió viral en la semana del arte de Miami",
-      "resumen": [
-        "El artista Christopher Joshua Benton y el estudio Cutwork instalaron en Faena Beach una bola de disco gigante “parcialmente estrellada”.",
-        "Los paneles faltantes dibujan un mapa de África, el Caribe y América Latina según su influencia en la música de Miami.",
-        "Por dentro tenía un sistema de sonido de club y fue sede de recitales y fiestas; sus materiales se reciclarán tras el desmontaje."
-      ],
-      "texto": [
-        "El artista Christopher Joshua Benton trabajó con el estudio de arquitectura Cutwork para crear Lore Supreme, la instalación con forma de bola de disco que se volvió viral durante la semana del arte de Miami, inspirada en la migración global de la música de club negra.",
-        "Lore Supreme quedó “parcialmente estrellada” sobre Faena Beach, según el diseñador principal de Cutwork, Liam Siminowicz.",
-        "La instalación fue el resultado de un mes de inmersión de Benton en la escena musical de Miami, que incluyó sesiones de relatos, clases de danza afrocubana e investigación sobre la historia musical de la ciudad.",
-        "Durante la semana del arte de Miami de este año atrajo atención viral en internet como escenario de presentaciones musicales, sets de DJ a la madrugada y fiestas de baile.",
-        "“Nuestro objetivo siempre fue hablar con la comunidad de Miami y no en su nombre: que el proyecto haya sido tan bien recibido por la diáspora de aquí nos dio una sensación de ‘misión cumplida’”, dijo Benton a Dezeen.",
-        "El exterior de Lore Supreme estaba cubierto de placas cuadradas de acero inoxidable pulido espejo de 20 por 20 centímetros, mientras que su estructura y su sistema de sonido “de nivel club” quedaban ocultos en el interior, con acceso por una puerta de servicio escondida.",
-        "La ausencia de paneles formaba un mapa, orientado para mostrar los continentes africano, caribeño y latinoamericano “en proporción a su influencia musical en la ciudad”, según Siminowicz.",
-        "“Miami tiene una historia particular con la música disco y es uno de sus lugares de origen”, dijo Benton. “La disco es música negra inspirada en el funk, el R&B y las secciones rítmicas de gente de las Bahamas.”",
-        "“Una gran parte de este proyecto es dar testimonio de la naturaleza afrodiaspórica de las músicas de club globales y de cómo los flujos migratorios influyeron en la alquimia especial de géneros musicales que hace única a Miami.”",
-        "“Yuxtaponer la bola de disco con un mapa poéticamente improvisado es intuitivo y resalta formas específicas de circulación desde África, el Caribe y América Central y del Sur”, continuó.",
-        "Para hacer posible la instalación, junto con la empresa de fabricación PRG, el equipo tuvo en cuenta elementos como la costa activa, una base de arena y los vientos costeros de Miami Beach.",
-        "Se construyó principalmente con una estructura de cimentación enterrada en el suelo y una estructura modular de tres partes. Se prefabricó durante tres meses y constaba de un marco portante principal, una grilla secundaria más liviana y la piel cinética.",
-        "Su superestructura pesaba en total 50.000 libras, y hicieron falta 30 montajistas, operadores de maquinaria pesada y terminadores de metal para ensamblar sus partes.",
-        "En el interior, el equipo instaló un sistema de parlantes Funktion-One, la misma marca que se usa en el club Berghain de Berlín.",
-        "Sus 7.000 escamas metálicas se fijaron a la estructura de forma independiente y vibraban levemente con el viento.",
-        "“Lo central del concepto es activar la obra todas las noches, acercando lo mejor del talento local de Miami a la comunidad artística global”, dijo Benton. “Es una invitación a bailar.”",
-        "Lore Supreme formó parte de la programación de Faena Art. La organización dijo a Dezeen que sus metales y materiales se desarmarían y reciclarían para reutilizarse en otros proyectos tras su desmontaje, el 6 de diciembre.",
-        "La semana del arte de Miami se desarrolla en toda la ciudad del 30 de noviembre al 6 de diciembre."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_sq-1-1024x1024.jpg",
-      "publicada": "2026-12-08T06:00:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "instalación",
-        "Miami",
-        "música"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "13b896beff3a",
-      "tema": "neg",
-      "fuente": "McKinsey Insights",
-      "url": "https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/the-new-cpg-growth-equation-global-scale-local-relevance",
-      "idioma_original": "en",
-      "titulo": "La nueva ecuación de crecimiento del consumo masivo: escala global, relevancia local",
-      "resumen": [
-        "El descubrimiento de productos pasa de la góndola a las redes sociales y a las plataformas de IA.",
-        "En ese cambio, las marcas locales les están ganando en relevancia a las grandes empresas globales de consumo masivo.",
-        "McKinsey propone que estas aprendan de tres tipos de ganadores locales y de la mirada de un CEO global."
-      ],
-      "texto": [],
-      "imagen": "",
-      "publicada": "2026-12-09T07:47:02.065161+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "consumo masivo",
-        "marcas",
-        "estrategia"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "cc7b7f8164c3",
-      "tema": "cine",
-      "fuente": "IndieWire",
-      "url": "https://www.indiewire.com/features/craft/wild-horse-nine-casting-director-craft-roundtables-1235234217/",
-      "idioma_original": "en",
-      "titulo": "Cómo la directora de casting de Wild Horse Nine llegó a John Malkovich",
-      "resumen": [
-        "En las Craft Roundtables de IndieWire, la directora de casting Sarah Finn contó cómo eligió a Malkovich para Wild Horse Nine.",
-        "Explicó que su trabajo empieza años antes, siguiendo la carrera de los actores, desde The Killing Fields hasta De ratones y hombres.",
-        "Como él no había hecho papeles tan vulnerables y cálidos, buscó entrevistas donde mostrara ese lado."
-      ],
-      "texto": [
-        "Al ver una actuación como la de John Malkovich en Wild Horse Nine, cuesta imaginar a otro actor en el papel. Pero aunque la unión entre un actor y un guion pueda parecer escrita en las estrellas, en realidad es el resultado de años de trabajo de una directora de casting talentosa.",
-        "Durante las recientes Craft Roundtables de IndieWire, Sarah Finn, directora de casting de Wild Horse Nine, repasó el largo camino que la llevó a Malkovich. Explicó que su trabajo a veces empieza años o décadas antes de aceptar un encargo, porque siempre sigue la carrera de los actores y los ve desarrollar su oficio.",
-        "“Construimos sobre nuestro conocimiento a lo largo de toda la carrera”, dijo Finn. “En mi caso, creo que vi a John por primera vez en The Killing Fields. Fue hace muchísimos años. Y después empezás a mirar trabajos suyos como Con Air, que es mucho más conocido para el público, o En la línea de fuego. Pero en contraste con eso, también pensé en su actuación en De ratones y hombres como Lenny. Y en todo el trabajo muy gracioso que hizo.”",
-        "Finn luego fue más a fondo y miró varias entrevistas que Malkovich dio a lo largo de los años, lo que le permitió identificar aspectos de su personalidad que no habían tenido oportunidad de aparecer en papeles anteriores.",
-        "“Y entonces busqué entrevistas. Porque una de las preguntas que habían surgido era que, hasta ese momento, él no había hecho papeles tan vulnerables y cálidos”, dijo. “Y ahí es donde somos detectives, buscadores de tesoros: buscamos todos esos detalles que nos ayudan a pintar el cuadro. Y encontré algunos momentos hermosos de él, sin guardia, en entrevistas. Y dije: ‘¡Eso! Eso es exactamente lo que quiero mostrar’.”"
-      ],
-      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_B7982.jpg?w=650",
-      "publicada": "2026-12-09T01:00:00+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "casting",
-        "John Malkovich",
-        "actuación"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "243f1b75bc8a",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/audiencia-granada-ha-condenado-a-mujer-a-pagar-231-000-euros-apagado-incendio-que-ella-provoco",
-      "idioma_original": "es",
-      "titulo": "Condenan a una mujer en Granada a pagar 231.000 euros por apagar el incendio que provocó",
-      "resumen": [
-        "Una mujer que quemaba restos de poda sin permiso en Gorafe provocó un incendio que arrasó 122 hectáreas.",
-        "La Audiencia de Granada confirmó la condena por incendio forestal por imprudencia grave: nueve meses de cárcel e indemnizaciones.",
-        "Deberá pagar 231.013 euros a la Junta de Andalucía por la extinción, casi 1.894 euros por hectárea quemada."
-      ],
-      "texto": [
-        "Quemar los restos de poda en el campo es una práctica sumamente antigua, pero el problema es que un mal control del fuego puede provocar un incendio forestal. Esto mismo es lo que le ocurrió a una mujer granadina que provocó en el año 2021 de forma imprudente en Gorafe un incendio forestal que derivó en una factura de más de 230.000 euros para apagarlo. Ahora la Audiencia Provincial de Granada le ha obligado a pagarlo.",
-        "¿Qué ha pasado? Tal y como recoge Granada Hoy, nos tenemos que ir hasta octubre de 2022 en el paraje Fuente Mimbre, dentro del término municipal de Gorafe. Aquí la condenada prendió varias hogueras en su finca para deshacerse de restos de poda de sus olivos, pero no contaba con los permisos para usar fuego, y tampoco adoptó las precauciones necesarias para evitar que las llamas se descontrolaran.",
-        "El resultado fue el más desafortunado, puesto que las llamas comenzaron a expandirse rápidamente en el terreno seco y se saltaron los límites de la parcela, haciendo que se calcinaran 122 hectáreas.",
-        "La condena. La sentencia no se queda en una sanción administrativa, sino que el tribunal considera los hechos constitutivos de un delito de incendio forestal por imprudencia grave, y mantiene las penas que ya le habían sido impuestas por otro tribunal de menor rango.",
-        "En este caso deberá enfrentar nueve meses de cárcel, indemnizar a sus vecinos con 4.636 euros y también pagar 231.013 euros a favor de la Junta de Andalucía para cubrir el despliegue que hizo falta para sofocar el fuego. En total, el desembolso supera los 235.000 euros.",
-        "Un incendio no sale gratis. Por desgracia, en los últimos años son muchos los incendios forestales que hemos tenido que ver en nuestro país, y casi siempre tenemos en mente el gran desembolso de recursos que se tiene que invertir para evitar su expansión. En este caso tenemos una estimación de lo que cuesta, puesto que si dividimos la factura de la Junta entre las 122 hectáreas arrasadas en Fuente Mimbre, el coste de extinción roza los 1.894 euros por cada hectárea quemada.",
-        "Detrás de esa cifra está la maquinaria que se activa en cuanto un fuego se escapa del control, como por ejemplo la movilización de brigadas especializadas, vehículos autobomba, la coordinación técnica e incluso los medios aéreos que pueden disparar la factura rápidamente. Y cuando detrás del fuego hay alguien que lo haya provocado, la Administración no duda en reclamarlo por vía judicial.",
-        "El peligro de ciertas prácticas. Aunque el hecho de encender una hoguera en el campo para quemar los rastrojos tras talar los olivos es algo que se ha hecho toda la vida, la verdad es que poco a poco vemos que cada vez es más peligroso. Y es que basta un cambio repentino de viento o una brasa mal vigilada para convertir una quema doméstica en un incendio de más de un centenar de hectáreas.",
-        "En el plano jurídico, además, no hace falta intención alguna de causar daño para acabar condenado por lo penal. En el delito de incendio forestal por imprudencia grave basta con concurrir en dos fallos elementales que aquí se dieron a la vez: no contar con la autorización de la administración y omitir las medidas básicas de seguridad y contención."
-      ],
-      "imagen": "https://i.blogs.es/f4c5b6/incendio-forestall/1024_2000.jpeg",
-      "publicada": "2026-12-09T08:22:13+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "incendios forestales",
-        "justicia",
-        "Granada"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "df83f370b90a",
-      "tema": "neg",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/movilidad/china-lleva-anos-intentando-plantar-cara-a-airbus-boeing-comac-acaba-sumar-200-pedidos",
-      "idioma_original": "es",
-      "titulo": "El avión chino C919 de COMAC suma más de 200 pedidos para competir con Airbus y Boeing",
-      "resumen": [
-        "COMAC consiguió 210 pedidos del C919 en el salón aeronáutico de Zhuhai, todos de compradores chinos.",
-        "Su gran problema es fabricar: en 2025 entregó 16 aviones frente a un objetivo de 75, en parte por los controles de EE. UU. a los motores.",
-        "Todavía no tiene la certificación de los reguladores europeo y estadounidense, pero cuenta con el enorme mercado interno chino."
-      ],
-      "texto": [
-        "Viajemos mucho o poco, si alguna vez hemos subido a un avión comercial, es muy probable que lo hayamos hecho a bordo de un Airbus o un Boeing. Ambos fabricantes concentran cerca del 80% de la flota comercial mundial en servicio. Su dominio es todavía más pronunciado en el segmento de los reactores de pasillo único, donde las familias A320 y 737, habituales en los trayectos de corta y media distancia, representan más del 90% de la flota de este segmento. Hacerse un hueco en ese mercado no es precisamente sencillo.",
-        "China aspira a tener un papel protagonista en esta industria, y para entender el alcance de su apuesta tenemos que remontarnos a 2008. Fue entonces cuando se fundó COMAC (Commercial Aircraft Corporation of China), el fabricante estatal responsable del C919, un avión concebido para competir con modelos como el Airbus A320neo y el Boeing 737 MAX 8. Desde entonces, el país ha conseguido que varias de sus aerolíneas incorporen a sus flotas un avión de desarrollo nacional. Esta semana, en el salón aeronáutico de Zhuhai, la compañía ha dado un nuevo paso en esa dirección.",
-        "Según recoge Xinhua, COMAC ha conseguido 210 pedidos del C919 durante la feria, todos ellos procedentes de compradores chinos. Air China y Sichuan Airlines han encargado 20 unidades cada una de la variante diseñada para operar en aeropuertos de gran altitud, mientras que Donghai Group ha solicitado otros 20 aviones. El grueso de las compras procede de dos empresas de arrendamiento de aeronaves: SPDB Financial Leasing, con 100 unidades, y BOC Financial Leasing, con 50. Esta última también ha encargado diez C909, un avión regional del mismo fabricante, lo que eleva a 220 el total de pedidos en firme, según Reuters.",
-        "El C919 ya tiene un recorrido comercial que nos permite ir más allá de las especificaciones sobre el papel. El modelo básico está diseñado para transportar entre 158 y 192 pasajeros y ofrece una autonomía de entre 4.075 y 5.555 kilómetros, según la versión. Desde su estreno comercial en mayo de 2023 hasta mediados de octubre de 2026, había transportado a más de 8,4 millones de pasajeros y prestado servicio en 27 ciudades, según COMAC. El pasado agosto también estrenó su primera ruta comercial internacional regular, operada por Air China entre Pekín y Ulán Bator, en Mongolia.",
-        "Conseguir compradores es solo una parte del negocio aeronáutico. La otra pasa por disponer de una capacidad industrial suficiente para responder a la demanda, y ahí encontramos una de las grandes diferencias entre COMAC y sus competidores. En 2025, el fabricante chino entregó 16 C919 frente a un objetivo inicial de 75 unidades, según datos de Cirium recogidos por Reuters. Ese mismo año, Airbus entregó 607 aviones de la familia A320 y Boeing, otros 447 de la familia 737. Las dificultades persisten en 2026: según Cirium, las tres principales aerolíneas estatales chinas habían recibido hasta el 7 de diciembre solo 12 de los 33 C919 que esperaban este año.",
-        "Parte de las dificultades tiene que ver con la cadena de suministro. Como ya contamos en Xataka, aunque el C919 es un avión de desarrollo chino, incorpora componentes de numerosos proveedores extranjeros. Entre ellos destacan los motores LEAP-1C de CFM International, una empresa conjunta de la estadounidense GE Aerospace y la francesa Safran. Según Reuters, los controles estadounidenses a la exportación de estos motores han contribuido a las dificultades de entrega del C919 en 2026. China trabaja en una alternativa de desarrollo nacional, el CJ-1000A, que todavía no está en servicio comercial.",
-        "La expansión internacional también plantea barreras regulatorias. Aunque el C919 cuenta con la certificación de las autoridades aeronáuticas chinas y ya opera vuelos internacionales, todavía no ha obtenido la de la Agencia de la Unión Europea para la Seguridad Aérea (EASA) ni la de la Administración Federal de Aviación (FAA) de Estados Unidos. En enero de 2026, el regulador europeo confirmó que había realizado vuelos de prueba como parte del proceso de validación. La certificación europea facilitaría el acceso a otros mercados, pero todavía no hay una fecha confirmada para su obtención.",
-        "China tiene, entretanto, una ventaja importante: las dimensiones de su propio mercado. Según la Administración de Aviación Civil de China, la aviación civil del país registró 770 millones de viajes de pasajeros en 2025, un 5,5% más que el año anterior. En su nuevo informe de perspectivas de mercado, COMAC estima que la flota china de aviones de pasajeros alcanzará las 10.306 unidades en 2045, aproximadamente una quinta parte del total mundial previsto. La compañía tiene, por tanto, un amplio margen para crecer dentro de sus propias fronteras. Aprovechar esa oportunidad dependerá, en buena medida, de su capacidad para fabricar y entregar los aviones que sus clientes necesitan."
-      ],
-      "imagen": "https://i.blogs.es/287d46/comac-c919/1024_2000.jpeg",
-      "publicada": "2026-12-09T07:30:21+01:00",
-      "minutos": 4,
-      "etiquetas": [
-        "aviación",
-        "China",
-        "industria"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "73e38374cf66",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/dos-amigos-buceaban-cala-alicante-cuando-encontraron-algo-que-parecia-calderilla-eran-monedas-romanas-oro",
-      "idioma_original": "es",
-      "titulo": "Dos buceadores encontraron en Alicante 53 monedas de oro de la Roma tardía",
-      "resumen": [
-        "En 2021, dos cuñados que buceaban en la bahía del Portitxol, en Xàbia, hallaron monedas que parecían de 10 céntimos.",
-        "Los arqueólogos recuperaron 53 sólidos de oro de fines del siglo IV y principios del V, uno de los mayores conjuntos de su tipo en Europa.",
-        "Podrían ser un patrimonio familiar escondido durante los saqueos de la época; aún se investiga si venían de un barco."
-      ],
-      "texto": [
-        "Quién tuviera tanta suerte (no es como si te tocara el Gordo de la Navidad, pero la ilusión tiene que ser parecida): dos cuñados que veraneaban en Xàbia (Alicante) salieron en barco un agosto de 2021, echaron el ancla en la bahía del Portitxol y se pusieron a bucear en apnea, como llevaban haciendo toda la vida.",
-        "Han pasado más de cinco años entre trabajos y restauraciones y su hallazgo sigue siendo una de las historias más curiosas de la arqueología subacuática española. Porque lo que tenían entre las manos, a unos siete metros de profundidad, aunque no parecía gran cosa (parecían monedas de 10 céntimos, decían) era algo de muchísimo más valor.",
-        "Destello sobre las rocas. Según la Universidad de Alicante, el 23 de agosto Lens y Gimeno vieron un destello en una roca y recogieron una moneda. En una hendidura había otras siete. Al día siguiente llevaron las ocho piezas al Ayuntamiento de Xàbia, que activó el protocolo habitual en estos casos. Los primeros análisis realizados por el Instituto Universitario de Investigación en Arqueología y Patrimonio Histórico de la Universidad de Alicante (INAPH) desvelaron que aquello era algo importante.",
-        "Del aviso al operativo. Esta bahía no es un lugar cualquiera. El proyecto arqueológico del Portitxol arrancó en 2019 y ya había sacado a la luz anclas de distintas épocas, cargamentos de ánforas y restos cerámicos. Cuando llegaron las monedas, los arqueólogos de la UA y los GEAS de la Guardia Civil hicieron varias inmersiones. Resultado: 53 monedas de oro, 3 clavos probablemente de cobre y restos de plomo que podrían pertenecer a un cofre.",
-        "Qué hay exactamente. Son 53 sólidos, monedas de oro de la Roma tardía. Su buen estado permite leer las inscripciones: hay piezas de Valentiniano I (3), Valentiniano II (7), Teodosio I (15), Arcadio (17) y Honorio (10), más una sin identificar. El conjunto data de finales del siglo IV y principios del V, y el catedrático Jaime Molina, que dirige al equipo, lo considera uno de los mayores de su tipo hallados en España y en Europa.",
-        "¿Qué hacían al fondo del mar? Los historiadores apuntan a que pudieron ocultarse a propósito en un contexto de saqueos, como los que los alanos protagonizaban en la zona en esa época. Sería una fotografía de un momento de enorme inseguridad, con la llegada a Hispania de suevos, vándalos y alanos y el fin definitivo del dominio romano en la península a partir del año 409.",
-        "Molina explicó además que este tipo de monedas no solían circular, sino que se acumulaban para fijar la riqueza de una familia, de modo que el conjunto podría ser un patrimonio familiar guardado en un cofre. Y encaja con el patrón que dibujan las grandes bases de datos. Un trabajo con 494.229 monedas de 5.625 tesoros enterrados entre los años 325 y 950 que ya contamos y sitúa el inicio del declive económico mediterráneo en el siglo V, justo la época del cofre del Portitxol.",
-        "¿Un barco? Nadie lo sabe con certeza. La directora general de Cultura y Patrimonio, Carmen Amoraga, planteó la duda de si el cofre cayó de algún barco que pasaba por allí o si pertenece a un pecio hundido en el fondo. Para averiguarlo, la Generalitat habilitó 17.800 euros para una excavación subacuática en la zona. Todavía están en ello.",
-        "Final feliz. La Generalitat felicitó a los dos buceadores por su comportamiento ejemplar: en lugar de quedarse con las piezas, avisaron a las autoridades. Los técnicos tuvieron que retirar las adherencias biológicas que dejaron los pólipos marinos y después se hicieron limpiezas con ultrasonidos y análisis del oro por rayos X para conocer su pureza.",
-        "Tras pasar estos \"solidus\" acuñados a finales del siglo IV por los rayos X del IVACR+i, hoy están depositados en el Museo Arqueológico y Etnográfico Soler Blasco de Xàbia."
-      ],
-      "imagen": "https://i.blogs.es/21491d/portitxol-xabia2/1024_2000.jpeg",
-      "publicada": "2026-12-08T18:00:22+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "arqueología",
-        "Imperio romano",
-        "Alicante"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "17dc8488a4d3",
-      "tema": "psi",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/que-dicen-centenarios-famosos-como-llegar-a-100-anos-que-opina-ciencia-sus-trucos",
-      "idioma_original": "es",
-      "titulo": "Qué dicen los centenarios famosos sobre cómo llegar a los 100 años y qué opina la ciencia",
-      "resumen": [
-        "Dick Van Dyke atribuye su longevidad al buen humor, y hay estudios que vinculan el optimismo con vivir más.",
-        "Julie Andrews destaca no dejar de trabajar y aprender, algo que se asocia con menor riesgo de demencia.",
-        "David Attenborough habla de suerte, pero también de actividad, naturaleza y una dieta mayormente vegetal."
-      ],
-      "texto": [
-        "Llegar a los 90 o los 100 años es el resultado de un cóctel de genética, buenos hábitos y, en muchos casos, bastante suerte. Muchos de esos ingredientes no se pueden controlar, pero la ciencia lleva siglos obsesionada con entender los que sí pueden estar bajo nuestro control. Además de analizar genomas y estudiar cerebros, uno de los mejores métodos para intentar desentrañar el misterio es tan simple como preguntar a quienes han llegado a cumplir esos años. Puede que tengamos un vecino o un familiar a mano, pero, en caso negativo, siempre nos quedarán las declaraciones de personas famosas nonagenarias y centenarias.",
-        "Es el caso de actores como Dick Van Dyke y Julie Andrews o del naturalista David Attenborough, entre otros. Todos ellos han explicado a su manera los motivos que creen que les han llevado a ser tan longevos. Algunos consejos son bastante comprensibles, otros resultan algo más sorprendentes.",
-        "Dick Van Dyke. El deshollinador más famoso de la historia del cine cumplió 100 años en 2025 y aprovechó para escribir un libro contando cuáles considera que han sido las claves de su longevidad. En general, él cree que su buen humor es el que ha tenido más peso en que llegue al siglo de edad. Y lo cierto es que lo que dice tiene evidencia científica. Por ejemplo, en 2001 se publicó un estudio muy interesante al respecto. En él, se analizaban las autobiografías escritas por 180 monjas cuando tenían de media 22 años. Después, se comprobó a qué edad habían muerto y se vio que aquellas que referían más emociones positivas vivieron de media diez años más. Bastante después, en 2019, se publicó un estudio que concluía que el optimismo puede favorecer una vida un 15% más larga.",
-        "Julie Andrews. La compañera de Van Dyke en “Mary Poppins” cumplió hace poco los 91 años y considera que su longevidad se debe a que nunca ha dejado de trabajar y aprender. Hoy en día es la voz en off de Lady Whistledown en “Los Bridgerton” y sigue escribiendo cuentos infantiles junto a su hija. No trabaja tan intensamente como cuando era más joven, pero tampoco se ha retirado por completo.",
-        "Más que al trabajo en sí, todo esto se debe a que siempre ha tenido muy activo el cerebro. Y esto es un argumento que también cuenta con bastante evidencia científica detrás. Por ejemplo, en 2021 se llevó a cabo un metaanálisis en el que se incluyeron más de 100.000 personas, con diferentes profesiones. Se vio que aquellas que tenían trabajos más estimulantes cognitivamente tenían un 23% menos de riesgo de demencia. Aunque el estudio no habla de longevidad, los resultados pueden relacionarse con una longevidad más sana, porque no se trata solo de envejecer, sino de hacerlo con la mejor salud cognitiva posible.",
-        "David Attenborough. El naturalista inglés cumplió 100 años el pasado mes de mayo. Generalmente, cuando le preguntan cuál es su truco suele decir que se trata de pura suerte. Y no está mal encaminado, como hemos visto al principio. La suerte y la genética juegan un papel importante. Sin embargo, también reconoce que toda su vida se ha mantenido activo, ha pasado mucho tiempo en la naturaleza y ha llevado a cabo una dieta mayormente vegetal. No es vegetariano estricto, pero apenas come carne.",
-        "Todos sabemos que el ejercicio físico es una de las claves de la longevidad. Pero el resto de trucos también tienen una relación bien demostrada con esta. Por ejemplo, en un estudio de 2016 se siguió el estado de salud de más de 100.000 mujeres durante 8 años. Además, se analizaron los niveles de vegetación alrededor de su casa mediante imágenes por satélite. Así, se vio que las mujeres que vivían en los entornos más verdes tuvieron un 12% menos de mortalidad total que las de las zonas menos verdes. La mortalidad por enfermedad respiratoria fue un 34% menor y la de cáncer un 13% menor. En cuanto a la alimentación vegetal, hay muchos estudios que señalan sus beneficios. Eso sí, no vale con cualquier alimentación vegetal. Debe ser saludable, pues no todo lo vegetal es sano.",
-        "Marla Gibbs. Esta actriz, comediante y cantante estadounidense de 95 años dijo hace 4 años que los 91 son los nuevos 30. De aquí no extraemos estudios, pero parece que la actitud también cuenta. Desde luego, eso a ella le sobra."
-      ],
-      "imagen": "https://i.blogs.es/ba1d38/famosos-longevos/1024_2000.jpeg",
-      "publicada": "2026-12-08T17:00:28+01:00",
-      "minutos": 4,
-      "etiquetas": [
-        "longevidad",
-        "salud",
-        "envejecimiento"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "db32e66ff6ec",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/directores-y-guionistas/muere-frank-miller-uno-mayores-genios-historia-comic-visionario-que-modelo-al-batman-daredevil-que-ahora-conocemos",
-      "idioma_original": "es",
-      "titulo": "Murió Frank Miller, el autor que redefinió a Batman y Daredevil",
-      "resumen": [
-        "El historietista Frank Miller murió a los 69 años.",
-        "Firmó obras como El regreso del Caballero Oscuro, Batman Año Uno, Sin City y 300, y transformó a Batman y Daredevil.",
-        "También escribió dos secuelas de RoboCop y llevó Sin City al cine en 2005."
-      ],
-      "texto": [
-        "Antes de Frank Miller, Batman aún tenía el sambenito de la serie de los años 60 y Daredevil era un personaje tan de segunda que Marvel se estaba planteando cancelar su serie. Sin embargo, supo dar un giro necesario a los personajes que acabó cambiando para siempre la manera en la que los vemos en la cultura pop. Pero el legado de Miller va mucho más allá de los superhéroes: un auténtico genio multidisciplinar que falleció ayer a los 69 años.",
-        "No todos los artistas de cómic pueden presumir de tener siquiera una sola obra maestra imperecedera. Miller no las podía ni contar con los dedos de las dos manos: 'Daredevil born again', 'El regreso del Caballero Oscuro', 'Batman Año Uno', 'Sin City', '300', 'Ronin', 'Elektra lives again'... Pero, además de su maestría como guionista y dibujante de cómics, su carrera también tocó el cine como guionista y director.",
-        "Miller fue el autor de los libretos de las dos primeras secuelas de 'RoboCop', y parecía que todo había terminado ahí hasta que en 2005 tuvo la oportunidad de llevar a la pantalla su visión de 'Sin City' en una película que marcó época. Tres años después tuvo otra oportunidad con 'The Spirit' y la secuela de 'Sin City', a las que ya no fue tan bien en taquilla.",
-        "Con Miller se nos va uno de los artistas con estilo propio más descarados, influyentes e impredecibles de la historia del cómic, y su pérdida es absolutamente irreparable. Estuvo trabajando hasta este mismo año, y, sin duda, deja un agujero enorme en el mundo de la narrativa audiovisual. En lo personal, 'El regreso del Caballero Oscuro' y su etapa en 'Daredevil' siempre tendrán un sitio eterno en mi estantería. Hasta siempre, Frank. Se te echará de menos."
-      ],
-      "imagen": "https://i.blogs.es/b48554/miller/1024_2000.jpeg",
-      "publicada": "2026-12-09T08:27:02+01:00",
-      "minutos": 2,
-      "etiquetas": [
-        "cómic",
-        "Frank Miller",
-        "Batman"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "6b8c56798c35",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/criticas/solo-asesinatos-londres-me-ha-embelesado-otra-vez-eso-mera-excusa-mayores-novedades-exclusivamente-no-le-pidan",
-      "idioma_original": "es",
-      "titulo": "Crítica de Solo asesinatos en Londres: la misma fórmula, con acento británico",
-      "resumen": [
-        "La sexta temporada de Solo asesinatos en el edificio traslada al trío protagonista a Londres.",
-        "Según la crítica, el cambio es solo estético y repite los defectos recientes: cameos forzados y una trama dispersa.",
-        "Aun así, la química de Steve Martin, Martin Short y Mabel sigue sosteniendo la serie."
-      ],
-      "texto": [
-        "A estas alturas, cada nueva temporada de 'Solo asesinatos en el edificio' no es tanto un evento televisivo como quedar para tomar algo con unos colegas a los que ves de vez en cuando y con los que siempre te lo pasas bien, pero no tienen nada nuevo que contar. Siempre es agradable y siempre es divertido, pero os conocéis tan bien que, aunque no sabéis exactamente qué os vais a contar, sí sabéis el cómo. No hay sorpresas. Es puro confort. Qué queréis que os diga, todos necesitamos una serie así.",
-        "En esta sexta temporada, retitulada 'Solo asesinatos en Londres', la serie corría el peligro de saltar el tiburón mostrando al trío en un nuevo lugar distinto al Arconia. Sin embargo, ni se pasa de excéntrica ni supone un soplo de aire fresco: como ella misma parodia en sus primeros compases, es exactamente lo mismo, solo que con acento británico y bebiendo té. El mismo formato en cada episodio, los cliffhangers que nos hacen querer seguir adelante, las bromas que funcionan como un reloj, los cameos forzados... Lo dicho: como ver a un viejo amigo del que te conoces todos sus dejes.",
-        "Lo mejor, como siempre, es el trío de Mabel, Charles y Oliver y sus pullas constantes. Aunque tratan de mostrarnos su lado más dramático (dejando de lado la grabación del propio podcast, por cierto, del que apenas dan pinceladas), si seguimos viendo la serie tanto tiempo después no es por su tragedia interior, sino por su química perfecta. Se le pueden sacar mil defectos a 'Solo asesinatos en el edificio', pero ninguno de ellos será su delicioso grupo protagonista. Si se quieren ir a Londres, no seremos nosotros los que les paremos los pies.",
-        "Esta temporada 6 cae en los mismos defectos que las últimas, y a estas alturas parece que ni puede ni sabe cómo evitarlo: una sobredosis de cameos forzados no logran ocultar que la trama de la temporada está excesivamente desperdigada por un guion que no logra centrarse como sí pasaba en sus primeros casos. Hay que creerse demasiadas carambolas, sí, pero si entras en su juego en lugar de cuestionar todo lo que pasa (si no tenían dinero para estar más de un fin de semana en Londres, ¿por qué deciden quedarse?) vas a disfrutar como siempre de sus giros, sus pistas, sus misterios y sus excentricidades.",
-        "Los gags de esta temporada 6 siguen funcionando en su afán por sacar media sonrisilla constante y el misterio sigue estando igual de bien (o mal) construido que en los cinco casos anteriores, pero no ofrecerá nada nuevo al espectador que quiera algo nuevo o una reinvención de la serie. El cambio de localización es meramente estético y, más allá de unas cuantas bromas (incluyendo toda una subtrama sobre el remake británico de 'Brazzos') y personajes, el guion habría funcionado, muy parecido, en Nueva York.",
-        "Al fin y al cabo, el caso sigue siendo la excusa para juntar a un grupo de personajes extraños y que parecen ocultar algo, y desgranar lo que saben poco a poco, episodio a episodio, hasta confirmar si nuestras cábalas son o no correctas. Eso sí, sin depender tanto de temporadas anteriores y personajes que ya habíamos olvidado, lo que, quieras que no, es un añadido para una serie con tantísimo trasfondo y tantísimas tramas. Por el camino, el equipo se da el lujo de hacer un episodio especial y de ir preparando, de alguna manera, el inevitable cierre de la serie, con Mabel enfrentándose a su propio futuro.",
-        "Enfadarse con el inmovilismo de 'Solo asesinatos en Londres' es absurdo: la serie nunca ha prometido innovar, limitándose a gozar de su triplete protagonista y, particularmente, de Steve Martin y Martin Short siempre certeros en su timing cómico. Lo que ocurre a su alrededor es, cada vez más, una mera excusa para ver a los podcásters del Arconia y saber cómo les va. A mí, la verdad, ya me compensa."
-      ],
-      "imagen": "https://i.blogs.es/f40f70/solo/1024_2000.jpeg",
-      "publicada": "2026-12-08T13:00:29+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "series",
-        "crítica",
-        "comedia"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "0c70b2a0e533",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/trailers/simpson-estrenan-primer-trailer-su-secuela-descafeinada-parodia-vengadores-doomsday-digna-camiseta-friki",
-      "idioma_original": "es",
-      "titulo": "Los Simpson presentan el primer avance de su nueva película con una parodia de Vengadores",
-      "resumen": [
-        "El teaser se proyectará antes de Vengadores: Doomsday y muestra a Bart como Thor y a Homer como el Capitán América.",
-        "Confirma el título, Los Simpson contra el futuro, que llegará a cines el 3 de septiembre del año que viene.",
-        "La familia se enfrentará a sus versiones de unos años después; el crítico considera el avance una parodia sin riesgo."
-      ],
-      "texto": [
-        "Hace 20 años exactos, en 'Los Simpson: La película', Bart se ponía un sujetador en la cabeza, como si fueran las orejas de Mickey Mouse, y afirmaba, con voz aguda, \"¡Soy la mascota de una malvada empresa!\". En marzo de 2019, Disney compraba Fox, y se acabaron las bromas a su costa. A partir de ese momento, los crossovers con todo tipo de franquicias de la casa en Disney+ fueron habituales, y la progresiva degradación de 'Los Simpson', convertida en mero vehículo promocional, solo podía acabar en un tráiler como este.",
-        "Con un estilo visual similar al de 'Los Simpson en Plusversario', 'Casi Rogue One' o 'La buena, el malo y Loki' (los cortos publicitarios de 'Los Simpson' para Disney+), la familia amarilla ha debutado con el primer tráiler de su nueva película, que se proyectará antes de 'Vengadores: Doomsday'. Como podéis imaginar, es una parodia blanquita, sin riesgo de ningún tipo y despojada de todo lo que hizo a la serie un fenómeno en su momento.",
-        "En él tan solo aparecen Bart ataviado como Thor y Homer como el Capitán América, luchando mano a mano hasta que Rompetormentas acaba en el ojo del patriarca amarillo, un guiño al tráiler de la primera entrega cinematográfica de 'Los Simpson' que, honestamente, cae en saco roto. Un cruce de franquicias al más puro estilo \"camiseta friki\" que al menos nos deja el nombre oficial de la película: 'Los Simpson contra el futuro'.",
-        "Esta secuela, que llegará a cines el 3 de septiembre del año que viene, enfrentará a la familia con sus \"yoes\" de unos años después, sin saber mucho más al respecto. Obviamente, este teaser que viene pegado a 'Vengadores: Doomsday' no tendrá nada que ver con la película final, y podremos juzgar mejor cuando se lance su primer tráiler real. Esto, con todo el dolor de mi corazón fan de 'Los Simpson', es lo que más temía ver."
-      ],
-      "imagen": "https://i.blogs.es/4c4cd2/can-i-borrow/375_142.jpeg",
-      "publicada": "2026-12-08T11:00:23+01:00",
-      "minutos": 2,
-      "etiquetas": [
-        "Los Simpson",
-        "tráiler",
-        "Disney"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "cc343e1650b1",
-      "tema": "cine",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/centenario-de-rafael-azcona-el-guionista-que-debuto-apuntando-hacia-el-problema-de-la-vivienda-295041",
-      "idioma_original": "es",
-      "titulo": "Centenario de Rafael Azcona, el guionista que debutó hablando del problema de la vivienda",
-      "resumen": [
-        "Se cumplen cien años del nacimiento de Rafael Azcona, guionista de 94 largometrajes y ganador de seis premios Goya.",
-        "Sus primeras películas, El pisito y El cochecito, sufrieron cortes de la censura franquista.",
-        "Ambas retrataban la carestía de la vivienda y el desprecio a la vejez, problemas que el autor ve vigentes en 2026."
-      ],
-      "texto": [
-        "Se cumplen cien años del nacimiento de Rafael Azcona, probablemente el guionista español más conocido de la historia del cine.",
-        "Aunque no era amigo de premios y reconocimientos, fue galardonado hasta en seis ocasiones con el Goya al mejor guion y recibió el de Honor en 1998 (ninguno de los cuales recogió). Resulta indiscutible la calidad de sus trabajos, asociada a colaboraciones con directores como Marco Ferreri, Luis García Berlanga, Carlos Saura, José Luis Cuerda o José Luis García Sánchez.",
-        "La suya fue una trayectoria muy prolífica y firmó nada menos que 94 largometrajes. Sin embargo, inicialmente Azcona se había marchado de Logroño a Madrid para hacerse un hueco como escritor. Cuando llegó, publicó novelas (algunas del oeste con seudónimo, porque el hambre manda) y colaboró con la revista satírica La Codorniz. De hecho, con motivo de este centenario, la editorial Pepitas de Calabaza acaba de lanzar su narrativa completa. Quería dedicarse a la literatura pero el azar, en cambio, le llevó al cine.",
-        "Para esa otra escritura aprendió de su padre, que era sastre, “el modo en que la familiaridad con los patrones del corte y confección se adapta a la variedad de las anatomías humanas”. Esto “le permitiría poner orden en las historias para que fluyeran sin acusar las costuras, logrando esa rara naturalidad que desprenden las suyas”, como recuerda Agustín Sánchez Vidal.",
-        "En su oficio de confeccionar historias para el cine, se cruzó tempranamente con los estragos de la censura.",
-        "De todos sus guiones, veinte son adaptaciones de obras literarias. Dentro de estas se incluyen sus dos primeras películas: El pisito (1958) y El cochecito (1960), dirigidas por el italiano Ferreri, también debutante en el cine. Ambas se basaron en textos literarios del propio Azcona. Y ambas, a pesar del amortiguador de la comedia y de sus “discretos” títulos con diminutivos procedentes de sus dos novelas (publicadas sin obstáculo), sufrieron mutilaciones. La segunda incluso tuvo que modificar su final.",
-        "Los regímenes totalitarios recelan especialmente del cine por su gran capacidad para llegar a amplios públicos. Como explicaban los expertos Román Gubern y Domènec Font, a la temprana y progresiva “censura improvisada” que, ya durante la guerra civil española, comenzó a implantar el fascismo en las zonas ocupadas, le siguió una institucional que, en una orden del 2 de noviembre de 1938, proclamaba:",
-        "“Siendo innegable la gran influencia que el cinematógrafo tiene en la difusión del pensamiento y en la educación de las masas, es indispensable que el Estado vigile en todos los órdenes en que haya riesgo de que se desvíe de su misión”.",
-        "¿Qué debía vigilar la censura franquista en El pisito y El cochecito? En este caso, en lugar de enfrascarse en las preocupaciones morales del nacionalcatolicismo, como los besos muy prolongados que atentan contra las “buenas costumbres” (algo que tan bien retrató Cinema Paradiso), lo que les escamaba era la imagen que se traslucía del país.",
-        "Los guiones de Azcona, entre burlas y veras, señalaban dos problemas que en 2026, casi 70 años después, están lejos de haberse resuelto, y que confluyen en el mediático caso del desahucio y fallecimiento de Maricarmen: el encarecimiento desmesurado del precio de la vivienda y el soslayamiento de la vejez.",
-        "En El pisito, una pareja que lleva muchos años de noviazgo pero no puede acceder a una vivienda, decide que el novio se case con la anciana que le subarrienda una habitación y así, cuando esta fallezca, ambos puedan quedarse con el piso de renta antigua. Esta mezquindad de la pareja es la respuesta, como último recurso, a la mezquindad de aquel sistema.",
-        "En esa misma década ya habían tratado el tema otras comedias como Esa pareja feliz (1951) de Juan Antonio Bardem y Berlanga, el díptico de Fernando Fernán-Gómez La vida por delante (1958) y La vida alrededor (1959), y, sobre todo, El inquilino (1957) de José Antonio Nieves Conde, que también tuvo que vérselas con la censura.",
-        "En esta última incluso se apreciaba la triple vertiente del problema: el elemento privado (bancos y fondos de inversión implacables), la dimensión gubernamental (una oficina kafkiana que solo pone trabas burocráticas y lanza mensajes hipócritas) y el matiz ciudadano (subastas inflacionistas, cruel especulación a nivel “casero”). Donde El inquilino era directo, El pisito, de forma más sutil, ponía también el dedo en la llaga.",
-        "En El cochecito, lo que se desliza es la cuestión de cómo un jubilado debe vivir si desea seguir integrado en la sociedad. Para no sentirse desplazado, el protagonista reclama un coche de paralítico, el “cochecito”, porque su círculo de amigos lo tiene y no puede seguirle el ritmo sin uno. Por absurda que parezca su petición, ya que no padece invalidez alguna, necesita el vehículo para socializar. Su familia se opone a que invierta sus propios ahorros en ese objeto de deseo, negándole el derecho a disfrutar de lo que se ha ganado.",
-        "Como sigue percibiéndose en muchas ocasiones, una persona anciana es una molestia y hay que “aparcarla”. Quien no produce, no vale ya nada. Igual que en El pisito, la risa se torna finalmente en mueca de disgusto hacia la crueldad de ese entramado social.",
-        "Eso es lo que irritó a la censura. La misión que el Régimen adjudicaba a la ficción era el escapismo (piénsese en taquillazos como El último cuplé) o el patrioterismo acomodaticio con el poder (como en Alba de América), no la denuncia, por velada que fuera.",
-        "Por eso conviene recordar, ahora que celebramos el centenario de este excepcional creador, que la ficción también está para mirar hacia lo incómodo. Por más que llevemos, como demuestra el debut de Azcona, tantos años con los mismos problemas, hay que seguir reclamando soluciones."
-      ],
-      "imagen": "https://images.theconversation.com/files/775734/original/file-20261202-62-ncam72.jpg?ixlib=rb-4.1.1&amp;rect=143%2C0%2C2272%2C1515&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T06:27:12+00:00",
-      "minutos": 5,
-      "etiquetas": [
-        "cine español",
-        "guion",
-        "censura"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "59ce05f61498",
-      "tema": "neg",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/economia-colaborativa-por-que-alquilar-en-vez-de-comprar-294704",
-      "idioma_original": "es",
-      "titulo": "Economía colaborativa: por qué algunas personas prefieren alquilar en vez de comprar",
-      "resumen": [
-        "Un estudio con 717 personas analizó qué impulsa a usar bienes sin comprarlos.",
-        "La preocupación ambiental y económica y la apertura a probar novedades favorecen la economía colaborativa; valorar la propiedad la frena.",
-        "Las marcas de lujo potencian ese interés, sobre todo en quienes buscan expresar su identidad."
-      ],
-      "texto": [
-        "Durante mucho tiempo, comprar un producto ha sido la forma habitual de disfrutarlo. Hoy existen alternativas: podemos utilizar un coche durante unos minutos, alquilar ropa para una ocasión especial o acceder temporalmente a bienes que no necesitamos tener en propiedad. Estas opciones forman parte de la economía colaborativa. Es decir, aquellas actividades que facilitan el uso temporal de bienes y servicios, a menudo mediante plataformas digitales. En la práctica, esto puede significar compartir un trayecto, alquilar una vivienda durante unos días o utilizar un vehículo sin comprarlo.",
-        "Las cifras ayudan a entender la dimensión del fenómeno. Por ejemplo, se estima que el valor total de la economía colaborativa a nivel mundial superará el billón de dólares para 2030, frente a los 366 millones de dólares registrados en 2024. Esto se traduce en una tasa de crecimiento anual compuesta de aproximadamente el 25 %. Otro dato: en 2023, este tipo opciones de consumo fueron utilizadas al menos una vez por más del 20 % de los europeos.",
-        "La posibilidad de utilizar un bien sin comprarlo plantea preguntas importantes: ¿qué características hacen que una persona se interese por esa opción y otra la descarte? ¿Qué papel desempeñan las marcas en esa decisión?",
-        "Para intentar responder a esas preguntas, realizamos una investigación que contó con una muestra de 717 personas. En primer lugar, examinamos qué sentimientos de los consumidores impulsan su predisposición a utilizar la economía colaborativa: la preocupación por el medio ambiente, la preocupación económica o la importancia concedida a la posesión de los bienes.",
-        "Los resultados muestran que tanto la preocupación por el medio ambiente como la preocupación económica impulsan el uso de la economía colaborativa. En cambio, cuanto más importante es para una persona tener los productos en propiedad, menor es su predisposición a explorar estas alternativas.",
-        "Pensemos en alguien que necesita un coche solo algunos fines de semana. Comprar uno supone asumir su precio y otros gastos, mientras que utilizar un servicio de acceso temporal permite pagar por el uso. Para quien busca reducir gastos o evitar una compra poco frecuente, esta segunda opción puede resultar más interesante.",
-        "La motivación ambiental también influye. Algunas personas consideran que compartir o aprovechar mejor los bienes es una forma de consumir con mayor responsabilidad.",
-        "Este estudio también analiza el grado de innovación del consumidor: su predisposición a probar novedades y a adoptar formas distintas de consumir. Esto no significa necesariamente que una persona sea experta en tecnología o que compre constantemente productos nuevos. Se refiere, más bien, a su apertura a cambiar sus hábitos.",
-        "Así, las personas con mayor predisposición a innovar presentan actitudes más favorables hacia la economía colaborativa y una mayor intención de participar en ella.",
-        "La diferencia es relevante. Antes de utilizar un servicio, una persona debe considerarlo conveniente y estar dispuesta a probarlo. Si está acostumbrada a comprar todo lo que necesita, puede que ni siquiera contemple alquilarlo o compartirlo. En cambio, alguien abierto a experimentar con nuevas alternativas puede estar más dispuesto a cambiar esa costumbre.",
-        "Uno de los resultados más interesantes tiene que ver con las marcas. Para estudiarlo, comparamos escenarios hipotéticos con marcas de gama baja, gama media y gama alta o lujo.",
-        "Los niveles de marca intervienen en la relación entre la actitud y las intenciones de consumo. Así, cuanto mayor es el nivel de la marca, mayor será el efecto de una actitud positiva hacia la economía colaborativa sobre las intenciones de consumo.",
-        "¿El motivo? Alquilar o utilizar un producto permite disfrutar de sus prestaciones o de su imagen sin tener que pagar el precio de compra completo. Una persona que no compraría un coche o una prenda de lujo podría plantearse utilizarlos durante un periodo limitado.",
-        "El efecto de las marcas de gama alta es especialmente relevante con aquellas personas que dan especial importancia a expresar su identidad y distinguirse de los demás.",
-        "Para ellas, acceder temporalmente a un producto exclusivo puede aportar algo más que utilidad. También puede ser una manera de expresar estilo o personalidad, y la economía colaborativa es una forma de que consumidores incapaces de comprar estas marcas puedan acceder a ellas. Así, el deseo de diferenciación puede reforzar el atractivo de determinadas ofertas de consumo sin propiedad.",
-        "El atractivo de la economía colaborativa como alternativa a la compra tradicional no se explica solo por el ahorro o la comodidad. También intervienen la apertura a probar novedades, la importancia que damos a poseer objetos y lo que una marca representa para nosotros.",
-        "Comprender estas motivaciones ayuda a explicar por qué unas personas están dispuestas a consumir sin poseer y otras prefieren seguir comprando. En definitiva, elegir entre comprar y acceder temporalmente a un producto no depende únicamente de lo que cuesta, sino también de nuestros valores, nuestros hábitos y de cómo queremos expresarnos."
-      ],
-      "imagen": "https://images.theconversation.com/files/774503/original/file-20261126-76-dyfouf.jpg?ixlib=rb-4.1.1&amp;rect=0%2C1%2C7008%2C4672&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T06:26:30+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "consumo",
-        "economía colaborativa",
-        "marcas"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "ed941cf61f62",
-      "tema": "neg",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/responsabilidad-de-los-estados-frente-al-cambio-climatico-que-dicen-los-tribunales-internacionales-297726",
-      "idioma_original": "es",
-      "titulo": "Qué dicen los tribunales internacionales sobre la responsabilidad de los Estados ante el cambio climático",
-      "resumen": [
-        "Tres tribunales internacionales emitieron opiniones consultivas sobre las obligaciones climáticas de los Estados entre 2024 y 2025.",
-        "La Corte IDH reconoció el derecho a un clima sano y el Tribunal del Mar consideró los gases de efecto invernadero contaminación marina.",
-        "La Corte Internacional de Justicia afirmó que incumplir esas obligaciones es un hecho ilícito que genera responsabilidad del Estado."
-      ],
-      "texto": [
-        "Las Naciones Unidas han advertido de que la Tierra se enfrenta a una triple crisis planetaria: el cambio climático, la pérdida de biodiversidad y la contaminación. De estas amenazas, el cambio climático constituye uno de los mayores desafíos de nuestro tiempo. Los sucesivos informes del Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC) han puesto de manifiesto la magnitud de sus efectos y los riesgos que supone para los ecosistemas, las sociedades y las generaciones presentes y futuras.",
-        "La respuesta internacional se ha articulado, en buena medida, mediante instrumentos jurídicos como la Convención Marco de las Naciones Unidas sobre el Cambio Climático, el Protocolo de Kioto y el Acuerdo de París. Estos establecen compromisos y obligaciones para los Estados, entre ellos la reducción de las emisiones de gases de efecto invernadero, la adaptación a los efectos del cambio climático y la cooperación internacional.",
-        "Sin embargo, este marco normativo no ha resuelto todas las cuestiones jurídicas. ¿Qué obligaciones concretas tienen los Estados para proteger el sistema climático y qué consecuencias jurídicas pueden derivarse de su incumplimiento? ¿Hasta dónde llega su responsabilidad cuando sus acciones u omisiones contribuyen al cambio climático?",
-        "Estas cuestiones han sido trasladadas recientemente a algunos de los principales tribunales internacionales. A través de sus opiniones consultivas, estos órganos han comenzado a aclarar el alcance de las obligaciones estatales y las consecuencias jurídicas de su incumplimiento. Sus pronunciamientos representan un paso importante en la evolución del derecho internacional frente a la crisis climática.",
-        "Los tribunales internacionales desempeñan principalmente una función contenciosa, consistente en resolver controversias jurídicas. Sin embargo, algunos tribunales también pueden pronunciarse sobre cuestiones jurídicas planteadas por Estados, organizaciones u órganos internacionales autorizados para ello. Estas respuestas son denominadas “opiniones consultivas”.",
-        "Aunque, por regla general, no son de obligatorio cumplimiento, poseen una importante relevancia jurídica. Permiten interpretar las normas internacionales, aclarar el alcance de las obligaciones existentes y orientar la actuación de los Estados.",
-        "En materia climática destacan tres pronunciamientos: el del Tribunal Internacional del Derecho del Mar (TIDM), de 21 de mayo de 2024; el de la Corte Interamericana de Derechos Humanos (Corte IDH), de 29 de mayo de 2025, y el de la Corte Internacional de Justicia (CIJ), de 23 de julio de 2025. A ellos se suma la iniciativa planteada ante el Tribunal Africano de Derechos Humanos y de los Pueblos, todavía pendiente.",
-        "Aunque las tres consultas comparten el objetivo de aclarar las obligaciones internacionales de los Estados frente al cambio climático, cada una aborda el problema desde una perspectiva diferente.",
-        "La Corte IDH, a solicitud de Chile y Colombia, examinó las obligaciones estatales derivadas de los derechos humanos ante la emergencia climática. Entre las cuestiones planteadas figuraban la protección de la vida, la salud y el medio ambiente, la situación de los grupos vulnerables, los derechos de la infancia y de las generaciones futuras y la cooperación internacional.",
-        "El TIDM respondió a una consulta presentada por la Comisión de Pequeños Estados Insulares sobre el Cambio Climático y el Derecho Internacional. La cuestión central era determinar qué obligaciones impone la Convención de las Naciones Unidas sobre el Derecho del Mar para prevenir, reducir y controlar la contaminación marina causada por las emisiones antropogénicas de gases de efecto invernadero.",
-        "Finalmente, la Asamblea General de las Naciones Unidas solicitó a la CIJ que aclarase qué obligaciones tienen los Estados, conforme al derecho internacional, para proteger el sistema climático y el medio ambiente frente a las emisiones de origen humano, y qué consecuencias jurídicas pueden derivarse de su incumplimiento.",
-        "Los pronunciamientos ofrecen respuestas distintas, pero complementarias, que contribuyen a perfilar el marco jurídico internacional frente al cambio climático.",
-        "La Corte IDH vinculó la respuesta a la emergencia climática con la protección de los derechos humanos. Reconoció el derecho a un clima sano, en el marco del derecho a un medio ambiente sano, y desarrolló las obligaciones estatales de prevención, mitigación y adaptación. Prestó especial atención a las personas y grupos en situación de vulnerabilidad, a la infancia y a las generaciones futuras. También destacó la importancia de garantizar el acceso a la información, la participación pública y la justicia, así como de adoptar decisiones basadas en la mejor ciencia disponible.",
-        "El TIDM aclaró que las emisiones antropogénicas de gases de efecto invernadero constituyen contaminación del medio marino a efectos de la Convención sobre el Derecho del Mar. De ello se derivan obligaciones de prevenir, reducir y controlar dicha contaminación. El tribunal precisó que estas exigen una diligencia debida rigurosa, teniendo en cuenta la mejor ciencia disponible y las normas internacionales pertinentes.",
-        "La CIJ precisó que las obligaciones estatales frente al cambio climático no se limitan a los tratados específicos sobre esta materia, sino que también derivan del derecho internacional consuetudinario, aquel formado por normas no escritas que surgen de la práctica constante de los Estados aceptada como jurídicamente obligatoria, y de otras normas aplicables, incluidas las relativas a los derechos humanos.",
-        "Además, la CIJ afirmó que el incumplimiento de las obligaciones constituye un hecho internacionalmente ilícito que genera responsabilidad del Estado. Entre sus posibles consecuencias figuran el cese de la conducta ilícita, las garantías de no repetición cuando procedan y la reparación íntegra del daño, conforme a las reglas generales de la responsabilidad internacional.",
-        "La importancia de estos pronunciamientos va más allá de las respuestas concretas a las preguntas formuladas. Su principal contribución, aunque no la única, consiste en conectar obligaciones que aparecen en distintos sectores del derecho internacional: el derecho del cambio climático, el derecho del mar, los derechos humanos y el régimen general de responsabilidad de los Estados, entre otros.",
-        "Las opiniones consultivas no crean por sí mismas un nuevo régimen jurídico, pero contribuyen a aclarar el contenido de las obligaciones existentes, reforzar los estándares de diligencia debida y precisar las consecuencias de su incumplimiento. También ofrecen argumentos jurídicos que pueden orientar las políticas públicas, la legislación nacional y futuras controversias ante tribunales internacionales y nacionales.",
-        "Aunque todavía es pronto para evaluar plenamente sus efectos, el escenario es otro: la respuesta al cambio climático no depende solo de compromisos políticos y cooperación. También implica obligaciones jurídicas cuya observancia puede examinarse desde distintas ramas del derecho internacional. En este terreno, las opiniones consultivas cumplen un papel esencial."
-      ],
-      "imagen": "https://images.theconversation.com/files/775918/original/file-20261203-76-2i913r.jpeg?ixlib=rb-4.1.1&amp;rect=616%2C412%2C4875%2C3250&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T06:26:17+00:00",
-      "minutos": 5,
-      "etiquetas": [
-        "cambio climático",
-        "derecho internacional",
-        "tribunales"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "8b91eafe9e6a",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/que-sabemos-y-que-no-sobre-el-origen-neurobiologico-del-autismo-294272",
-      "idioma_original": "es",
-      "titulo": "Qué se sabe y qué no sobre el origen neurobiológico del autismo",
-      "resumen": [
-        "La investigación no apunta a una causa única: hay más de un centenar de genes asociados y perfiles biológicos muy diversos.",
-        "Se estudia cómo interactúan la epigenética, el metabolismo, las mitocondrias, la microglía y la microbiota.",
-        "Las diferencias observadas no implican causalidad ni describen a todo el espectro, y no hay intervención que sea una cura."
-      ],
-      "texto": [
-        "El cerebro no se construye únicamente siguiendo las instrucciones de una lista de genes. Su desarrollo requiere coordinar cuándo se activan esos genes, cómo obtienen energía las células y cómo se comunican entre sí las neuronas y las células inmunitarias, entre otras cosas. Por eso la investigación del autismo está profundizando en estas conexiones, consciente de que distintas alteraciones podrían converger en los procesos que regulan la maduración de los circuitos cerebrales.",
-        "No hablamos, por tanto, de una causa única. El autismo agrupa perfiles muy diversos, también en el plano biológico. Comprender esa diversidad exige estudiar conjuntamente las sinapsis, el metabolismo, el sistema inmunitario y los mecanismos epigenéticos que regulan la expresión génica.",
-        "Se han descrito más de un centenar de genes asociados al riesgo de autismo. Muchos participan en la regulación génica y la comunicación neuronal. Pero identificar una asociación no significa que cada gen puede provocar por sí solo la aparición del autismo. Mientras se desarrolla el cerebro, muchos genes se activan a la vez con distintos patrones. Por eso, además de conocer la secuencia de ADN de cada gen, necesitamos entender cómo se organiza su actividad y qué ocurre si están descoordinados.",
-        "Aquí cobra protagonismo la epigenética, esto es, los mecanismos que regulan la expresión o “lectura” de las instrucciones genéticas sin modificar su secuencia. Procesos moleculares como la metilación del ADN, las modificaciones de las histonas y la organización de la cromatina contribuyen a determinar qué genes se expresan, en qué células y durante cuánto tiempo. Y eso los convierte en procesos esenciales para la diferenciación de las neuronas y la maduración de las conexiones cerebrales.",
-        "En personas autistas se han observado diferencias en algunas de estas marcas. Sin embargo, tampoco existe una “firma epigenética” universal: los resultados dependen del tejido, de la edad y del perfil biológico. Ni siquiera toda diferencia observada implica una relación causa-efecto, ya que algunas podrían reflejar adaptaciones o ser consecuencia de otros procesos.",
-        "¿Por qué resultan interesantes, entonces? Por su capacidad para conectar distintos niveles de la biología. Las señales metabólicas e inmunitarias pueden modificar la regulación epigenética. Y esta, a su vez, influye en genes implicados en la función sináptica, la respuesta inflamatoria y el metabolismo. No estamos ante una cadena lineal de fichas de dominó que caen una sobre otra, sino ante una red de interacciones.",
-        "Construir y mantener conexiones exige energía. Las mitocondrias son los “orgánulos energéticos” de la célula. Transforman los nutrientes en ATP, la moneda energética que las neuronas necesitan para transmitir señales y remodelar sus conexiones.",
-        "Además de eso, ayudan a controlar el equilibrio oxidativo, es decir, el balance entre las moléculas reactivas de oxígeno que se generan al producir energía (útiles en pequeñas cantidades y dañinas en exceso) y las defensas antioxidantes que las neutralizan.",
-        "En determinados subgrupos de personas autistas se han descrito alteraciones mitocondriales y metabólicas, aunque no se trata de un rasgo compartido por todo el espectro.",
-        "El metabolismo también proporciona materiales para regular la expresión génica. Un ejemplo es el metabolismo del carbono, que en última instancia afecta a la producción de S-adenosilmetionina (SAM). Esta molécula aporta grupos metilo que modifican directamente al ADN o a las histonas que lo rodean. Es decir, a los genes y a la epigenética.",
-        "En una revisión reciente, planteamos que los cambios en su disponibilidad podrían afectar de manera diferente a distintas enzimas epigenéticas. Para entenderlo mejor, imaginemos la SAM como la tinta de un taller con muchas impresoras. Estas impresoras son las enzimas que añaden grupos metilo al ADN y a las histonas, cambiando su lectura. Todas necesitan tinta, pero no todas la usan igual. Unas siguen imprimiendo aunque les queda poca, mientras que otras necesitan el depósito casi lleno. Si la tinta baja, no se apagan todas a la vez: fallan antes las más exigentes.",
-        "Por eso, una misma limitación metabólica podría alterar unas marcas epigenéticas más que otras. El efecto dependerá del tipo de célula y del momento del desarrollo. Es un modelo conceptual que aún debe confirmarse y, de nuevo, no describe a todo el espectro autista.",
-        "El intercambio de información entre neuronas se produce en las sinapsis. Su formación y remodelado dependen, entre otras cosas, de la disponibilidad energética y de señales procedentes de otras células, como las células de la microglía.",
-        "La microglía participa en la defensa inmunitaria cerebral, pero también contribuye a remodelar conexiones durante el desarrollo y a lo que se conoce como “poda sináptica”. Es decir, eliminar las conexiones que “sobran”.",
-        "Cambios en la respuesta inmunitaria, en el metabolismo microglial o en su regulación epigenética podrían modificar este proceso. Pero no podemos afirmar que todas las personas autistas tengan una poda insuficiente o una neuroinflamación persistente. Depende del momento del desarrollo, el circuito y el contexto biológico.",
-        "El intestino también participa en esta red. La microbiota produce metabolitos capaces de influir en el metabolismo del organismo, la respuesta inmunitaria y algunos mecanismos epigenéticos. Estas señales ofrecen vías de comunicación con el cerebro y sus células gliales.",
-        "Se han descrito diferencias en la microbiota de personas autistas, pero asociación no equivale a causalidad, como ya hemos subrayado antes. La alimentación, los problemas gastrointestinales y los medicamentos también pueden modificarla. Aún no existe una composición microbiana que explique todo el espectro, ni mucho menos una intervención sobre la microbiota que pueda presentarse como cura.",
-        "En cualquier caso, y aunque este enfoque integrador amplia la visión del autismo, no pretende sustituir una explicación genética única por una explicación epigenética universal. Se trata de identificar qué mecanismos importan en cada subgrupo y comprobar si intervenir sobre ellos mejora la salud, la comunicación y la autonomía. Todo ello sin abordar la diversidad humana como algo que deba ser eliminado."
-      ],
-      "imagen": "https://images.theconversation.com/files/775632/original/file-20261202-62-eqh82x.jpg?ixlib=rb-4.1.1&amp;rect=0%2C0%2C5200%2C3466&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T06:24:57+00:00",
-      "minutos": 5,
-      "etiquetas": [
-        "autismo",
-        "neurociencia",
-        "epigenética"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "5ec40a9e8acd",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/sirven-para-algo-los-test-de-microbiota-298013",
-      "idioma_original": "es",
-      "titulo": "¿Sirven para algo los test comerciales de microbiota?",
-      "resumen": [
-        "Una misma muestra enviada a distintas empresas dio resultados y recomendaciones muy diferentes.",
-        "No existe un patrón universal de microbiota sana, y las técnicas y protocolos no están estandarizados.",
-        "El autor concluye que estos test tienen escaso valor diagnóstico, aunque los análisis clínicos en hospitales sí son útiles."
-      ],
-      "texto": [
-        "Desde hace tiempo padezco algunos trastornos que los médicos no han sabido diagnosticar: digestiones pesadas, hinchazón, gases, trastornos digestivos, malestar general, ansiedad… He leído en internet que los microbios intestinales están relacionados con todo esto. Decidí hacerme una prueba de microbiota intestinal. Los resultados que me enviaron demuestran que mi microbiota no es normal y que sufro una disbiosis. En el informe detallan un montón de nombres de bacterias que están alteradas en mi intestino. Me han recomendado un cambio de dieta, además de tomar probióticos y otros suplementos alimenticios. Me aconsejan repetir el análisis dentro de unos meses, pero cuesta más de 350 euros y no sé qué hacer. ¿Qué me recomienda usted para restaurar mi microbiota sana?",
-        "Algunas compañías ofrecen test de microbiota intestinal, vaginal o de piel, y afirman que pueden determinar si la microbiota del cliente es sana o padece un desequilibrio o disbiosis, lo que podría ser la causa de muchos problemas de salud: desde enfermedades crónicas intestinales, vaginosis, dermatitis e incluso depresión.",
-        "Normalmente, estos test requieren rellenar un cuestionario sobre la salud, hábitos y estilo de vida, recoger una muestra de heces y enviarla al laboratorio. Ahí se analiza mediante diversas técnicas que permiten describir la composición y abundancia relativa de los principales grupos de microorganismos. La comparación de los resultados con los de otros individuos sanos y con otras enfermedades permitirán describir la microbiota como saludable o no.",
-        "Muchas de esas compañías recomiendan, además, cambios de hábitos, suplementos alimenticios y otros servicios nutricionales para restaurar una microbiota sana, y repetir el test para comprobar si esas recomendaciones están teniendo algún efecto.",
-        "Estas pruebas están ganando mucha popularidad, pero ¿son realmente fiables?",
-        "En un reciente artículo en la revista Nature se describe la experiencia de una reportera que envió muestras de sus heces a dos empresas distintas. Una de ellas detectó 133 especies de bacterias y calificó su microbioma de “excelente”, mientras que la otra identificó 61 tipos de microorganismos, le aconsejó cambiar de dieta y le ofreció suplementos personalizados.",
-        "Este resultado no es sorprendente. En un estudio llevado a cabo en 2024, se envió una única muestra fecal a seis empresas diferentes (cinco en Europa y una en Estados Unidos). La abundancia relativa de diferentes grupos bacterianos varió enormemente de un informe a otro. Tres empresas calificaron la diversidad microbiana de “buena” o “excelente”, dos de “media” y una de “desfavorable”.",
-        "Más recientemente se ha analizado el rendimiento de siete servicios de venta directa al consumidor de análisis de microbioma intestinal utilizando una muestra fecal humana estandarizada. Y, de nuevo, los resultados revelaron importantes discrepancias, tanto en la abundancia y diversidad de grupos microbianos como en los indicadores de salud y las recomendaciones posteriores. Cabe destacar que la variabilidad entre los distintos proveedores era comparable a la variabilidad biológica entre diferentes donantes.",
-        "Estos ejemplos demuestran la falta de evidencia científica sólida en los análisis de microbiota y su limitada utilidad clínica.",
-        "Definir una microbiota normal o saludable es una pregunta importante y aparentemente sencilla, pero con una respuesta muy compleja. ¿Hay microbios buenos y otros malos? Los que consideramos buenos, ¿son siempre buenos o pueden ser malos en algunas circunstancias?",
-        "Algunos microorganismos que normalmente son benignos o incluso beneficiosos, bajo ciertas condiciones pueden volverse patógenos y causar enfermedad. Son lo que se denominan patobiontes: pueden comportarse como comensales (“comen de la misma mesa” sin causar daño), como simbiontes (tanto el microorganismo como el hospedador se benefician) o, incluso, como patógenos. Este comportamiento está influenciado por factores del microorganismo y del hospedador, así como por el ambiente en el que interactúan.",
-        "Muchas bacterias de nuestra microbiota se pueden clasificar como patobiontes. He aquí algunos ejemplos:",
-        "Staphylococcus aureus es parte de la microbiota normal de la piel y de las mucosas en muchos individuos sanos, pero en determinadas condiciones puede causar infecciones graves, neumonía o septicemia.",
-        "El hongo Candida albicans es otro componente la microbiota normal de la piel, de la boca y del tracto gastrointestinal, pero puede causar infecciones oportunistas, como candidiasis oral o vaginal, especialmente en individuos inmunocomprometidos.",
-        "Clostridioides difficile también forma parte del ecosistema microbiano de nuestro sistema digestivo, manteniéndose en equilibrio con otras bacterias que inhiben su crecimiento excesivo y la expresión de sus factores de virulencia. Sin embargo, bajo ciertas condiciones, como la administración de antibióticos de amplio espectro, se puede alterar significativamente la microbiota intestinal, reduciendo la competencia y permitiendo que C. difficile prolifere y produzca toxinas que causen infecciones graves. Las condiciones del propio hospedador, como el estado inmunitario, la edad avanzada, la hospitalización prolongada y el uso de dispositivos médicos pueden predisponer a una infección por C. difficile.",
-        "Por otra parte, la composición y diversidad de la microbiota en una persona sana cambia según la dieta, la edad, el origen étnico, el estilo de vida, las relaciones familiares, la medicación y un largo etcétera. Un análisis que emplea una muestra de heces no es más que una foto fija al final de un trayecto y, probablemente, no sea representativo de todo lo que está ocurriendo a lo largo del intestino.",
-        "Por eso, la simplificación en buenos/malos, normal/anormal, sano/insano no es adecuada para la complejidad de las interacciones entre el hospedador y la microbiota: la diversidad microbiana entre individuos aparentemente sanos es enorme. No se requiere una única configuración de la microbiota saludable; más bien, varias configuraciones y combinaciones diferentes de microbios pueden ser compatibles con la salud.",
-        "A pesar de la enorme diversidad de la microbiota intestinal entre individuos distintos y la variabilidad temporal en una misma persona, la función metabólica (es decir, la actividad concreta de la microbiota en su conjunto) es mucho menos diversa. Dos personas sanas pueden albergar bacterias muy distintas y, aun así, compartir parte de su repertorio metabólico.",
-        "Para entender una microbiota, además de preguntar quién vive allí (definición taxonómica), conviene averiguar qué hace (definición funcional). Cuando una enfermedad se acompaña de cambios en la microbiota, hablamos a menudo de disbiosis. Esa observación, por sí sola, deja abierta una pregunta: ¿qué cambió primero?",
-        "Además, como todavía carecemos de un patrón universal de microbiota sana, un análisis comercial de heces rara vez permite decirle a una persona qué microorganismos le faltan o qué debería tomar para “recuperar el equilibrio”.",
-        "Sin embargo, aunque la microbiota sana de una persona puede que no sea igual de sana en otro contexto, sí es verdad que hay algunos microorganismos que tienden a proteger la salud y otros que aumentan el riesgo de la enfermedad.",
-        "Las técnicas empleadas actualmente para analizar la microbiota no son capaces de identificar y cuantificar todas las bacterias presentes en la muestra, no detallan el tipo de cepa presente y, en muchos casos, no analizan otros microorganismos (como virus, levaduras, protozoos…) que también son parte importante en la definición de microbiota.",
-        "Tampoco existen protocolos comunes sobre la toma de muestras, las condiciones de conservación, los reactivos empleados, el procedimiento de extracción del material genético, el tipo de técnica, los programas de análisis bioinformáticos o las bases de datos que se emplean como referencia. Esto explica la dificultad para replicar los resultados con la misma muestra y para comparar estudios de distintos laboratorios.",
-        "Adicionalmente, para recomendar que alguien cambie de alimentación hace falta demostrar que esa intervención produce un beneficio, y son escasas las evidencias clínicas que demuestren que las recomendaciones e intervenciones para reestablecer la microbiota tengan el efecto deseado. Modificar de forma concreta esa comunidad de microorganismos es mucho más complicado de que lo pensábamos.",
-        "La conclusión es que los test comerciales de microbiota tienen escaso valor diagnóstico, no están validados por un organismo oficial e independiente y necesitan de una mayor regulación. Un problema adicional es que pueden retrasar la consulta médica y promover el autodiagnóstico y autotratamiento, lo que puede tener consecuencias graves para la salud.",
-        "Todo esto no quiere decir que los análisis de la microbiota y el microbioma que se realizan en un entorno clínico en hospitales no tenga validez. Cada vez hay más datos que demuestran que hay cientos de enfermedades relacionas de alguna forma con cambios y alteraciones en la composición y diversidad de la microbiota. En el contexto de una consulta médica, estos test sí tienen interés clínico y pueden ayudar a entender el diagnóstico y personalizar posibles tratamientos."
-      ],
-      "imagen": "https://images.theconversation.com/files/775261/original/file-20261201-62-1etjc2.jpg?ixlib=rb-4.1.1&amp;rect=462%2C0%2C4993%2C3328&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T06:24:22+00:00",
-      "minutos": 7,
-      "etiquetas": [
-        "microbiota",
-        "salud",
-        "diagnóstico"
-      ],
-      "grupo": []
-    },
-    {
-      "id": "0fbfb1fe0310",
-      "tema": "ia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-      "idioma_original": "es",
-      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA",
-      "resumen": [
-        "Brad Smith, presidente de Microsoft, propuso un plan de cinco puntos para que el Congreso de Estados Unidos apruebe una ley de seguridad de la IA en el primer semestre de 2027.",
-        "Pide prohibir que actores privados desplieguen IA diseñada para romper el cifrado y los procesos de automejora recursiva sin control humano efectivo.",
-        "También propone evaluaciones gubernamentales obligatorias antes de lanzar los modelos más avanzados y que los proveedores de nube verifiquen la identidad de ciertos clientes."
-      ],
-      "texto": [
-        "Cuando ChatGPT llegó al público en noviembre de 2022, era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector, cómo las compañías tecnológicas reorganizaban sus prioridades y cómo la capacidad de cómputo adquiría una importancia estratégica. Pero, mientras se sucedían los avances, también hemos escuchado advertencias de investigadores y directivos sobre los riesgos de esta tecnología. Ahora, el debate empieza a centrarse en dónde debemos poner los límites.",
-        "Microsoft ha dado este martes un paso más en esa dirección. Brad Smith, presidente y vicepresidente del consejo de administración de la compañía, ha presentado una propuesta de cinco puntos con la que insta al Congreso de Estados Unidos a aprobar una legislación bipartidista sobre la seguridad de la IA durante el primer semestre de 2027. Lo singular de esta iniciativa es que no se limita a reclamar evaluaciones de seguridad o mecanismos de supervisión gubernamental. La firma sostiene que hay determinadas capacidades cuyo riesgo para la sociedad justifica establecer prohibiciones legales.",
-        "Uno de los ejemplos que mejor nos permite entender esta preocupación tiene que ver con la criptografía, una disciplina de la que depende buena parte de nuestra seguridad digital. Hace unos días, OpenAI y Anthropic comunicaron que habían identificado, de forma independiente, debilidades en los fundamentos matemáticos de algunos sistemas criptográficos durante las pruebas de modelos que todavía no han llegado al público. La Agencia de Seguridad Nacional de Estados Unidos (NSA) ha instado a acelerar la transición hacia la criptografía poscuántica. Según las autoridades estadounidenses, los hallazgos no representan una amenaza inmediata y generalizada, y las compañías señalan que no afectan a los estándares poscuánticos del NIST.",
-        "Lo que plantea Microsoft es establecer límites legales al despliegue, por parte de actores privados, de aplicaciones de IA diseñadas para romper el cifrado. Brad Smith considera que poner estas capacidades al alcance de cualquier persona entraña un riesgo para la sociedad que no está justificado por sus posibles beneficios. La distinción es importante: la compañía diferencia el progreso de la investigación matemática del desarrollo y despliegue de capacidades que considera especialmente peligrosas. Plantea incluso estudiar si determinadas actividades de investigación de alto riesgo deberían quedar bajo control gubernamental.",
-        "El otro gran escenario que preocupa a Microsoft es el de una inteligencia artificial capaz de mejorarse a sí misma de forma autónoma. Es lo que se conoce como automejora recursiva: un sistema contribuye al desarrollo de otro más capaz, que a su vez puede continuar ese proceso. Aunque la IA ya se utiliza para desarrollar nuevos modelos bajo supervisión humana, Smith defiende que deben quedar prohibidos los procesos de automejora recursiva de los sistemas más avanzados que dispongan de recursos de cómputo prácticamente ilimitados y carezcan de un control humano efectivo.",
-        "¿Cómo se pueden establecer estas restricciones sin renunciar a los beneficios de la tecnología? Brad Smith encuentra un precedente en la regulación de los materiales nucleares, cuyo acceso está sujeto a diferentes restricciones en función de sus aplicaciones. Un hospital puede emplear isótopos radiactivos para tratar el cáncer, pero no adquirir el combustible de un submarino nuclear. \"Es imperativo que los gobiernos y los países prohíban las capacidades peligrosas de la IA\", sostiene Smith. Microsoft reclama, además, evaluaciones gubernamentales obligatorias antes del lanzamiento de los modelos más avanzados y que las autoridades puedan impedirlo si representan un riesgo inaceptable.",
-        "La iniciativa también afecta a un negocio en el que Microsoft tiene intereses directos: la computación en la nube. La compañía propone que los proveedores de estos servicios estén obligados a verificar la identidad de los clientes que acceden a capacidades de IA de alto riesgo o contratan grandes cantidades de recursos de cómputo para desarrollar los modelos más avanzados. Para ello, toma como referencia los mecanismos de identificación de clientes que utiliza el sector bancario. Es una medida que implicaría nuevas responsabilidades para la propia Microsoft como operadora de Azure.",
-        "Microsoft no es la única gran tecnológica que considera insuficiente la autorregulación de la industria. Dario Amodei, CEO de Anthropic, ya había defendido que las autoridades evaluaran los modelos más avanzados antes de su lanzamiento y tuvieran capacidad para bloquearlos. OpenAI, por su parte, ha reclamado mecanismos independientes de supervisión de los avances potencialmente peligrosos. Según Reuters, este mismo martes Anthropic ha prohibido utilizar Claude para desarrollar métodos nuevos o mejorados destinados a romper sistemas criptográficos ampliamente utilizados. Microsoft va un paso más allá al plantear que determinadas capacidades especialmente peligrosas queden legalmente fuera del alcance de los actores privados.",
-        "El desafío está en conseguir que estas propuestas prosperen en Washington, donde la competencia tecnológica con China ocupa un lugar destacado en el debate sobre la inteligencia artificial. Algunos legisladores temen que imponer restricciones a las compañías estadounidenses termine dando ventaja a sus competidores. Frente a este planteamiento, Microsoft defiende que debemos seguir innovando, pero modular el ritmo de desarrollo de las capacidades más avanzadas para disponer de tiempo suficiente para comprender sus riesgos y establecer mecanismos de control. La iniciativa también contempla reforzar la preparación de la sociedad y la cooperación internacional. Y advierte de que no debemos esperar a que se produzca una crisis para actuar."
-      ],
-      "imagen": "https://i.blogs.es/f01526/2022_-_press_conferences_sz9_3996_-52473601822-/1024_2000.jpeg",
-      "publicada": "2026-12-08T21:00:26+01:00",
-      "minutos": 4,
-      "etiquetas": [
-        "IA",
-        "regulación",
-        "Microsoft"
-      ],
-      "grupo": [
-        {
-          "fuente": "The Verge · IA",
-          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-          "publicada": "2026-12-08T13:21:20-05:00"
-        },
-        {
-          "fuente": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-          "publicada": "2026-12-08T19:44:47+00:00"
-        }
-      ]
+      "grupo": [],
+      "breve": false
     }
   ]
 }
