@@ -23,6 +23,12 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
 - La app completa los campos que le falten a una nota al cargar la edición, para que nunca quede una pantalla en blanco
 - Dentro de una nota: deslizar a la izquierda o a la derecha pasa a la siguiente o a la anterior; deslizar hacia abajo desde arriba vuelve a la lista
 - Mientras lee en voz alta, la pantalla acompaña el párrafo que suena
+- **Libros**: lector de ePub (solo en la versión web). Los libros se guardan en el teléfono (IndexedDB), no se suben a ningún lado
+  - "Agregar libro" abre Archivos; sirven los .epub sin DRM (Standard Ebooks, Gutenberg, los convertidos con Calibre)
+  - Vertical: una página; horizontal: dos. Botón "Scroll" para leer un capítulo de corrido, con ‹ › para cambiar de capítulo
+  - Tocar los costados o deslizar pasa de página; tocar el centro muestra u oculta los controles; deslizar hacia abajo cierra
+  - Elegir texto → "Resaltar" o "Preguntarle a Claude". Tocar un resaltado permite quitarlo. Índice con capítulos y resaltados
+  - Recuerda dónde quedaste, con capítulo y porcentaje. Mantener apretado un libro lo borra (con "Deshacer")
 - **Ajustes**: token de GitHub y estado de la edición
 
 ## De dónde salen las notas

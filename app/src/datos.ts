@@ -135,8 +135,8 @@ export async function escribirGuardados(n: Nota[]) {
 
 // voz: identificador de la voz elegida para escuchar ('' = automática)
 // letra: tamaño de la letra de lectura, de 0 (normal) a 2 (la más grande)
-export type Prefs = { vista: 'tarjetas' | 'lista'; letra: number; leidas: string[]; voz: string; velocidad: number };
-export const prefsBase: Prefs = { vista: 'tarjetas', letra: 0, leidas: [], voz: '', velocidad: 1 };
+export type Prefs = { vista: 'tarjetas' | 'lista'; letra: number; leidas: string[]; voz: string; velocidad: number; modoLibro: 'paginas' | 'scroll' };
+export const prefsBase: Prefs = { vista: 'tarjetas', letra: 0, leidas: [], voz: '', velocidad: 1, modoLibro: 'paginas' };
 export const TAM_LETRA = [19, 22, 25];
 
 export async function leerPrefs(): Promise<Prefs> {

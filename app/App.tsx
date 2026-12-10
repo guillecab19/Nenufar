@@ -44,12 +44,13 @@ import {
   esDelDia,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
+import { Biblioteca } from './src/Libros';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
 import { cargarMotor, hayPiper, motivo, PREFIJO, VOCES_PIPER } from './src/piper';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
 import { color, fuente, TEMAS, temaDe } from './src/tema';
 
-type Seccion = 'hoy' | 'guardados' | 'ajustes';
+type Seccion = 'hoy' | 'guardados' | 'libros' | 'ajustes';
 const ANCHO = Math.min(Dimensions.get('window').width, 520);
 
 export default function App() {
@@ -184,6 +185,14 @@ function Nenufar() {
         />
       )}
       {seccion === 'guardados' && <Guardados notas={guardados} vista={prefs.vista} leidas={prefs.leidas} onAbrir={abrir} onLeida={alternarLeida} />}
+      {seccion === 'libros' && (
+        <Biblioteca
+          letra={prefs.letra}
+          modo={prefs.modoLibro}
+          onLetra={() => cambiarPrefs({ letra: (prefs.letra + 1) % 3 })}
+          onModo={(m) => cambiarPrefs({ modoLibro: m })}
+        />
+      )}
       {seccion === 'ajustes' && (
         <Ajustes
           token={token}
@@ -760,6 +769,7 @@ function Barra({ seccion, onCambiar, abajo }: { seccion: Seccion; onCambiar: (s:
   const items: { id: Seccion; nombre: string; icono: string }[] = [
     { id: 'hoy', nombre: 'Hoy', icono: 'hoy' },
     { id: 'guardados', nombre: 'Guardados', icono: 'guardar' },
+    { id: 'libros', nombre: 'Libros', icono: 'libro' },
     { id: 'ajustes', nombre: 'Ajustes', icono: 'ajustes' },
   ];
   return (

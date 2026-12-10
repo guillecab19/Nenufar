@@ -49,6 +49,7 @@ export function Icono({ nombre, tam = 20, col = color.tinta, lleno }: IconoProps
         <Path d="M15 15l5 5" {...p} />
       </>
     ),
+    libro: <Path d="M12 6.5C10 5 7.5 4.5 4 4.8v13c3.5-.3 6 .2 8 1.7 2-1.5 4.5-2 8-1.7v-13c-3.5-.3-6 .2-8 1.7zM12 6.5v13" {...p} />,
     check: <Path d="M5 12.5l4.5 4.5L19 7.5" {...p} />,
   };
   return (
