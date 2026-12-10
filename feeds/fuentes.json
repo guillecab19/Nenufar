@@ -34,6 +34,30 @@
           "idioma": "en",
           "rss": "https://techcrunch.com/category/artificial-intelligence/feed/",
           "verificado": false
+        },
+        {
+          "nombre": "One Useful Thing (Ethan Mollick)",
+          "idioma": "en",
+          "rss": "https://www.oneusefulthing.org/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "Simon Willison",
+          "idioma": "en",
+          "rss": "https://simonwillison.net/atom/everything/",
+          "verificado": false
+        },
+        {
+          "nombre": "OpenAI News",
+          "idioma": "en",
+          "rss": "https://openai.com/news/rss.xml",
+          "verificado": false
+        },
+        {
+          "nombre": "Google · IA",
+          "idioma": "en",
+          "rss": "https://blog.google/technology/ai/rss/",
+          "verificado": false
         }
       ]
     },
@@ -64,42 +88,12 @@
           "idioma": "en",
           "rss": "https://blog.google/rss/",
           "verificado": false
-        },
-        {
-          "nombre": "Google Search Central",
-          "idioma": "en",
-          "rss": "https://feeds.feedburner.com/blogspot/amDG",
-          "verificado": false
-        },
-        {
-          "nombre": "Search Engine Land",
-          "idioma": "en",
-          "rss": "https://searchengineland.com/feed",
-          "verificado": false
-        },
-        {
-          "nombre": "Search Engine Roundtable",
-          "idioma": "en",
-          "rss": "https://www.seroundtable.com/index.rdf",
-          "verificado": false
-        },
-        {
-          "nombre": "Social Media Today",
-          "idioma": "en",
-          "rss": "https://www.socialmediatoday.com/feeds/news/",
-          "verificado": false
-        },
-        {
-          "nombre": "Meta Newsroom",
-          "idioma": "en",
-          "rss": "https://about.fb.com/feed/",
-          "verificado": false
         }
       ]
     },
     {
       "id": "dis",
-      "nombre": "Diseño",
+      "nombre": "Diseño, video y animación",
       "fuentes": [
         {
           "nombre": "It's Nice That",
@@ -119,7 +113,9 @@
           "nombre": "Dezeen",
           "idioma": "en",
           "rss": "https://www.dezeen.com/feed/",
-          "verificado": true
+          "verificado": true,
+          "activo": false,
+          "motivo": "Sobre todo arquitectura e interiorismo; fuera del foco de diseño gráfico, video y animación (2026-12-10)."
         },
         {
           "nombre": "Gràffica",
@@ -132,12 +128,60 @@
           "idioma": "en",
           "rss": "https://uxdesign.cc/feed",
           "verificado": true
+        },
+        {
+          "nombre": "Motionographer",
+          "idioma": "en",
+          "rss": "https://motionographer.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Cartoon Brew",
+          "idioma": "en",
+          "rss": "https://www.cartoonbrew.com/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "No Film School",
+          "idioma": "en",
+          "rss": "https://nofilmschool.com/rss.xml",
+          "verificado": false
+        },
+        {
+          "nombre": "Abduzeedo",
+          "idioma": "en",
+          "rss": "https://abduzeedo.com/rss.xml",
+          "verificado": false
+        },
+        {
+          "nombre": "Creative Boom",
+          "idioma": "en",
+          "rss": "https://www.creativeboom.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Brand New (UnderConsideration)",
+          "idioma": "en",
+          "rss": "https://www.underconsideration.com/brandnew/index.xml",
+          "verificado": false
+        },
+        {
+          "nombre": "Blender",
+          "idioma": "en",
+          "rss": "https://www.blender.org/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Brandemia",
+          "idioma": "es",
+          "rss": "https://brandemia.org/feed",
+          "verificado": false
         }
       ]
     },
     {
       "id": "mkt",
-      "nombre": "Marketing y growth",
+      "nombre": "Marketing, SEO y redes",
       "fuentes": [
         {
           "nombre": "Lenny's Newsletter",
@@ -179,6 +223,66 @@
           "nombre": "PuroMarketing",
           "idioma": "es",
           "rss": "https://www.puromarketing.com/rss",
+          "verificado": false
+        },
+        {
+          "nombre": "Google Search Central",
+          "idioma": "en",
+          "rss": "https://feeds.feedburner.com/blogspot/amDG",
+          "verificado": false
+        },
+        {
+          "nombre": "Search Engine Land",
+          "idioma": "en",
+          "rss": "https://searchengineland.com/feed",
+          "verificado": false
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "idioma": "en",
+          "rss": "https://www.seroundtable.com/index.rdf",
+          "verificado": false
+        },
+        {
+          "nombre": "Social Media Today",
+          "idioma": "en",
+          "rss": "https://www.socialmediatoday.com/feeds/news/",
+          "verificado": false
+        },
+        {
+          "nombre": "Meta Newsroom",
+          "idioma": "en",
+          "rss": "https://about.fb.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "idioma": "en",
+          "rss": "https://www.searchenginejournal.com/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Ahrefs (SEO y GEO)",
+          "idioma": "en",
+          "rss": "https://ahrefs.com/blog/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Google Ads & Commerce",
+          "idioma": "en",
+          "rss": "https://blog.google/products/ads-commerce/rss/",
+          "verificado": false
+        },
+        {
+          "nombre": "Sprout Social Insights",
+          "idioma": "en",
+          "rss": "https://sproutsocial.com/insights/feed/",
+          "verificado": false
+        },
+        {
+          "nombre": "Hootsuite Blog",
+          "idioma": "en",
+          "rss": "https://blog.hootsuite.com/feed/",
           "verificado": false
         }
       ]

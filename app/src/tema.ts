@@ -30,8 +30,8 @@ export type TemaId = 'ia' | 'tec' | 'dis' | 'mkt' | 'neg' | 'cine' | 'psi' | 'ge
 export const TEMAS: { id: TemaId; nombre: string; color: string }[] = [
   { id: 'ia', nombre: 'IA', color: '#b9c7e8' },
   { id: 'tec', nombre: 'Tecnología', color: '#a9d1d0' },
-  { id: 'dis', nombre: 'Diseño', color: '#e9c9c6' },
-  { id: 'mkt', nombre: 'Marketing y growth', color: '#f0d39a' },
+  { id: 'dis', nombre: 'Diseño y video', color: '#e9c9c6' },
+  { id: 'mkt', nombre: 'Marketing, SEO y redes', color: '#f0d39a' },
   { id: 'neg', nombre: 'Negocios y estrategia', color: '#c8d3a4' },
   { id: 'cine', nombre: 'Cine y series', color: '#d9b7e0' },
   { id: 'psi', nombre: 'Psicología y vínculos', color: '#f2b8a8' },

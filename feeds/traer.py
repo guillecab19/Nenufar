@@ -189,7 +189,7 @@ def cargar(ruta, vacio):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--horas", type=int, default=36)
-    ap.add_argument("--max-por-fuente", type=int, default=3)
+    ap.add_argument("--max-por-fuente", type=int, default=2)
     ap.add_argument("--sin-texto", action="store_true", help="no bajar el texto completo")
     ap.add_argument("--archivo", help="probar con un RSS local en vez de la lista de fuentes")
     ap.add_argument("--tema", default="ia")

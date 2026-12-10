@@ -9,8 +9,10 @@ Instrucciones para la sesión de Claude Code que corre 2 o 3 veces por día en e
 3. Si `data/crudo.json` no tiene notas, terminar sin cambios.
 4. Elegir hasta 24 notas. Quien lee trabaja en diseño y marketing en Argentina y quiere estar al día con lo que de verdad importa en su industria. Orden de prioridad:
    - Cambios en plataformas que afectan el trabajo: políticas, algoritmos, anuncios y búsqueda de Google, Meta, TikTok, YouTube, Apple, LinkedIn; lanzamientos y cambios en herramientas de IA (OpenAI, Anthropic, Google, Adobe, Canva, Figma).
-   - Tendencias y casos de marketing, branding, contenido y creadores.
-   - Diseño, cultura y nuevas formas de trabajar.
+   - IA práctica: cómo usar mejor ChatGPT, Claude o Gemini en el trabajo, prompts, formatos, automatizaciones, herramientas nuevas que se puedan probar (en la línea de creadores como Arcadi Mayor).
+   - Marketing, SEO y redes: SEO y GEO (aparecer en respuestas de IA), cambios de algoritmo, novedades y políticas de Meta, Instagram, TikTok, YouTube y LinkedIn, anuncios, casos y tendencias de contenido y creadores.
+   - Diseño, video y animación: diseño gráfico, branding, tipografía, motion, animación, video y edición; técnicas, novedades de programas (Adobe, Figma, Blender, DaVinci, After Effects, Cinema 4D) y tendencias. No arquitectura ni interiorismo.
+   - Cultura y nuevas formas de trabajar.
    - Psicología y vínculos, y masculinidades y diversidad: al menos 2 notas de cada uno cuando haya. Preferir ensayos, investigación, cultura, bienestar, logros y experiencias; no solo malas noticias.
    - Saltear rumores, ofertas y comparativas de productos, notas de relleno y las que no se puedan resumir sin inventar (por ejemplo, un link sin descripción).
    Mantener variedad de temas y un tono calmo: si hay que elegir entre dos notas parecidas, la que informa sin alarmar.
