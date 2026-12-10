@@ -106,8 +106,12 @@ export function hayVoz(): boolean {
   return esWeb ? sintetizador() !== null || piper.hayPiper() : true;
 }
 
+// Lectura en frases cortas (unos 10 a 15 segundos cada una): así se puede retroceder,
+// adelantar o saltar a un párrafo sin perder el hilo.
 // alTerminar: se llama solo cuando la lectura llega al final sola (no al detenerla).
-// empezar(lista) permite leer otra lista de párrafos (la usa el lector de libros).
+// empezar(lista, desde) lee otra lista de párrafos desde un párrafo (la usa el lector de libros).
+type Frase = { texto: string; i: number };
+
 export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BASE, alTerminar?: () => void) {
   const terminar = useRef(alTerminar);
   terminar.current = alTerminar;
@@ -117,6 +121,8 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
   const [aviso, setAviso] = useState('');
   const sesion = useRef(0); // para ignorar eventos de una lectura anterior
   const vozNativa = useRef<string | undefined>(undefined);
+  const frases = useRef<Frase[]>([]);
+  const pos = useRef(0); // frase que suena
 
   useEffect(() => {
     if (esWeb) return;
@@ -127,12 +133,16 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
       .catch(() => {});
   }, []);
 
-  const detener = useCallback(() => {
-    sesion.current++;
+  const callar = () => {
     piper.cortar();
     const s = sintetizador();
     if (s) limpiar(s);
     else if (!esWeb) Speech.stop();
+  };
+
+  const detener = useCallback(() => {
+    sesion.current++;
+    callar();
     setEstado('quieto');
     setActual(-1);
   }, []);
@@ -140,92 +150,132 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
   // Al salir de la nota se corta la lectura
   useEffect(() => detener, [detener]);
 
-  const empezar = useCallback((propia?: string[]) => {
-    const id = ++sesion.current;
-    const lista = (Array.isArray(propia) ? propia : parrafos).filter((p) => p.trim());
-    if (!lista.length) return;
-    setAviso('');
+  const fin = (id: number) => {
+    if (sesion.current !== id) return;
+    setEstado('quieto');
+    setActual(-1);
+    terminar.current?.();
+  };
 
-    // Voz natural (Piper): se genera frase por frase y se prepara la siguiente mientras suena
-    if (piper.esPiper(vozId) && piper.hayPiper()) {
-      piper.destrabar(); // dentro del toque
-      setEstado('cargando');
-      setProgreso(0);
-      const frases = lista.flatMap((p, i) => piper.enFrases(p).map((texto) => ({ texto, i })));
-      (async () => {
-        try {
-          const m = await piper.cargarMotor();
-          await m.preparar(piper.idPiper(vozId), (p) => sesion.current === id && setProgreso(p));
-          if (sesion.current !== id) return;
-          let siguiente = m.sintetizar(frases[0].texto);
-          for (let k = 0; k < frases.length; k++) {
-            const audio = await siguiente;
+  // Lee desde la frase "desde" hasta el final
+  const arrancar = useCallback(
+    (desde: number) => {
+      const id = ++sesion.current;
+      const lista = frases.current;
+      if (!lista.length) return;
+      const k0 = Math.max(0, Math.min(lista.length - 1, desde));
+      pos.current = k0;
+      setAviso('');
+      callar();
+
+      // Voz natural (Piper): se genera frase por frase y se prepara la siguiente mientras suena
+      if (piper.esPiper(vozId) && piper.hayPiper()) {
+        piper.destrabar(); // dentro del toque
+        setEstado((e) => (e === 'quieto' || e === 'cargando' ? 'cargando' : 'hablando'));
+        setProgreso(0);
+        (async () => {
+          try {
+            const m = await piper.cargarMotor();
+            await m.preparar(piper.idPiper(vozId), (p) => sesion.current === id && setProgreso(p));
             if (sesion.current !== id) return;
-            if (k + 1 < frases.length) siguiente = m.sintetizar(frases[k + 1].texto);
-            setActual(frases[k].i);
-            setEstado((e) => (e === 'cargando' ? 'hablando' : e));
-            await piper.sonar(audio, velocidad);
+            let siguiente = m.sintetizar(lista[k0].texto);
+            for (let k = k0; k < lista.length; k++) {
+              const audio = await siguiente;
+              if (sesion.current !== id) return;
+              if (k + 1 < lista.length) siguiente = m.sintetizar(lista[k + 1].texto);
+              pos.current = k;
+              setActual(lista[k].i);
+              setEstado((e) => (e === 'pausa' ? e : 'hablando'));
+              await piper.sonar(audio, velocidad);
+              if (sesion.current !== id) return;
+            }
+            fin(id);
+          } catch (e) {
             if (sesion.current !== id) return;
-          }
-          setEstado('quieto');
-          setActual(-1);
-          terminar.current?.();
-        } catch (e) {
-          if (sesion.current !== id) return;
-          setEstado('quieto');
-          setActual(-1);
-          setAviso(`${piper.motivo(e)}. Probá de nuevo o elegí otra voz en Ajustes.`);
-        }
-      })();
-      return;
-    }
-
-    setEstado('hablando');
-
-    const s = sintetizador();
-    if (s) {
-      // En el iPhone hay que encolar todo dentro del mismo toque
-      limpiar(s);
-      const voz = vozWeb(vozId);
-      lista.forEach((texto, i) => {
-        const u = new SpeechSynthesisUtterance(texto);
-        vivas.push(u);
-        u.lang = voz?.lang ?? 'es-MX';
-        if (voz) u.voice = voz;
-        u.rate = velocidad;
-        u.onstart = () => sesion.current === id && setActual(i);
-        u.onend = () => {
-          if (sesion.current === id && i === lista.length - 1) {
             setEstado('quieto');
             setActual(-1);
-            terminar.current?.();
+            setAviso(`${piper.motivo(e)}. Probá de nuevo o elegí otra voz en Ajustes.`);
           }
-        };
-        s.speak(u);
-      });
-      return;
-    }
-
-    // Celular con Expo Go: un párrafo detrás del otro
-    const decir = (i: number) => {
-      if (sesion.current !== id) return;
-      if (i >= lista.length) {
-        setEstado('quieto');
-        setActual(-1);
-        terminar.current?.();
+        })();
         return;
       }
-      setActual(i);
-      Speech.speak(lista[i], {
-        language: 'es-AR',
-        voice: vozId || vozNativa.current,
-        rate: velocidad,
-        onDone: () => decir(i + 1),
-        onError: () => detener(),
-      });
-    };
-    decir(0);
-  }, [parrafos, detener, vozId, velocidad]);
+
+      setEstado('hablando');
+      const s = sintetizador();
+      if (s) {
+        // En el iPhone hay que encolar todo dentro del mismo toque
+        const voz = vozWeb(vozId);
+        for (let k = k0; k < lista.length; k++) {
+          const u = new SpeechSynthesisUtterance(lista[k].texto);
+          vivas.push(u);
+          u.lang = voz?.lang ?? 'es-MX';
+          if (voz) u.voice = voz;
+          u.rate = velocidad;
+          u.onstart = () => {
+            if (sesion.current !== id) return;
+            pos.current = k;
+            setActual(lista[k].i);
+          };
+          if (k === lista.length - 1) u.onend = () => fin(id);
+          s.speak(u);
+        }
+        return;
+      }
+
+      // Celular con Expo Go: una frase detrás de la otra
+      const decir = (k: number) => {
+        if (sesion.current !== id) return;
+        if (k >= lista.length) return fin(id);
+        pos.current = k;
+        setActual(lista[k].i);
+        Speech.speak(lista[k].texto, {
+          language: 'es-AR',
+          voice: vozId || vozNativa.current,
+          rate: velocidad,
+          onDone: () => decir(k + 1),
+          onError: () => detener(),
+        });
+      };
+      decir(k0);
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [detener, vozId, velocidad],
+  );
+
+  const empezar = useCallback(
+    (propia?: string[], desdeParrafo = 0) => {
+      const lista = (Array.isArray(propia) ? propia : parrafos).filter((p) => p.trim());
+      frases.current = lista.flatMap((p, i) => piper.enFrases(p).map((texto) => ({ texto, i })));
+      const k = frases.current.findIndex((f) => f.i >= desdeParrafo);
+      arrancar(k < 0 ? 0 : k);
+    },
+    [parrafos, arrancar],
+  );
+
+  // Retrocede o adelanta frases (cada una dura unos 10 a 15 segundos)
+  const saltar = useCallback(
+    (paso: number) => {
+      if (!frases.current.length) return;
+      const k = pos.current + paso;
+      if (k >= frases.current.length) {
+        const id = ++sesion.current;
+        callar();
+        return fin(id);
+      }
+      arrancar(Math.max(0, k));
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [arrancar],
+  );
+
+  // Lee desde un párrafo de la lista que ya está sonando
+  const irAParrafo = useCallback(
+    (i: number) => {
+      const k = frases.current.findIndex((f) => f.i >= i);
+      if (k >= 0) arrancar(k);
+    },
+    [arrancar],
+  );
 
   const alternar = useCallback(() => {
     const s = sintetizador();
@@ -252,5 +302,5 @@ export function useVoz(parrafos: string[], vozId = '', velocidad = VELOCIDAD_BAS
     setEstado('hablando');
   }, [estado, empezar, detener, vozId]);
 
-  return { estado, actual, progreso, aviso, alternar, detener, empezar };
+  return { estado, actual, progreso, aviso, alternar, detener, empezar, saltar, irAParrafo };
 }

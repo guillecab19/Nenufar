@@ -25,11 +25,13 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
 - Mientras lee en voz alta, la pantalla acompaña el párrafo que suena
 - **Libros**: lector de ePub (solo en la versión web). Los libros se guardan en el teléfono (IndexedDB), no se suben a ningún lado
   - "Agregar libro" abre Archivos; sirven los .epub sin DRM (Standard Ebooks, Gutenberg, los convertidos con Calibre)
-  - Vertical: una página; horizontal: dos. Botón "Scroll" para leer un capítulo de corrido, con ‹ › para cambiar de capítulo
-  - Tocar los costados o deslizar pasa de página; tocar el centro muestra u oculta los controles; deslizar hacia abajo cierra
+  - Vertical: una página; horizontal: dos. Botón "Scroll" para leer un capítulo de corrido; al final de cada capítulo hay un botón para seguir con el próximo
+  - Abajo siempre están ‹ y › (en Páginas pasan de página, en Scroll de capítulo), el tamaño de letra y el modo, con capítulo, número de página y porcentaje
+  - También se pasa de página tocando los costados o deslizando; tocar el centro muestra u oculta la barra de arriba; deslizar hacia abajo cierra
+  - El libro se muestra con scripts permitidos (Safari no entrega toques ni selección si no), pero antes se borra todo código que traiga el ePub
   - Elegir texto → "Resaltar" o "Preguntarle a Claude". Tocar un resaltado permite quitarlo. Índice con capítulos y resaltados
   - Recuerda dónde quedaste, con capítulo y porcentaje. Mantener apretado un libro lo borra (con "Deshacer")
-  - Escuchar (botón del parlante): lee en voz alta desde la página que se ve, con la voz elegida en Ajustes. Marca el párrafo que suena, pasa de página solo y sigue con el capítulo siguiente. Tocar el aviso de arriba la detiene
+  - Escuchar (botón del parlante): lee en voz alta desde la página que se ve, con la voz elegida en Ajustes. Marca el párrafo que suena, pasa de página solo y sigue con el capítulo siguiente. Abajo aparece un reproductor: retroceder y adelantar (de a una frase, unos 10 a 15 segundos), pausa y detener. Tocar un párrafo lo lee desde ahí
   - Marcadores: el botón de marcador guarda la página; aparecen en el índice, en la pestaña Marcadores
   - Lo que resaltás aparece en Guardados, en "De tus libros": abrir el libro en esa frase, preguntarle a Claude, compartir o sacarla de Guardados (sigue resaltada en el libro)
 - **Ajustes**: token de GitHub y estado de la edición

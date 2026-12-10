@@ -362,15 +362,15 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   const [controles, setControles] = useState(true);
   const [indice, setIndice] = useState(false);
   const [capitulos, setCapitulos] = useState<Capitulo[]>([]);
-  const [lugar, setLugar] = useState({ cfi: libro.cfi, fin: libro.cfi, porcentaje: libro.porcentaje, capitulo: libro.capitulo });
+  const [lugar, setLugar] = useState({ cfi: libro.cfi, fin: libro.cfi, porcentaje: libro.porcentaje, capitulo: libro.capitulo, pagina: 0, paginas: 0 });
   const [marcadores, setMarcadores] = useState<Marcador[]>(libro.marcadores ?? []);
   const [resaltados, setResaltados] = useState<Resaltado[]>(libro.resaltados);
   const [seleccion, setSeleccion] = useState<Seleccion>(null);
   const [tocado, setTocado] = useState<string | null>(null); // resaltado tocado, para poder quitarlo
   const lugarRef = useRef(lugar);
   lugarRef.current = lugar;
-  const acciones = useRef({ onCerrar, setControles, setSeleccion, setTocado });
-  acciones.current = { onCerrar, setControles, setSeleccion, setTocado };
+  const acciones = useRef({ onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (_el: HTMLElement): boolean => false, saltarCapitulo: (_p: number) => {} });
+  acciones.current = { onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (el) => tocarParrafo(el), saltarCapitulo: (p) => saltarCapitulo(p) };
   const resaltadosRef = useRef(resaltados);
   resaltadosRef.current = resaltados;
   const dy = useRef(new Animated.Value(0)).current;
@@ -415,6 +415,25 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
     if (!lista.length) return;
     leyendo.current = true;
     voz.empezar(lista);
+  };
+  // Mientras suena, tocar un párrafo lee desde ahí. Devuelve true si lo usó.
+  const tocarParrafo = (el: HTMLElement): boolean => {
+    if (vozRef.current.estado === 'quieto') return false;
+    const bloque = el.closest?.(BLOQUES) as HTMLElement | null;
+    if (!bloque) return false;
+    let i = bloques.current.indexOf(bloque);
+    if (i < 0) {
+      // Un párrafo anterior al punto donde empezó: se vuelven a tomar desde el principio del capítulo
+      const lista = tomarParrafos(true);
+      i = bloques.current.indexOf(bloque);
+      if (i < 0) return false;
+      vibrar();
+      vozRef.current.empezar(lista, i);
+      return true;
+    }
+    vibrar();
+    vozRef.current.irAParrafo(i);
+    return true;
   };
   const dejarDeEscuchar = useCallback(() => {
     leyendo.current = false;
@@ -517,7 +536,20 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
           manager: 'default',
           spread: 'auto',
           minSpreadWidth: 760, // vertical: una página; horizontal: dos
-          allowScriptedContent: false,
+          // Safari no entrega toques ni selección dentro del libro si el marco bloquea scripts:
+          // se permiten, pero antes se borra todo código que traiga el ePub (ver abajo).
+          allowScriptedContent: true,
+        });
+        // Va después de que epub.js abre el libro, para correr último sobre el contenido final
+        await lb.opened;
+        if (!vivo) return;
+        lb.spine.hooks.serialize.register((_salida: string, seccion: { output: string }) => {
+          seccion.output = (seccion.output ?? '')
+            .replace(/<((?:\w+:)?(?:script|iframe|object|embed|frame|frameset|applet))\b[\s\S]*?<\/\1\s*>/gi, '')
+            .replace(/<(?:\w+:)?(?:script|iframe|object|embed|frame|base|applet)\b[^>]*>/gi, '')
+            .replace(/<meta[^>]+http-equiv[^>]*>/gi, '')
+            .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+            .replace(/(href|src|xlink:href)\s*=\s*(["'])\s*javascript:[^"']*\2/gi, '$1="#"');
         });
         motor.current = { libro: lb, vista };
         vista.themes.default({
@@ -528,45 +560,72 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
           a: { color: `${color.blush} !important` },
           img: { 'max-width': '100% !important', height: 'auto !important' },
           '::selection': { background: 'rgba(233,201,198,0.45)' },
+          '.nf-siguiente': { display: 'block', margin: '48px auto 64px', padding: '14px 26px', 'border-radius': '999px', border: '1px solid rgba(255,255,255,0.2)', background: 'rgba(255,255,255,0.06)', color: `${color.tinta} !important`, 'font-family': "-apple-system, 'Inter', sans-serif !important", 'font-size': '16px', 'text-align': 'center' },
           '.nf-sonando': { background: 'rgba(233,201,198,0.16) !important', 'box-shadow': '0 0 0 6px rgba(233,201,198,0.16)', 'border-radius': '4px' },
         });
         vista.themes.fontSize(ESCALA[letra] ?? ESCALA[0]);
 
         // Gestos y toques dentro de la página del libro
         vista.hooks.content.register((contenido: { document: Document; window: Window }) => {
-          let x0 = 0, y0 = 0, t0 = 0, deslizo = false;
+          let x0 = 0, y0 = 0, t0 = 0, deslizo = false, moviendo = false;
           const doc = contenido.document;
+          const hayTextoElegido = () => !!contenido.window.getSelection()?.toString();
           doc.addEventListener('touchstart', (e: TouchEvent) => {
-            x0 = e.touches[0].screenX;
-            y0 = e.touches[0].screenY;
+            x0 = e.touches[0].clientX;
+            y0 = e.touches[0].clientY;
             t0 = e.timeStamp;
             deslizo = false;
+            moviendo = false;
           }, { passive: true });
-          doc.addEventListener('touchend', (e: TouchEvent) => {
+          // En modo páginas, un arrastre horizontal es para pasar de página (que Safari no lo use para otra cosa)
+          doc.addEventListener('touchmove', (e: TouchEvent) => {
+            if (modoRef.current !== 'paginas' || hayTextoElegido() || e.timeStamp - t0 > 600) return;
+            const gx = e.touches[0].clientX - x0, gy = e.touches[0].clientY - y0;
+            if (moviendo || (Math.abs(gx) > 12 && Math.abs(gx) > Math.abs(gy))) {
+              moviendo = true;
+              e.preventDefault();
+            }
+          }, { passive: false });
+          const soltar = (e: TouchEvent) => {
             const t = e.changedTouches[0];
-            const gx = t.screenX - x0, gy = t.screenY - y0;
-            if (contenido.window.getSelection()?.toString()) return;
-            if (modoRef.current === 'paginas' && Math.abs(gx) > 50 && Math.abs(gx) > Math.abs(gy) * 1.3 && e.timeStamp - t0 < 800) {
+            const gx = t.clientX - x0, gy = t.clientY - y0;
+            if (hayTextoElegido() || modoRef.current !== 'paginas') return;
+            if (Math.abs(gx) > 40 && Math.abs(gx) > Math.abs(gy) * 1.2 && e.timeStamp - t0 < 900) {
               deslizo = true;
               vibrar();
               return gx < 0 ? vista.next() : vista.prev();
             }
-            if (modoRef.current === 'paginas' && gy > 90 && gy > Math.abs(gx) * 1.5) {
+            if (gy > 90 && gy > Math.abs(gx) * 1.5) {
               deslizo = true;
               return cerrarConGesto();
             }
-          }, { passive: true });
+          };
+          doc.addEventListener('touchend', soltar, { passive: true });
+          doc.addEventListener('touchcancel', soltar, { passive: true });
           doc.addEventListener('click', (e: MouseEvent) => {
             if (deslizo) return;
-            if (contenido.window.getSelection()?.toString()) return;
-            if ((e.target as HTMLElement)?.closest?.('a')) return;
+            if (hayTextoElegido()) return;
+            const blanco = e.target as HTMLElement;
+            if (blanco?.closest?.('.nf-siguiente')) return acciones.current.saltarCapitulo(1);
+            if (blanco?.closest?.('a')) return;
+            // Posición en la pantalla (el marco del libro es más ancho que la pantalla en modo páginas)
+            const marco = contenido.window.frameElement?.getBoundingClientRect();
+            const x = (marco?.left ?? 0) + e.clientX;
             const ancho = window.innerWidth;
-            const x = e.screenX || e.clientX;
-            if (modoRef.current === 'paginas' && x < ancho * 0.22) return vista.prev();
-            if (modoRef.current === 'paginas' && x > ancho * 0.78) return vista.next();
+            if (modoRef.current === 'paginas' && x < ancho * 0.2) return vista.prev();
+            if (modoRef.current === 'paginas' && x > ancho * 0.8) return vista.next();
+            if (acciones.current.tocarParrafo(blanco)) return;
             acciones.current.setTocado(null);
             acciones.current.setControles((c) => !c);
           });
+          // En modo scroll, al final de cada capítulo: botón para seguir con el próximo
+          if (modoRef.current === 'scroll') {
+            const boton = doc.createElement('div');
+            boton.className = 'nf-siguiente';
+            boton.setAttribute('role', 'button');
+            boton.textContent = 'Seguir con el capítulo siguiente →';
+            doc.body.appendChild(boton);
+          }
         });
 
         vista.on('selected', (cfi: string, contenido: { window: Window }) => {
@@ -574,12 +633,12 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
           if (texto) acciones.current.setSeleccion({ cfi, texto });
         });
 
-        vista.on('relocated', (pos: { start: { cfi: string; href: string; percentage?: number; index: number }; end: { cfi: string } }) => {
+        vista.on('relocated', (pos: { start: { cfi: string; href: string; percentage?: number; index: number; displayed?: { page: number; total: number } }; end: { cfi: string } }) => {
           const nav = lb.navigation?.get?.(pos.start.href);
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
           const total = (lb.spine as any)?.length || 1;
           const porcentaje = lb.locations?.length?.() ? lb.locations.percentageFromCfi(pos.start.cfi) : pos.start.index / total;
-          setLugar({ cfi: pos.start.cfi, fin: pos.end?.cfi ?? pos.start.cfi, porcentaje: Math.max(0, Math.min(1, porcentaje || 0)), capitulo: nav?.label?.trim() ?? lugarRef.current.capitulo });
+          setLugar({ cfi: pos.start.cfi, fin: pos.end?.cfi ?? pos.start.cfi, porcentaje: Math.max(0, Math.min(1, porcentaje || 0)), capitulo: nav?.label?.trim() ?? lugarRef.current.capitulo, pagina: pos.start.displayed?.page ?? 0, paginas: pos.start.displayed?.total ?? 0 });
           acciones.current.setSeleccion(null);
         });
 
@@ -689,6 +748,14 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
       m.vista.display(destino.href);
     }
   };
+  // Botones ‹ ›: en páginas pasan de página; en scroll, de capítulo
+  const paso = (p: number) => {
+    const v = motor.current?.vista;
+    if (!v) return;
+    vibrar();
+    if (modo === 'scroll') return saltarCapitulo(p);
+    return p > 0 ? v.next() : v.prev();
+  };
   const ir = (destino: string) => {
     setIndice(false);
     motor.current?.vista?.display(destino);
@@ -710,7 +777,7 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
       <Animated.View style={[st.lector, { transform: [{ translateY: dy }] }]}>
         <View
           ref={caja}
-          style={{ position: 'absolute', left: modo === 'paginas' ? 22 : 0, right: modo === 'paginas' ? 22 : 0, top: ins.top + 60, bottom: ins.bottom + 84 }}
+          style={{ position: 'absolute', left: modo === 'paginas' ? 22 : 0, right: modo === 'paginas' ? 22 : 0, top: ins.top + 60, bottom: ins.bottom + 104 }}
         />
         {!listo && !error && (
           <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]} pointerEvents="none">
@@ -724,63 +791,74 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
         ) : null}
 
         {/* Barra superior */}
-        {(controles || sonando) && (
+        {controles && (
           <View style={[st.barraArriba, { top: ins.top + 8 }]}>
             <Redondo icono="atras" etiqueta="Volver a la biblioteca" onPress={onCerrar} />
-            {sonando ? (
-              <Pressable onPress={dejarDeEscuchar} style={{ flex: 1, alignItems: 'center' }} accessibilityLabel="Dejar de escuchar">
-                <Text style={[st.mono, { color: color.blush, textAlign: 'center' }]} numberOfLines={1}>{estadoVoz}</Text>
-                <Text style={[st.mono, { fontSize: 10, marginTop: 2 }]}>TOCÁ PARA DETENER</Text>
-              </Pressable>
-            ) : (
-              <Text style={[st.mono, { flex: 1, textAlign: 'center', color: color.tinta }]} numberOfLines={1}>{libro.titulo.toUpperCase()}</Text>
-            )}
-            {hayVoz() && (
-              <Redondo
-                icono={voz.estado === 'hablando' ? 'pausa' : voz.estado === 'pausa' ? 'play' : 'escuchar'}
-                etiqueta={voz.estado === 'hablando' ? 'Pausar' : voz.estado === 'pausa' ? 'Seguir escuchando' : 'Escuchar desde esta página'}
-                activo={sonando}
-                onPress={escuchar}
-              />
-            )}
-            {controles && <Redondo icono="guardar" lleno={!!marcadorAqui} etiqueta={marcadorAqui ? 'Quitar marcador' : 'Poner un marcador en esta página'} onPress={alternarMarcador} />}
-            {controles && <Redondo icono="lista" etiqueta="Índice, resaltados y marcadores" onPress={() => setIndice(true)} />}
+            <Text style={[st.mono, { flex: 1, textAlign: 'center', color: color.tinta }]} numberOfLines={1}>{libro.titulo.toUpperCase()}</Text>
+            {hayVoz() && !sonando && <Redondo icono="escuchar" etiqueta="Escuchar desde esta página" onPress={escuchar} />}
+            <Redondo icono="guardar" lleno={!!marcadorAqui} etiqueta={marcadorAqui ? 'Quitar marcador' : 'Poner un marcador en esta página'} onPress={alternarMarcador} />
+            <Redondo icono="lista" etiqueta="Índice, resaltados y marcadores" onPress={() => setIndice(true)} />
           </View>
+        )}
+        {/* Zonas de los costados para pasar de página (funcionan aunque el libro no reciba toques) */}
+        {modo === 'paginas' && listo && (
+          <>
+            <Pressable onPress={() => paso(-1)} style={[st.costado, { left: 0, top: ins.top + 60, bottom: ins.bottom + 104 }]} accessibilityLabel="Página anterior" />
+            <Pressable onPress={() => paso(1)} style={[st.costado, { right: 0, top: ins.top + 60, bottom: ins.bottom + 104 }]} accessibilityLabel="Página siguiente" />
+          </>
         )}
         {voz.aviso ? (
           <Text style={[st.mono, { position: 'absolute', top: ins.top + 60, left: 20, right: 20, textAlign: 'center', color: color.blush }]}>{voz.aviso}</Text>
         ) : null}
 
-        {/* Barra inferior: progreso y ajustes */}
-        <View style={[st.barraAbajo, { bottom: ins.bottom + 8 }]} pointerEvents="box-none">
-          {controles ? (
+        {/* Barra inferior: siempre a mano. Si se escucha, el reproductor; si no, pasar página y ajustes */}
+        <View style={[st.barraAbajo, { bottom: ins.bottom + 6 }]} pointerEvents="box-none">
+          {sonando ? (
             <View style={{ gap: 6 }}>
-              <View style={{ flexDirection: 'row', gap: 8, justifyContent: 'center' }}>
+              <Text style={[st.mono, { textAlign: 'center', color: color.blush }]} numberOfLines={1}>
+                {estadoVoz}
+                {voz.estado !== 'cargando' && lugar.capitulo ? ` · ${lugar.capitulo.toUpperCase()}` : ''}
+              </Text>
+              <View style={{ flexDirection: 'row', gap: 10, justifyContent: 'center', alignItems: 'center' }}>
+                <Pressable onPress={() => voz.saltar(-1)} style={st.boton} accessibilityLabel="Retroceder unos segundos">
+                  <Icono nombre="retroceder" />
+                </Pressable>
+                <Pressable onPress={escuchar} style={[st.boton, st.botonGrande]} accessibilityLabel={voz.estado === 'hablando' ? 'Pausar' : 'Seguir escuchando'}>
+                  <Icono nombre={voz.estado === 'hablando' ? 'pausa' : 'play'} col="#2a1f1e" tam={24} />
+                </Pressable>
+                <Pressable onPress={() => voz.saltar(1)} style={st.boton} accessibilityLabel="Adelantar unos segundos">
+                  <Icono nombre="avanzar" />
+                </Pressable>
+                <Pressable onPress={dejarDeEscuchar} style={st.boton} accessibilityLabel="Dejar de escuchar">
+                  <Icono nombre="detener" />
+                </Pressable>
+              </View>
+              <Text style={[st.mono, { textAlign: 'center', fontSize: 10 }]}>TOCÁ UN PÁRRAFO PARA ESCUCHAR DESDE AHÍ</Text>
+            </View>
+          ) : (
+            <View style={{ gap: 6 }}>
+              <View style={{ flexDirection: 'row', gap: 8, justifyContent: 'center', alignItems: 'center' }}>
+                <Pressable onPress={() => paso(-1)} style={st.boton} accessibilityLabel={modo === 'paginas' ? 'Página anterior' : 'Capítulo anterior'}>
+                  <Icono nombre="atras" />
+                </Pressable>
                 <Pressable onPress={onLetra} style={st.chip} accessibilityLabel={`Tamaño de letra: ${letra + 1} de ${TAM_LETRA.length}`}>
                   <Text style={{ color: color.tinta, fontFamily: fuente.cuerpoMedio, fontSize: 14 + letra * 2 }}>Aa</Text>
                 </Pressable>
-                {modo === 'scroll' && (
-                  <Pressable onPress={() => saltarCapitulo(-1)} style={st.chip} accessibilityLabel="Capítulo anterior">
-                    <Text style={st.chipTxt}>‹</Text>
-                  </Pressable>
-                )}
                 {(['paginas', 'scroll'] as ModoLibro[]).map((m) => (
                   <Pressable key={m} onPress={() => m !== modo && (guardar(), onModo(m))} style={[st.chip, modo === m && st.chipOn]} accessibilityState={{ selected: modo === m }}>
                     <Text style={[st.chipTxt, modo === m && { color: '#2a1f1e' }]}>{m === 'paginas' ? 'Páginas' : 'Scroll'}</Text>
                   </Pressable>
                 ))}
-                {modo === 'scroll' && (
-                  <Pressable onPress={() => saltarCapitulo(1)} style={st.chip} accessibilityLabel="Capítulo siguiente">
-                    <Text style={st.chipTxt}>›</Text>
-                  </Pressable>
-                )}
+                <Pressable onPress={() => paso(1)} style={st.boton} accessibilityLabel={modo === 'paginas' ? 'Página siguiente' : 'Capítulo siguiente'}>
+                  <Icono nombre="adelante" />
+                </Pressable>
               </View>
               <Text style={[st.mono, { textAlign: 'center' }]} numberOfLines={1}>
-                {lugar.capitulo ? `${lugar.capitulo.toUpperCase()} · ` : ''}{pct}%
+                {lugar.capitulo ? `${lugar.capitulo.toUpperCase()} · ` : ''}
+                {modo === 'paginas' && lugar.paginas > 1 ? `PÁG. ${lugar.pagina} DE ${lugar.paginas} · ` : ''}
+                {pct}%
               </Text>
             </View>
-          ) : (
-            <Text style={[st.mono, { textAlign: 'center', opacity: 0.7 }]}>{pct}%</Text>
           )}
         </View>
 
@@ -930,6 +1008,9 @@ const st = StyleSheet.create({
   barraArriba: { position: 'absolute', left: 14, right: 14, flexDirection: 'row', alignItems: 'center', gap: 8 },
   barraAbajo: { position: 'absolute', left: 14, right: 14 },
   redondo: { width: 44, height: 44, borderRadius: 22, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: color.borde },
+  boton: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(30,31,28,0.75)' },
+  botonGrande: { width: 52, height: 52, borderRadius: 26, backgroundColor: color.blush, borderColor: color.blush },
+  costado: { position: 'absolute', width: '13%' },
   chip: { height: 34, minWidth: 52, paddingHorizontal: 14, borderRadius: 999, justifyContent: 'center', alignItems: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(30,31,28,0.75)' },
   chipOn: { backgroundColor: color.blush, borderColor: color.blush },
   chipTxt: { fontFamily: fuente.cuerpo, fontSize: 14, color: color.mute },
