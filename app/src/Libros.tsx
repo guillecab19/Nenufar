@@ -1,7 +1,7 @@
 import { BlurView } from 'expo-blur';
 import ePub, { EpubCFI } from 'epubjs';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Animated, Dimensions, FlatList, Linking, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Animated, Dimensions, FlatList, Linking, Modal, Platform, Pressable, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { actualizarLibro, archivoDe, borrarLibro, elegirArchivo, guardarLibro, hayBiblioteca, Libro, listarLibros, Marcador, pedirPersistencia, Resaltado } from './biblioteca';
 import { TAM_LETRA } from './datos';
@@ -38,9 +38,10 @@ function usePortada(blob: Blob | null): string | null {
 
 // ——— Biblioteca ———
 
-type BibliotecaProps = { letra: number; modo: ModoLibro; vozId: string; velocidad: number; onLetra: () => void; onModo: (m: ModoLibro) => void };
+export type Destino = { id: string; cfi: string };
+type BibliotecaProps = { letra: number; modo: ModoLibro; vozId: string; velocidad: number; abrirEn?: Destino | null; onAbierto?: () => void; onLetra: () => void; onModo: (m: ModoLibro) => void };
 
-export function Biblioteca({ letra, modo, vozId, velocidad, onLetra, onModo }: BibliotecaProps) {
+export function Biblioteca({ letra, modo, vozId, velocidad, abrirEn, onAbierto, onLetra, onModo }: BibliotecaProps) {
   const ins = useSafeAreaInsets();
   const [libros, setLibros] = useState<Libro[] | null>(null);
   const [cargando, setCargando] = useState(false);
@@ -55,6 +56,14 @@ export function Biblioteca({ letra, modo, vozId, velocidad, onLetra, onModo }: B
       .catch(() => setLibros([]));
   }, []);
   useEffect(recargar, [recargar]);
+
+  // Abrir un libro justo en una frase (desde Guardados)
+  useEffect(() => {
+    if (!abrirEn || !libros) return;
+    const l = libros.find((x) => x.id === abrirEn.id);
+    if (l) setAbierto({ ...l, cfi: abrirEn.cfi });
+    onAbierto?.();
+  }, [abrirEn, libros, onAbierto]);
 
   // Borrar con "Deshacer": el libro desaparece enseguida y se borra de verdad a los 5 segundos
   useEffect(() => {
@@ -264,6 +273,73 @@ function SeguirLeyendo({ libro }: { libro: Libro }) {
           {libro.capitulo ? <Text style={st.meta} numberOfLines={1}>{libro.capitulo}</Text> : null}
           <Text style={[st.mono, { color: color.blush }]}>{Math.round(libro.porcentaje * 100)}% LEÍDO</Text>
         </View>
+      </View>
+    </View>
+  );
+}
+
+// ——— Frases de los libros, para Guardados ———
+
+type Frase = Resaltado & { libroId: string; titulo: string; autor: string };
+
+export function FrasesGuardadas({ onAbrir }: { onAbrir: (d: Destino) => void }) {
+  const [frases, setFrases] = useState<Frase[]>([]);
+  const cargar = useCallback(() => {
+    if (!web || !hayBiblioteca()) return;
+    listarLibros()
+      .then((ls) =>
+        setFrases(
+          ls
+            .flatMap((l) => l.resaltados.filter((r) => !r.fueraDeGuardados).map((r) => ({ ...r, libroId: l.id, titulo: l.titulo, autor: l.autor })))
+            .sort((a, b) => b.creado.localeCompare(a.creado)),
+        ),
+      )
+      .catch(() => {});
+  }, []);
+  useEffect(cargar, [cargar]);
+
+  const sacar = async (f: Frase) => {
+    vibrar();
+    setFrases((fs) => fs.filter((x) => !(x.libroId === f.libroId && x.cfi === f.cfi)));
+    const l = (await listarLibros()).find((x) => x.id === f.libroId);
+    if (l) await actualizarLibro(l.id, { resaltados: l.resaltados.map((r) => (r.cfi === f.cfi ? { ...r, fueraDeGuardados: true } : r)) }).catch(() => {});
+  };
+  const cita = (f: Frase) => `“${f.texto}”\n— ${f.titulo}${f.autor ? `, ${f.autor}` : ''}`;
+  const compartir = (f: Frase) => {
+    Share.share({ message: cita(f) }).catch(() => {});
+  };
+  const preguntar = (f: Frase) => {
+    const pedido = `Estoy leyendo «${f.titulo}»${f.autor ? ` de ${f.autor}` : ''}. Este pasaje: «${f.texto.slice(0, 900)}». Explicámelo con contexto, en español y sin spoilers de lo que viene.`;
+    Linking.openURL(`https://claude.ai/new?q=${encodeURIComponent(pedido)}`);
+  };
+
+  if (!frases.length) return null;
+  return (
+    <View style={{ paddingHorizontal: 20, marginBottom: 22 }}>
+      <View style={[st.sec, { paddingHorizontal: 0 }]}>
+        <Text style={st.h3}>De tus libros</Text>
+        <Text style={st.mono}>{frases.length} {frases.length === 1 ? 'FRASE' : 'FRASES'}</Text>
+      </View>
+      <View style={{ gap: 12 }}>
+        {frases.map((f) => (
+          <Vidrio key={`${f.libroId}-${f.cfi}`} radio={22}>
+            <View style={{ padding: 18, gap: 10 }}>
+              <Pressable onPress={() => onAbrir({ id: f.libroId, cfi: f.cfi })} accessibilityLabel={`Abrir ${f.titulo} en esta frase`}>
+                <Text style={st.frase} numberOfLines={8}>“{f.texto}”</Text>
+                <Text style={[st.mono, { marginTop: 10 }]} numberOfLines={1}>
+                  {f.titulo.toUpperCase()}
+                  {f.autor ? ` · ${f.autor.toUpperCase()}` : ''}
+                </Text>
+              </Pressable>
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 16 }}>
+                <Pressable onPress={() => onAbrir({ id: f.libroId, cfi: f.cfi })} hitSlop={8}><Text style={[st.mono, { color: color.blush }]}>ABRIR</Text></Pressable>
+                <Pressable onPress={() => preguntar(f)} hitSlop={8} accessibilityLabel="Preguntarle a Claude sobre esta frase"><Text style={st.mono}>PREGUNTAR</Text></Pressable>
+                <Pressable onPress={() => compartir(f)} hitSlop={8}><Text style={st.mono}>COMPARTIR</Text></Pressable>
+                <Pressable onPress={() => sacar(f)} hitSlop={8} accessibilityLabel="Sacar de Guardados (sigue resaltada en el libro)"><Text style={st.mono}>SACAR DE ACÁ</Text></Pressable>
+              </View>
+            </View>
+          </Vidrio>
+        ))}
       </View>
     </View>
   );
@@ -838,6 +914,7 @@ const st = StyleSheet.create({
   cuerpo: { fontFamily: fuente.cuerpo, fontSize: 15, lineHeight: 21, color: color.tinta },
   sec: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', paddingHorizontal: 20, paddingBottom: 12 },
   vacio: { flex: 1, paddingHorizontal: 20 },
+  frase: { fontFamily: fuente.lectura, fontSize: 18, lineHeight: 27, color: color.lectura },
   tituloLibro: { fontFamily: fuente.titulo, fontSize: 15, lineHeight: 19, color: color.tinta, marginTop: 8 },
   tapa: { borderRadius: 10, overflow: 'hidden', backgroundColor: '#24251f', borderWidth: 1, borderColor: color.borde },
   tapaVacia: { flex: 1, padding: 12, justifyContent: 'flex-end', backgroundColor: '#2b2a26' },

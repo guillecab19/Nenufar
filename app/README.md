@@ -31,6 +31,7 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
   - Recuerda dónde quedaste, con capítulo y porcentaje. Mantener apretado un libro lo borra (con "Deshacer")
   - Escuchar (botón del parlante): lee en voz alta desde la página que se ve, con la voz elegida en Ajustes. Marca el párrafo que suena, pasa de página solo y sigue con el capítulo siguiente. Tocar el aviso de arriba la detiene
   - Marcadores: el botón de marcador guarda la página; aparecen en el índice, en la pestaña Marcadores
+  - Lo que resaltás aparece en Guardados, en "De tus libros": abrir el libro en esa frase, preguntarle a Claude, compartir o sacarla de Guardados (sigue resaltada en el libro)
 - **Ajustes**: token de GitHub y estado de la edición
 
 ## De dónde salen las notas

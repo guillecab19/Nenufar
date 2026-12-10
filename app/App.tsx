@@ -44,7 +44,7 @@ import {
   esDelDia,
 } from './src/datos';
 import { Detalle } from './src/Detalle';
-import { Biblioteca } from './src/Libros';
+import { Biblioteca, Destino, FrasesGuardadas } from './src/Libros';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
 import { cargarMotor, hayPiper, motivo, PREFIJO, VOCES_PIPER } from './src/piper';
 import { vibrar, Boton, Etiqueta, FotoConPie, FotoTrebol, Icono, Marca, Vidrio } from './src/piezas';
@@ -75,6 +75,8 @@ export default function App() {
 function Nenufar() {
   const ins = useSafeAreaInsets();
   const [seccion, setSeccion] = useState<Seccion>('hoy');
+  const [abrirLibro, setAbrirLibro] = useState<Destino | null>(null);
+  const libroAbierto = useCallback(() => setAbrirLibro(null), []);
   const [edicion, setEdicion] = useState<Edicion | null>(null);
   const [esMuestra, setEsMuestra] = useState(false);
   const [aviso, setAviso] = useState('');
@@ -184,13 +186,27 @@ function Nenufar() {
           onActualizar={() => actualizar(token)}
         />
       )}
-      {seccion === 'guardados' && <Guardados notas={guardados} vista={prefs.vista} leidas={prefs.leidas} onAbrir={abrir} onLeida={alternarLeida} />}
+      {seccion === 'guardados' && (
+        <Guardados
+          notas={guardados}
+          vista={prefs.vista}
+          leidas={prefs.leidas}
+          onAbrir={abrir}
+          onLeida={alternarLeida}
+          onAbrirLibro={(d) => {
+            setAbrirLibro(d);
+            setSeccion('libros');
+          }}
+        />
+      )}
       {seccion === 'libros' && (
         <Biblioteca
           letra={prefs.letra}
           modo={prefs.modoLibro}
           vozId={prefs.voz}
           velocidad={prefs.velocidad}
+          abrirEn={abrirLibro}
+          onAbierto={libroAbierto}
           onLetra={() => cambiarPrefs({ letra: (prefs.letra + 1) % 3 })}
           onModo={(m) => cambiarPrefs({ modoLibro: m })}
         />
@@ -562,17 +578,25 @@ function Final() {
 
 // ——— Guardados ———
 
-function Guardados({ notas, vista, leidas, onAbrir, onLeida }: { notas: Nota[]; vista: Prefs['vista']; leidas: string[]; onAbrir: (n: Nota, lista: Nota[]) => void; onLeida: (id: string) => void }) {
+function Guardados({ notas, vista, leidas, onAbrir, onLeida, onAbrirLibro }: { notas: Nota[]; vista: Prefs['vista']; leidas: string[]; onAbrir: (n: Nota, lista: Nota[]) => void; onLeida: (id: string) => void; onAbrirLibro: (d: Destino) => void }) {
   const ins = useSafeAreaInsets();
   return (
     <FlatList
       data={notas}
       keyExtractor={(n) => n.id}
       ListHeaderComponent={
-        <View style={[st.hola, { paddingTop: ins.top + 24 }]}>
-          <Text style={st.mono}>GUARDADOS</Text>
-          <Text style={st.h1}>Para volver con tiempo</Text>
-          <Text style={st.sub}>{notas.length ? `${notas.length} ${notas.length === 1 ? 'nota' : 'notas'}, se leen aunque no haya conexión.` : 'Tocá el marcador en una nota para guardarla acá.'}</Text>
+        <View>
+          <View style={[st.hola, { paddingTop: ins.top + 24 }]}>
+            <Text style={st.mono}>GUARDADOS</Text>
+            <Text style={st.h1}>Para volver con tiempo</Text>
+            <Text style={st.sub}>{notas.length ? `${notas.length} ${notas.length === 1 ? 'nota' : 'notas'}, se leen aunque no haya conexión.` : 'Tocá el marcador en una nota para guardarla acá. Lo que resaltes en tus libros también aparece acá.'}</Text>
+          </View>
+          <FrasesGuardadas onAbrir={onAbrirLibro} />
+          {notas.length > 0 && (
+            <View style={[st.hola, { paddingTop: 0, paddingBottom: 12 }]}>
+              <Text style={st.h3}>Notas</Text>
+            </View>
+          )}
         </View>
       }
       renderItem={({ item }) => <Item nota={item} vista={vista} leida={leidas.includes(item.id)} onAbrir={(n) => onAbrir(n, notas)} onLeida={onLeida} />}

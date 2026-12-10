@@ -2,7 +2,8 @@
 // Dos depósitos: "libros" con los datos livianos y "archivos" con el ePub entero,
 // para que listar la biblioteca no cargue todos los libros en memoria.
 
-export type Resaltado = { cfi: string; texto: string; creado: string };
+// fueraDeGuardados: sigue resaltado en el libro pero no aparece en Guardados
+export type Resaltado = { cfi: string; texto: string; creado: string; fueraDeGuardados?: boolean };
 export type Marcador = { cfi: string; texto: string; capitulo: string; porcentaje: number; creado: string };
 
 export type Libro = {
