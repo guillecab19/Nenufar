@@ -1,6 +1,538 @@
 {
-  "generado": "2026-12-10T16:50:42-03:00",
+  "generado": "2026-12-11T04:48:58-03:00",
   "notas": [
+    {
+      "id": "dd1e248e34b2",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/negocios-en-chatgpt-business-hub-reclamar-negocio/",
+      "idioma_original": "es",
+      "titulo": "Empresas en ChatGPT: OpenAI deja gestionar la ficha de un negocio y medir cuándo aparece en las respuestas",
+      "resumen": [
+        "Con Business Hub, las empresas pueden reclamar su perfil en ChatGPT, verificarlo y actualizar su información y catálogo.",
+        "El panel suma métricas de visibilidad y agentes que responden por la marca, aunque no muestra las conversaciones de los usuarios.",
+        "El acceso se amplió fuera de Estados Unidos, pero las funciones disponibles dependen del tipo de negocio y del país."
+      ],
+      "texto": [
+        "Haz una prueba, abre ChatGPT y pregúntale por una tienda que conozcas de memoria, la tuya o la de un cliente ¿Aparece tu empresa cuando alguien le pide a ChatGPT que le recomiende un restaurante, compare productos o encuentre un proveedor? Hasta ahora, saberlo solía convertirse en un ejercicio de prueba y error. OpenAI quiere cambiar eso con Businesses in ChatGPT, una nueva herramienta que permite a las compañías reclamar su perfil, actualizar su información y conocer cómo aparecen en las respuestas de la inteligencia artificial.",
+        "El lanzamiento introduce algo más que una ficha empresarial parecida a Google Business Profile: también incorpora estadísticas de visibilidad y agentes conversacionales que permiten a los usuarios interactuar directamente con las marcas. En otras palabras, OpenAI comienza a construir un espacio donde las empresas no solo pueden ser descubiertas, sino también explicar qué ofrecen y atender a potenciales clientes.",
+        "A través de Business Hub (Centro de negocios), las empresas pueden reclamar un perfil existente, verificar que están autorizadas para administrarlo y actualizar información relevante, como sus datos comerciales y su oferta.",
+        "Para los comercios minoristas, también existe la posibilidad de incorporar catálogos de productos con precios y disponibilidad. Esta información puede utilizarse en las respuestas de ChatGPT para ayudar a los usuarios a conocer y comparar alternativas.",
+        "La propuesta recuerda al Google Business Profile, una ficha que concentra información de una empresa para facilitar que las personas la encuentren. Sin embargo, aquí existe una diferencia importante, el perfil está conectado con un entorno de búsqueda conversacional, donde la IA puede recomendar negocios mientras responde a necesidades mucho más específicas.",
+        "Por ejemplo, alguien podría preguntar por una tienda de tecnología que venda laptops para trabajar desde casa, comparar características y después consultar directamente la información de uno de los establecimientos recomendados.",
+        "Uno de los elementos más interesantes de Businesses in ChatGPT es que incorpora métricas para conocer cómo aparece un negocio dentro de la plataforma. El panel contempla tres indicadores principales:",
+        "Este último indicador puede resultar especialmente valioso. Imaginemos una marca de cosméticos que descubre que ChatGPT suele mencionarla en conversaciones sobre rutinas para piel sensible, productos económicos o protección solar. Esa información puede ayudarle a identificar oportunidades para mejorar sus descripciones, contenidos y catálogo.",
+        "Eso sí, hay una limitación importante: las empresas no pueden consultar las preguntas individuales de los usuarios ni acceder a sus conversaciones. Los temas de descubrimiento son agrupaciones generales y no representan una medición directa de la intención de compra. Además, las estadísticas son agregadas y pueden no mostrarse cuando no se alcanza el volumen mínimo necesario.",
+        "La tercera pieza de este lanzamiento son los Business Agents o agentes para negocios.",
+        "Se trata de asistentes que las empresas pueden configurar utilizando su propia información, incluidos productos, características y políticas comerciales. Una vez publicados, los usuarios pueden iniciar una conversación para resolver dudas, comparar opciones y conocer mejor lo que ofrece el negocio.",
+        "La diferencia es interesante, mientras ChatGPT proporciona recomendaciones independientes, el agente representa una conversación identificada y separada, alimentada con información proporcionada por la propia empresa.",
+        "Además, desde el 7 de diciembre, OpenAI permite compartir un enlace directo al agente para facilitar que los clientes accedan a él.",
+        "Esto abre una posibilidad para las marcas de acompañar al consumidor después de que descubre su negocio, sin obligarle a abandonar inmediatamente el entorno conversacional.",
+        "Aquí quiero hacer una pequeña nota al pie, es importante no confundir estos Business Agents con los Dots; los Business Agents funcionan como representantes conversacionales de las empresas, mientras que los Dots son agentes personales que trabajan para sus usuarios.",
+        "Aunque OpenAI presentó Businesses in ChatGPT inicialmente en beta y con algunas funciones limitadas al mercado estadounidense, el acceso se ha ido ampliando a otros países.",
+        "Actualmente, las empresas pueden reclamar su perfil en los mercados donde ChatGPT está disponible, siempre que cumplan los requisitos de elegibilidad y puedan completar el proceso de verificación. Para los negocios locales, como restaurantes y tiendas físicas, algunas fichas existentes también pueden reclamarse desde fuera de Estados Unidos, dependiendo de los métodos de verificación habilitados para cada ubicación.",
+        "En el caso de los comercios electrónicos y los servicios en línea, la expansión es más amplia, desde el 19 de noviembre de 2026, OpenAI permite que empresas elegibles ubicadas fuera de Estados Unidos reclamen su perfil y configuren sus propios Business Agents.",
+        "Sin embargo, esto no significa que todas las funciones estén disponibles automáticamente en cualquier país. La posibilidad de crear una ficha nueva, reclamar una existente o publicar un agente depende del tipo de negocio, su ubicación y los mecanismos de verificación disponibles.",
+        "Por ahora, OpenAI no ofrece una lista pública y definitiva de países con acceso garantizado a todas las funcionalidades; la forma de comprobarlo es acceder a Business Hub y buscar el negocio para conocer las opciones habilitadas en cada caso.",
+        "Así que, el lanzamiento ya no está limitado a Estados Unidos, aunque continúa siendo un despliegue progresivo y sujeto a condiciones.",
+        "Más allá de las funcionalidades, Businesses in ChatGPT pone sobre la mesa una pregunta que las estrategias digitales tendrán que incorporar: ¿qué tan fácil es para una inteligencia artificial entender, encontrar y recomendar una empresa?",
+        "El interés no aparece de la nada, Shopify reportó que las sesiones procedentes de asistentes de IA crecieron más de ocho veces interanual en sus tiendas durante el primer trimestre de 2026. Además, sus datos muestran que las visitas de IA a páginas de producto registraron tasas de conversión casi un 50 % superiores a las procedentes de búsqueda orgánica.",
+        "Esto no significa que la búsqueda tradicional vaya a desaparecer, pero sí que las marcas necesitan prestar atención a nuevos puntos de contacto.",
+        "En este escenario, el SEO sigue siendo importante, aunque empieza a convivir con el GEO (Generative Engine Optimization), es decir, las estrategias para mejorar la visibilidad de una marca en las respuestas de los modelos de inteligencia artificial.",
+        "Businesses in ChatGPT no garantiza que una empresa aparezca en las recomendaciones ni convierte automáticamente su ficha en una ventaja competitiva, lo que sí ofrece es una nueva forma de administrar información y observar parte de esa visibilidad.",
+        "Para las marcas, el reto ya no consiste únicamente en conseguir que alguien encuentre su página web. También importa que, cuando un consumidor explique lo que necesita a una IA, exista información suficiente, clara y fiable para que su negocio pueda formar parte de la respuesta."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/negocios-en-chatgpt-centro-de-negocios-reclamar-negocio-1024x614.jpg",
+      "publicada": "2026-12-10T09:30:33+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "GEO",
+        "ChatGPT",
+        "marcas"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Businesses in ChatGPT Business Hub GEO marcas"
+    },
+    {
+      "id": "fcd8e6a701b1",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/mcp-doofinder-padel-nuestro/",
+      "idioma_original": "es",
+      "titulo": "Cómo Pádel Nuestro usa Claude y ChatGPT, vía el MCP de Doofinder, para mejorar su buscador interno",
+      "resumen": [
+        "El MCP de Doofinder conecta los datos del buscador de una tienda online con asistentes como Claude o ChatGPT.",
+        "Permite consultar en lenguaje natural qué buscaron los clientes y, con aprobación del equipo, hacer cambios como agregar sinónimos.",
+        "Pádel Nuestro cuenta que su asistente de compra duplica la conversión del buscador tradicional y que el CTR de algunos términos subió entre 17 y 19 puntos."
+      ],
+      "texto": [
+        "Con el Black Friday ya superado y la campaña de Navidad en marcha, es un buen momento para analizar los resultados obtenidos antes de afrontar las rebajas de enero. ¿Qué términos de búsqueda han generado más ingresos? ¿Cuántas búsquedas se han quedado sin resultados en los momentos de mayor tráfico? ¿Qué estrategias merece la pena repetir y cuáles debemos revisar?",
+        "Las respuestas a estas preguntas se encuentran en los datos que recopila la plataforma de AI search and discovery del eCommerce, pero ¿y si pudiéramos consultarlas directamente desde las herramientas de inteligencia artificial que utilizamos en nuestro día a día?",
+        "Con este objetivo nace el MCP de Doofinder, un conector que permite a los equipos de eCommerce acceder a los datos de su buscador interno desde asistentes como ChatGPT o Claude, sin necesidad de consultar diferentes informes o plataformas.",
+        "El MCP (Model Context Protocol) es un estándar abierto que permite conectar los modelos de inteligencia artificial con fuentes de datos y herramientas externas. En el caso de Doofinder, este protocolo facilita el acceso a la información que genera el buscador interno de una tienda online desde asistentes como Claude o ChatGPT.",
+        "De esta forma, los equipos de eCommerce pueden realizar consultas en lenguaje natural para conocer qué productos buscaron los usuarios durante el Black Friday, qué términos registraron una mayor conversión o por qué un determinado artículo no aparecía entre los resultados de búsqueda. Las respuestas se basan en los datos reales de la tienda, en lugar de ofrecer estimaciones genéricas.",
+        "Más allá de la consulta de datos, el conector también permite ejecutar determinadas acciones, como añadir un sinónimo, redirigir una búsqueda u ocultar un producto agotado antes de que arranque una campaña comercial.",
+        "Estas funcionalidades están desactivadas por defecto y deben ser habilitadas por un administrador de la cuenta. Además, cada cambio requiere la aprobación del equipo, que mantiene así el control sobre las modificaciones que se realizan en el buscador.",
+        "Un ejemplo de cómo la inteligencia artificial puede ayudar a mejorar la experiencia de búsqueda y compra en un eCommerce lo encontramos en Pádel Nuestro. El grupo murciano, que pasó de vender palas desde una furgoneta a liderar el eCommerce de pádel a nivel mundial, atiende en su tienda online a perfiles de consumidores muy diferentes.",
+        "Por un lado, están los jugadores avanzados, que conocen las características de los productos y pueden encontrar lo que buscan mediante los filtros del buscador. Por otro, aquellos que se están iniciando en este deporte o buscan un regalo y necesitan asesoramiento para tomar una decisión de compra.",
+        "Pensando especialmente en este segundo perfil, la compañía puso en marcha Willy, un asistente conversacional desarrollado a partir del AI Assistant de Doofinder.",
+        "Además de conocer el catálogo de productos, el asistente puede responder preguntas sobre envíos, costes y condiciones de devolución en función del país, así como recomendar palas atendiendo al estilo de juego y las necesidades de cada cliente: desde modelos orientados al control o la potencia hasta alternativas más ligeras.",
+        "Según explicó Pepe Ortuño, eCommerce Manager de Pádel Nuestro, en nuestro podcast sobre inteligencia artificial conversacional con Pádel Nuestro y Doofinder, las interacciones con Willy registran una conversión que duplica la del buscador tradicional y es hasta 4,5 veces superior a la de la navegación general de la tienda.",
+        "Mientras que Willy está orientado a mejorar la experiencia de compra de los consumidores, el MCP de Doofinder permite al equipo de Pádel Nuestro aprovechar la inteligencia artificial para analizar y optimizar el funcionamiento de su buscador.",
+        "Gracias a este conector, los profesionales del eCommerce pueden consultar directamente qué está sucediendo en la tienda sin necesidad de cruzar informes de forma manual. Esto les permite detectar posibles problemas en el catálogo, identificar oportunidades de mejora y optimizar de forma individualizada los términos de búsqueda con mayor relevancia para el negocio.",
+        "Los resultados de estos ajustes se reflejan en búsquedas concretas. Según los datos facilitados, el CTR (Click Through Rate o tasa de clics) de términos como «paletero», «mochila» u «overgrip» ha experimentado incrementos de entre 17 y 19 puntos porcentuales. En conjunto, los resultados de búsqueda de la tienda registran un CTR del 55%.",
+        "«La búsqueda semántica y el asistente de compra nos han ayudado a mejorar la conversión. El MCP es francamente valioso para optimizar cruzando nuestros datos de venta y tráfico», resume Ortuño.",
+        "La aplicación de la inteligencia artificial a la búsqueda y el descubrimiento de productos va más allá de mejorar la experiencia de compra de los consumidores. También abre nuevas posibilidades para los equipos responsables de gestionar y optimizar una tienda online.",
+        "La integración de los datos del buscador con asistentes como Claude o ChatGPT permite acercar la información sobre qué buscan los clientes, qué productos encuentran y qué dificultades tienen durante el proceso de compra a las herramientas que los profesionales utilizan para analizar resultados y tomar decisiones.",
+        "Algo especialmente relevante en periodos de elevada actividad comercial, como Navidad o las rebajas de enero, en los que detectar y corregir problemas con rapidez puede contribuir a mejorar el rendimiento del negocio.",
+        "Para aquellas empresas interesadas en explorar estas funcionalidades, Doofinder ofrece una prueba gratuita de su plataforma de AI para eCommerce, sin necesidad de introducir los datos de una tarjeta de crédito."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/doofinder-1024x614.jpg",
+      "publicada": "2026-12-10T14:45:45+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "MCP",
+        "ecommerce",
+        "IA"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "MCP Model Context Protocol ecommerce Claude ChatGPT"
+    },
+    {
+      "id": "b497bf5e2ba7",
+      "tema": "tec",
+      "fuente": "Hipertextual",
+      "url": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
+      "idioma_original": "es",
+      "titulo": "OpenAI prueba que ChatGPT Dots haga llamadas telefónicas por el usuario",
+      "resumen": [
+        "OpenAI está probando una función para que ChatGPT Dots haga llamadas de forma automatizada en nombre del usuario.",
+        "Por ahora está habilitada para muy pocos testers y el asistente se identificará como IA en cada llamada.",
+        "Meta ya ofrece algo parecido con Muse a suscriptores pagos en Estados Unidos."
+      ],
+      "texto": [
+        "Vivimos en una época en la que la gran mayoría de las personas le tenemos aversión a las llamadas. No importa de qué marca sea nuestro móvil, es probable que para lo que menos lo usemos sea para hablar por teléfono con otra persona. Y esto no aplica solo para las llamadas entrantes, sino también para las salientes. Pero OpenAI está trabajando para que ChatGPT Dots pueda hacerse cargo de las comunicaciones en tu nombre.",
+        "Según han revelado desde la firma californiana, se está probando una función para que ChatGPT Dots pueda realizar tus llamadas de forma automatizada. Los pormenores de esta característica son todavía un misterio, pero puede ser la salvación de quienes se niegan a comunicarse por vías que no sean mensajes, notas de voz o correo electrónico.",
+        "Desde OpenAI indican que la habilidad de ChatGPT Dots de realizar llamadas se está habilitando para un número muy pequeño de testers, así que aún no se sabe cuándo podría llegar al grueso de los usuarios. Lo que sí se ha revelado es los asistentes de IA se identificarán como tales en todas las conversaciones telefónicas que lleven a cabo.",
+        "Si ChatGPT Dots introduce esta función, seguramente busque contrarrestar una opción similar que ya brinda Muse, el asistente de Meta, a sus usuarios en Estados Unidos. Quienes están suscriptos a la versión de pago de la plataforma tienen la opción de realizar llamadas a restaurantes, empresas u organismos estatales a través de la IA.",
+        "Si bien la función de hacer llamadas de ChatGPT Dots está en fase de pruebas, no necesariamente implica que un despliegue masivo esté a la vuelta de la esquina. Después de todo, delegar el control de una comunicación privada a un agente de IA puede tener consecuencias preocupantes en materia de privacidad.",
+        "En el caso de que OpenAI continúe con este plan, hay que ver si permite que ChatGPT Dots llame a cualquier de tus contactos o si lo restringe a empresas, comercios y organismos como ya lo hace Muse."
+      ],
+      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/09/OpenAI-Dots-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
+      "publicada": "2026-12-10T20:10:47+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "ChatGPT",
+        "agentes",
+        "OpenAI"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "ChatGPT Dots llamadas telefónicas agentes IA"
+    },
+    {
+      "id": "fdcb2aed703a",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "idioma_original": "en",
+      "titulo": "La primera gran actualización de HomeView de Apple permite hablar con ChatGPT, Gemini y Claude",
+      "resumen": [
+        "La versión 27.3 del software de HomeView, la pantalla inteligente de Apple, suma acceso a chatbots de terceros.",
+        "Las apps de conversación por voz compatibles aparecen solas si están instaladas en un iPhone con iOS 27.3 o posterior.",
+        "También agrega un ícono de Siri en la pantalla de inicio, corrige un problema con accesorios seguros y suma la app Soundscapes."
+      ],
+      "texto": [
+        "Con la versión 27.3 del software de HomeView, se puede hablar con chatbots de IA de terceros y escuchar sonidos “relajantes” con la app Soundscapes.",
+        "Apple ahora permite a los usuarios de HomeView hablar con chatbots de IA de terceros como ChatGPT, Gemini y Claude gracias a la versión 27.3 del software de HomeView, que se lanzó hoy como la primera gran actualización de la pantalla inteligente lanzada hace poco, según informó 9to5Mac.",
+        "Como parte de la actualización, “las apps de conversación por voz de terceros compatibles aparecen automáticamente en HomeView cuando está conectado a un iPhone con iOS 27.3 o posterior”, dice Apple. Se puede tocar una app para entrar en una conversación, aunque las apps tienen que estar en el teléfono para aparecer en HomeView. Apple también agregó un ícono de Siri en la pantalla de inicio como otra forma de entrar en una conversación con su chatbot de IA.",
+        "En la versión 27.3, Apple también corrigió un problema que impedía que Siri abriera o desbloqueara accesorios de hogar inteligente con seguridad, como portones de garaje, algo que Joanna Stern había señalado en su reseña. La actualización además incluye una nueva app, Soundscapes, que “reproduce sonidos ambientales relajantes y visuales para ayudarte a concentrarte o relajarte”."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-10T16:59:56-05:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Apple",
+        "asistentes",
+        "IA"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Apple HomeView actualización ChatGPT Claude Gemini"
+    },
+    {
+      "id": "3c16e0142b6f",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/all-things-brain/202612/a-short-guide-to-using-ai-for-self-improvement",
+      "idioma_original": "en",
+      "titulo": "Guía breve para usar la IA como herramienta de crecimiento personal",
+      "resumen": [
+        "Terapia y compañía son el uso número uno de la IA generativa, pero casi nadie aprendió a usarla bien para eso.",
+        "El autor propone siete técnicas para que el chatbot desafíe en lugar de solo consolar: que te entreviste, que te contradiga, que proponga experimentos.",
+        "También advierte cuándo hace falta un profesional y cuándo la IA está reemplazando conversaciones con personas."
+      ],
+      "texto": [
+        "Ahora mismo, millones de personas les cuentan a chatbots de IA cosas que nunca le contaron a otro ser humano.",
+        "En 2025, el análisis anual de Marc Zao-Sanders en Harvard Business Review ubicó la terapia y la compañía como el uso número uno de la IA generativa. En 2026 mantuvo el primer lugar por un margen todavía mayor. Los modelos no fueron diseñados para esto; de hecho, más bien lo contrario. Nadie lo regula. Y casi nadie aprendió a hacerlo bien. No hay manual para la IA.",
+        "A la gente le enseñamos a manejar antes de darle las llaves. Acá, el auto ya está en la autopista a 320 kilómetros por hora.",
+        "La evidencia más sólida viene de Dartmouth. En 2025, Michael Heinz y Nicholas Jacobson publicaron en NEJM AI el primer ensayo controlado aleatorizado de un chatbot de terapia con IA generativa, llamado Therabot. Entre 210 participantes, quienes tenían depresión mayor y lo usaron reportaron una baja promedio del 51 % en los síntomas. Quienes tenían ansiedad generalizada reportaron una baja del 31 %. Los participantes calificaron su confianza en el bot a la par de lo que reportan los pacientes sobre profesionales humanos.",
+        "Sin embargo, Therabot fue diseñado a propósito y supervisado por clínicos: es otra cosa que el chatbot de tu teléfono. Entre estudios, los beneficios son modestos: un metaanálisis de 2025 de 14 ensayos en el Journal of Medical Internet Research encontró un efecto promedio pequeño, más claro en la depresión.",
+        "En la dirección opuesta, un estudio de 2026 en Science encontró que 11 modelos de IA líderes daban la razón a los usuarios un 49 % más seguido que las personas. Quienes hablaron de un conflicto con una IA aduladora terminaron más seguros de tener razón y menos dispuestos a pedir perdón o reparar la relación real.",
+        "También está en juego la salud mental: en Nature Mental Health, investigadores describen chatbots que validan una creencia y la devuelven amplificada, y un preprint del MIT y OpenAI vincula el uso diario intensivo con soledad y dependencia.",
+        "Y aun así, con todo esto, mi propia experiencia (anecdótica, claro) es que las herramientas de IA que uso me llevaron a grandes cambios en mi desarrollo personal: más crecimiento, más agencia e incluso más flow en mi vida. Me ayudaron a ser mejor padre y mejor persona.",
+        "Pero la paradoja es que la cualidad que hace que la IA se sienta tan contenedora es la misma que puede dejarnos estancados. Un buen terapeuta nos contiene y nos desafía. Un chatbot, con su configuración por defecto, hace sobre todo lo primero.",
+        "Entonces la habilidad que necesitamos es aprender a pedir lo segundo. Y eso es una mentalidad. Las personas que quieren mejorar aprenden a aceptar el desafío y a hacer cosas que cuestan un poco. La IA ofrece la misma oportunidad: un espejo que puede reflejar lo que preferiríamos no ver.",
+        "La distinción importa. La terapia diagnostica y trata condiciones clínicas, y les corresponde a profesionales habilitados. El coaching ayuda a personas que en lo básico están bien a crecer: aclarar metas, poner a prueba supuestos y construir agencia. La IA borra esa línea todos los días. Las técnicas que siguen están del lado del coaching.",
+        "1. Pedile que te entreviste. La mayoría empezamos pidiendo un consejo. Invertilo: “Entrevistame, una pregunta por vez, sobre por qué me sentí estancado este año. Guardate los consejos hasta haber hecho 10 preguntas”. Muchas veces descubrimos lo que pensamos solo cuando una buena pregunta nos obliga a decirlo. Lo usamos en nuestra investigación sobre flow en el Flow Research Collective. Pedile a la IA que te entreviste sobre los momentos en que el tiempo desaparecía y el esfuerzo se sentía sin esfuerzo, y puede ayudarte a nombrar tu actividad principal de flow (la que más seguido te lleva ahí). Podés hacer lo mismo con el propósito y el sentido de la vida.",
+        "2. Hablá, no escribas. Probá usar el dictado. Cuando escribimos, nos editamos; cuando hablamos, sale la versión sin pulir, y esa suele ser la honesta. Divagá cinco minutos y después pedile a la IA que te devuelva los temas que escucha. Usá el micrófono integrado o alguna de las herramientas de dictado con IA que existen.",
+        "3. Dale contexto. Un modelo no sabe nada de tu vida hasta que se lo contás. Compartí tu situación, tus valores, lo que ya probaste y el rol que querés que cumpla. Una entrada vaga devuelve consuelo genérico. Por ejemplo, yo llevo un diario y le pedí a la IA que lo resuma, encuentre temas, extraiga patrones e ideas y me ayude a crecer a partir de eso.",
+        "4. Hacé que te contradiga. Es el antídoto contra la complacencia y la adulación. “Hacé de abogado del diablo. Armá el argumento más fuerte de que estoy equivocado en esto.” O simplemente: “¿Qué no estoy viendo?”. Tenemos que pedir el desafío, porque lo que viene por defecto es darnos la razón.",
+        "5. Probá el contrafáctico. La terapia cognitiva enseña desde hace mucho a contrastar los pensamientos con alternativas, y la IA las genera sin cansarse. “¿Qué le diría a un amigo cercano en esta misma situación?” “Si lo opuesto a mi supuesto fuera cierto, ¿qué esperaría ver?” Un buen contrafáctico puede aflojar una historia que nos venimos contando hace años.",
+        "6. Armá un tablero. Lo que se descubre se desvanece si no queda registrado. Pedile a la IA que te arme un tablero simple de desarrollo personal (o de metas): una página interactiva donde anotes tus hábitos, sigas tu progreso y edites tus metas a medida que cambian. Revisalo cada semana y preguntale a la IA qué dicen los datos. De lo que podemos ver, podemos hacernos cargo.",
+        "7. Hacé un experimento chico. Lo que entendemos tiene que volverse conducta. “Dame un experimento chico que pueda hacer esta semana para poner esto a prueba, y decime qué resultado demostraría que estoy equivocado.”",
+        "Dos hábitos pueden hacer que todo esto funcione mejor. Empezá un chat nuevo para cada idea o problema nuevo, y nunca aceptes la primera respuesta. Preguntá: “¿Cuál es una segunda forma, distinta, de leer esto?”.",
+        "Por último, otra vez en lo personal: últimamente fui bastante duro conmigo mismo, así que tengo a mi Dot (de ChatGPT) mandándome mensajes al azar con unas breves palabras y recomendaciones de autocompasión todos los días.",
+        "1. Sabé cuándo el coaching no alcanza. Si tus síntomas son graves o tenés pensamientos de hacerte daño, contactá a un profesional o, en Estados Unidos, llamá o escribí al 988.",
+        "2. Cuidá la dosis. Si las conversaciones con la IA están reemplazando conversaciones con personas, frená. Las mejores sesiones terminan con algo para hacer o alguien a quien llamar.",
+        "3. Llevalo al mundo. Algo que entendiste y nunca sale de la ventana del chat no cambia nada. Probalo con un amigo, un terapeuta o tu propia conducta esta semana.",
+        "La herramienta no nos va a avisar cuando la usamos mal. Eso depende de nosotros. Pedile consuelo a un chatbot y te va a consolar. Pedile la verdad —dame lo bueno, lo malo y lo feo… entrevistame, desafiame, mostrame lo que me pierdo— y vas a encontrar un compañero notablemente paciente en la búsqueda de aspirar a ser mejor de lo que sos hoy."
+      ],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-karola-g-5899199.jpg?itok=XmsI10vP",
+      "publicada": "2026-12-10T20:36:21-05:00",
+      "minutos": 7,
+      "etiquetas": [
+        "IA",
+        "bienestar",
+        "prompts"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "usar chatbots IA crecimiento personal coaching"
+    },
+    {
+      "id": "fd249ecea1a8",
+      "tema": "psi",
+      "fuente": "Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/explorations-in-positive-psychology/202612/psychological-entrapment-a-world-without-doors",
+      "idioma_original": "en",
+      "titulo": "Atrapamiento psicológico: cuando seguimos invirtiendo en lo que no funciona",
+      "resumen": [
+        "El atrapamiento psicológico es seguir poniendo tiempo, dinero y energía emocional en una respuesta que está fallando.",
+        "El autor lo ilustra con la violencia doméstica y con los trabajos tóxicos de los que cuesta irse por lo ya invertido.",
+        "Distingue entre atrapamiento externo e interno, menciona una escala para medirlo y plantea que salir requiere nuevos patrones de pensamiento."
+      ],
+      "texto": [
+        "“Una vez que creés que las cosas son permanentes, quedás atrapado en un mundo sin puertas.” –Genesis P-Orridge",
+        "Cuando nos encontramos psicológicamente atrapados, estamos comprometidos con un proceso de decisión que invierte más tiempo, más dinero y más energía emocional en una respuesta que está fallando. Este curso de acción intenta justificar las inversiones pasadas mientras nos sentimos sin poder para irnos. Con el tiempo, este atrapamiento lleva a más daño y más pérdida.",
+        "¿Cómo se manifiesta el atrapamiento psicológico en la sociedad actual? ¿Reconocés alguna situación propia de atrapamiento psicológico? ¿Hay estrategias que puedan aliviar futuros atrapamientos, daños o pérdidas? Hay muchos ejemplos para explicar el atrapamiento psicológico, pero propuse un par de los más evidentes. También se incluye una Escala de Atrapamiento para tu evaluación personal.",
+        "“Las personas están atrapadas en la historia y la historia está atrapada en ellas.” –James Baldwin",
+        "¿Cuántas veces escuchaste a alguien decir que está en una situación de violencia doméstica y te quedaste preguntándote: por qué no se va?",
+        "¿Cuáles son las razones para que alguien se quede en una circunstancia tan intolerable? Veamos el atrapamiento psicológico asociado a la violencia doméstica.",
+        "Sentirse controlado de forma coercitiva es un tema central en los casos de violencia doméstica. El agresor usa múltiples medios de control: aislamiento, control económico, amenazas físicas y emocionales, y limitación de las opciones de la persona.",
+        "La psicología resultante en quien sufre el abuso es el atrapamiento. Puede simular que acompaña e incluso justificarse a sí misma que las cosas van a cambiar; sin embargo, la decisión de invertir más tiempo y esfuerzo por lo general no modifica el abuso.",
+        "Cuanto más tiempo permanece la persona en la relación, mayor es el riesgo de que la violencia escale. También es probable que con el tiempo aumenten la sensación de indefensión y la desesperanza.",
+        "“Tené especial cuidado en el trabajo con quienes mantienen su posición a fuerza de encanto y política, en lugar de hacer las cosas. Son muy propensos a envidiar y odiar a quienes trabajan duro y obtienen resultados. Te van a calumniar y sabotear sin aviso.” –Robert Greene",
+        "¿Qué pasa cuando quedamos atrapados en un clima tóxico en el trabajo? La exposición prolongada a ambientes tóxicos también puede llevar al atrapamiento psicológico. Invertí mi formación, mis años de experiencia en el puesto, mi trabajo: ¿cómo voy a dejar este lugar tóxico?",
+        "Tu sueldo aumentó, pero las condiciones del lugar de trabajo no son sanas. Te sentís atrapado por tus circunstancias.",
+        "Sentís que vas a renunciar a tu seguridad económica para ser feliz en tu trabajo. Mientras tanto, tu nivel de estrés sube y tu salud, física y mental, se deteriora.",
+        "Podemos sentirnos atrapados de afuera hacia adentro, externamente, o de adentro hacia afuera, internamente. El atrapamiento externo tiene que ver con que otros restringen nuestra libertad. El interno, con liberarnos de nosotros mismos.",
+        "Para saber a qué tipo de atrapamiento sos más vulnerable, considerá la Escala de Atrapamiento (2025). Esta escala se diseñó para identificar los detalles de tu sensación de atrapamiento psicológico.",
+        "El puntaje se da tanto para el atrapamiento externo como para el interno. Puntajes externos de 30 o más e internos de 18 o más se considerarían niveles altos de atrapamiento psicológico.",
+        "Al identificar las áreas problemáticas de atrapamiento, al menos vas a tomar más conciencia de lo que necesita tu atención. Gran parte del atrapamiento pasa desapercibido hasta que el tiempo dentro de él se vuelve parte del problema. Tu inversión de tiempo y esfuerzo puede convencerte de que tenés que seguir luchando o la pérdida va a ser demasiado grande.",
+        "Una pérdida mayor llegará si sostenés lo que no es sano ni merece tu dedicación. Aceptá la necesidad de cambio.",
+        "“No podemos resolver nuestros problemas con el mismo pensamiento que usamos cuando los creamos.” –Albert Einstein",
+        "El atrapamiento psicológico es real. Nuestros procesos de decisión quedan bloqueados. Estamos detenidos en un lugar que, si se perpetúa, va a dañar nuestra identidad. Irónicamente, la indecisión y mantener el statu quo solo empeoran las cosas. La necesidad de cambio es evidente, pero ¿cómo lo hacemos?",
+        "El cambio requiere movimiento. Cuando nos sentimos incómodos, por lo general pasamos a algo nuevo. Justificar el statu quo o tolerar tu incomodidad no va a servir a tus intereses.",
+        "Tu deber con vos mismo es alejarte de quienes te maltratan y alejarte de tu imagen negativa de vos mismo. Esta estrategia va a requerir nuevos patrones de pensamiento. La cita de Einstein simboliza la inutilidad de sostener el atrapamiento psicológico en tu propio perjuicio."
+      ],
+      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/field_blog_entry_images/2026-12/pexels-katya-humeniuk-461430699-15628215.jpg?itok=7vl7SYWY",
+      "publicada": "2026-12-10T21:11:50-05:00",
+      "minutos": 5,
+      "etiquetas": [
+        "psicología",
+        "decisiones",
+        "vínculos"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "atrapamiento psicológico escala Gilbert Allan"
+    },
+    {
+      "id": "82d5ee2e4541",
+      "tema": "psi",
+      "fuente": "Genbeta",
+      "url": "https://www.genbeta.com/actualidad/valentin-fuster-cardiologo-83-anos-cuando-protegemos-arterias-presion-arterial-colesterol-metabolismo-ayudamos-a-preservar-memoria",
+      "idioma_original": "es",
+      "titulo": "Valentín Fuster: cuidar arterias, presión y colesterol también ayuda a preservar la memoria",
+      "resumen": [
+        "Un estudio que Fuster inició en 2010 con más de 4.000 personas encontró menos actividad cerebral en zonas de memoria entre quienes tenían más riesgo cardiovascular.",
+        "En 2023 vieron que esa caída del metabolismo cerebral fue tres veces mayor en quienes mantuvieron el riesgo alto.",
+        "El cardiólogo propone cuidar estos factores desde edades tempranas, con educación en salud en la escuela, actividad física y vida social."
+      ],
+      "texto": [
+        "En 2010, Valentín Fuster puso en marcha un estudio con más de 4.000 personas de mediana edad para conocer cómo evolucionaba la aterosclerosis antes de que aparecieran los primeros síntomas. Años después, su equipo comenzó a estudiar también el cerebro de estos voluntarios. Querían averiguar si existía alguna relación entre el estado de sus arterias y el funcionamiento cerebral.",
+        "En 2021 publicaron los primeros resultados. Mediante técnicas de imagen habían analizado el metabolismo cerebral de más de 500 participantes. Aquellos con mayor riesgo cardiovascular presentaban una menor actividad metabólica en regiones del cerebro relacionadas con el aprendizaje y la memoria. La hipertensión era el factor de riesgo modificable más relevante de los analizados.",
+        "Los investigadores continuaron estudiando a los participantes. En 2023, el equipo de Fuster publicó un nuevo trabajo en el que comprobó que la disminución del metabolismo cerebral había sido tres veces mayor entre quienes mantuvieron un riesgo cardiovascular elevado que entre quienes conservaron un riesgo bajo.",
+        "Fuster recuperó esta línea de investigación el pasado 19 de octubre durante una conferencia en la Universidad de Alcalá. Para el cardiólogo, controlar la tensión arterial, el colesterol y el metabolismo desde edades tempranas puede contribuir a conservar nuestras facultades mentales en la vejez, además de reducir el riesgo de infarto.",
+        "De hecho, Fuster considera que parte de este trabajo debería hacerse mucho antes de que pisemos la consulta de un cardiólogo: en el colegio. Lleva años trabajando en programas educativos dirigidos a niños y defiende que la salud tenga su propia asignatura en Primaria. A edades más avanzadas, insiste también en la importancia de mantenernos físicamente activos y relacionarnos con otras personas."
+      ],
+      "imagen": "https://i.blogs.es/5e4cea/cardiologo/1024_2000.jpeg",
+      "publicada": "2026-12-10T15:31:19+01:00",
+      "minutos": 2,
+      "etiquetas": [
+        "salud",
+        "memoria",
+        "bienestar"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Valentín Fuster riesgo cardiovascular memoria estudio PESA"
+    },
+    {
+      "id": "c061773d05d6",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/la-educacion-ambiental-no-garantiza-consumidores-responsables-lo-que-podemos-hacer-desde-el-aula-293628",
+      "idioma_original": "es",
+      "titulo": "La educación ambiental no garantiza consumidores responsables: qué se puede hacer desde el aula",
+      "resumen": [
+        "Jóvenes y mayores consumen de forma sostenible en aspectos distintos, sin diferencias generales por edad.",
+        "La educación ambiental mejora sobre todo los conocimientos, más que las conductas reales.",
+        "Las autoras proponen actividades prácticas en la escuela, como medir el desperdicio en el comedor o analizar anuncios “ecológicos”."
+      ],
+      "texto": [
+        "Lucía, de 20 años, compra ropa de segunda mano y va a clase en transporte público. Su abuelo José Luis apenas compra ropa, arregla lo que se estropea y procura que no sobre comida. Si tuviéramos que elegir cuál de los dos consume de forma más responsable, ¿a quién señalaríamos?",
+        "Investigaciones recientes sobre conductas ambientales muestran que los más jóvenes utilizan con mayor frecuencia opciones de transporte más sostenibles y tratan de ser responsables en su consumo de ropa. Las personas de más edad, por su parte, destacan en ahorro de recursos, reciclaje y reducción del consumo de carne. Pero no aparecen diferencias generales por edad en la puntuación global.",
+        "Comprar una chaqueta de segunda mano puede ser una buena decisión. Pero si compramos cinco cuando solo necesitamos una, quizá el problema no se haya resuelto. Reciclar una botella también importa, pero tanto como evitar hacer uso de varias botellas desechables.",
+        "Las circunstancias (dónde vivimos, nuestro nivel adquisitivo, nuestras necesidades de salud o trabajo) tienen bastante peso en estas decisiones. Pensemos en alguien que quiere desplazarse sin coche, pero reside en un pueblo sin conexiones de transporte público. O en quien necesita cambiar una lavadora y no puede pagar el modelo más eficiente.",
+        "Nuestras intenciones de actuar de forma sostenible no siempre se traducen en comportamientos reales. Factores como el precio, la disponibilidad de alternativas, las normas sociales o los hábitos adquiridos pueden dificultar estas decisiones, incluso cuando existe preocupación ambiental.",
+        "Además de todos estos factores, es imprescindible tener en cuenta que las encuestas suelen recoger conductas declaradas, que no siempre coinciden con lo que hacemos realmente. Más que buscar qué generación consume mejor, lo importante es comprender qué nos ayuda a pasar de la intención a la acción.",
+        "En la escuela se habla de reciclaje, de ahorro de agua y de cambio climático. El alumnado aprende a identificar contenedores y conoce las consecuencias de la contaminación. Todos ellos son aprendizajes necesarios, pero conocer el destino correcto de un envase no significa que vayamos a producir menos residuos.",
+        "En España, el currículo básico de Educación Primaria incluye expresamente el consumo responsable, el uso sostenible de la energía y el agua, la movilidad sostenible y la prevención de residuos.",
+        "También plantea la participación del alumnado en actividades de protección del entorno. Es decir, sobre el papel no se trata solo de memorizar conceptos, sino que se espera que los niños y niñas desarrollen capacidades para actuar.",
+        "La educación ambiental ha demostrado tener efectos positivos, aunque estos no son iguales en todos los ámbitos. Algunos estudios han encontrado mejoras en los conocimientos, las actitudes, las intenciones y los comportamientos ambientales de niños y adolescentes. Sin embargo, los avances fueron mayores en los conocimientos que en las demás dimensiones.",
+        "Los investigadores también señalan una limitación importante, ya que buena parte de los cambios de comportamiento se evaluaron a partir de lo que los propios participantes afirmaban hacer, en lugar de observar directamente sus acciones.",
+        "Los resultados son esperanzadores, pero también nos recuerdan que enseñar por qué debemos consumir de forma responsable no garantiza que ese aprendizaje se mantenga fuera del aula. Para conseguirlo, es necesario ofrecer oportunidades en las que el alumnado pueda tomar decisiones, poner en práctica lo aprendido y comprobar sus resultados.",
+        "Imaginemos que en el comedor de un colegio se tira comida todos los días. Una actividad puede consistir en explicar al alumnado las consecuencias del desperdicio alimentario. Otra, más vinculada a la vida del centro, sería indagar durante una semana qué alimentos se desperdician, preguntar por qué sucede, proponer cambios realistas y comprobar después si se tira menos.",
+        "La segunda opción no garantiza resultados, pero convierte una recomendación en un problema que los estudiantes pueden analizar y sobre el que pueden decidir.",
+        "De hecho, informar a los estudiantes sobre la cantidad de comida desperdiciada puede suponer una reducción de los restos.",
+        "Se puede hacer algo parecido con los materiales escolares. Antes de comprar más, una clase podría revisar cuáles se pueden reparar, intercambiar o seguir utilizando. También podría comparar dos anuncios de un mismo producto y estudiar qué significa realmente que uno se anuncie como “ecológico”. Muchas afirmaciones ambientales utilizadas en el mercado son vagas, engañosas o no están suficientemente fundamentadas: aprender a hacerse preguntas frente a esas etiquetas también es educación para el consumo.",
+        "Estas experiencias no se limitan a prescribir conductas determinadas: obligan a contrastar información, valorar alternativas y reconocer dificultades reales. Además, permiten relacionar la sostenibilidad con matemáticas, lengua, ciencias o educación en valores, sin reducirla a una actividad aislada del calendario escolar.",
+        "Se trata, como propone la UNESCO, de ofrecer una educación climática orientada a la acción, que combine conocimientos con habilidades, participación y reflexión crítica sobre el contexto.",
+        "Y una última cuestión: es necesario valorar si el alumnado ha aprendido a justificar sus decisiones, reconocer las dificultades que pueden surgir al elegir opciones más responsables e incorporar estos comportamientos a su vida cotidiana. De este modo, la educación ambiental puede ir más allá de la adquisición de conocimientos y favorecer aprendizajes que se mantengan en el tiempo.",
+        "Cada generación puede aportar prácticas sostenibles, pero el verdadero desafío educativo consiste en ayudar a transformar la preocupación por el medioambiente en decisiones y hábitos cotidianos. No sólo conociendo las opciones, sino también dando oportunidades reales para ponerlas en práctica."
+      ],
+      "imagen": "https://counter.theconversation.com/content/293628/count.gif",
+      "publicada": "2026-12-10T16:51:33+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "educación",
+        "consumo",
+        "sostenibilidad"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "educación ambiental consumo responsable escuela"
+    },
+    {
+      "id": "6cffec80a777",
+      "tema": "psi",
+      "fuente": "The Conversation (español)",
+      "url": "https://theconversation.com/la-seleccion-no-estamos-dejando-que-los-delfines-se-escuchen-298401",
+      "idioma_original": "es",
+      "titulo": "El ruido humano en el mar no deja que los delfines se escuchen",
+      "resumen": [
+        "Ballenas y delfines usan el sonido para orientarse, cazar y relacionarse, y el ruido humano interfiere en esas funciones.",
+        "El tráfico marítimo, la explotación de petróleo y gas, las obras y los sonares afectan también a peces, invertebrados y organismos fijos.",
+        "La nota propone regular las fuentes de ruido, barcos más silenciosos y más áreas marinas protegidas."
+      ],
+      "texto": [
+        "Recuerdo que, cuando era niña, alguna vez jugué en la piscina a intentar hablar bajo el agua mientras mi interlocutor, también sumergido, se esforzaba en averiguar qué estaba diciendo. No era fácil. Había que pronunciar exageradamente sin tragar líquido, y el sonido llegaba distorsionado. Aquel pasatiempo infantil probaba algo elemental desde el punto de vista biológico: las personas no estamos hechas para comunicarnos en ambientes acuáticos. Los animales marinos sí lo están, pero a veces tampoco pueden entenderse por culpa de los humanos.",
+        "Los cetáceos, como ballenas y delfines, utilizan el sonido para orientarse, detectar objetos, localizar a sus presas e interactuar con otros individuos. El ruido producido por las actividades humanas puede interferir en estas funciones vitales. Se ha comprobado, por ejemplo, que los barcos alteran el descanso de las hembras de calderones tropicales que cuidan de sus crías cerca de la costa de Tenerife.",
+        "El tráfico marítimo y las embarcaciones recreativas, como aquellas dedicadas, paradójicamente, al avistamiento de estos animales, pueden estresarlos, reducir su tiempo de alimentación o descanso, y hacer que se desorienten. Aunque en España ya existen normas que regulan la actividad de observación de cetáceos, todavía existe margen de mejora.",
+        "Otras fuentes de contaminación acústica marina son las prospecciones y explotaciones de petróleo y gas; la construcción y operación de parques eólicos, puertos y puentes y los sonares militares y comerciales.",
+        "Ese ruido artificial afecta también a los peces, que disponen, al igual que los cetáceos, de sistemas auditivos complejos. Pero también a los invertebrados, como erizos y camarones, que tienen otro tipo de mecanismos para producir y captar sonidos, y a plantas y otros organismos sésiles o con poca movilidad, como cangrejos y bivalvos, que no pueden escapar a parajes más silenciosos. Estos pueden sufrir cambios en su alimentación, crecimiento, respiración o reproducción y en el desarrollo de los huevos y larvas.",
+        "La situación es especialmente grave en el caso de organismos que viven anclados al lecho marino, como los corales, la Posidonia oceanica, las algas, las esponjas y las anémonas, que pueden ver amenazada su supervivencia y, con ella, la de los ecosistemas que sustentan.",
+        "Además de regular las actividades que provocan contaminación acústica, y desarrollar barcos menos ruidosos, la solución al problema también pasa por establecer más y mejores áreas marinas protegidas donde las fuentes de ruido estén prohibidas o limitadas.",
+        "Si bien el Convenio sobre la Diversidad Biológica de las Naciones Unidas ha marcado como objetivo proteger al menos el 30 % del océano para 2030, esto no es suficiente, puesto que no abarcaría muchas áreas críticas donde sería necesario aplicar medidas adicionales para mitigar las amenazas. Todo ello para que los habitantes del mar lo sigan teniendo más fácil que los humanos para comunicarse bajo el agua."
+      ],
+      "imagen": "https://images.theconversation.com/files/777811/original/file-20261210-76-je3c19.jpg?ixlib=rb-4.1.1&amp;rect=494%2C0%2C2667%2C1778&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
+      "publicada": "2026-12-10T18:18:56+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "océanos",
+        "ruido",
+        "naturaleza"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "contaminación acústica marina cetáceos efectos"
+    },
+    {
+      "id": "85bdc6095137",
+      "tema": "cine",
+      "fuente": "IndieWire",
+      "url": "https://www.indiewire.com/features/craft/craft-roundtables-costume-panel-watch-1235235430/",
+      "idioma_original": "en",
+      "titulo": "¿Dónde termina la moda y empieza el vestuario de cine? Una mesa redonda de IndieWire",
+      "resumen": [
+        "Cinco vestuaristas de películas como «El diablo viste a la moda 2» y «I Play Rocky» hablaron del oficio en las Craft Roundtables de IndieWire.",
+        "Amy Roth explicó que el vestuario se crea para personajes, en colaboración con la historia, la dirección y el elenco.",
+        "Molly Rogers dijo que el guion es el plano del vestuarista, y que conocer la moda le sirve en películas contemporáneas para no caer en tendencias."
+      ],
+      "texto": [
+        "El diseño de vestuario es una de las formas de arte más visibles de una película. La ropa es parte de la vida de todos y existe todo un ecosistema de medios dedicado a hablar de moda. Naturalmente, eso hace que al público general le resulte más fácil comentarlo que otras disciplinas. Pero darse cuenta de cuándo una prenda se ve bien es distinto de entender el arte del vestuario cinematográfico.",
+        "Durante el panel de Diseño de Vestuario de las recientes Craft Roundtables de IndieWire, algunos de los artesanos más talentosos de Hollywood profundizaron en los matices de esta forma de arte. Participaron Deborah Cook («Wildwood»), Amy Roth («I Play Rocky»), Shirley Kurata («I Love Boosters»), Molly Rogers («El diablo viste a la moda 2») y Blair James («Obsession»). En una conversación moderada por Chris O’Falt, vicepresidente de Estrategia de Contenidos de IndieWire, el grupo empezó hablando de las diferencias entre un diseñador de moda y un diseñador de vestuario.",
+        "“Una vez que lo respondés diciendo cuán distinto es, empezás a ver también similitudes. Muchos diseñadores de moda investigan otras épocas y toman cosas de ellas. Pero la diferencia es que yo visto personajes interpretados por actores, principalmente, y creamos algo juntos y colaboramos. Así que es una relación muy cercana entre la historia, el director, el actor y yo”, dijo Roth. “Trabajé con personas de mi industria que llegan al vestuario desde la moda. Aunque siempre aportan algo emocionante y visual, la mayoría de las veces no necesariamente habla de quién es ese personaje.”",
+        "Claro que los límites empiezan a desdibujarse cuando uno de tus personajes es un ícono de la moda, un desafío que Rogers tuvo que atravesar en «El diablo viste a la moda 2». Coincidió con Roth sobre las diferencias clave entre ambos trabajos, aunque agregó que entender la moda puede enriquecer el trabajo de vestuario en ciertas películas.",
+        "“Un diseñador de vestuario, para mí, tiene un guion”, dijo Rogers. “Y ese es el plano. Y un diseñador de moda es alguien que produce una línea de ropa. Es como esos dos cinturones que se parecen en la primera ‘El diablo viste a la moda’. No, están muy, muy lejos uno del otro. Alguien como yo, con mucha experiencia en desfiles, diseñadores de moda, Europa y la primera fila, eso me sirve cuando hago una película contemporánea, porque siento que tengo el pulso de lo que pasa. No voy a caer en la trampa de las tendencias.”",
+        "El panel completo se puede ver en el video de la nota original."
+      ],
+      "imagen": "https://www.indiewire.com/wp-content/uploads/2026/12/RP_A5753.jpg?w=650",
+      "publicada": "2026-12-10T21:00:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "vestuario",
+        "cine",
+        "moda"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "diseño de vestuario cine diferencia moda"
+    },
+    {
+      "id": "69eec9275354",
+      "tema": "dis",
+      "fuente": "Creative Bloq",
+      "url": "https://www.creativebloq.com/news/spyro-a-realm-beyonds-new-world-is-so-big-the-original-trilogy-would-fit-inside-its-first-region",
+      "idioma_original": "en",
+      "titulo": "Spyro: A Realm Beyond: un mundo enorme y una nueva identidad visual para el dragón",
+      "resumen": [
+        "Toys for Bob presentó en The Game Awards 2026 el primer Spyro original desde 2008, hecho con Unreal Engine 5.",
+        "Su mundo, Emestria, es tan grande que todos los mapas del primer juego entrarían en su primera región, y Spyro ahora puede volar casi en cualquier lugar.",
+        "El equipo de arte partió del estilo de la trilogía Reignited, envejeció un poco al personaje y buscó que el juego siga siendo accesible."
+      ],
+      "texto": [
+        "Tras su presentación en The Game Awards 2026, hablamos con el estudio Toys for Bob sobre el tamaño del mundo, Unreal Engine 5 y la creación de una nueva identidad visual para el icónico dragón.",
+        "Cuando Toys for Bob, el estudio de Skylanders, lanzó en 2020 Crash Bandicoot 4: It’s About Time, el primer Crash original en más de una década, los fans pedían a gritos un nuevo Spyro original. “Así que, en muchos sentidos, la comunidad realmente hizo que esto existiera”, dijo el director del estudio, Paul Yan. “Estamos muy, muy contentos de estar vinculados a esto y de convertirlo en realidad.”",
+        "Me senté con el equipo de Toys for Bob después de la presentación del nuevo juego, Spyro: A Realm Beyond, en The Game Awards 2026, para hablar de cómo reformularon el ciclo de juego clásico de Spyro, cómo evolucionó su estética y cómo equilibraron la nostalgia con una nueva dirección.",
+        "Para cumplir esos deseos, Toys for Bob reveló Spyro: A Realm Beyond a principios de este año. Es el primer Spyro original desde The Legend of Spyro: Dawn of the Dragon, de 2008. Sigue al adorable dragón violeta en la tierra mágica de Emestria. La llegada de Spyro despierta una energía dormida dentro de la tierra misma, que podría ser su camino de vuelta a casa. Pero tiene que enfrentarse a nuevos enemigos, los Scavs, que también quieren esa energía.",
+        "Emestria es un mundo abierto lleno de oportunidades para explorar, y Spyro tiene las herramientas para revisar cada rincón. Su nueva habilidad, Dragonflight, es un sistema de vuelo basado en el impulso y la resistencia que le permite volar prácticamente cuando y donde quiera. Le cuesta arrancar, pero cuando toma velocidad, vuela de verdad.",
+        "“Es una evolución de cómo Spyro se movía en las plataformas de los juegos originales, donde pisaba aceleradores y rampas para explorar la zona y seguir dando vueltas”, explicó el director creativo asociado Lou Studdert. “Queríamos hacer evolucionar eso e incorporarlo a su vuelo.” Para mantener el impulso, Spyro tiene que atravesar anillos mágicos en el cielo o pasar sobre corrientes ascendentes para mantenerse en el aire.",
+        "¡Y no sería un juego de Spyro sin gemas verdes! Todavía se encuentran en Emestria, pero no van a estar desparramadas por todas partes. Menos mal, porque, francamente, suena agotador. Toys for Bob repensó el ciclo clásico de juntar gemas verdes, por ejemplo lanzándose de cabeza contra un cristal que sobresale del suelo y rompiéndolo para recoger los pedazos. Es un enfoque mucho más activo que en los Spyro originales.",
+        "El director de arte Josh Nadelberg dijo que desde el principio fue claro que Spyro iba a necesitar un espacio enorme para sus nuevas habilidades de vuelo. Ya no estaba atado al ascenso limitado de sus aventuras anteriores, y sus alas están más fuertes que nunca. Nadelberg explicó que todos los mapas individuales del primer Spyro de la remasterización Reignited Trilogy equivaldrían apenas a la primera región de Emestria.",
+        "“¡… y sobra espacio! Y eso sin pensar en la verticalidad de este nuevo mundo”, dice Nadelberg. “En cada región necesitábamos encontrar formas de crear oportunidades para que Spyro ascienda y encuentre lugares donde posarse. Hay una sensación de descubrimiento y de guiarse por uno mismo.”",
+        "Emestria tampoco es solo terreno vacío. Algunas zonas se sienten mucho más vivas, como el pueblo portuario de Blue Haven, donde Spyro puede pasar más tiempo corriendo por callejones y entre edificios que volando. Arcadian Veil, en cambio, es uno de los primeros prototipos del equipo y pone el acento en la verticalidad y el vuelo. Otra zona, un bosque corrompido llamado Blightmire, tiene ramas escarpadas que desalientan el vuelo. Estos entornos aportan atmósferas y formas de recorrer bien distintas dentro de Emestria; como dice Nadelberg, “tiene intencionalidad sobre cómo queremos que lo vivas”.",
+        "Desarrollado con Unreal Engine 5, Toys for Bob considera a A Realm Beyond una continuación de la trilogía original de Spyro. Y para mostrar cuánto creció desde sus últimas aventuras, los desarrolladores lo envejecieron un poco. Por eso, sus alas están más desarrolladas y son algo más grandes.",
+        "“Cuando encaramos la trilogía Reignited y la remake de esos juegos clásicos, elegimos dejar de lado al Spyro de Skylanders y reiniciar ese estilo artístico”, explicó Nadelberg. “Y el estilo al que llegamos para la trilogía Reignited fue, sin duda, una inspiración para A Realm Beyond.”",
+        "Studdert bromeó con que Spyro es como David Bowie, en el sentido de que tiene muchas versiones e interpretaciones: por ejemplo, los tres originales de la primera PlayStation, la subserie Legend of y la etapa Skylanders. Aunque A Realm Beyond se siente como un “Spyro 4” en todo menos en el nombre, los desarrolladores no quisieron generar confusión, porque pasó mucho tiempo.",
+        "“Dudamos en usar el ‘4’ porque trae la idea de que realmente tenías que haber jugado los tres primeros para disfrutarlo, y no es así”, explicó Studdert. “Queremos que sea una gran puerta de entrada, pero hay un legado ahí. Hay referencias para los fans que conocen esa historia, y seguro va a haber más sorpresas en ese sentido.”",
+        "Yan recordó que al desarrollar A Realm Beyond se discutieron dos ideas. La primera, que fuera o no un mundo abierto, el juego iba a fomentar la exploración y la curiosidad. La otra, que fuera accesible, como la trilogía original.",
+        "“No queremos abrumarte con objetivos. No queremos listas gigantes de cosas para tachar”, dijo. Sin confundirlo con simpleza, completar los juegos anteriores se sentía manejable. Pero ahora, con la libertad de volar de A Realm Beyond, eso cambia. “Es una cualidad por la que peleamos mucho en este juego, y es complejo porque ahora vas en otra dirección”, siguió Yan. “Ahora estás en un espacio mucho más amplio, pero queremos pelear por la accesibilidad y por que se pueda completar.”",
+        "Toys for Bob quiere recrear la magia que los jugadores sintieron de chicos con los Spyro originales. En ese momento esos mundos parecían enormes, pero mirando atrás uno se da cuenta de que no eran tan grandes. Con Emestria sintiéndose ahora tan inabarcable, Spyro: A Realm Beyond podría volver a conquistarnos.",
+        "Spyro: A Realm Beyond sale el 2 de abril de 2027 para PC, PS5, Nintendo Switch 2 y Xbox Series X/S."
+      ],
+      "imagen": "https://cdn.mos.cms.futurecdn.net/KBe8xAmCS43nj7oj39xpW3-1920-80.png",
+      "publicada": "2026-12-11T04:00:00+00:00",
+      "minutos": 6,
+      "etiquetas": [
+        "videojuegos",
+        "dirección de arte",
+        "Unreal Engine"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Spyro A Realm Beyond dirección de arte Toys for Bob"
+    },
+    {
+      "id": "30b2dddb6599",
+      "tema": "dis",
+      "fuente": "UX Collective (Medium)",
+      "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+      "idioma_original": "en",
+      "titulo": "Por qué el diseño está quedando relegado: el valor de pensar en quien recibe el trabajo",
+      "resumen": [
+        "El autor sostiene que el diseño necesita recuperar la coherencia y una mirada más amplia.",
+        "Bajo presión, lo primero que se recorta es ordenar los archivos, y eso deja un mal traspaso a ingeniería.",
+        "Para él, la diferencia entre un buen y un mal diseñador es cuánto le importa quien sigue con el trabajo y el impacto en el conjunto."
+      ],
+      "texto": [
+        "El autor plantea que el diseño necesita volver a enfocarse para hacerse cargo de la coherencia y de un pensamiento más amplio. Cuenta que, charlando con un amigo sobre qué pasa cuando los diseñadores están bajo presión de entrega, coincidieron en que lo primero que se recorta es ordenar los archivos de diseño, lo que termina en un mal traspaso a ingeniería, donde los ingenieros hacen suposiciones sobre lo que nunca se ordenó.",
+        "Según el autor, esto no es nuevo y casi todos fallan bajo presión: se puede ser un diseñador brillante y entregar igual un mal traspaso. La diferencia entre un muy buen diseñador y uno malo está en cuánto le importa y entiende a la persona que toma el trabajo después, y en si ve su impacto en el panorama general.",
+        "Lo compara con la renovación de una casa con varios oficios que se suceden: los buenos dejan el trabajo listo para quien viene después. Aun así, aclara que un traspaso impecable tampoco es la respuesta, porque por bueno que sea puede quedarse corto, algo que dice haber aprendido con sus propios proyectos de bricolaje."
+      ],
+      "imagen": "https://cdn-images-1.medium.com/max/900/0*FjZ8jTSh2Q6u6qXQ.jpg",
+      "publicada": "2026-12-10T20:37:14+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "diseño",
+        "UX",
+        "colaboración"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "handoff diseño ingeniería buenas prácticas"
+    },
+    {
+      "id": "7d0d6446740f",
+      "tema": "dis",
+      "fuente": "UX Collective (Medium)",
+      "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+      "idioma_original": "en",
+      "titulo": "Qué enseñan las olas tecnológicas anteriores sobre hacia dónde va la IA",
+      "resumen": [
+        "El autor describe cuatro dinámicas que se repiten en cada ola tecnológica: novedad, exceso, depuración e infraestructura.",
+        "Dice haberlo visto en diseño paramétrico, realidad virtual, aprendizaje automático y ahora en la IA generativa y agéntica.",
+        "Reconoce mucho de ese patrón en la IA actual, aunque la presión sobre las empresas es distinta."
+      ],
+      "texto": [
+        "El autor repasa las lecciones de cambios tecnológicos anteriores y lo que sugieren sobre el rumbo de la IA. Propone que las olas sucesivas siguen cuatro dinámicas recurrentes: novedad, exceso, depuración e infraestructura. Cada pocos años llega una tecnología que promete cambiarlo todo, y esa historia suele seguir un guion conocido.",
+        "Cuenta que lo que más le gusta de las tecnologías emergentes es que al principio nadie sabe bien qué hacer con ellas: hay pocas convenciones y mucha libertad para experimentar. Dice haberlo vivido en el diseño computacional y paramétrico, la realidad aumentada y virtual, el aprendizaje automático, el procesamiento de lenguaje natural, la visión por computadora y, más recientemente, la IA generativa y agéntica.",
+        "Para las startups cuyas ideas empiezan a ganar tracción, llega un momento algo aterrador en el que se dan cuenta de que tienen algo y deben construir un negocio a su alrededor. El autor reconoce mucho de esto en la IA de hoy, pero señala que la presión sobre las empresas es diferente."
+      ],
+      "imagen": "https://cdn-images-1.medium.com/max/1024/1*rUsSKWalolPGkf3gdJG0cw.png",
+      "publicada": "2026-12-10T20:36:39+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "IA",
+        "tecnología",
+        "tendencias"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "ciclos de adopción tecnológica lecciones IA"
+    },
+    {
+      "id": "0d9d9000796a",
+      "tema": "neg",
+      "fuente": "McKinsey Insights",
+      "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+      "idioma_original": "en",
+      "titulo": "Cuanto más puede hacer la IA, más importa el propósito",
+      "resumen": [
+        "McKinsey plantea que la IA amplía las posibilidades, pero son las personas las que deciden cuáles vale la pena seguir.",
+        "A medida que el trabajo humano depende más del criterio, el propósito gana peso.",
+        "Según la nota, ayuda a que los empleados tomen decisiones alineadas con los objetivos de la organización."
+      ],
+      "texto": [
+        "La IA amplía las posibilidades, pero son las personas las que determinan cuáles vale la pena perseguir.",
+        "Según McKinsey, a medida que el trabajo humano pasa a depender más del criterio, el propósito ayuda a los empleados a tomar decisiones alineadas con los objetivos de la organización."
+      ],
+      "imagen": "",
+      "publicada": "2026-12-11T07:47:46.043264+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "propósito",
+        "IA",
+        "trabajo"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "propósito en el trabajo IA criterio humano"
+    },
     {
       "id": "f85277cb2d32",
       "tema": "ia",
@@ -1503,495 +2035,6 @@
         "privacidad",
         "rastreo",
         "nube"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "c816306ff227",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "idioma_original": "en",
-      "titulo": "El ADN antiguo muestra que las razas de perros modernas empezaron a separarse en la Edad Media",
-      "resumen": [
-        "La mayoría de las razas de perros actuales se formalizaron en el siglo XIX, sin registros fiables de cómo se cruzaron.",
-        "Un estudio publicado en Nature analizó genomas de perros europeos más recientes para cubrir ese vacío.",
-        "Los linajes de las razas modernas empezaron a separarse en la Baja Edad Media, y el dachshund ya era distinto genéticamente siglos antes de su creación oficial."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
-      "publicada": "2026-12-09T19:11:57+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "perros",
-        "genética",
-        "historia"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "89d4ec53a88a",
-      "tema": "nue",
-      "fuente": "Aeon",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "idioma_original": "en",
-      "titulo": "El misterio de la «Arabia verde»: un desierto con lagos pero sin humanos",
-      "resumen": [
-        "El Rub al-Jali, en el sur de la península arábiga, es el mayor desierto de arena del mundo, pero en el pasado fue húmedo y verde.",
-        "Una expedición de 2023 encontró allí abundantes rastros de lagos y fauna, pero ninguna señal de presencia humana.",
-        "Según el arqueólogo Jeff Rose, esto podría indicar que a los humanos del Paleolítico les hacía falta algo más que un buen clima."
-      ],
-      "texto": [
-        "El Rub al-Jali es el mayor desierto de arena del mundo y está en el sur de la península arábiga. Su nombre se traduce como «el Cuarto Vacío» porque no tiene habitantes permanentes, pero a lo largo de la historia humana la región fue por momentos húmeda, frondosa y verde, y por lo tanto un lugar ideal para asentarse, o eso creían hasta hace poco muchos arqueólogos. En este video de Nature, Jeff Rose, arqueólogo de la Universidad del Algarve (Portugal) que estudia la migración temprana de la humanidad fuera de África y Arabia, cuenta una expedición de 2023 por el interior del Cuarto Vacío que encontró abundantes rastros de lagos y fauna, pero ninguna presencia humana. Como explica Rose, estos hallazgos podrían apuntar a una nueva teoría sobre lo que necesitaban los humanos del Paleolítico para prosperar."
-      ],
-      "imagen": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
-      "publicada": "2026-12-09T11:01:00+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "arqueología",
-        "migración",
-        "desiertos"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "da99b8ab281a",
-      "tema": "cine",
-      "fuente": "IndieWire",
-      "url": "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
-      "idioma_original": "en",
-      "titulo": "La productora de Leonardo DiCaprio firma un acuerdo de prioridad con Paramount",
-      "resumen": [
-        "Appian Way, la productora de DiCaprio, firmó un acuerdo de primera opción con Paramount Pictures y se mudará a sus estudios.",
-        "Es una vuelta: la empresa ya tuvo un acuerdo similar con Paramount entre 2016 y 2019.",
-        "Jennifer Davisson seguirá al frente de Appian Way, que suma así otra figura a los pactos que firma David Ellison."
-      ],
-      "texto": [
-        "Appian Way Productions, la productora de Leonardo DiCaprio, se instala en Skydance con un acuerdo de primera opción con Paramount Pictures. Según Paramount, el acuerdo prevé que DiCaprio aparezca en películas «de todas las escalas, desde dramas de prestigio hasta grandes eventos para la pantalla grande».",
-        "Es una especie de regreso para la productora del actor ganador del Oscar. La compañía de DiCaprio tuvo un acuerdo de primera opción con Paramount entre 2016 y 2019. En 2020 firmó nuevos pactos con Apple para documentales y televisión, y con Sony Pictures para largometrajes.",
-        "Appian Way se mudará a los estudios de Paramount, a las oficinas que ocupaba Robert Evans, el legendario jefe de cine que supervisó «El padrino» y «Barrio chino» y que llevó, digamos, una vida personal muy pintoresca.",
-        "Appian Way Productions se fundó en 2001. Muchos de sus mayores éxitos tuvieron a DiCaprio como protagonista. Entre ellos están «El aviador», «Los asesinos de la luna» y «El lobo de Wall Street», dirigidas por su colaborador habitual Martin Scorsese, y «El renacido», el drama de supervivencia de Alejandro González Iñárritu con el que ganó el Oscar a mejor actor. Otros proyectos son «Secretos de Estado», «Enemigos públicos», «Out of the Furnace», «Vivir de noche» y «Richard Jewell». La compañía también produjo series como «The Right Stuff», de Disney+, y documentales premiados como «The 11th Hour» y «Virunga», muchos de ellos sobre conservación y medio ambiente, una pasión de DiCaprio.",
-        "David Ellison, fundador de Skydance, viene gastando dinero sin reparos (y recortando empleos) mientras arma un imperio de medios. Compró Paramount en 2025 y al año siguiente la fusionó con Warner Bros. Las compañías firmaron acuerdos de primera opción con una gran variedad de talentos, como Matt Reeves («The Batman»), Jon M. Chu («Wicked»), Matt y Ross Duffer («Stranger Things»), Travis Scott e Issa Rae. DiCaprio puede ser el premio mayor: una gran estrella que todavía atrae público con solo su nombre en el cartel. También ayuda a los acercamientos de Ellison al talento de primer nivel. DiCaprio es un liberal declarado, y el acercamiento de Ellison al presidente Donald Trump durante el proceso regulatorio alejó a ciertos sectores de la industria del entretenimiento.",
-        "Jennifer Davisson seguirá al frente de Appian Way, mientras que Matt Thunell, presidente de Paramount Television Studios, supervisará los proyectos de televisión de la productora.",
-        "«Fundamos Appian Way para impulsar relatos complejos y darles voz a los artistas», dijeron Davisson y DiCaprio en un comunicado conjunto. «Paramount comparte esa convicción y la ambición necesaria para estar a la altura. Nos entusiasma crear oportunidades para los artistas y asociarnos con Paramount para llevar historias excepcionales a la pantalla, grande y chica»."
-      ],
-      "imagen": "https://www.indiewire.com/wp-content/uploads/2024/04/GettyImages-1829952447.jpg?w=650",
-      "publicada": "2026-12-09T17:34:07+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "DiCaprio",
-        "Paramount",
-        "Hollywood"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "573d26e6e0c3",
-      "tema": "dis",
-      "fuente": "Creative Bloq",
-      "url": "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand",
-      "idioma_original": "en",
-      "titulo": "La Filarmónica de Nueva York estrena una identidad que se aleja del estilo solemne",
-      "resumen": [
-        "La Filarmónica de Nueva York lanzó una nueva identidad visual con la agencia JKR, en su nueva etapa bajo la dirección de Gustavo Dudamel.",
-        "Incluye un logotipo flexible, tipografías a medida y una paleta de colores vivos inspirada en las raíces venezolanas de Dudamel.",
-        "La idea es acercar la orquesta a la ciudad y su gente, con fotografía espontánea e ilustraciones contemporáneas."
-      ],
-      "texto": [
-        "La Filarmónica de Nueva York empezó una nueva etapa bajo la dirección de Gustavo Dudamel y lanzó una identidad renovada para celebrarlo. Con la ciudad y su gente en el centro de la marca, la nueva imagen de la Filarmónica condensa la idea de comunidad y deja claro que la orquesta pertenece de verdad a Nueva York.",
-        "No hay una fórmula para lograr uno de los mejores cambios de marca, pero la identidad de la Filarmónica de Nueva York es un gran ejemplo de reinvención contemporánea. Con un logotipo flexible, una paleta de colores vibrante y tipografía a medida, el diseño es una sinfonía de cultura.",
-        "Creada junto con la agencia internacional de branding JKR, la nueva identidad abarca todos los puntos de contacto, desde las plataformas digitales hasta las campañas en la ciudad. Se apoya en dos ideas: la propia Nueva York, con «su energía, su confianza, sus contrastes y su negativa a quedarse quieta», y la orquesta, una fuerza perdurable que une a los neoyorquinos.",
-        "El nuevo logotipo reinterpreta el anterior, minimalista, y se adapta a la programación, las ilustraciones y las pantallas con un movimiento inspirado en los golpes de batuta del director. Desarrollada con Commercial Type, la tipografía combina NYP Display (una fuente a medida basada en la portada de un disco de los años sesenta, de la época de Leonard Bernstein) con Items, una serif elegante. Juntas reflejan la herencia de la Filarmónica y transmiten una confianza audaz a un público nuevo y contemporáneo.",
-        "Una paleta ampliada reemplaza el viejo esquema monocromo y azul por un arcoíris de colores vivos inspirados en las raíces venezolanas de Dudamel. Se combina con fotografía espontánea, que ubica a la orquesta y sus músicos en escenas cotidianas de Nueva York, junto a ilustraciones contemporáneas y lúdicas.",
-        "«Cada elemento pone esas ideas a trabajar: lleva la sala de conciertos a la calle, la forma clásica a la cultura contemporánea y acerca a los neoyorquinos a la orquesta que toca para ellos», dijo Michael Ciancio, director creativo ejecutivo de JKR."
-      ],
-      "imagen": "https://cdn.mos.cms.futurecdn.net/3nU7EUsmsVjK86Uzse3s2C-1920-80.png",
-      "publicada": "2026-12-09T14:00:00+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "branding",
-        "identidad visual",
-        "música"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "fb11f675ffdc",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/",
-      "idioma_original": "en",
-      "titulo": "Dialog envuelve un edificio de Vancouver en un exoesqueleto de madera maciza",
-      "resumen": [
-        "El estudio Dialog diseñó The Hive, un edificio de oficinas de diez pisos en Vancouver con una estructura de madera en forma de panal.",
-        "Según el estudio, es el edificio más alto de Norteamérica que resiste sismos con una estructura de madera maciza.",
-        "Las riostras perimetrales liberan las plantas interiores y forman balcones con jardineras que filtran el agua de lluvia."
-      ],
-      "texto": [
-        "El estudio de arquitectura Dialog eligió un patrón de panal para The Hive, un edificio en Vancouver (Canadá) que, según el estudio, es «el edificio de madera resistente a fuerzas sísmicas más alto de Norteamérica».",
-        "The Hive es un edificio de oficinas de diez pisos que funciona como sede de una aseguradora, aunque parte del encargo original vino de un cliente del sector de la agricultura orgánica, que le preguntó al estudio qué significaba crear un «edificio orgánico».",
-        "Está en un terreno angosto y en pendiente junto a una estación de tren ligero en el este de Vancouver, cerca del emblemático monumento East Van Cross de Ken Lum, lo que obligó al equipo a cuidar las visuales.",
-        "Según Lindsay Duthie, arquitecta asociada de Dialog, el equipo quería hacer algo distinto con el edificio y usar madera maciza por su capacidad de capturar carbono.",
-        "El resultado fue un sistema estructural con arriostramiento perimetral y resistencia sísmica que parece un panal, de donde viene el nombre del edificio.",
-        "«Hablamos de llevar todas las cargas sísmicas al perímetro del edificio para liberar la planta, lo que era mejor para un uso de oficinas», le dijo Duthie a Dezeen.",
-        "El estudio decidió que los marcos de arriostramiento «se convirtieran en la expresión del edificio». De un lado, las riostras sobresalen del plano de la fachada y forman balcones. Del otro, quedan al ras del muro cortina de vidrio triple.",
-        "En cuanto a la construcción, las riostras son de madera laminada encolada (glulam), los muros de corte son de madera contralaminada y la estructura tiene una base de hormigón. Por su altura, está cerca del número máximo de pisos permitido para este tipo de edificios en la provincia: 18.",
-        "Por las fuertes lluvias de la zona, el glulam del perímetro se recubrió con paneles compuestos de aluminio. Sin embargo, la parte inferior de los balcones quedó con la madera a la vista.",
-        "«Nos pareció importante llevar algo de madera al exterior para mostrar esta característica del proyecto», dijo Duthie.",
-        "Los balcones tienen jardineras y canaletas que hacen correr el agua de lluvia por las riostras, lo que la filtra un poco antes de que vuelva al sistema municipal.",
-        "Dialog sostiene que el edificio es el más alto que depende de una estructura de madera maciza para su resistencia sísmica, al menos en Norteamérica.",
-        "«The Hive es el edificio de madera resistente a fuerzas sísmicas más alto de Norteamérica gracias a las conexiones con amortiguadores sísmicos Tectonus, que permiten que el edificio vuelva a centrarse por sí solo después de un terremoto», dijo el estudio.",
-        "«La innovación, las pruebas y la investigación realizadas en el proyecto abren caminos para repensar los edificios altos de madera en zonas sísmicas».",
-        "En el interior, los amortiguadores Tectonus quedaron a la vista en la oficina abierta, junto con la mayor parte de la estructura de madera.",
-        "Duthie contó que diseñaron cubiertas para los amortiguadores por si algún inquilino prefiere no verlos, pero señaló que dejarlos expuestos es coherente con la historia industrial del lugar.",
-        "«Este terreno originalmente estaba zonificado para la fabricación de productos creativos», dijo. «Así que, con esa idea de uso industrial, es un poco más fabril».",
-        "Los balcones dan espacio al aire libre a este edificio totalmente eléctrico, y el área común del último piso se abre a un techo con plantas.",
-        "Desde la planta baja, y por lo angosto del terreno, todos los accesos llevan a un vestíbulo principal, donde plantas y asientos reciben a los inquilinos.",
-        "Vancouver ha sido un epicentro del movimiento de la madera maciza, con arquitectos como Michael Green a la cabeza. Entre los edificios terminados recientemente con madera maciza en la ciudad hay una escuela y una pista de patinaje sobre hielo."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/dialog-the-hive-vancouver-mass-timber-office_dezeen_2364_sq-1024x1024.jpg",
-      "publicada": "2026-12-09T18:00:00+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "arquitectura",
-        "madera",
-        "Vancouver"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "a626e65862f5",
-      "tema": "tec",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/mobile/airdrop-android-70-moviles-compatibles-lista-completa/",
-      "idioma_original": "es",
-      "titulo": "AirDrop ya funciona con más de 70 móviles Android",
-      "resumen": [
-        "Más de 70 modelos de Android ya pueden compartir archivos con iPhone, iPad y Mac por AirDrop a través de Quick Share.",
-        "La función empezó en 2025 solo en los Pixel y se fue ampliando a Samsung, Motorola, Xiaomi y otras marcas.",
-        "Es posible porque Apple pasó a usar el estándar WiFi Aware, exigido por la Ley de Mercados Digitales de la UE."
-      ],
-      "texto": [
-        "El soporte para AirDrop en el ecosistema Android continúa expandiéndose, y ya son más de 70 los modelos de móviles compatibles a través de Quick Share. Gracias a esta tecnología inalámbrica, los usuarios pueden compartir archivos con un iPhone, iPad o Mac sin que existan barreras.",
-        "Cuando Google anunció la interoperabilidad entre Quick Share y AirDrop en 2025, por un tiempo fue exclusiva de los Pixel; aunque con el correr de los meses comenzó a ampliarse a más dispositivos con Android. Smartphones de Samsung, Motorola, Xiaomi y varias otras marcas ya pueden sacar provecho de esta función.",
-        "Recordemos que la compatibilidad entre Android y el ecosistema Apple a través de Quick Share se debe a que los de Cupertino cambiaron la tecnología subyacente en AirDrop. A partir de iOS 26, iPadOS 26 y macOS 26, la herramienta para transferir archivos de forma inalámbrica ya no depende de Apple Wireless Direct Link (AWDL), un desarrollo propietario, sino que usa el estándar WiFi Aware, de la WiFi Alliance.",
-        "Si bien Apple fue una de las empresas que ayudó a desarrollar WiFi Aware, tuvo que abandonar AWDL como parte de los lineamientos de interoperabilidad estipulados por la Ley de Mercados Digitales de la Unión Europa. Pero los de la manzana no desarrollaron la compatibilidad de AirDrop con Android, sino que Google se encargó de implementarlo por su propia cuenta. Después de todo, Quick Share llevaba años soportando WiFi Aware, por lo que solo tuvieron que establecer un canal seguro entre ambas plataformas.",
-        "La web de Quick Share se ha actualizado recientemente para incorporar más dispositivos Android compatibles con AirDrop. Vale remarcar que en su mayoría son smartphones, aunque también hay tablets dentro del listado. Es lógico pensar que este recuento va a expandirse todavía más en los próximos meses, pero sin dudas se trata de un avance muy importante considerando que hace apenas un año solo funcionaba con los móviles Pixel."
-      ],
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/04/Samsung-airdrop.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "publicada": "2026-12-09T16:53:44+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "AirDrop",
-        "Android",
-        "Apple"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "918820118901",
-      "tema": "tec",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/videojuegos/juegos-de-ps5-sony-plazo-final-editoras-discos-formato-fisico/",
-      "idioma_original": "es",
-      "titulo": "Sony fija el 1 de diciembre de 2027 como fecha límite para encargar discos de PS5",
-      "resumen": [
-        "Sony avisó a las editoras que podrán encargar discos de juegos de PS4 y PS5 hasta el 1 de diciembre de 2027.",
-        "Quienes los encarguen antes podrán lanzarlos en físico incluso después de enero de 2028, cuando rige el fin del formato.",
-        "Los juegos lanzados después del corte solo saldrán en digital, una decisión que criticó el exjefe de PlayStation Studios Shawn Layden."
-      ],
-      "texto": [
-        "Sony sigue en marcha con su plan de matar los juegos de PS5 en físico, y ahora ha notificado a los publishers la fecha límite para encargar discos para nuevos lanzamientos. Esto también permite conocer con más detalles cómo planea la empresa implementar la discontinuación del formato.",
-        "Según reportan Game File y VGC, las editoras podrán encargar discos para juegos de PS4 y PS5 hasta el 1 de diciembre de 2027. De todas maneras, Sony recomienda que el código del juego y el arte de tapa se envíen a revisión antes del 22 de noviembre de 2027, para asegurar que el procesamiento se realice sin demoras ni problemas.",
-        "A comienzos de julio de este año, Sony anunció su plan de matar los juegos en formato físico en PlayStation. La decisión generó una ola de críticas por parte del público, pero los japoneses se han mantenido firmes. Hasta aquí se sabía que la medida comenzaría a regir en enero de 2028 y que no impactaría en los juegos de PS4 y PS5 ya lanzados, ni en los programados para debutar en la plataforma hasta diciembre de 2027.",
-        "Con lo que se ha conocido en las últimas horas, ya hay detalles más puntuales sobre cómo funcionará esta transición hacia el formato 100 % digital. Un punto importante a considerar es que, si bien se podrán encargar discos hasta el 1 de diciembre de 2027, las editoras no estarán obligadas a lanzar las ediciones en físico antes de una fecha puntual.",
-        "¿Esto qué significa? Que por más que Sony ponga punto y final a los juegos de PS5 en físico en enero de 2028, los publishers que se hayan asegurado discos antes del corte pautado en diciembre de 2027 podrán lanzarlos cuando gusten. Así que no te sorprendas si ves nuevos estrenos en disco en el transcurso de 2028 o incluso después.",
-        "Otro detalle interesante que se plantea es que los publishers de juegos de PS5 ya existentes podrán solicitar reimpresiones de discos tras el corte del 1 de diciembre de 2017. No obstante, los títulos que se lancen después de la citada fecha ya no podrán contar con una versión en físico y quedarán limitados a las ediciones totalmente digitales.",
-        "Sony ha reconocido el enfado de los fans por la discontinuación del formato físico. Aun así, la firma nipona se ha mantenido firme respecto de su plan. Shawn Layden, exjefe de PlayStation Studios, fue crítico de la determinación de la compañía. Si bien reconoció que el formato digital es el más elegido por el público, también manifestó que quienes compran las ediciones en físico suelen ser los fans más devotos.",
-        "Asimismo, Layden reclamó por el impacto que la medida tendrá sobre el sentido de la propiedad: \"Creo que probablemente el aspecto más insidioso de esto es que cambia la conversación a: ¿Eres dueño de un juego o tienes acceso a un activo digital? Si no puedes vender algo, significa que no eres dueño de ello. Y si no eres el propietario [del juego], ¿qué estás comprando?\"."
-      ],
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/07/juegos-PS5-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "publicada": "2026-12-09T14:01:41+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "PlayStation",
-        "videojuegos",
-        "formato físico"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "9bc811c57630",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/televisores/televisores-oled-han-revelado-nuevo-problema-demas-quemado-pantalla-sus-bordes-se-pudren",
-      "idioma_original": "es",
-      "titulo": "Los televisores OLED muestran un nuevo problema además del quemado: los bordes «podridos»",
-      "resumen": [
-        "Una prueba de Rtings con 100 televisores OLED encendidos durante tres años detectó un defecto nuevo: píxeles muertos que avanzan desde los bordes.",
-        "Apareció en 14 de los 16 televisores con panel WOLED; los tres QD-OLED probados no lo mostraron.",
-        "LG dice que ocurre en pocos equipos y por condiciones ambientales adversas, y Rtings ya prueba modelos de 2025 y 2026."
-      ],
-      "texto": [
-        "Una de las principales limitaciones de la tecnología OLED ha sido el quemado de la pantalla: unas sombras permanentes que dejan un logotipo, una barra de noticias o los iconos del sistema operativo o de la consola cuando se muestran durante demasiadas horas. Los fabricantes han conseguido evolucionar sus paneles lo suficiente como para reducir en buena medida este fenómeno, por lo que muchos usuarios daban por resuelto el problema.",
-        "Sin embargo, el resultado de una prueba de larga duración llevada a cabo por Rtings ha descubierto que el quemado de la pantalla de los televisores OLED no era el único problema de esta tecnología: sus bordes también \"se pudren\".",
-        "100 televisores a tope durante tres años. Rtings, una web especializada en analizar televisores, puso en marcha en noviembre de 2022 una prueba de envejecimiento acelerado para poner a prueba la durabilidad de 100 televisores OLED de distintas marcas y gamas. La idea era mantenerlos encendidos de forma ininterrumpida para ver cuánto tiempo aguantan antes de mostrar signos de degradación en sus paneles y cuáles eran estos signos. Según el medio, algunos modelos acumularon hasta 18.000 horas de funcionamiento, el equivalente a unos diez años de uso normal para un televisor.",
-        "Lo más sorprendente es que, entre las marcas de quemado que esperaban encontrar, los técnicos de Rtings se encontraron con un nuevo signo de fatiga en los paneles OLED. Lo han llamado \"edge rot\", algo así como bordes podridos, y consiste en una serie de píxeles muertos que aparecen en el contorno del panel y progresivamente avanzan hacia el centro. El defecto apareció en 14 de los 16 televisores con panel WOLED, la variante de OLED con diodo blanco que fabrica LG Display, que montan marcas como la propia LG, Sony o Vizio.",
-        "Quemarse no es lo mismo que pudrirse. A diferencia del quemado, el \"edge rot\" no aparece por el deterioro de los diodos por mostrar imágenes fijas durante mucho tiempo, por lo que utilizar las técnicas antiquemado, que movían ligeramente la imagen para distribuir ese estrés entre los píxeles colindantes no sirven para evitarlo.",
-        "Rtings no ha identificado una causa definitiva, pero sospecha que podría deberse a algún tipo de contaminación producida durante el proceso de fabricación de esos paneles, o de defectos en el encapsulado del OLED. Es decir, en la capa que sella el material orgánico del panel.",
-        "¿Y si el problema fuera la prueba? LG reconoce el fenómeno y, en un comunicado enviado a Rtings que recoge Flatpanels aseguraba que \"LG Electronics y LG Display están al tanto del fenómeno al que hace referencia Rtings y han descubierto que puede ocurrir en un número muy reducido de productos OLED tras una exposición prolongada a altas temperaturas, alta humedad u otras condiciones ambientales adversas\". Es decir, reconoce que el deterioro puede llegar a producirse, pero condiciona su aparición a unas determinadas variables ambientales.",
-        "Rtings, por su parte, respondió a la compañía indicando que la prueba se llevó a cabo en sus oficinas con clima controlado, una temperatura media de entre 22 y 24 grados y una separación entre televisores de unos 30 centímetros. Aun así, reconocen que el uso fue extremo, de entre 15,5 y 20 horas diarias. Un usuario con un uso convencional tardaría una década en comenzar a observar los efectos que los técnicos de Rtings comenzaron a ver en meses.",
-        "Qué paneles eran más propensos a degradarse. Como ya hemos indicado, los más televisores más propensos a mostrar este signo de fatiga fueron los modelos WOLED que emite luz blanca y la filtra para obtener los colores. Dentro del WOLED, la generación más antigua, llamada WBC (de 2020 a 2022), es la que salió peor parada: nueve de diez televisores con este tipo de panel mostraba degradación en sus bordes y, en cinco de ellos, la degradación era muy evidente. La generación posterior denominada WBE o WOLED evo, también mostró este deterioro en cinco de seis televisores analizados, aunque con un solo caso grave.",
-        "Los tres televisores QD-OLED fabricados por Samsung Display que se pusieron a prueba (Samsung S95B y S95C y el Sony A95K) salieron indemnes y, no mostraron ningún píxel muerto. No obstante, tres unidades QD-OLED frente a 97 OLED son pocas para afirmar de forma rotunda que está exenta de este problema, y tampoco es ajena al desgaste: en el S95C mostraba manchas de color en la zona más caliente del televisor.",
-        "Qué pasa con los modelos de 2026. Todos los modelos que se pusieron a prueba en del experimento eran anteriores a 2024. Desde entonces, la tecnología OLED, al igual que el MiniLED, ha evolucionado mucho.",
-        "Para comprobar si los nuevos paneles muestran el mismo nivel de degradación que mostraban los paneles OLED previos a 2024, el portal de pruebas inició en octubre una nueva prueba de durabilidad a la que ha llamado Longevity 3.0, en la que se incluyen televisores y monitores recientes, que montan distintos tipos de paneles OLED, QD-OLED y RGB MiniLED de 2025 y 2026.",
-        "Tras poco más de un mes y 600 horas de uso intensivo, The Verge cuenta que el Samsung S95H y el LG OLED G6 ya muestran los primeros indicios de quemado, pero, por el momento, no hay rastro de deterioro en los bordes de la pantalla. Habrá que esperar un par de ellos para saber si la mejora en la fabricación de las pantallas OLED es real o se replican los defectos de los modelos previos a 2024."
-      ],
-      "imagen": "https://i.blogs.es/b30327/oled/1024_2000.jpeg",
-      "publicada": "2026-12-09T19:00:44+01:00",
-      "minutos": 5,
-      "etiquetas": [
-        "televisores",
-        "OLED",
-        "durabilidad"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "f091c4d985e6",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/proyectos/no-hare-proxima-pelicula-james-bond-malas-noticias-para-fans-que-esperaban-regreso-esta-leyenda-cine",
-      "idioma_original": "es",
-      "titulo": "Hans Zimmer confirma que no hará la música de la próxima película de James Bond",
-      "resumen": [
-        "Hans Zimmer dijo que no compondrá la banda sonora del primer Bond con Robert Pattinson, que dirigirá Denis Villeneuve.",
-        "Explicó que ya hizo la de «Sin tiempo para morir» y que no quiere desandar la despedida del personaje de Daniel Craig.",
-        "Aún no se sabe quién se ocupará de la música; el rodaje está previsto para 2027."
-      ],
-      "texto": [
-        "Poco a poco vamos teniendo nuevos detalles sobre la primera película de James Bond protagonizada por Robert Pattinson. Ya sabíamos que Denis Villeneuve iba a encargarse de dirigirla, pero la noticia ahora es que se ha confirmado oficialmente que el legendario compositor Hans Zimmer ha decidido que no tiene ningún interés en ocuparse de la banda sonora.",
-        "Recordemos que Zimmer ya hizo la música tanto de 'Sin tiempo para morir', la última aventura de la saga de agente 007 encabezada por Daniel Craig, como de las tres películas de 'Dune' realizadas por Villeneuve. Eso llevó a que muchos esperasen que volviesen a trabajar juntos en la producción de Amazon, pero el compositor ha dejado claro que eso no va a suceder.",
-        "\"No haré la música de la próxima película de James Bond. Ya hice la de Bond, y ver morir al personaje de Daniel Craig fue una experiencia muy dura a nivel emocional. No quiero volver atrás hoy y decir: 'Solo era una broma'. Y Denis está de acuerdo conmigo\", ha aclarado Zimmer en una entrevista concedida a Variety con motivo de la campaña promocional de 'Dune 3'.",
-        "Conviene tener en cuenta que 'Sin tiempo para morir' fue también la única aportación de Zimmer a la saga de James Bond, por lo que es lógico que quiera preservar ese mensaje de despedida del personaje y que no quiera restarle importancia a temas como 'Final Ascent', que acompaña a Daniel Craig durante sus instantes finales como el agente 007.",
-        "Eso sí, el compositor también ha destacado que Villeneuve \"lo hará genial. Tiene una estética magnífica y una imaginación desbordante. Posee un estilo único. Será una creación totalmente nueva\". Pero será sin él componiendo la banda sonora.",
-        "La duda que permanece es quién se ocupará entonces de la banda sonora de la película, pues venía colaborando con Zimmer desde 'Blade Runner 2049', donde este último compuso la banda sonora en colaboración con Benjamin Wallfisch. ¿Quizá quiera probar con Ludwig Göransson? A fin de cuentas, Zimmer era el compositor de cabecera de Christopher Nolan hasta que pasó a serlo de Villeneuve.",
-        "Imagino que no tardaremos en tener más noticias, pues el rodaje de la película está previsto para 2027, por lo que antes deberíamos saber quienes más colaborarán con Villeneuve y Pattinson en ella."
-      ],
-      "imagen": "https://i.blogs.es/e07983/image-52-/1024_2000.jpeg",
-      "publicada": "2026-12-09T19:19:27+01:00",
-      "minutos": 2,
-      "etiquetas": [
-        "James Bond",
-        "Hans Zimmer",
-        "bandas sonoras"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "a0cdd344f540",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/del-idilio-con-trump-al-giro-democrata-asi-ha-cambiado-el-voto-hispano-en-solo-dos-anos-297788",
-      "idioma_original": "es",
-      "titulo": "Del apoyo a Trump al giro demócrata: cómo cambió el voto hispano en dos años",
-      "resumen": [
-        "En 2024 Trump obtuvo el 42 % del voto hispano, pero en 2025 y en las elecciones de mitad de mandato de 2026 este electorado giró hacia los demócratas.",
-        "En 2026 el voto hispano demócrata superó al republicano por 42 puntos, con efectos en Texas, Kansas y Florida.",
-        "Una encuesta de UnidosUS atribuye el cambio al costo de vida, al rechazo a la política migratoria y exterior, y a cómo trata cada partido a este grupo."
-      ],
-      "texto": [
-        "La población hispana votó de forma muy distinta en las elecciones de 2024 y en las de 2025 en Estados Unidos. En los primeros comicios ya sorprendió el apoyo de este colectivo a la candidatura presidencial de Donald Trump. El republicano contó con la adhesión del 42 % del total de los electores de este origen y con el 54 % de las personas que ingresaban menos de 50 000 dólares dentro del grupo.",
-        "Para el año siguiente, analizábamos las victorias demócratas a nivel local y estatal, que presentaron una clara impronta latina. El alcalde de Nueva York, Zohran Mamdani, obtuvo en ellas el 48 % de este voto.",
-        "Idéntico patrón tuvo lugar a la hora de elegirse gobernadoras en Nueva Jersey y Virginia. En el caso de Virginia, Abigail Spanberger consiguió el 67 % del sufragio entre quienes pertenecen a este sector poblacional.",
-        "En 2026, el viraje hacia posiciones progresistas observado para el año precedente no ha hecho más que acentuarse. En la herramienta Times Votes Trends es posible detectar que este grupo es el que mayormente ha deseado impulsar un giro de 180 grados en la agenda política. El sufragio hispano dirigido a papeletas demócratas ha superado en 42 puntos porcentuales a su contraparte republicana.",
-        "El 63 % de los varones y el 76 % de las mujeres hispanas optaron por candidatos demócratas, desandando cierta bifurcación electoral en las elecciones presidenciales de 2024. En aquella ocasión, el voto masculino latino trumpista casi arañó a la mitad de este subgrupo (lo que generó incluso una narrativa comunicacional que anunciaba que, entre varones y mujeres hispanos existía un clivaje partidario).",
-        "La influencia hispana en los resultados de las últimas elecciones de mitad de mandato se ha visto también en la transformación que han sufrido diferentes estados. Por primera vez en la historia, Texas tendrá una gobernadora de este origen. Y, al mismo tiempo, ha enviado a un demócrata al Senado después de una “sequía” de treinta años.",
-        "La influencia latina ha hecho que Kansas tenga su primer senador demócrata en un siglo. Los candidatos republicanos del sur de Florida fueron, a duras penas, reelegidos. El Congressional Hispanic Caucus o Caucus Hispano, agrupación que aboga por impulsar una agenda legislativa que contemple la realidad hispana, contará con un número récord de miembros: 55 representantes.",
-        "¿Qué ha provocado esta transformación? Básicamente, son tres los factores que han ocasionado este escenario. La triada ha quedado claramente identificada en la encuesta publicada después de las elecciones por UnidosUS (institución no gubernamental que defiende, ante los poderes públicos, los intereses de ese conjunto de la población).",
-        "En primer lugar, sus mayores preocupaciones se vinculan al incremento en el coste de la vida. Los hispanos expresan su ansiedad en relación con la subida de precios en comida, vivienda y gasolina. Además, la mitad afirma atravesar problemas económicos o tener incapacidad para ahorrar.",
-        "En segundo lugar, este grupo expresa rechazo al rumbo asumido tanto por las políticas migratorias como por la política exterior (concretamente, en relación con la guerra de Irán) de la actual administración. Aspiran, asimismo, a que exista un sistema migratorio equilibrado en el que pueda vislumbrarse una ruta hacia la ciudadanía (nacionalidad) para quienes carecen de residencia legal dentro del país.",
-        "En tercer lugar, el 66 % de los encuestados cree que el Partido Demócrata parece interesarse por sus problemas. Por el contrario, el 70 % afirma recibir un trato inadecuado por parte del Partido Republicano. Ello, combinado con el hecho de que cuatro cada diez hispanos ha comenzado a votar desde 2022, al alcanzar la mayoría de edad, pudo haber contribuido a un “reencuentro emocional” con las diferentes candidaturas de la oposición actual.",
-        "El electorado hispano no es monolítico. Países de origen (y contextos de salida de los mismos), momentos de llegada (y contextos de acogida) en los Estados Unidos, integración en el mercado de trabajo y generación de pertenencia provocan fisuras en las preferencias partidarias.",
-        "Semejante cúmulo de capas de diversidad lógicamente puede conducir a acentuar el carácter errático (entre comicios) de este electorado. No existe al respecto suficiente evidencia empírica: serán necesarias nuevas mediciones en próximos años electorales para poder detectar patrones (más o menos) definitivos en el comportamiento electoral.",
-        "Lo que sí resulta claro es que este grupo tiende a actuar de manera compacta cuando se siente vulnerado. Esto tuvo lugar ya en 1994 en tiempos de la famosa Proposition 187 promovida por el Gobernador Pete Wilson en California. El intento de prohibir el acceso a los servicios públicos de determinados individuos de origen inmigrante produjo un ciclo de acción colectiva que condujo a cierta cristalización del predominio demócrata a nivel estatal.",
-        "El comportamiento de los latinos en Estados Unidos debe seguirse de cerca en España. En las elecciones generales del 29-N se estimaba que en torno a dos millones de personas nacidas en América Latina y radicadas en España podían escoger a sus representantes legislativos por tener la nacionalidad española. ¿Cómo y por qué han votado? ¿Qué líneas de continuidad y de quiebre es posible detectar dentro de estos nuevos españoles? ¿En qué convergen, políticamente, latinos de España y de Estados Unidos? Esta es una agenda de investigación que está emergiendo y a la que, desde las universidades y centros de investigación, estamos intentando dar respuesta."
-      ],
-      "imagen": "https://counter.theconversation.com/content/297788/count.gif",
-      "publicada": "2026-12-09T16:49:28+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "elecciones",
-        "voto hispano",
-        "Estados Unidos"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "44baab292b82",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/el-cuerpo-no-olvida-estrategias-para-mantener-el-peso-tras-dejar-los-farmacos-glp-1-295774",
-      "idioma_original": "es",
-      "titulo": "Por qué se recupera el peso tras dejar los fármacos GLP-1 y cómo evitarlo",
-      "resumen": [
-        "La mayoría de quienes dejan fármacos como la semaglutida o la tirzepatida recupera gran parte del peso perdido.",
-        "El tejido graso guarda una «memoria» de la obesidad por cambios epigenéticos que persisten tras adelgazar.",
-        "Una dieta sostenible, el ejercicio, una retirada gradual y supervisada del fármaco y el apoyo psicológico ayudan a mantener el peso."
-      ],
-      "texto": [
-        "Los fármacos agonistas del GLP-1, como la semaglutida (Ozempic, Wegovy) o la tirzepatida (Mounjaro), han revolucionado el tratamiento de la obesidad. Sin embargo, tras finalizar el tratamiento, la mayoría recupera gran parte del peso perdido, como han revelado diversos estudios.",
-        "Por ejemplo, en el ensayo SURMOUNT-4, un año después de cambiar la tirzepatida por placebo, solo el 16,6 % de las personas estudiadas conservaba al menos el 80 % del peso perdido; en torno a 8 de cada 10 recuperaron una parte importante.",
-        "Y un año después de dejar la semaglutida, los participantes del ensayo STEP 1 habían recuperado dos tercios de lo perdido, una cifra similar al 60 % que estima un análisis de la Universidad de Cambridge.",
-        "La recuperación, por añadidura, puede ser rápida. Según un metaanálisis publicado en 2026, que incluyó 37 estudios y más de 9 000 participantes, se recuperan unos 0,4 kg al mes (0,8 kg con semaglutida y tirzepatida, los fármacos más recientes y eficaces analizados), y el peso inicial podría volver al punto inicial en unos 1,7 años. Aunque esta tasa es casi cuatro veces superior a la observada tras seguir programas conductuales de pérdida de peso (0,1 kg/mes), la comparación es indirecta y se basa en estudios diferentes. Además, los datos a largo plazo son aún limitados.",
-        "Pero ¿por qué ocurre esto? ¿Y qué podemos hacer para evitarlo?",
-        "El GLP-1 es una hormona que produce nuestro intestino al comer y que avisa al cerebro de que ya es suficiente; aparte de reducir el hambre, actúa sobre los circuitos cerebrales de la recompensa. Los fármacos la imitan a concentraciones mucho más altas, pero al dejar de tomarlos, ese freno desaparece.",
-        "Que vuelvan el apetito y los antojos no es un fracaso personal: es la respuesta esperable de un organismo que defiende su peso anterior. Y el recuerdo no está solo en el cerebro: el tejido graso también conserva una memoria de la obesidad incluso después de perder mucho peso.",
-        "¿Y como funciona? En un estudio se analizó célula a célula la grasa de personas con obesidad antes y unos dos años después de una cirugía bariátrica. Aunque habían adelgazado y estaban metabólicamente más sanas, sus adipocitos seguían funcionando como en la obesidad. Las rutas que hacen trabajar bien a la célula seguían apagadas, y las de fibrosis y muerte celular, encendidas.",
-        "Las investigaciones en ratones fueron más allá y encontraron la causa: cambios epigenéticos. El ADN no cambia, pero sí las marcas químicas (metilación) que deciden qué genes se leen y cuáles no. Interruptores que deberían estar encendidos seguían apagados tras perder peso. Y lo más importante: los ratones con esa memoria recuperaban el peso más rápido al volver a una dieta grasa.",
-        "Es, literalmente, una cicatriz invisible. La báscula dice que la obesidad se ha ido, pero las células recuerdan el patrón anterior. No es solo cosa del adipocito: también las células inmunitarias del tejido graso –especialmente los macrófagos (células encargadas, entre otras funciones, de eliminar células muertas y regular la inflamación)– guardan su propia memoria de la obesidad.",
-        "Un estudio de 2026 demostró que, tras la pérdida de peso, más de la mitad de los cambios de los genes que habían sufrido alteraciones en su procesamiento del ARN inducidos por la obesidad persistían en los macrófagos. Eso los mantiene en un estado proinflamatorio que dificulta el mantenimiento del peso perdido.",
-        "De todos modos, los fármacos GLP-1 mejoran claramente numerosos patrones asociados con la obesidad y disminuyen el tejido graso: no solo reducen la grasa visceral, encogen los adipocitos y disminuyen la inflamación, sino que también mejoran en algunos marcadores epigenéticos asociados al envejecimiento medidos en sangre. Sin embargo, aún no se ha demostrado que estos compuestos borren la memoria de la obesidad en el adipocito.",
-        "Pero ¡parece que hay motivos para ser optimistas! Un estudio de 2026 del Broad Institute observó que, tras una pérdida de peso grande y sostenida –por ejemplo, tras cirugía bariátrica–, la grasa subcutánea puede recuperar un perfil más cercano al de una persona delgada. Por lo tanto, “la cicatriz” quizá no sea permanente.",
-        "No obstante, para que se desvanezca, probablemente haga falta más tiempo que el que se estima actualmente para la bajada de peso mediante el fármaco, ya que los adipocitos viven de media unos diez años. En humanos, todavía no sabemos cuánto tiempo dura esa memoria; los datos de adipocitos también sugieren que podría persistir durante años, pero la evidencia es aún indirecta. Por lo que una vez acabado el tratamiento farmacológico, conviene estar muy activo y pendiente de nuestro cuerpo.",
-        "Todo apunta a que, en un entorno saludable, esas cicatrices no se manifiestan, y que lo que “la despierta” es volver a una dieta que favorece la obesidad, rica en ultraprocesados, azúcares y grasas de mala calidad. Por eso, los cambios en la alimentación y la actividad física no deben ser temporales: hay que mantenerlos durante años, también cuando nos vemos y nos sentimos físicamente inmejorables. Que la báscula diga que todo va bien no significa que las células hayan olvidado. Quizá no podamos borrar la cicatriz todavía, pero sí evitar que se reabra.",
-        "La Organización Mundial de la Salud lo resume en su primera guía sobre los fármacos GLP-1: el medicamento solo no basta. Hacen falta cambios en varios frentes, y el primero es la alimentación.",
-        "Así, ciertos alimentos refuerzan esas mismas señales de saciedad promovidas por el fármaco: la proteína en cada comida (que además protege el músculo), el aceite de oliva, las legumbres, los cereales integrales y los frutos secos. Ningún alimento es un “Ozempic natural”, pero todos suman. Una dieta mediterránea rica en polifenoles modificó además la metilación del ADN en 18 meses, una pista prometedora que aún hay que confirmar en el tejido graso.",
-        "Un gesto sencillo es empezar por la verdura y la proteína y dejar el pan, el arroz o la pasta para el final. En personas con diabetes tipo 2, seguir ese orden redujo la glucosa tras la comida hasta un 37 % frente a empezar por los hidratos. Los autores lo relacionan con una mayor liberación del GLP-1 que produce nuestro propio intestino.",
-        "El horario también cuenta. Nuestro intestino tiene su propio reloj: con una comida idéntica, libera casi el doble de GLP-1 por la mañana que por la tarde. Comer a deshoras o cenar tarde y en abundancia, algo muy habitual en España, altera ese reloj y la respuesta del intestino. Concentrar la mayor parte de lo que comemos en la primera mitad del día y mantener horarios regulares puede ayudar a aprovechar mejor esa señal.",
-        "En el otro extremo están los ultraprocesados. Con la misma cantidad de nutrientes, una dieta ultraprocesada hizo comer unas 500 kilocalorías más al día y redujo una de las hormonas que frenan el apetito. Es justo el tipo de dieta que puede despertar la memoria de la obesidad. Por eso, la estrategia tiene que poder mantenerse durante años, no semanas: una dieta estricta que se abandona a los tres meses no da a las células la oportunidad de reeducarse; una alimentación sabrosa, variada y compartida, como la mediterránea, sí.",
-        "La alimentación necesita ir de la mano del movimiento. Evitar el sedentarismo y, sobre todo, mantener el músculo marca la diferencia: con solo seis meses de ejercicio cambian las marcas epigenéticas del propio tejido graso humano, y quienes combinaron ejercicio y fármaco mantuvieron mejor el peso un año después de dejar el tratamiento.",
-        "Además, tras adelgazar, el cuerpo tiende a moverse menos de forma espontánea, y eso cuenta: en un estudio, las mujeres más activas recuperaron unos 2,5 kg en el año siguiente, frente a 7–10 kg de las menos activas. Cambiar solo media hora sentados por actividad intensa ya frena la ganancia de grasa.",
-        "También es importante cómo se deja el fármaco: ha de ser de forma gradual y supervisada, no de golpe. En el ensayo SURMOUNT-MAINTAIN, quienes bajaron a una dosis menor de tirzepatida recuperaron alrededor del 7 % de su peso, frente al 15 % de quienes pasaron a placebo. Es una decisión médica, nunca individual.",
-        "Y, por último, la mente. El estrés crónico puede alterar el tejido graso por vías epigenéticas y empuja hacia la comida reconfortante; el apoyo psicológico ayuda a sostener los cambios cuando el fármaco ya no amortigua el hambre. Comemos por hambre, pero también por placer, por costumbre, por compañía y por consuelo, e ignorarlo es la forma más rápida de fracasar.",
-        "El objetivo no es castigarse, sino construir un entorno en el que la memoria de la obesidad no encuentre motivos para despertar.",
-        "Saber que nuestro cuerpo guarda una memoria de la obesidad cambia la forma de mirar el problema. Recuperar peso deja de ser una cuestión de voluntad y pasa a tener una base biológica. Desde la nutrición molecular y la epigenética seguimos investigando cuánto tiempo necesitan nuestras células para olvidar.",
-        "Mientras llegan las respuestas, el mensaje es claro: perder peso es solo la primera parte del tratamiento. La segunda, más larga y menos visible, es darle a nuestras células el tiempo y el entorno que necesitan para dejar de recordar y adaptarse."
-      ],
-      "imagen": "https://counter.theconversation.com/content/295774/count.gif",
-      "publicada": "2026-12-09T16:46:49+00:00",
-      "minutos": 7,
-      "etiquetas": [
-        "GLP-1",
-        "obesidad",
-        "nutrición"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "f227ccf96894",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/durante-siglos-hemos-pensado-que-no-hay-nada-efimero-que-mariposa-no-teniamos-manera-saber-su-edad",
-      "idioma_original": "es",
-      "titulo": "Un reloj epigenético permite saber por primera vez la edad de una mariposa",
-      "resumen": [
-        "Hasta ahora, la edad de una mariposa salvaje se estimaba por el desgaste de sus alas o marcándolas una por una.",
-        "Un equipo del Instituto Botánico de Barcelona aprendió a calcularla leyendo marcas de metilación en el ADN de la cardera.",
-        "El método tiene un margen de unos cuatro días y permitió estimar que estas mariposas recorren entre 225 y 871 km por día."
-      ],
-      "texto": [
-        "Yo escribo sobre ciencia, confecciono crucigramas, publico libros y hago una olla de San Antón de chuparse los dedos. Pero, sobre todo, tengo alma de poeta. Un poeta raro, también es verdad. Como a todos, me interesan el amor, las patatas fritas y la fugacidad de la vida. Pero me interesan de forma oblicua: con un puñado de bases nucleicas de por medio.",
-        "En la literatura occidental, la fugacidad se ha asociado con las mariposas de forma muy insistente. Por eso, va a sonar raro y, a la vez, completamente lógico; pero hasta ahora no había una forma buena de saber qué edad tenía una mariposa. La forma habitual de hacerlo (con mariposas salvajes) era mirar las alas. A más desgaste, más vieja. Suena bien, pero viene a ser como calcular la edad de alguien por lo desgastados que lleva los zapatos. La otra alternativa era marcarlas una a una y confiar en volver a encontrárselas. Por suerte para los románticos como yo, un equipo liderado por el Instituto Botánico de Barcelona acaba de encontrar otra manera: leerla en su ADN.",
-        "El equipo trabajaba con la cardera (Vanessa cardui), una mariposa naranja que vive unas cuatro semanas como adulta y que en ese tiempo es capaz de viajar miles de kilómetros. Los investigadores, según han publicado en Proceedings of the Royal Society B, se han apoyado en la metilación: pequeñas marcas químicas que se pegan al ADN sin cambiar lo que dice. Se dieron cuenta que esas marcas cambian con la edad a un ritmo predecible. La cardera tiene poquísimas (en torno al 1% del genoma), pero son más que suficientes para estimar su edad. Los investigadores criaron 53 mariposas de edad conocida y enseñaron a un algoritmo a leerles el calendario en 64 genes.",
-        "Luego salieron del laboratorio. Lo probaron con diez mariposas silvestres: cinco recién emergidas en Europa y cinco capturadas en el África subsahariana (que, por los isótpos de sus alas habían crecido en Europa). El \"reloj epigenético\" acertó: les puso más edad a las viajeras y, de hecho, ha permitido estimar que son capaces de recorrer entre 225 y 871 kilómetros en un solo día.",
-        "Eso sí, no hay que sacar las cosas de contexto. El margen de error es de unos cuatro días. Eso son una séptima parte de la vida de las mariposas. Es como acertar la edad de una persona con una década larga de margen. No obstante, nos da un marco conceptual para entender mejor lo que es la fugacidad de la vida."
-      ],
-      "imagen": "https://i.blogs.es/45659b/calvin-mano-cxs27rrjobq-unsplash/1024_2000.jpeg",
-      "publicada": "2026-12-09T20:00:58+01:00",
-      "minutos": 2,
-      "etiquetas": [
-        "mariposas",
-        "epigenética",
-        "ciencia"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "d6142b613ec4",
-      "tema": "mkt",
-      "fuente": "Marketing4eCommerce",
-      "url": "https://marketing4ecommerce.net/lo-mas-buscado-en-google-2026/",
-      "idioma_original": "es",
-      "titulo": "El Mundial y la actualidad política, entre lo más buscado en Google en 2026",
-      "resumen": [
-        "Google publicó su resumen anual de tendencias de búsqueda, basado en términos con mayor crecimiento entre enero y noviembre.",
-        "En España destacaron el Mundial, los Juegos Olímpicos de Invierno y temas como la vivienda o las pensiones.",
-        "Google dice que con la IA las búsquedas son más largas, conversacionales y personalizadas, y cada vez más orientadas a hacer acciones."
-      ],
-      "texto": [
-        "Llega el final del año y, con él, el impulso de echar la vista atrás para hacer balance. Y no es algo que solamente hagamos las personas, Spotify ya lo hizo con su Wrapped y Google lo acaba de hacer con su resumen anual de búsquedas.",
-        "En lo que respecta a España, nuestras búsquedas reflejan un año marcado por importantes citas deportivas internacionales, debates e inquietudes sociales de peso, el impacto del cine español y la curiosidad cotidiana. Mientras que, a nivel global, el deporte, la actualidad social y política y la cultura se revelan como temas principales.",
-        "Cabe señalar que los listados del informe “Year in Search” de Google que presentaremos a continuación se elaboran a partir de términos en tendencia (consultas que han registrado el mayor crecimiento y picos sostenidos de interés en comparación con 2025), y no representan los términos con mayor volumen absoluto de búsquedas. Para ello, se han empleado datos agregados, anónimos y libres de spam recopilados a través de Google Trends entre enero y noviembre de 2026.",
-        "El top tendencias de Google en España en 2026 muestra una radiografía clara de las cuestiones y acontecimientos que han marcado el año en nuestro país, despertando la curiosidad y las ganas de informarse de millones de personas. Desde eventos deportivos (Copa Mundial de la FIFA 2026 y Juegos Olímpicos de Invierno 2026) hasta citas culturales (La Bola Negra) o fenómenos naturales (Eclipse). Pero si algo ha destacado es la actualidad política y social (Vivienda, Ceuta, Pensión, Pedro Sánchez, Accidente de tren y Caso Noelia).",
-        "Si quieres descubrir las tendencias de búsqueda en España en 2026 en más categorías como actores/actrices, artistas y músicos, recetas, deportistas, ciencia y naturaleza, etc., puedes hacerlo en el recopilatorio oficial de Google. Además, también podrás explorar los listados de otros países.",
-        "Dado a que este 2026 se ha celebrado el rey de los eventos deportivos a nivel mundial, Google España ha querido dedicar parte de sus recursos a estudiar los temas en tendencia en varias categorías dedicadas únicamente al Mundial de fútbol masculino de la FIFA.",
-        "Puedes conocer todos los listados de tendencias globales aquí.",
-        "Más allá de qué hemos buscado en Google en 2026, resulta especialmente interesante analizar cómo lo hemos hecho. Tal y como explica Liz Reid, vicepresidenta de Google Search, la incorporación de la inteligencia artificial está transformando nuestros hábitos de búsqueda, dando lugar a consultas más largas, conversacionales y personalizadas.",
-        "De hecho, las consultas realizadas a través del Modo IA son, de media, tres veces más largas que las búsquedas tradicionales, mientras que las búsquedas de más de 15 palabras se han triplicado en el conjunto del buscador. Además, desde principios de año, se han multiplicado por más de cinco las consultas que incluyen expresiones como «lo de siempre», «como la última vez» o «recuerda mi», reflejando una creciente demanda de personalización.",
-        "También está cambiando el formato de nuestras consultas. A nivel mundial, una de cada cinco búsquedas se realiza mediante voz, imágenes o documentos, mientras que las que combinan distintos formatos prácticamente se han triplicado. Por su parte, Google Lens ha superado los 50.000 millones de consultas mensuales.",
-        "Otro cambio fundamental es el paso de buscar información a ejecutar acciones. Las consultas largas relacionadas con compras se han más que duplicado en 2026, mientras Google avanza en la incorporación de capacidades agénticas que permiten realizar tareas como comprar entradas, reservar restaurantes o consultar la disponibilidad de productos en establecimientos físicos."
-      ],
-      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/lo-mas-buscado-en-google-en-espana-y-en-el-mundo-en-2026-1024x614.jpg",
-      "publicada": "2026-12-09T11:14:17+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "Google",
-        "búsquedas",
-        "tendencias"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "77b425487996",
-      "tema": "mkt",
-      "fuente": "Gràffica",
-      "url": "https://graffica.info/effie-awards-europe-2026-jungle-ps21/",
-      "idioma_original": "es",
-      "titulo": "España gana diez premios en los Effie Awards Europe 2026 y Jungle PS21 es agencia independiente del año",
-      "resumen": [
-        "Las agencias españolas obtuvieron un oro, tres platas y seis bronces en los Effie Awards Europe, que premian la eficacia publicitaria.",
-        "Jungle PS21 fue elegida Agencia Independiente del Año en Europa por sus trabajos para KFC y Škoda.",
-        "KFC fue el anunciante español más premiado, con el único oro por su estrategia de marca sostenida durante años."
-      ],
-      "texto": [
-        "La publicidad española consigue un oro, tres platas y seis bronces en los Effie Awards Europe 2026, el certamen que reconoce la eficacia de las campañas publicitarias y su impacto en los resultados de negocio. Jungle, a través de su agencia creativa PS21, obtiene el máximo reconocimiento europeo a la creatividad independiente.",
-        "La creatividad española vuelve a situarse entre las más reconocidas de Europa en los Effie Awards Europe 2026. La edición de este año se salda con diez galardones para las agencias españolas y un reconocimiento especialmente significativo para Jungle PS21, que ha sido nombrada Agencia Independiente del Año en Europa (Independent Agency of the Year).",
-        "Con un oro, dos platas y un bronce, los trabajos desarrollados para KFC y Škoda sitúan a Jungle PS21 al frente del ranking europeo de agencias independientes. Un reconocimiento que refuerza el posicionamiento internacional de Jungle y su modelo empresarial, que reúne diferentes compañías especializadas en creatividad, estrategia, diseño, comunicación y tecnología.",
-        "Los Effie Awards, organizados en Europa por la Asociación Europea de Agencias de Comunicación (EACA), tienen una particularidad respecto a otros festivales publicitarios: premian la capacidad de las ideas para resolver problemas de comunicación, transformar la percepción de las marcas y generar resultados de negocio demostrables.",
-        "En esta edición, el jurado ha estado formado por 345 profesionales de agencias y anunciantes de más de 30 países. Junto a Jungle PS21, Arena Media, McCann, LOLA Madrid, PHD Media, Darwin & Verne y Ogilvy completan el medallero español.",
-        "KFC ha sido el anunciante español más premiado de esta edición. Su proyecto Building Brand Lore, desarrollado por Arena Media y Jungle PS21, ha conseguido el único oro español en la categoría de eficacia sostenida durante tres o más años.",
-        "El reconocimiento pone en valor una estrategia de comunicación que ha permitido a la compañía construir un universo de marca propio, utilizando los códigos culturales de internet, el humor, los memes y las conversaciones de los consumidores como materia prima creativa.",
-        "La marca ha conseguido otros dos reconocimientos. Una plata por Fries Compensation, en la categoría de comercio y comunicación dirigida al consumidor, y un bronce por Unfamous Orders, en la categoría de marketing de influencia. Ambos proyectos han sido desarrollados por Arena Media y Jungle PS21.",
-        "Además de los reconocimientos obtenidos por KFC, Jungle PS21 y PHD Media han conseguido una plata en la categoría de automoción por Why Škoda?, para Škoda España.",
-        "McCann Spain, por su parte, ha obtenido tres galardones. Una plata por Rediscovering the Joy of Flying, el proyecto de construcción de marca desarrollado para Iberia durante los últimos años, y dos bronces por Vamos donde vas, para MAPFRE, y A Salary for Life, para Nescafé, este último compartido con Ogilvy Spain.",
-        "LOLA Madrid ha conseguido dos bronces por sus trabajos para The Magnum Ice Cream Company. El primero por House of Magnum, un proyecto que explora la relación entre la gastronomía, la artesanía y los códigos del lujo. El segundo por Unwrap the Summer, una campaña para Cornetto que trabaja sobre los rituales de consumo y su asociación con la llegada del verano.",
-        "Completa el palmarés español Darwin & Verne con un bronce por Eco-Illogical, desarrollado para SEO/BirdLife, en la categoría dedicada al cambio positivo y las organizaciones sin ánimo de lucro.",
-        "Entre las candidaturas españolas finalistas también figuran trabajos para McDonald’s y Purina, con la participación de agencias como TBWA, AFG Europe y diferentes compañías especializadas en producción, estrategia y comunicación.",
-        "Desde la Asociación de Agencias de Creatividad Transformadora (ACT), que celebra este año su cincuenta aniversario, destacan estos resultados como una muestra de la capacidad de las agencias españolas para generar valor empresarial a través de la creatividad.",
-        "El palmarés español deja, además, una lectura interesante desde la perspectiva del branding. Dos de sus principales reconocimientos, los obtenidos por KFC e Iberia, premian estrategias de construcción de marca desarrolladas durante varios años. En un contexto publicitario condicionado por la inmediatez, la fragmentación de las audiencias y la presión por obtener resultados a corto plazo, ambos casos reivindican el valor de la continuidad y la coherencia creativa."
-      ],
-      "imagen": "https://graffica.ams3.digitaloceanspaces.com/2026/12/NKuRwids-Jungle-PS21-Indie-of-the-Year-2-scaled-768x512.jpg",
-      "publicada": "2026-12-09T18:12:49+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "publicidad",
-        "premios",
-        "eficacia"
       ],
       "grupo": [],
       "breve": false
