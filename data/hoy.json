@@ -1,6 +1,721 @@
 {
-  "generado": "2026-12-11T04:48:58-03:00",
+  "generado": "2026-12-11T09:07:58-03:00",
   "notas": [
+    {
+      "id": "309d551a1668",
+      "tema": "mkt",
+      "fuente": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "idioma_original": "en",
+      "titulo": "Google suma los clics de AI Overviews y AI Mode a Analytics y a la API de Search Console",
+      "resumen": [
+        "GA4 tiene un nuevo informe de IA generativa con impresiones, clics y CTR de AI Overviews y AI Mode por página.",
+        "Un día antes, la API de Search Console empezó a devolver los mismos datos con un nuevo parámetro.",
+        "Así, agencias y analistas pueden incluir el tráfico de búsqueda con IA en sus informes sin exportar a mano."
+      ],
+      "texto": [
+        "Un nuevo informe de Analytics y una actualización de la API llevan los clics, las impresiones y el CTR de AI Overviews y AI Mode a herramientas de reporte fuera de Search Console.",
+        "Google Analytics ahora tiene un informe de IA generativa que muestra impresiones, clics y tasa de clics de AI Overviews y AI Mode para cada página del sitio (según las notas de versión). Los datos vienen de una propiedad de Search Console vinculada.",
+        "El informe llegó un día después de que Google empezara a devolver el mismo tipo de datos de IA a través de la API de Search Console. Search Console empezó a mostrar los clics y el CTR de AI Overviews y AI Mode el 1 de diciembre. Con los dos cambios, esos datos quedaron en las herramientas que los equipos ya usan para reportar la búsqueda orgánica.",
+        "La página de ayuda del informe lo ubica en la colección de Search Console de GA4 (junto a los informes de Search Console que GA4 ya tenía). Las dimensiones son página, país y dispositivo, y las métricas son impresiones, clics y CTR. Se definen igual que en el informe de rendimiento de IA generativa de Search Console, y los datos no van más atrás del 18 de mayo de 2026.",
+        "La página de ayuda aclara que las cifras de IA se muestran por separado (no se combinan con métricas de Analytics como usuarios activos, sesiones o eventos clave). Eso lo diferencia del informe de tráfico de búsqueda orgánica de Google en GA4, que lista páginas de destino con métricas de Search Console y de Analytics.",
+        "El informe aparece una vez que un flujo de datos web de GA4 se vincula con una propiedad de Search Console. Según la página de configuración, para crear el vínculo hace falta el rol de Editor en la propiedad de Analytics y ser propietario verificado de la propiedad de Search Console.",
+        "La colección de Search Console empieza sin publicar y se publica desde la Biblioteca, en el menú de la izquierda. Después, el informe aparece en Informes > Search Console > IA generativa. Los datos llegan a GA4 48 horas después de que Search Console los recoge.",
+        "La publicación de Google del 9 de diciembre dice que la API de Search Analytics ahora acepta un parámetro opcional, scope. Si se define como generativeAi, devuelve clics, impresiones y CTR de las distintas funciones de IA generativa (por ejemplo, AI Overviews, AI Mode y las funciones de IA de Discover).",
+        "Los datos de IA están disponibles para los tipos de búsqueda web, webMultimodal y discover, y van hasta el 18 de mayo de 2026. Igual que en Search Console, las filas de IA no tienen posición media ni desglose por consulta.",
+        "La publicación sugiere llevar los datos a tableros internos o alertas programadas “sin exportaciones manuales”. En su guía del 4 de diciembre en SEJ, Marie Haynes hacía que una herramienta de IA leyera el informe desde el navegador, porque los datos todavía no estaban en la API, y algunos de sus pasos implicaban exportar a mano archivos CSV desde Search Console.",
+        "Para agencias y analistas que reportan desde GA4, los clics de búsqueda con IA ahora pueden entrar en los informes para clientes y responsables sin pasar aparte por Search Console.",
+        "Los equipos que arman sus propios tableros pueden traer las cifras de búsqueda con IA por la API de forma programada (igual que ya traen otros datos de Search Console).",
+        "Los grupos de consultas de IA y la cuota de impresiones están en el informe Insights de Search Console, en una tarjeta de funciones de IA generativa que, según Google el 1 de diciembre, se está desplegando primero en un subconjunto global de propiedades. Ni la publicación sobre la API ni la página de ayuda de GA4 mencionan los grupos de consultas."
+      ],
+      "imagen": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-analytics-ai-search-report.jpg",
+      "publicada": "2026-12-11T08:00:31+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "SEO",
+        "Google Analytics",
+        "AI Overviews"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "informe IA generativa GA4 Search Console API"
+    },
+    {
+      "id": "cdb39bfa80d9",
+      "tema": "mkt",
+      "fuente": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
+      "idioma_original": "en",
+      "titulo": "En Chewy el SEO siguió creciendo mientras el tráfico desde IA subió 790 % desde una base chica",
+      "resumen": [
+        "El CEO de Chewy dijo que el tráfico orgánico de búsqueda creció un dígito medio en el último trimestre.",
+        "El tráfico que llega desde asistentes de IA subió 790 %, aunque todavía es una parte chica del total.",
+        "Según él, ese tráfico convierte mejor que el de búsqueda, pero no dio cifras de la diferencia."
+      ],
+      "texto": [
+        "El tráfico de SEO de Chewy creció un dígito medio el último trimestre, mientras que el tráfico derivado de IA subió 790 % desde una base muy chica, dijo el CEO Sumit Singh en la presentación de resultados del 9 de diciembre del minorista de productos para mascotas.",
+        "Singh también dijo a los analistas que el tráfico derivado de IA convierte mejor que el de SEO, aunque habló de “una etapa muy temprana” y no quiso ponerle número a la diferencia.",
+        "Las cifras corresponden al tercer trimestre fiscal de Chewy, que terminó el 1 de noviembre. Al inicio de la presentación, Chewy dijo que, “salvo que se indique lo contrario”, todas las comparaciones serían “contra el período comparable del año fiscal 2025”. Según su informe de resultados, la empresa tenía 21,9 millones de clientes activos al cierre del trimestre.",
+        "Singh mencionó por iniciativa propia el tráfico de búsqueda y de IA en sus palabras preparadas, después de decir que Chewy cree que “el paso al descubrimiento agéntico” va a llevar demanda a la empresa “a un ritmo cada vez mayor”.",
+        "“Mientras algunas empresas describieron dificultades en esta transición, Chewy ve tendencias de tráfico general sanas y en mejora”, dijo. El tráfico combinado de SEO y AEO, el término que usó para el tráfico derivado de IA, subió en torno al quince por ciento en el tercer trimestre.",
+        "El analista de J.P. Morgan Doug Anmuth pidió un desglose y señaló que el crecimiento del SEO de Chewy podía diferir de lo que veían otros. Singh respondió que el SEO “subió un dígito medio en el trimestre”, mientras que el AEO creció 790 %, y que el AEO “todavía representa una porción relativamente chica del tráfico orgánico combinado”.",
+        "El tráfico directo, que describió como el que llega a la app de Chewy o desde sus propios canales, subió entre un dígito bajo y uno medio.",
+        "Singh no dio en números la participación del AEO en el tráfico orgánico.",
+        "El analista de Evercore Mark Mahaney preguntó cómo convierten el tráfico de AEO y el de SEO para Chewy.",
+        "Singh respondió que “el AEO convierte mejor que el SEO”, pero no quiso “fijar una diferencia de base entre los dos”.",
+        "El analista de William Blair Dylan Carden preguntó cómo se comportan los clientes que llegan por canales de IA comparados con los de búsqueda.",
+        "Singh respondió que “el comportamiento es mejor en muchos de estos canales”, tanto en el tráfico derivado de IA como en el enviado por agentes personales de IA.",
+        "Dijo que es una etapa muy, muy temprana y que esos canales son “muy poco relevantes en la mezcla total de tráfico”. Agregó que se espera que los clientes que llegan después de terminar su investigación vengan “más preparados para convertir”.",
+        "En sus palabras preparadas dijo: “El tráfico agéntico sigue siendo una parte chica pero creciente de nuestro negocio”. Una publicación del 5 de mayo en el sitio para inversores de Chewy, firmada por él, se titulaba “La IA no va a desestabilizar a Chewy. Va a dirigir la demanda hacia ella”.",
+        "Los números de un gran minorista online muestran que la búsqueda orgánica sigue creciendo mientras el tráfico derivado de IA sube desde una base chica, y su CEO dice que esas visitas desde IA convierten mejor.",
+        "Dos presentaciones de resultados que cubrí el mes pasado dieron otra versión. Ziff Davis dijo que “no planea una recuperación de la búsqueda” y Tripadvisor dijo que el SEO seguirá pesando sobre su crecimiento en 2027.",
+        "Para los equipos de SEO y analítica de comercio minorista, son las tasas de crecimiento del tráfico orgánico y del derivado de IA de una empresa que cotiza en bolsa, para comparar con sus propios informes cuando la dirección pregunte si las respuestas de IA se están llevando el tráfico de búsqueda.",
+        "Singh dijo que Chewy busca “seguir siendo líder en el comercio agéntico” trabajando con “innovadores de todo el ecosistema agéntico”, mientras amplía las capacidades agénticas de sus propias plataformas digitales."
+      ],
+      "imagen": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/chewy-storefront.jpg",
+      "publicada": "2026-12-11T06:30:40+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "SEO",
+        "tráfico IA",
+        "ecommerce"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "tráfico referido IA versus SEO conversión ecommerce"
+    },
+    {
+      "id": "1971ece60ad2",
+      "tema": "mkt",
+      "fuente": "Google Ads & Commerce",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "idioma_original": "en",
+      "titulo": "Google lleva la compra directa con UCP a los anuncios de YouTube y a más plataformas de ecommerce",
+      "resumen": [
+        "Los anuncios de YouTube en celulares y televisores de Estados Unidos ya permiten comprar con Google Pay sin abrir otra pestaña.",
+        "Funciona con campañas Demand Gen y Performance Max, y toma los productos del feed de Merchant Center.",
+        "Shopify extiende la función a todos sus comercios elegibles de Estados Unidos, Canadá y Australia, y suman integraciones BigCommerce, Salesforce y Stripe."
+      ],
+      "texto": [
+        "Google está llevando a los anuncios de YouTube y a más plataformas de comercio electrónico el pago impulsado por el Universal Commerce Protocol (UCP), para que se pueda comprar al instante en cualquier lugar de Google donde surja la inspiración.",
+        "El pago con UCP se está desplegando en los anuncios de YouTube en celulares y televisores en Estados Unidos, y permite comprar productos directamente con Google Pay en el momento en que se ven en un video, sin abrir pestañas nuevas ni volver a cargar los datos de pago. Las empresas pueden sumarse desde Google Merchant Center o desde plataformas compatibles como Shopify, Salesforce y BigCommerce.",
+        "Google pide pensar en la última vez que alguien vio algo que quería mientras miraba un video, como una campera en el haul de un creador o una licuadora en una demostración de cocina. Quererlo era fácil, pero comprarlo solía implicar abrir otra pestaña, buscar el producto y volver a ingresar los datos de pago.",
+        "Google desarrolló el UCP junto con la industria como un estándar abierto para eliminar esa fricción. El UCP permite pasar de la inspiración al pago en pocos clics, en cualquier lugar donde se descubra un producto. En Google, eso ya incluye la app de Gemini, AI Mode y las fichas de productos orgánicas de la Búsqueda.",
+        "Con cientos de miles de marcas ya activas en UCP en Google, la empresa dice que ahora ayuda a los negocios a llegar a la gente de más formas y que hace más fácil empezar.",
+        "Desde esta semana, el pago con UCP en los anuncios de YouTube en televisores y celulares pasa a disponibilidad general en Estados Unidos.",
+        "El pago con UCP funciona dentro de las campañas Demand Gen y Performance Max de los anuncios de YouTube, a través de Google Ads y Display & Video 360. Los productos salen del feed de Google Merchant Center, así que lo que ven los espectadores refleja el catálogo y el inventario propios.",
+        "Muchos comercios ya pueden sumarse al pago con UCP desde el centro de integraciones de Merchant Center, y ahora se suman integraciones con plataformas de ecommerce para empresas de todos los tamaños, como KONG vía BigCommerce (parte de Commerce Inc.), SharkNinja con Salesforce y varios comercios que usan Stripe. Más empresas empezarán a sumarse pronto a través de PayPal y WooCommerce. Al mismo tiempo, Shopify amplía el pago con UCP en Google a todos los comercios elegibles de Estados Unidos, Canadá y Australia.",
+        "Con UCP, los minoristas siguen siendo quienes venden formalmente y mantienen la relación directa con sus clientes mientras amplían su alcance. Además del pago directo, funciones como Cart Transfer e Identity Linking buscan la experiencia de compra más fluida. Y como UCP complementa la forma en que los agentes pueden navegar la web en nombre de los consumidores, ayuda a habilitar experiencias agénticas confiables.",
+        "Google dice que con el tiempo va a seguir sumando funciones y ampliándose a más categorías y experiencias agénticas, incluidas las Tareas en Gemini."
+      ],
+      "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/UCP_checkout_hero.max-600x600.format-webp.webp",
+      "publicada": "2026-12-10T17:00:00+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "YouTube Ads",
+        "ecommerce",
+        "Google"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Universal Commerce Protocol YouTube Ads compra directa"
+    },
+    {
+      "id": "d02666a7309a",
+      "tema": "ia",
+      "fuente": "The Verge · IA",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "idioma_original": "en",
+      "titulo": "Google lanza dos modelos de transcripción de Gemini, integrados en la app",
+      "resumen": [
+        "Gemini Transcribe Live 1 está pensado para tiempo real y llamadas; Gemini Transcribe 1, para audios de hasta ocho horas.",
+        "Google dice que son más precisos y que permiten agregar hasta 1.000 términos personalizados.",
+        "También llegarán a los subtítulos automáticos de YouTube, a Chrome y a Google Antigravity."
+      ],
+      "texto": [
+        "Gemini Transcribe 1 puede transcribir audios de hasta ocho horas.",
+        "Google lanza dos nuevos modelos de IA para transcribir audio, y van a estar disponibles dentro de la app de Gemini, según la empresa. Los modelos, Gemini Transcribe Live 1 y Gemini Transcribe 1, “ofrecen mayor precisión” y permiten agregar hasta 1.000 términos personalizados, según Google.",
+        "Gemini Transcribe Live 1: pensado para agentes de voz en tiempo real y llamadas telefónicas en vivo (telefonía de 8 kHz), con mejor reconocimiento de respuestas habladas cortas y con ruido, y de combinaciones de letras y números.",
+        "Gemini Transcribe 1: pensado para transcribir por lotes audios de hasta 8 horas, con marcas de tiempo por palabra y reconocimiento de hasta 8 hablantes en grabaciones de menos de 15 minutos.",
+        "Google también asegura que Gemini Transcribe 1 procesa audio pregrabado alrededor de un 30 % más rápido que Gemini 3.5 Transcribe, lanzado en agosto.",
+        "El lanzamiento de estos modelos “Gemini Audio” centrados en la transcripción sigue al anuncio de dos modelos de audio de Gemini 4 la semana pasada. Además de la app de Gemini, los nuevos modelos Transcribe estarán disponibles en YouTube “para subtítulos automáticos en todos los videos”, y también en Chrome y en Google Antigravity."
+      ],
+      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publicada": "2026-12-10T14:29:32-05:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Gemini",
+        "transcripción",
+        "Google"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Gemini Transcribe modelos transcripción audio"
+    },
+    {
+      "id": "d6611e3edd57",
+      "tema": "ia",
+      "fuente": "Google · IA",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "idioma_original": "en",
+      "titulo": "Google actualiza SynthID Detector y lanza la API Verify AI",
+      "resumen": [
+        "Google actualizó SynthID Detector para que también revise las credenciales de contenido C2PA.",
+        "Además, lanzó la API Verify AI."
+      ],
+      "texto": [],
+      "imagen": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+      "publicada": "2026-12-10T17:00:00+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "IA generativa",
+        "C2PA",
+        "Google"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "SynthID Detector C2PA Content Credentials verificar imágenes IA"
+    },
+    {
+      "id": "791665520a05",
+      "tema": "mkt",
+      "fuente": "Social Media Today",
+      "url": "https://www.socialmediatoday.com/news/meta-adds-new-connectors-to-muse-for-small-business/877035/",
+      "idioma_original": "en",
+      "titulo": "Meta suma conectores a Muse for Small Business, con Adobe, Hootsuite, HubSpot y Zendesk",
+      "resumen": [
+        "Las pequeñas y medianas empresas ahora pueden activar sus propios agentes de Muse a través de siete nuevos socios.",
+        "Entre ellos están Adobe, Hootsuite, HubSpot y Zendesk."
+      ],
+      "texto": [],
+      "imagen": "",
+      "publicada": "2026-12-10T16:51:40-05:00",
+      "minutos": 1,
+      "etiquetas": [
+        "Meta",
+        "agentes",
+        "pymes"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Meta Muse for Small Business agentes conectores"
+    },
+    {
+      "id": "7710bf7a6f3e",
+      "tema": "mkt",
+      "fuente": "Ahrefs (SEO y GEO)",
+      "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+      "idioma_original": "en",
+      "titulo": "Lo viejo del SEO vuelve a ser nuevo: las técnicas de búsqueda con IA tienen más de 70 años",
+      "resumen": [
+        "Ahrefs repasa siete técnicas que se venden como nuevas para la búsqueda con IA y muestra que nacieron en bibliotecas, laboratorios y redacciones.",
+        "Según un estudio propio, las menciones de marca se correlacionan con la visibilidad en AI Overviews unas tres veces más que los backlinks.",
+        "La nota repasa la autoridad, el fan-out de consultas, el chunking, las señales de clics y la búsqueda semántica."
+      ],
+      "texto": [
+        "La nota sostiene que los consejos de AEO más de moda tienen más de 70 años: los SEO recién se están poniendo al día con lo que bibliotecarios, psicólogos e investigadores de la comunicación ya sabían en los años 50 y 60. La puntuación de autoridad tenía un antecedente formal en 1953, el chunking de contenidos entró en la psicología cognitiva en 1956 y en los 60 los índices de citas seguían qué trabajos citaban otros investigadores, el antecedente académico de los backlinks y las menciones de marca.",
+        "Lo que faltaba era la infraestructura: el paper de Google de 2017 “Attention Is All You Need” presentó la arquitectura Transformer, que hizo posibles los grandes modelos de lenguaje y, con ellos, la búsqueda con IA. La nota recorre siete técnicas en el orden en que se inventaron, todas como respuesta a la misma pregunta: cómo ayudar a la gente a encontrar información confiable.",
+        "Autoridad: en la búsqueda con IA, autoridad es ser la fuente que mencionan personas y publicaciones confiables cuando aparece un tema. En 1873, Frank Shepard empezó a publicar listas de los casos judiciales que citaban fallos anteriores, una especie de puntuación de confianza construida con lo que otras fuentes decían. Los modelos de IA, a diferencia del SEO basado en links, se influyen por cuán seguido, dónde y en qué contexto se menciona una marca. Un estudio de Ahrefs sobre 75.000 marcas encontró que las menciones en la web se correlacionaban con la visibilidad en AI Overviews unas tres veces más que los backlinks (0,664 frente a 0,218), y otro halló la mayor correlación en las menciones en YouTube (alrededor de 0,737).",
+        "Fan-out de consultas: cuando se le pregunta a una IA por “las mejores zapatillas para correr”, divide la pregunta en búsquedas relacionadas (para pie plano, para trail, de menos de 100 dólares), las corre y combina los resultados. Dividir un tema en facetas viene de 1933; lo nuevo es la escala. La recomendación es buscar necesidades recurrentes y no frases exactas, y no hace falta una página por cada variante.",
+        "Chunking: escribir pasajes que se entiendan solos para que una IA pueda extraerlos como respuesta. Pero no se puede controlar cómo cada sistema divide una página, y Danny Sullivan, de Google, pidió a los editores no partir el contenido en trocitos para los modelos ni hacer dos versiones. La meta, dice la nota, es que cada sección valga la pena ser extraída. El origen está en George Miller, que en 1956 mostró que agrupar información en unidades ayuda a recordarla, y en la pirámide invertida del periodismo y el principio de “empezar por la respuesta”.",
+        "La nota cita un análisis de Dan Petrovic sobre 7.060 consultas con Gemini: se seleccionaron en promedio unas 2.000 palabras entre todas las fuentes por consulta, y en páginas de más de 3.000 palabras solo un 13 % del contenido fue usado. Como no se elige qué parte se usa, cada parte tiene que sostenerse sola.",
+        "Señales de clics: en el juicio antimonopolio contra Google en 2023, el vicepresidente de Búsqueda Pandu Nayak declaró sobre NavBoost, un sistema que usa datos de clics para ajustar los rankings. La idea viene de 1971, cuando J. J. Rocchio describió la retroalimentación de relevancia. Google dijo que AI Overviews y AI Mode usan las mismas señales centrales, así que las páginas que satisfacen a quien busca son las que la IA tiene más chances de ver. Un estudio de Ahrefs encontró que las visitas que llegan desde IA ven menos páginas y rebotan más.",
+        "Búsqueda semántica: relacionar búsquedas y contenidos por significado y no por palabras exactas, en general con vectores. Gerard Salton publicó el modelo de espacio vectorial y en 1988 Bellcore patentó la indexación semántica latente. Según la nota, Google no cambió palabras clave por significado con BERT en 2019, sino que sumó el significado encima: las palabras clave encuentran candidatos, los sistemas semánticos los reordenan y los clics afinan el orden. La IA se apoya más en el significado, pero las capas viejas siguen ahí, así que lo básico sigue contando.",
+        "La nota también señala que si se le hace a ChatGPT la misma pregunta dos veces se pueden obtener respuestas, recomendaciones y fuentes distintas, porque los modelos generan cada respuesta prediciendo palabras probables."
+      ],
+      "imagen": "https://ahrefs.com/blog/wp-content/uploads/2026/12/everything-old-in-seo-is-new-by-despina-gavoyannis-ai-search.jpg",
+      "publicada": "2026-12-10T11:02:55+00:00",
+      "minutos": 8,
+      "etiquetas": [
+        "SEO",
+        "GEO",
+        "búsqueda con IA"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "historia técnicas SEO búsqueda IA autoridad menciones"
+    },
+    {
+      "id": "6bd3cf6b409a",
+      "tema": "mkt",
+      "fuente": "Sprout Social Insights",
+      "url": "https://sproutsocial.com/insights/social-media-trends/",
+      "idioma_original": "en",
+      "titulo": "Seis tendencias de redes sociales para 2027, según datos de Sprout Social",
+      "resumen": [
+        "Por primera vez, el video deja el primer puesto: lo que más piden los consumidores es contenido hecho por personas, no “slop” de IA.",
+        "Crecen el contenido de empleados, los creadores de nicho, las series verticales y el video casero tipo “yap”.",
+        "Las marcas compiten por una atención que no crece, y la apuesta es construir comunidades propias y ser originales."
+      ],
+      "texto": [
+        "Sprout Social combinó datos de rendimiento, opiniones de especialistas y encuestas a consumidores para trazar las tendencias de 2027, que según la nota vuelven a centrarse en el motivo original de las redes: la interacción humana. Algunas tendencias del año anterior, como la comunidad y la autenticidad, se mantienen.",
+        "Contenido hecho por humanos: por primera vez en años, el video deja el primer puesto. Los consumidores ubican el contenido hecho por personas como lo primero que quieren que prioricen las marcas. El 61 % de los encuestados en el cuarto trimestre de 2026 dice ver seguido anuncios que cree generados con IA, y alrededor del 40 % de ellos dice que eso le hace ver peor a la marca. La recomendación es poner caras, rotular con claridad el contenido hecho con IA y usarla para ganar tiempo para el oficio y la estrategia.",
+        "Empleados, usuarios y creadores: el contenido generado por empleados creció este año. Según el informe de marketing de influencers 2026 de Sprout, el 40 % de los consumidores ve el contenido de empleados más auténtico que el de la cuenta principal de la marca, y el 46 % quiere ver a trabajadores de primera línea. Los consumidores confían más en usuarios comunes (57 %) que en expertos o megainfluencers para recomendaciones, y dos tercios compraron algo por recomendación de un influencer en el último año. Los creadores chicos y de nicho siguen siendo buena apuesta.",
+        "Series verticales y video casero: las series verticales explotaron en 2026, con ejemplos como la miniserie de Banana Republic The Agency o el drama de misterio de Virgin Voyages. El 36 % dice que es más probable que mire un video de más de 30 minutos de una marca que sigue que uno corto. Para marcas sin presupuesto de producción, la alternativa es el video lo-fi: charlas desde el sillón, transmisiones en vivo, recorridas y el formato “yap”, de un creador charlando con su audiencia.",
+        "De las redes al mundo real: lo que pasa en redes rara vez se queda ahí. La nota menciona activaciones en eventos como Coachella, creadores que llegan a Netflix o al cine, y la activación sin celulares de Pinterest en Coachella 2026. Sugiere pensar cómo se traduce el contenido social al mundo físico.",
+        "Comunidades propias frente a la saturación: los ciclos de contenido van más rápido que nunca y solo el 22 % espera pasar más tiempo en redes en 2027, así que las marcas compiten por una porción fija de atención. Más de ocho de cada diez se sumarían a al menos un espacio de marca más chico, con los grupos de Facebook (40 %) y los canales de mensajería (27 %) a la cabeza. Allí buscan descuentos exclusivos, acceso anticipado, ayuda y conexión con otros fans. El ejemplo es Ocean Spray en Threads, que creció participando del debate anual sobre la salsa de arándanos.",
+        "Originalidad: los consumidores marcan la calidad de productos y servicio y la originalidad del contenido como lo que más hace destacar a una marca, y quieren que sea auténtica (50 %) y cercana (41 %). El ejemplo es la colaboración de Oatly y Quiksilver, en la que la marca mandó a su empleado de sistemas a entrevistar asistentes a un torneo de surf en Francia.",
+        "La conclusión de la nota es que, mientras la actividad de bots supera a la humana en internet, los consumidores quieren marcas reales: depender de contenido generado con IA sin transparencia o subirse a tendencias ajenas a los valores propios puede afectar la credibilidad. En atención al cliente, en cambio, la IA es más aceptada: el 52 % ve con buenos ojos los chatbots de soporte, aunque el 43 % quiere poder pasar enseguida a una persona."
+      ],
+      "imagen": "https://media.sproutsocial.com/uploads/2026/12/virgin.png",
+      "publicada": "2026-12-10T17:00:08+00:00",
+      "minutos": 13,
+      "etiquetas": [
+        "redes sociales",
+        "tendencias",
+        "contenido"
+      ],
+      "grupo": [],
+      "breve": true,
+      "consulta": "tendencias redes sociales 2027 contenido humano marcas"
+    },
+    {
+      "id": "4627185aa65a",
+      "tema": "mkt",
+      "fuente": "Marketing4eCommerce",
+      "url": "https://marketing4ecommerce.net/top-hashtags-mas-usados-en-instagram-tiktok-y-linkedin-en-el-mundo/",
+      "idioma_original": "es",
+      "titulo": "Los hashtags más usados en la historia de Instagram y TikTok",
+      "resumen": [
+        "Los hashtags genéricos y emocionales dominan Instagram, con #love, #instagood y #instagram a la cabeza.",
+        "En TikTok lidera #Capcut, con 10.600 millones de publicaciones, seguido por etiquetas de viralidad como #Foryoupage.",
+        "Los datos salen del informe Digital 2027 de We Are Social."
+      ],
+      "texto": [
+        "A lo largo de la historia de las redes sociales, diversas plataformas se han convertido en plataformas esenciales para marcas e influencers que desean llegar a un público más amplio, dar a conocer productos, crear comunidades afines, mejorar el engagement y aumentar las conversiones, entre otros beneficios. Redes como Instagram y TikTok albergan información de interés para diferentes públicos objetivos y en cada una de ellas el uso de los hashtags es esencial para destacar.",
+        "Los hashtags o etiquetas resultan elementos de gran ayuda para lograr que los contenidos publicados, tanto en feed, stories o reels, tengan más visibilidad y un mejor posicionamiento. Al incluir un hashtag relacionado a la temática de un post en particular, el algoritmo de Instagram, por ejemplo, lo podrá tomar en cuenta y hará que el mismo figure entre los primeros lugares de la búsqueda que se despliega al pulsar sobre ese hashtag.",
+        "A lo largo de toda la historia de Instagram, estos son los hashtags más populares, los que han sido usados más veces desde el nacimiento de esta red social, junto con el número de veces que fueron utilizados:",
+        "Como ves, los hashtags genéricos y emocionales dominan la lista de los hashtags más usados en Instagram, con #love, #instagood y #instagram a la cabeza. Además, etiquetas como #happy y #cute muestran la preferencia de los usuarios por compartir contenido optimista y motivador.",
+        "En cuanto a la relevancia del contenido visual, la fotografía sigue siendo un pilar central en la plataforma, con hashtags como #photography y #photooftheday manteniendo una fuerte presencia.",
+        "El impacto del turismo y el lifestyle también es evidente, con #travel (796M) y #explore (773M) como etiquetas clave para los viajeros y creadores de contenido que buscan compartir experiencias. La gastronomía no se queda atrás, con #food (551M) consolidándose como un tema de alto interés.",
+        "Por último, la cultura digital y la participación están representadas por etiquetas como #instalike (610M), #tbt (587M) (Throwback Thursday) y #repost (571M), que sugieren una tendencia a reciclar y compartir contenido de forma interactiva. Asimismo, el crecimiento de cuentas sigue siendo una prioridad para muchos usuarios, como lo demuestran #follow (775M) y #followme (564M), utilizadas estratégicamente para fomentar el engagement.",
+        "Si tenemos en cuenta todos los contenidos publicados a lo largo de la historia de TikTok, podemos descubrir los hashtags que han sido utilizados más veces.",
+        "Los hashtags más utilizados en publicaciones de TikTok reflejan las tendencias y dinámicas clave de la plataforma. Como ves, #Capcut lidera la lista con 10.600 millones de publicaciones, lo que muestra la gran popularidad de esta herramienta de edición dentro de la comunidad de creadores.",
+        "El hashtag #Foryoupage refuerza la importancia de la viralidad en la plataforma, al igual que #viral y #trending, que siguen siendo esenciales para los creadores que buscan maximizar su alcance. Destaca también el crecimiento de #Duet, lo que sugiere que los formatos colaborativos siguen siendo una estrategia clave en la plataforma.",
+        "En cuanto al contenido, #Comedy y #Viralvideo muestran que los usuarios de TikTok siguen priorizando el entretenimiento y el humor. También llama la atención la presencia de #Parati el equivalente en español de #ForYou, lo que refleja la fuerte base de usuarios hispanohablantes en la plataforma.",
+        "En general, la lista de hashtags más usados confirma que TikTok sigue siendo una plataforma donde la viralidad, la creatividad y el entretenimiento dominan, con un crecimiento notable en herramientas de edición, colaboraciones y contenido humorístico.",
+        "Los datos de este artículo proceden del informe Digital 2027 realizado por We Are Social."
+      ],
+      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2023/02/hashtags-mas-usados-del-mundo.jpg",
+      "publicada": "2026-12-11T09:53:43+00:00",
+      "minutos": 3,
+      "etiquetas": [
+        "hashtags",
+        "Instagram",
+        "TikTok"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "hashtags más usados Instagram TikTok Digital 2027"
+    },
+    {
+      "id": "e506eed0724e",
+      "tema": "dis",
+      "fuente": "Gràffica",
+      "url": "https://graffica.info/whatsapp-introduce-los-stickers-con-sonido-cuando-las-imagenes-empiezan-a-hablar/",
+      "idioma_original": "es",
+      "titulo": "WhatsApp suma stickers con sonido",
+      "resumen": [
+        "WhatsApp empezó a desplegar stickers animados con una pista de audio en Android y iPhone.",
+        "Se crean desde un video y se les puede sumar el sonido original, un efecto, un archivo o la propia voz.",
+        "El audio queda silenciado hasta que quien recibe lo activa."
+      ],
+      "texto": [
+        "WhatsApp ha comenzado a desplegar una nueva función que permite incorporar sonido a los stickers. La evolución de uno de los recursos gráficos más populares de la comunicación digital abre nuevas posibilidades expresivas, modifica la manera en que interpretamos las imágenes y amplía el lenguaje visual de los memes.",
+        "Imaginemos el típico sticker de WhatsApp de alguien que aplaude. Hasta ahora, la interpretación de ese gesto dependía fundamentalmente del contexto de la conversación. Podía expresar entusiasmo, reconocimiento o, simplemente, ironía. Pero ¿qué ocurre si a esa misma imagen le añadimos un aplauso lento y solitario? ¿Y si incorporamos una carcajada, un abucheo o la voz de alguien diciendo «bravo, campeón»? La imagen sigue siendo exactamente la misma, pero su significado puede cambiar por completo.",
+        "WhatsApp ha comenzado a incorporar esa posibilidad a su aplicación. Desde finales de noviembre, algunos usuarios de Android y iPhone pueden crear, editar y compartir stickers animados que incluyen una pista de audio. La funcionalidad, documentada por el medio especializado WABetaInfo, se está desplegando progresivamente y ya ha llegado a algunas cuentas que utilizan la versión convencional de la aplicación para iPhone.",
+        "El funcionamiento es relativamente sencillo. A partir de un vídeo de nuestra galería, WhatsApp genera un sticker animado al que podemos incorporar el sonido original, un efecto sonoro de la biblioteca de la aplicación, un archivo de audio o incluso una grabación de nuestra propia voz. El resultado se puede guardar y reutilizar en cualquier conversación.",
+        "Los nuevos stickers incorporan un pequeño icono de altavoz que indica la presencia de sonido. Para evitar que los chats se conviertan en una sucesión de ruidos, voces y canciones, el audio permanece silenciado hasta que el destinatario decide activarlo.",
+        "Aunque pueda parecer una actualización menor dentro de las numerosas novedades que introduce WhatsApp, desde el punto de vista de la comunicación visual resulta especialmente interesante. El sonido se incorpora a un formato gráfico que millones de personas utilizan diariamente para expresar emociones, construir significados y sustituir palabras."
+      ],
+      "imagen": "https://graffica.ams3.digitaloceanspaces.com/2026/12/rc4KE2Xg-Hhmy-TF15l8mO8SRhP7CrdX1wLlBRDtG7FfW017WO-D2OjIp5Xx8CJWyjne-25gAImhemw1VGIQPs1EEp675JcZf3i2UmJtBF2Nc1-si-AU1ny2N-c2qALO5XevjvOr9ufKGfF03ORsbSexLmvYKt-BAOloUabxLCat7KUkrMcjqLWf_JCaTZ7ofFD7taxOJ-1-768x428.jpg",
+      "publicada": "2026-12-11T08:00:00+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "WhatsApp",
+        "stickers",
+        "comunicación visual"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "WhatsApp stickers con sonido cómo crear"
+    },
+    {
+      "id": "32036ec0362f",
+      "tema": "dis",
+      "fuente": "Creative Boom",
+      "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
+      "idioma_original": "en",
+      "titulo": "Manual renueva la identidad de The Social Hub con el tiempo como idea central",
+      "resumen": [
+        "El estudio de Ámsterdam Manual rediseñó la marca de The Social Hub, que reúne hotel, coworking y eventos en 21 hoteles europeos.",
+        "El logo es una figura de 12 lados que remite a las horas del reloj y los meses del año, y se usa como marco, recorte y troquel.",
+        "El sistema incluye una tipografía propia, Hour Font, una paleta amplia y fotos de personas reales en lugar de interiores vacíos."
+      ],
+      "texto": [
+        "El estudio de Ámsterdam crea una nueva identidad para la marca de hospitalidad híbrida, con un logo basado en una esfera de reloj de 12 lados.",
+        "Una habitación de hotel. Un escritorio de coworking. Un recital en una terraza. Una sesión de gimnasio. Son cosas que a la gente le gusta reservar en las ciudades, pero en general por separado. ¿Y si se pudieran hacer las cuatro en la misma visita?",
+        "Esa es la idea central de la nueva identidad de The Social Hub, que reúne bajo un mismo techo a viajeros, coworkers, estudiantes y vecinos en 21 hoteles de ocho países europeos.",
+        "En la última década, The Social Hub pasó de ser un concepto pionero de hospitalidad a algo más amplio y consolidado. Su público creció con la marca: ahora es más premium, más maduro, más emprendedor y más internacional.",
+        "Para transmitir esta nueva realidad, The Social Hub le pidió al estudio Manual, de Ámsterdam, que desarrollara un sistema de marca flexible que reflejara dónde está la marca hoy y dejara lugar para lo que pueda ser en el futuro.",
+        "El punto de partida de la agencia fue una observación simple: nadie va a The Social Hub por una sola cosa. La visita puede empezar con una estadía en el hotel, una lluvia de ideas en el coworking, un concierto o unos tragos en la terraza. Y en general se convierte en varias de esas cosas a la vez.",
+        "A partir de ahí, definieron el tiempo como concepto organizador central, y eso se ve en toda la identidad.",
+        "El nuevo logo de The Social Hub es un recurso gráfico de 12 lados que representa tanto las 12 horas de la esfera de un reloj como los 12 meses del año. Su borde festoneado lo hace amigable y fácil de reconocer, ya sea en un afiche, en la ropa o en un cartel físico.",
+        "La forma recorre toda la marca como marco, recorte e incluso perforación. En el folleto de membresía, por ejemplo, un agujero con forma de esfera de reloj atraviesa las páginas junto a la foto de una fiesta y el título “Arms wide open”.",
+        "La idea del reloj va todavía más lejos en el trabajo de motion. En las piezas animadas, barridos en ángulo giran alrededor del logo como un segundero, revelando fotografías o cortando la pantalla en bloques de color.",
+        "La paleta va del azul cobalto, el rojo buzón y el naranja al rosa suave, el lima, el bordó, el azul marino y el verde bosque, lo que le da a la marca muchas combinaciones posibles.",
+        "Junto con el estudio tipográfico neerlandés Blast Foundry, Manual desarrolló una tipografía a medida, Hour Font, con letras que tienen cortes en ángulo que remiten a las divisiones de una esfera de reloj. Caracteres expresivos y un sistema de números pensado la extienden a todo, desde la comunicación hasta la señalética.",
+        "“Enseguida entendimos que teníamos que correr el mensaje de The Social Hub como un espacio lindamente diseñado y enfocarlo en lo que pasa adentro y en cómo la marca ayuda a construir comunidades”, explica Joe Burrin, director creativo de Manual Amsterdam.",
+        "“El tiempo une todo”, agrega. “Nos divertimos mucho buscando formas creativas y originales de inyectar sutilmente ese tema en cada aspecto del lenguaje visual de The Social Hub, dándole propósito y sentido a todo, desde la señalética hasta el gimnasio, los carteles de ‘no molestar’ y hasta la vajilla.”",
+        "En la fotografía, Manual quiso evitar los interiores pulidos y vacíos que suelen preferir las marcas de hoteles. En cambio, trabajó con la fotógrafa barcelonesa Ana Cuba para retratar a parejas, amigos y viajeros locales pasando tiempo juntos.",
+        "Manual también actualizó la estrategia de marca general de The Social Hub y entregó una biblioteca completa de plantillas e imágenes para que los equipos puedan aplicar la marca en distintos mercados por su cuenta.",
+        "Los nuevos diseños ya se usan en el programa de membresía de The Social Hub, que se lanzó en Barcelona a mediados de noviembre tras pruebas en Florencia y Roma. Pensado alrededor de un nuevo modelo de pertenencia, reúne a personas con valores e intereses en común, y encaja en la marca principal gracias al sistema de Manual. La identidad se va a implementar de a poco en los 21 hoteles durante los próximos meses.",
+        "“En la última década, The Social Hub evolucionó de un concepto pionero de hospitalidad a una plataforma mucho más amplia de conexión, que reúne bajo un mismo techo a viajeros, estudiantes, emprendedores, coworkers y comunidades locales”, dice Charlie Ayres, responsable de marca de The Social Hub. “A medida que el negocio creció, la marca necesitaba evolucionar con él, reflejando la escala de nuestra ambición y la riqueza de las experiencias que creamos todos los días.",
+        "“Trabajando de cerca con Manual, creamos una identidad que marca un nuevo estándar de calidad y coherencia en todo el negocio, y que conserva la flexibilidad que necesitamos para acompañar el ecosistema siempre cambiante de personas, lugares y posibilidades de The Social Hub.”"
+      ],
+      "imagen": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp",
+      "publicada": "2026-12-10T07:00:00+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "branding",
+        "identidad visual",
+        "tipografía"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Manual rebranding The Social Hub identidad"
+    },
+    {
+      "id": "ff5f88700687",
+      "tema": "dis",
+      "fuente": "No Film School",
+      "url": "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain",
+      "idioma_original": "en",
+      "titulo": "Por qué el Color Mode de Premiere deja atrás Lift, Gamma y Gain",
+      "resumen": [
+        "En Adobe MAX 2026, Jason Druss presentó Color Mode, el nuevo espacio de etalonaje de Premiere 27.0, pensado para editores.",
+        "Las zonas reemplazan a Lift, Gamma y Gain, las operaciones reemplazan capas y nodos, y los estilos editables reemplazan a los LUT creativos.",
+        "Todo funciona con un cálculo que tiene en cuenta el espacio de color, y Premiere sigue aceptando LUT."
+      ],
+      "texto": [
+        "Ese es el punto de partida de Jason Druss, gerente principal de marketing de producto de Premiere, en su sesión de Adobe MAX 2026 sobre Color Mode, el nuevo espacio de trabajo de etalonaje de Premiere 27.0. Druss dice que el modelo de Lift, Gamma y Gain se diseñó para Rec. 709 y una curva gamma de 2,4, no para el material log y raw con el que trabajan hoy los editores. Por eso Color Mode toma otro camino. “No hay Lift, Gamma, Gain en Color Mode”, le dijo a una sala llena, y las zonas ocupan su lugar.",
+        "Druss aclara de entrada que también es editor y fue colorista (en WarnerMedia, NFL Films y su propio estudio). Su tesis es que durante unos 15 años los editores tuvieron que elegir entre un techo bajo y un precipicio: los controles deslizantes de su programa de edición o una aplicación de etalonaje dedicada con, en sus palabras, “un enorme impuesto al flujo de trabajo”. Hasta ahora, dice, nadie había construido un sistema profesional de etalonaje pensado solo para editores.",
+        "Para quien está acostumbrado a una herramienta de color diseñada para coloristas, el cambio puede resultar brusco, así que Druss repasa qué cambió. Las zonas reemplazan a Lift, Gamma y Gain: hasta seis por ajuste, con controles globales, de sombras y de luces, y se puede tomar un umbral propio desde la imagen. Por dentro, dice, las zonas son curvas. Las operaciones reemplazan a las capas y los nodos, y contienen un ajuste, un estilo o un LUT a nivel de clip, grupo o secuencia. Los estilos ocupan el lugar de los LUT creativos, que Druss llama filtros rígidos que no se pueden editar más allá de un control de intensidad. Un estilo, en cambio, es una pila de módulos editables, como Film Color (más de 90 emulaciones de negativos y copias), Contrast Kit, Midtones, Variable Vibrance y Vignette. Todo funciona con un nuevo cálculo que tiene en cuenta el espacio de color, construido sobre el sistema de gestión de color que Adobe anunció el año pasado, para que un ajuste de exposición en un clip S-Log se comporte como debe comportarse S-Log.",
+        "Premiere sigue aceptando LUT de transformación y creativos para los editores que los prefieren. También se pueden descargar presets de estilos hechos por 14 creadores de video destacados en Adobe Stock, disponibles dentro del panel de Adobe Stock de Premiere.",
+        "Para ver Color Mode en acción está la sesión de Druss en Adobe MAX, “Color Mode in Premiere: Getting Started”, de casi una hora, o una sesión de 15 minutos de Karina Anglada, de Adobe, “Top 5 Things Creators Need to Know about Color Mode”."
+      ],
+      "imagen": "https://nofilmschool.com/media-library/image.png?id=68858050&width=980",
+      "publicada": "2026-12-10T22:00:03+00:00",
+      "minutos": 2,
+      "etiquetas": [
+        "Premiere",
+        "color",
+        "edición de video"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "Premiere Color Mode etalonaje zonas estilos"
+    },
+    {
+      "id": "05d3dda89aa8",
+      "tema": "dis",
+      "fuente": "Brandemia",
+      "url": "https://brandemia.org/como-crear-un-buen-logo",
+      "idioma_original": "es",
+      "titulo": "Cómo saber si un logo funciona: seis criterios para evaluarlo con mirada estratégica",
+      "resumen": [
+        "Brandemia propone evaluar un logotipo como decisión de marca y no solo por su resolución gráfica.",
+        "Los criterios incluyen el problema de negocio, el contexto competitivo, la memorabilidad, cómo lo perciben otras personas, sus aplicaciones reales y su capacidad de evolucionar.",
+        "Usa ejemplos como Burger King, Liquid Death, Mastercard, NHS, Spotify y Google, y cierra con una lista de preguntas para el proceso de diseño."
+      ],
+      "texto": [
+        "¿Te suena ese momento en el que te toca presentar tres propuestas de logotipo? Hemos cuidado la tipografía, trabajado las proporciones, explorado diferentes soluciones gráficas y preparado unos buenos mockups. Todo parece estar bajo control hasta que el cliente nos hace una pregunta: «¿Por qué crees que esta opción es mejor para mi marca?». Y ahí es donde se pone interesante la conversación.",
+        "Sabemos detectar cuándo un logotipo está bien resuelto gráficamente, pero ¿sabemos identificar cuándo es una buena decisión de marca? ¿Tenemos las herramientas necesarias para evaluarlo más allá de nuestra sensibilidad estética?",
+        "Un logotipo puede recibir premios de diseño y, sin embargo, resultar poco conveniente para el negocio al que representa. Para valorar su eficacia necesitamos entender el mercado, conocer a las personas a las que nos dirigimos, interpretar la estrategia de marca y anticipar las necesidades del negocio.",
+        "En este artículo vamos a compartir contigo seis criterios para evaluar un logotipo desde una perspectiva estratégica, además de una checklist que podrás incorporar a tu metodología de trabajo. Tanto si estás diseñando una nueva identidad como si necesitas evaluar una marca existente.",
+        "Antes de abrir Illustrator, deberíamos tener claras unas cuantas cosas: qué problema necesita resolver la marca, cuál es su propuesta de valor, qué posición quiere ocupar en el mercado y qué objetivos persigue el negocio. Cuanto mejor entendamos estas cuestiones, más criterio tendremos para tomar decisiones gráficas.",
+        "Imagina que trabajamos para una empresa tecnológica que quiere democratizar el acceso a la inversión. Su reto consiste en acercar un servicio tradicionalmente percibido como complejo y reservado a perfiles especializados. ¿Qué sentido tendría construir una identidad excesivamente sofisticada que reforzara precisamente esa barrera?",
+        "Si dudas sobre cómo crear un buen logo, un buen ejemplo es Burger King. En 2021, la compañía renovó su identidad visual coincidiendo con una evolución del negocio centrada, entre otras cuestiones, en la calidad de sus productos. El logotipo recuperó la forma de hamburguesa de su identidad histórica, eliminó elementos ornamentales y apostó por formas más vinculadas al producto.",
+        "La decisión gráfica tenía un contexto empresarial que la justificaba. Ojo, esto tampoco significa que tengamos que representar literalmente todos los valores de una marca en su logotipo. Debemos entender qué aspectos de la estrategia corresponde trasladar al logotipo y cuáles debemos trabajar desde el resto del sistema de identidad.",
+        "Cuando evaluamos un logotipo de manera aislada, perdemos una parte fundamental de la información: el contexto competitivo en el que va a operar. Las categorías de mercado tienen sus propios códigos visuales. Colores, tipografías, formas y recursos gráficos que se repiten entre competidores y que nos ayudan a identificar rápidamente qué tipo de producto o servicio tenemos delante. Conocer estos códigos nos permite decidir cuáles nos interesa compartir y cuáles podemos cuestionar.",
+        "Pensemos en Liquid Death, una marca de agua que se aleja de los habituales códigos visuales asociados a la naturaleza, la pureza y el bienestar. Su logotipo, protagonizado por una calavera y una tipografía de inspiración gótica, se aproxima más al universo del heavy metal que al de las marcas tradicionales de agua mineral. Esta ruptura forma parte de una propuesta de marca más amplia que incorpora el humor, el entretenimiento y una personalidad irreverente.",
+        "Ahora bien, romper con los códigos de una categoría también tiene sus riesgos. Si nos alejamos demasiado, podemos dificultar la comprensión de la oferta o generar expectativas equivocadas. Dependerá de cómo resuelva el resto de la identidad esas necesidades.",
+        "Piensa ahora en tu proyecto. Reúne los logotipos de los diez principales competidores de tu marca. Analiza sus similitudes gráficas e identifica qué territorios visuales están saturados. Después, incorpora tu propuesta al conjunto. ¿Tiene rasgos propios que permiten distinguirla? ¿Qué códigos comparte y por qué?",
+        "¿Cuántas veces hemos escuchado que un buen logotipo debe ser memorable? Estamos de acuerdo, pero conviene profundizar un poco más en qué significa esto. Desde la perspectiva del branding, nos interesa que determinados elementos visuales lleguen a convertirse en activos distintivos de marca. Es decir, recursos que las personas sean capaces de asociar con una marca concreta, incluso sin necesidad de leer su nombre.",
+        "Fíjate en el caso de Mastercard. En 2019, la compañía anunció que prescindiría de su nombre en determinadas aplicaciones del logotipo. Según los datos que compartió entonces, más del 80 % de las personas reconocían espontáneamente sus dos círculos entrelazados sin necesidad de leer la palabra Mastercard. Ese reconocimiento se había construido durante décadas de exposición y uso de sus activos visuales.",
+        "Aquí distinguimos dos cuestiones: el potencial de un logotipo nuevo para construir reconocimiento y el reconocimiento que una identidad existente ya ha conseguido. Cuando diseñamos para una marca nueva y pensamos en cómo crear un buen logo, podemos identificar rasgos gráficos con potencial para convertirse en activos propios. Pero será su uso consistente a lo largo del tiempo lo que permita consolidar esa asociación en la memoria de las personas.",
+        "Ponlo en práctica: muestra tu propuesta durante unos segundos a varias personas y retírala. Pídeles que describan qué recuerdan. ¿Hay algún rasgo que destaque? Si trabajas con una marca existente, muestra su símbolo sin el nombre y comprueba cuántas personas de su audiencia son capaces de identificarla.",
+        "Nos pasamos años entrenando nuestra sensibilidad visual. Aprendemos a interpretar formas, tipografías, colores y composiciones. Sin embargo, corremos el riesgo de pensar que las personas interpretan estos recursos de la misma manera que nosotros. Y no siempre es así.",
+        "Una tipografía que consideramos elegante puede resultar distante para determinadas audiencias. Una solución gráfica que interpretamos como disruptiva puede generar desconfianza. Incluso un diseño que nos parece visualmente anticuado puede estar asociado a atributos valiosos para una marca.",
+        "Por eso, necesitamos contrastar nuestras interpretaciones. El servicio público de salud de Inglaterra, NHS, incorpora en sus propias directrices de identidad los resultados de investigaciones que vinculan su logotipo con percepciones de confianza, seguridad y fiabilidad. Asociaciones especialmente relevantes para una organización sanitaria.",
+        "Estas percepciones también son consecuencia de la experiencia acumulada por las personas con el servicio. El logotipo actúa como identificador de esa experiencia. Cuando evaluamos una propuesta gráfica, debemos tener en cuenta tanto los atributos que queremos proyectar como las características culturales, sociales y generacionales de nuestra audiencia.",
+        "A todos nos gusta ver nuestro logotipo aplicado sobre una enorme valla publicitaria, una tarjeta perfectamente impresa o un packaging espectacular. Pero ¿son esos los soportes que realmente necesita la marca?",
+        "Un error habitual cuando preparamos una presentación es elegir las aplicaciones que mejor hacen lucir nuestra propuesta en lugar de aquellas que nos permiten comprobar su eficacia. Cada modelo de negocio tiene sus propias exigencias. Una aplicación móvil necesita resolver especialmente bien los tamaños reducidos. Una cadena de restaurantes debe considerar la visibilidad de su rotulación. Una marca de alimentación necesita destacar en un lineal repleto de estímulos visuales.",
+        "Spotify, por ejemplo, establece en sus directrices de marca tamaños mínimos diferentes para su logotipo completo y su símbolo. También contempla el uso de este último de manera independiente cuando el espacio disponible es insuficiente o cuando la presencia de la marca ya está establecida.",
+        "Estas decisiones responden a necesidades concretas de implementación. Por eso, antes de valorar la versatilidad de un logotipo, necesitamos entender dónde, cómo y en qué condiciones va a encontrarse el usuario con él. Un mockup atractivo puede ayudarnos a vender una propuesta. Una buena prueba de aplicación nos ayuda a detectar sus limitaciones antes de implementarla.",
+        "Cuando diseñamos una identidad, estamos tomando decisiones sobre un negocio que probablemente será diferente dentro de cinco años. Puede que amplíe su oferta, entre en nuevos mercados, cambie su modelo de distribución o incorpore servicios que todavía no existen. Entender estas ambiciones nos permite anticipar necesidades y evitar determinadas limitaciones gráficas.",
+        "Google renovó su identidad visual en 2025, en un momento en el que la interacción con sus productos estaba dejando de estar vinculada exclusivamente al ordenador. Los dispositivos móviles, los relojes inteligentes y las interfaces de voz planteaban nuevas necesidades. La compañía desarrolló un sistema compuesto por su logotipo tipográfico, una versión compacta de la G y cuatro puntos animados para diferentes momentos de interacción. Y lo hizo conservando elementos de reconocimiento como su característica combinación cromática.",
+        "En 2025, volvieron a renovarse, pero el caso nos permite introducir otra cuestión importante: cuando trabajamos con una marca existente, debemos evaluar qué activos merece la pena conservar. Sustituir un elemento gráfico con un elevado reconocimiento puede implicar renunciar a años de inversión en construcción de marca. Además, cualquier cambio supone costes de implementación que debemos considerar.",
+        "Ahora que hemos trabajado los seis criterios, te proponemos incorporar estas preguntas a tu metodología de diseño. Puedes utilizarlas antes de presentar una propuesta al cliente, durante el proceso creativo o como punto de partida para saber cómo crear un buen logo.",
+        "No todas las preguntas tienen el mismo peso en todos los proyectos. Establece cuáles son prioritarias en función del reto estratégico de la marca. Y, sobre todo, intenta responderlas con evidencias. Si todavía no tienes información suficiente para marcar una casilla, ya sabes dónde necesitas seguir trabajando.",
+        "Volvamos a la reunión con el cliente con la que empezábamos este artículo. Imagina cómo cambiaría esa conversación si, en lugar de centrar tu presentación en las cualidades gráficas del logotipo, pudieras explicar qué oportunidad has detectado en el mercado, qué percepciones necesita construir la marca o qué elementos visuales merece la pena conservar por el valor que tienen para el negocio. La conversación adquiere otra profundidad. Y tu papel como profesional, también.",
+        "Muchas veces nos cuesta defender nuestras propuestas porque hemos dedicado mucho tiempo a entrenar nuestras habilidades creativas y poco a desarrollar las herramientas estratégicas que nos permiten fundamentarlas. Entender de posicionamiento, investigación, competencia, comportamiento del consumidor y negocio amplía nuestra capacidad para intervenir en un proyecto. Nos permite participar antes, formular mejores preguntas, cuestionar un briefing y detectar oportunidades que quizá el propio cliente todavía no ha identificado."
+      ],
+      "imagen": "https://brandemia.org/contenido/subidas/2026/12/frame_1000006783web-scaled.webp",
+      "publicada": "2026-12-10T14:58:03+00:00",
+      "minutos": 9,
+      "etiquetas": [
+        "logo",
+        "branding",
+        "estrategia"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "cómo evaluar un logotipo criterios estratégicos"
+    },
+    {
+      "id": "95c1d4872299",
+      "tema": "dis",
+      "fuente": "Gràffica",
+      "url": "https://graffica.info/midalab-tenerife-premio-nacional-artesania-2026/",
+      "idioma_original": "es",
+      "titulo": "MidaLab Tenerife gana el Premio Nacional de Artesanía 2026 por unir diseño y oficios",
+      "resumen": [
+        "El laboratorio del Cabildo de Tenerife fue reconocido en los Premios Nacionales de Artesanía 2026 de España.",
+        "Reúne a diseñadores y artesanos en procesos de cocreación para desarrollar productos que mantengan vivos los oficios tradicionales.",
+        "La nota destaca el intercambio de saberes entre ambos perfiles y el papel de lo público en sostener estos espacios."
+      ],
+      "texto": [
+        "El Laboratorio Creativo de Artesanía, Diseño e Innovación de Tenerife, impulsado por el Cabildo a través de la Empresa Insular de Artesanía, ha sido reconocido en los Premios Nacionales de Artesanía 2026 en la categoría Promociona para Entidades Públicas. El proyecto fomenta la colaboración entre diseñadores y artesanos para explorar nuevas posibilidades creativas, productivas y comerciales de los oficios tradicionales.",
+        "¿Qué sucede cuando un diseñador y un artesano comparten un espacio de trabajo, intercambian conocimientos y desarrollan conjuntamente nuevos productos? Esta es una de las premisas sobre las que se construye MidaLab Tenerife, un laboratorio creativo que sitúa el diseño y la experimentación en el centro de las estrategias de desarrollo de la artesanía local.",
+        "La iniciativa acaba de recibir uno de los reconocimientos más importantes del sector en España. La Empresa Insular de Artesanía de Tenerife ha obtenido el Premio Promociona para Entidades Públicas por el proyecto MIDA (Muestra de Innovación, Diseño y Artesanía) en la decimonovena edición de los Premios Nacionales de Artesanía, convocados por el Ministerio de Industria y Turismo a través de la Escuela de Organización Industrial (EOI) y Fundesarte.",
+        "El galardón se entregó el pasado 10 de diciembre en el Teatro Principal de Zamora, en una ceremonia a la que asistieron Efraín Medina, consejero de Empleo, Educación y Juventud del Cabildo de Tenerife; Ricardo Cólogan, gerente de la Empresa Insular de Artesanía, y Samuel Cabrera, director del proyecto MIDA. Se trata de la segunda ocasión en la que el Cabildo de Tenerife obtiene este reconocimiento nacional, tras haberlo conseguido en 2016, según Europa Press.",
+        "MidaLab Tenerife forma parte de MIDA, un proyecto que comenzó su andadura en 2023 con el propósito de introducir nuevas dinámicas de trabajo en el sector artesanal de la isla. El laboratorio cuenta también con la colaboración del Parque Científico-Tecnológico de Tenerife y varios ayuntamientos.",
+        "El planteamiento parte de una cuestión que afecta a numerosos territorios con una importante tradición artesanal: cómo garantizar la continuidad de los oficios cuando cambian los hábitos de consumo, los mercados y las necesidades de las personas. La conservación de determinadas técnicas y conocimientos requiere también que quienes los poseen puedan desarrollar una actividad profesional económicamente viable.",
+        "En este contexto, el diseño adquiere un papel estratégico. A través de procesos de cocreación y codiseño, los participantes trabajan acompañados por profesionales de diferentes disciplinas. La investigación de materiales, la conceptualización, el desarrollo de productos y el prototipado forman parte de una metodología que permite a los artesanos incorporar herramientas de diseño contemporáneo a sus procesos de trabajo.",
+        "Entre los profesionales que han participado como mentores en el laboratorio se encuentran el diseñador industrial Héctor Serrano y la artesana y creadora textil Idoia Cuesta, dos figuras con una amplia experiencia en la exploración de las relaciones entre diseño, materiales y procesos artesanales.",
+        "Uno de los aspectos interesantes de esta metodología es el intercambio de conocimiento que se produce entre ambos perfiles profesionales. Mientras que el diseñador aporta herramientas de investigación, conceptualización y desarrollo de producto, el artesano dispone de un conocimiento profundo de los materiales y de sus posibilidades de transformación. La colaboración permite descubrir soluciones que difícilmente surgirían trabajando de manera independiente.",
+        "Una muestra de los resultados de esta colaboración puede verse en la colección de objetos contemporáneos para la mesa que recoge la web del laboratorio. La mesa y los rituales cotidianos que se desarrollan a su alrededor sirven como punto de partida para investigar nuevas tipologías de objetos, reinterpretar piezas tradicionales y experimentar con materiales vinculados al territorio.Entre los proyectos desarrollados en MidaLab se encuentran Semillas de Mar y Tierra, de Patricia Delgado; Tejiendo aire, de Laura Rancel; Orza Modular, de José Carlos Delgado; Las 8 – Las islas afortunadas, de Nerea G. Murillo, o los contenedores realizados con material volcánico de David Marrero. Propuestas que exploran diferentes maneras de trasladar la identidad material y cultural de las islas a objetos contemporáneos.",
+        "La experiencia de Tenerife resulta especialmente pertinente en un momento en el que numerosas empresas y profesionales del diseño están recuperando el interés por los procesos manuales, los materiales naturales, la producción de proximidad y las pequeñas series.",
+        "Durante décadas, buena parte de la actividad del diseño industrial se ha desarrollado alrededor de las posibilidades que ofrecía la fabricación en serie. Sin embargo, la creciente atención hacia la procedencia de los materiales, la sostenibilidad de los procesos productivos y la singularidad de los objetos está generando nuevas oportunidades de colaboración con el sector artesanal.",
+        "Estas relaciones también plantean retos. Introducir el diseño en un oficio tradicional exige comprender su contexto cultural, respetar el conocimiento de quienes lo practican y evitar que la innovación termine convirtiendo ese patrimonio en un simple recurso estético. La colaboración sostenida entre profesionales puede ayudar a encontrar ese equilibrio.",
+        "El reconocimiento a MidaLab Tenerife pone de relieve, además, el papel que pueden desempeñar las administraciones públicas en la creación de estructuras estables que faciliten estos encuentros. Los laboratorios, los programas de mentoría y los espacios de experimentación permiten desarrollar proyectos que difícilmente podrían asumir por sí solos muchos pequeños talleres.",
+        "El futuro de la artesanía pasa también por su capacidad para participar en la cultura contemporánea del diseño, desarrollar nuevos productos y ofrecer oportunidades profesionales a las siguientes generaciones. MidaLab Tenerife constituye una experiencia de cómo abordar ese reto desde el territorio y mediante la colaboración entre disciplinas."
+      ],
+      "imagen": "https://graffica.ams3.digitaloceanspaces.com/2026/12/tBZjtibP-artesania-pn-1-768x447.jpg",
+      "publicada": "2026-12-11T11:14:44+00:00",
+      "minutos": 5,
+      "etiquetas": [
+        "artesanía",
+        "diseño",
+        "cocreación"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "MidaLab Tenerife diseño y artesanía"
+    },
+    {
+      "id": "7ad0c94eeee8",
+      "tema": "nue",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/bertrand-russell-pidio-jornadas-cuatro-horas-1932-ensayos-semana-cuatro-dias-le-dan-razon-a-medias",
+      "idioma_original": "es",
+      "titulo": "Bertrand Russell pidió jornadas de cuatro horas en 1932: los ensayos de semana de cuatro días le dan la razón a medias",
+      "resumen": [
+        "En 1932, Russell defendió que el progreso tecnológico debía servir para trabajar menos y vivir más.",
+        "Las pruebas en Reino Unido y en Valencia mostraron menos estrés y más bienestar, y la mayoría de las empresas británicas mantuvo el modelo.",
+        "También revelaron límites: problemas de coordinación y más carga para sectores como la hostelería o la salud."
+      ],
+      "texto": [
+        "Hace casi un siglo, Bertrand Russell defendió que el progreso tecnológico debía servir para trabajar menos y vivir más. Los experimentos de reducción de la jornada laboral realizados en Reino Unido y España permiten comprobar hasta qué punto tenía razón. También revelan algunos problemas que el filósofo difícilmente podía anticipar.",
+        "El filósofo que reivindicó la ociosidad. En octubre de 1932, en plena Gran Depresión, Bertrand Russell publicó en Harper's Magazine un ensayo titulado Elogio de la ociosidad. El futuro premio Nobel de Literatura cuestionaba la idea de que trabajar mucho constituyera una virtud moral y defendía que una jornada de cuatro horas podía resultar suficiente para satisfacer las necesidades materiales de la sociedad.",
+        "Su propuesta no consistía en fomentar la pereza, sino más bien en liberar tiempo para la educación, la creatividad, las relaciones humanas y el disfrute de la vida.",
+        "La paradoja de los alfileres. Para ilustrar su tesis, Russell imaginó una fábrica de alfileres en la que una innovación tecnológica permitía duplicar la producción. Lo razonable, según el filósofo, sería reducir la jornada de ocho a cuatro horas y mantener la producción.",
+        "Sin embargo, el sistema económico podía conducir a un resultado muy diferente: despedir a la mitad de los trabajadores mientras el resto continuaba trabajando ocho horas. El progreso tecnológico, en lugar de repartir el tiempo libre, acabaría repartiendo de forma desigual el trabajo y el desempleo.",
+        "Reino Unido puso a prueba parte de su teoría. Entre junio y diciembre de 2022, 61 organizaciones británicas y unos 2.900 trabajadores participaron en un experimento de reducción de jornada sin pérdida salarial. Los resultados, publicados por The Guardian en febrero de 2023, fueron alentadores: disminuyeron el estrés, el absentismo y la rotación de personal, mientras que la mayoría de las organizaciones se mostró satisfecha con su rendimiento.",
+        "El experimento sugería que, al menos en determinadas empresas, reorganizar el trabajo podía resultar más importante que prolongar la jornada.",
+        "Lo verdaderamente interesante ocurrió un año después. Una evaluación posterior publicada en febrero de 2024 reveló que 54 de las 61 organizaciones mantenían el modelo y 31 lo habían adoptado permanentemente. La jornada semanal media había quedado en 31,6 horas.",
+        "Sin embargo, los investigadores advirtieron del reducido tamaño de la muestra y de las dificultades para coordinarse con clientes y empresas que conservaban los horarios tradicionales. Trabajar menos parecía viable, pero exigía transformar la organización del trabajo.",
+        "España convirtió una ciudad en un laboratorio. Entre abril y mayo de 2023, Valencia aprovechó cuatro lunes festivos consecutivos para estudiar las consecuencias de una semana laboral de cuatro días a escala urbana. El informe de evaluación municipal, basado en una encuesta a 2.100 personas y en los datos de los sensores municipales, constató mejoras en el bienestar, la conciliación y la calidad del aire.",
+        "Los participantes dedicaron más tiempo al deporte, la cultura, el descanso y sus hijos. Curiosamente, buena parte de esas actividades eran precisamente las que Russell reivindicaba como fundamento de una sociedad con más tiempo libre.",
+        "La ociosidad de unos es el trabajo de otros. El experimento español también reveló una contradicción. Según recogió El País, los comerciantes estimaron una caída de las ventas del 20%, mientras que la hostelería experimentó un incremento de la demanda. Apenas el 1,6% de los trabajadores de este último sector encuestados pudo disfrutar de la jornada reducida.",
+        "También aumentó la presión sobre las urgencias hospitalarias debido al cierre de los centros de atención primaria. El tiempo libre de una parte de la población puede traducirse en una mayor carga laboral para otra.",
+        "Russell tenía razón, pero a medias. Como recordaba El Imparcial hace unas semanas, el filósofo aspiraba a algo mucho más ambicioso que disfrutar de fines de semana largos: transformar nuestra relación cultural con el trabajo. Los experimentos contemporáneos sugieren que reducir la jornada puede mejorar el bienestar sin sacrificar necesariamente el rendimiento empresarial, pero no demuestran que una jornada universal de cuatro horas sea viable.",
+        "Ahora, en plena revolución de la inteligencia artificial, su reflexión adquiere una nueva dimensión. Llevamos casi un siglo desarrollando tecnologías capaces de ahorrarnos trabajo y, sin embargo, seguimos sin resolver la pregunta que planteó Russell en 1932: quién demonios se queda con el tiempo que nos ahorran las máquinas."
+      ],
+      "imagen": "https://i.blogs.es/2e031a/retrato-vintage-de-filosofo-con-pipa/1024_2000.png",
+      "publicada": "2026-12-11T12:47:00+01:00",
+      "minutos": 4,
+      "etiquetas": [
+        "trabajo",
+        "semana de cuatro días",
+        "tiempo libre"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "semana laboral de cuatro días resultados ensayos"
+    },
+    {
+      "id": "8ebaaac082dd",
+      "tema": "nue",
+      "fuente": "Revista Anfibia",
+      "url": "https://www.revistaanfibia.com/la-pedagogia-en-tiempos-de-inteligencia-artificial/",
+      "idioma_original": "es",
+      "titulo": "La pedagogía en tiempos de inteligencia artificial: qué hacen los adolescentes con las pantallas",
+      "resumen": [
+        "Una investigación de la Defensoría del Pueblo porteña relevó las prácticas digitales de más de 400 adolescentes, sobre todo de segundo año.",
+        "Pasan en promedio seis horas diarias con el celular; usan la IA sobre todo para la escuela, pero solo el 32 % revisa siempre lo que les responde.",
+        "La nota plantea que la escuela incorpore estas tecnologías con conceptos críticos, sin resignar su autoridad pedagógica ni caer en prohibiciones o alarmas."
+      ],
+      "texto": [
+        "Los adolescentes usan la IA para informarse, estudiar y hacer sus tareas. Reconocen las trampas de las plataformas, desconfían de sus contenidos y ensayan formas de resistir a la exposición permanente, pero necesitan herramientas para comprender el mundo digital que habitan. Entre las prohibiciones, los diagnósticos alarmistas y el mandato de innovación, una investigación de la Defensoría del Pueblo de la CABA indaga qué puede hacer la escuela para incorporar estas tecnologías sin resignar su autoridad pedagógica ni el derecho al conocimiento.",
+        "Los estudiantes de segundo año de una escuela pública de Recoleta escriben en sus hojas. Deben diferenciar cómo son de cómo los ven los demás a partir de los contenidos que suben a las redes sociales. Algunas descripciones coinciden y otras no tanto. Un estudiante, que se sienta solo, se mantiene cabizbajo. La tallerista a cargo de la actividad se acerca y le pregunta si necesita ayuda.",
+        "—WhatsApp usás, ¿no? —. El chico asiente. — ¿Y cómo creés que te percibe la gente con la que hablás?",
+        "—No hablo con la gente. La gente habla de mí. Me sacan fotos y las mandan a los grupos. Me burlan.",
+        "—¿Querés que vayamos a contarle a un preceptor? —Él niega con la cabeza. — ¿Preferís que le digamos nosotros?",
+        "—Sí. Esto ya me pasó en otro colegio. No sé cuánto más voy a aguantar.",
+        "En otro taller, dictado en una escuela de gestión privada de Villa Urquiza, una estudiante levanta la mano. Interrumpe la explicación acerca de las implicancias de las imágenes que se comparten en las redes sociales. Está sentada al fondo, en una esquina, junto a sus compañeras.",
+        "—Yo tengo una amiga más grande a la que le editaron fotos con inteligencia artificial. Pero en la escuela no hicieron nada.",
+        "El aula, que reúne a unos cuarenta estudiantes, queda en silencio hasta que las talleristas retoman la intervención. Explican qué es una deepfake y advierten del daño que puede ejercerse sobre el cuerpo y la identidad de los otros a través de las imágenes que circulan por las plataformas.",
+        "El primer diálogo ocurrió en abril de este año, días después de la viralización de las amenazas de tiroteos en escuelas de todo el país. El segundo, a fines de junio, en simultáneo con las denuncias de deepfakes sexuales en el Colegio Nacional Buenos Aires. El arco da cuenta de la superposición conflictiva de las lógicas de las plataformas y las inteligencias artificiales con aquellas del espacio escolar, aunque las dificultades exceden a la dimensión convivencial. Las decisiones pedagógicas sobre el uso del celular y la generalización de la IA para el estudio y las tareas también constituyen un motivo de tensión para docentes y equipos directivos.",
+        "Los diálogos surgieron en talleres sobre algoritmos y plataformas de la Defensoría del Pueblo de la Ciudad Autónoma de Buenos Aires, en el marco de un proyecto que incluyó un relevamiento empírico en torno a las prácticas digitales de más de 400 adolescentes, mayormente de segundo año del secundario. La investigación se presenta en el informe Lo que pasa con las pantallas, producido por la Dirección de Derecho al Desarrollo Humano y el Consejo de la Juventud.",
+        "De la encuesta se desprende que los estudiantes, según las estadísticas de sus dispositivos, pasan un promedio de 6 horas por día con la pantalla del celular encendida. Es decir, un total de 42 horas por semana. El 71% señala que ha intentado reducir alguna vez su tiempo de uso y el 65% que el celular perjudica su concentración. El estudio (58%) y el sueño (44%) son las actividades más desfavorecidas.",
+        "Aunque suele llevarse las luces, el dato del tiempo en pantalla dice poco por sí solo. Está claro que las corporaciones tecnológicas, acaso los monopolios globales de mayor relevancia en el capitalismo contemporáneo, se han propuesto dominar el tiempo subjetivo con fines de acumulación. Y que esa operación de dominio amerita la intervención del Estado a favor del cumplimiento de los derechos de las infancias y las adolescencias. ¿Pero qué involucra el tiempo que un adolescente vive conectado en las plataformas, más allá de los mecanismos de uso compulsivo? ¿Alcanzará con la sanción de leyes para disputar el poderío de las corporaciones? ¿Qué puede hacer la escuela, mientras tanto, con los niños, niñas y adolescentes que recibe en las aulas? Las instituciones, pero también los estudiantes, demandan respuestas ante la expansión de la mediación algorítmica a cada vez más ámbitos de la vida social.",
+        "En el proyecto de la Defensoría del Pueblo, cada curso participó de dos talleres. El primero, sobre el modelo de negocios de las plataformas publicitarias, como TikTok, Instagram y YouTube. El segundo, acerca de la construcción de la subjetividad en estas mismas plataformas, con énfasis en la producción, la circulación y el consumo de imágenes. Este último taller termina con un dibujo grupal que representa la relación de los estudiantes con las plataformas.",
+        "Las ilustraciones ofrecen pistas para explorar la afectividad que las adolescencias comprometen en su interacción digital. Muchos conflictos comienzan en las plataformas y explotan en la escuela: desde un comentario agresivo en una publicación de Instagram al sticker de WhatsApp que ridiculiza a un compañero. Pero más allá de las situaciones problemáticas, es la propia sociabilidad de los adolescentes –y no solo de ellos– la que se encuentra atravesada por los rituales que estructuran las plataformas.",
+        "“Cómo me mirarán o cómo pensará el resto de mí” indica el título de uno de los dibujos, en el que la multiplicación de los ojos y las formas espiraladas que los unen rodean al protagonista. La exposición de la imagen personal se corresponde con un grado creciente de reflexividad sobre la conveniencia de participar en las plataformas. Exhibirse a uno mismo es un dilema. Algunos prefieren no hacerlo mientras sufren por esa decisión. Otros, en cambio, cargan con el peso de ese dilema y lo trasladan a la vestimenta. Es el caso de un grupo de varones que se representa con gorra Nike y bermudas Jordan mientras piensan si saldrán bien en la foto que eventualmente subirán a Instagram. La plataforma se encargará de hacerles saber si han obtenido la aprobación que esperaban a través de comentarios y likes que provienen de las interfaces de otros usuarios.",
+        "Las plataformas constituyen la infraestructura que media entre la mirada propia y la de los otros. El espacio, por lo tanto, en que se dirime el reconocimiento de la imagen de cada uno como valiosa. Sin necesidad de un mandato explícito, a partir de su interacción, los adolescentes aprenden que su imagen vale en likes. Y que cuantos más obtengan, más populares se hacen. Esta ideología publicitaria de las plataformas podría problematizarse en las propuestas curriculares para convertirse, así, en el objeto de una producción de conocimiento que articule las vivencias cotidianas con la crítica de un modelo de negocios que se sustenta en la interacción permanente. Y que presiona sobre la subjetividad de quienes se encuentran en plena formación de la personalidad.",
+        "Las plataformas inciden no solo en la sociabilidad de las adolescencias, sino también en su relación con el acontecer político y social. En concordancia con otras investigaciones, la encuesta de la Defensoría del Pueblo es contundente: el 83% se informa sobre sus temas de interés por redes sociales como Instagram y TikTok. A una distancia considerable, siguen la televisión (57%) y las plataformas de streaming como YouTube (50%). Los sitios web de los medios tradicionales (17%) quedan rezagados y el consumo de radio (6%) y diarios impresos (3%) presenta valores marginales.",
+        "El 66% de los estudiantes reconoce que cuando realiza una búsqueda en plataformas como Instagram, TikTok o YouTube lo hace para informarse. El 74% se entretiene y el 57% se entera de noticias mientras scrollea. El 84% afirma que lo que se le muestra durante el scrolleo se adapta a ellos, aunque el 64% manifiesta poca confianza en los contenidos que mira. Las prácticas informativas de los estudiantes se concentran en plataformas cuyos contenidos reconocen como personalizados y en los que sin embargo desconfían.",
+        "Esta desconfianza tal vez se relacione con la fragmentación de sus trayectorias informativas, que desafía la construcción de una conversación común acerca del presente y repercute en los criterios subjetivos que delimitan lo verdadero de lo falso, aquello en lo que se confía de aquello de lo que se sospecha. Se trata de una transformación material de la esfera pública, cuya arquitectura algorítmica estructura la circulación de informaciones y opiniones. Cuando la verosimilitud tiende a fundirse con la satisfacción permanente de lo que “me gusta a mí”, llegar a una verdad compartida se hace difícil.",
+        "Bajo estas condiciones, las plataformas afectan el derecho a la comunicación de las infancias y las adolescencias. Las nuevas generaciones están informándose en infraestructuras algorítmicas que concentran el almacenamiento, la difusión y la distribución de contenidos informativos. Aunque no produzcan esos contenidos, las plataformas tienen poder editorial: deciden lo que ve cada usuario. Para que las infancias y las adolescencias formen una visión de mundo de un modo más atento a su deseo y su curiosidad hay que disputar la arquitectura algorítmica del espacio público, que restringe la oferta informativa a lo que cada uno ya sabe, piensa e imagina.",
+        "El derecho a la comunicación suele quedar fuera del debate público cuando se trata de discutir acerca de las plataformas y las nuevas generaciones. Predomina, en cambio, una perspectiva que enfoca esta relación como un asunto exclusivo de salud mental. Los mecanismos compulsivos de las plataformas y otras aplicaciones conducen entonces a la idea extendida de la “adicción a las pantallas”, que puede asumir el eslogan amable de la “generación ansiosa” o el más brutal de que “todos los nenes de 10 años se drogan con pantallas”. Simplificaciones que conducen a políticas desacertadas.",
+        "En estos abordajes, como ocurre en un estudio de este año del Ministerio de Educación porteño y el ITBA, la preocupación legítima por el bienestar de las nuevas generaciones suele partir de una coincidencia temporal entre dos tendencias en alza: el tiempo en pantalla de los celulares y los autorreportes de padecimientos de salud mental. Se insiste hasta el cansancio en esta asociación, lo que sugiere que la crisis de la salud mental se explicaría por las pantallas: la correlación se convierte en una causalidad y se generalizan diagnósticos basados en una confusión epistemológica. Con el agregado de que el modelo de causalidad que se moviliza es el de una determinación lineal que convierte a las pantallas en la causa excluyente del malestar de las nuevas generaciones. La vida social y económica permanece como una variable constante, un telón de fondo inalterado. La única disrupción en las vidas adolescentes de la última década habría consistido en la aparición de unas tecnologías que se utilizan durante varias horas al día.",
+        "Esta línea interpretativa se articula con el juicio a Meta en Estados Unidos y la prohibición total de las redes sociales para los menores de 18 en Australia. En el primer caso, la personalización algorítmica se compara con la adicción al tabaco, como si una corporación de plataformas debiera someterse a la misma regulación que una empresa que vende cigarrillos. En el segundo, se alimenta una fantasía restauradora: la ilusión de que las infancias y las adolescencias regresen a un estado anterior a las pantallas.",
+        "¿Qué horizonte de futuro promete para las nuevas generaciones su exclusión de una región de la experiencia social de la que casi ningún adulto se privaría y que desafía a los Estados en su imaginación jurídica? El prohibicionismo y las denuncias de adicción se destinan a producir efectos inmediatos en la opinión pública y calmar la desorientación del “mundo adulto” –gobiernos, educadores, familias, especialistas– antes que a una transformación duradera de las relaciones sociales y económicas que sostienen el modelo de acumulación de las plataformas.",
+        "Lejos de la pasividad que se les atribuye, las nuevas generaciones disponen de la potencia para cuestionar su experiencia cotidiana en las plataformas. En lugar de insistir en su condición de víctimas, o en su patologización, habría que preguntarse qué dicen estos diagnósticos de quienes los proclaman. Tal vez expresen, ante todo, la carencia de una teoría para intervenir en un mundo cuyas mutaciones se despliegan frente a sus ojos y que, sin embargo, no cesan de escapárseles.",
+        "La autoridad de la escuela frente a la inteligencia artificial",
+        "A escala global, ha surgido un nuevo sector monopólico –el informático, con el auspicio imprescindible del capital financiero– que incide en la producción, la circulación y el consumo. Su poderío se hace sentir en la educación y en la cultura a través de las plataformas y, ahora también, de las inteligencias artificiales. En este caso, los diagnósticos alarmistas se sirven del vocabulario neurocientífico: el problema ya no es la adicción a las pantallas, sino el “genocidio cognitivo”.",
+        "De nuevo, habría que acercarse a los fenómenos en su complejidad, sin acudir a los atajos del pensamiento ni a los señalamientos de unas pérdidas irreversibles que estarían por sufrir las infancias y las adolescencias. El informe de la Defensoría del Pueblo confirma la penetración de las inteligencias artificiales: 9 de cada 10 las utilizan. Sus usos principales consisten en resolver tareas escolares (67%) y buscar información (52%). Divertirse (22%), hablar de temas personales (21%), crear imágenes (21%) y aprender del mundo (18%) presentaron valores más bajos. ChatGPT (72%) y Gemini (41%) dominan en cantidad de usuarios.",
+        "Las exigencias educativas aparecen como la vía de entrada principal a la IA. En este tipo de uso de los estudiantes, predomina la búsqueda de información (45%), resolver lo que no logran por sí mismos (41%) y ahorrar tiempo (35%). El 43% está de acuerdo o muy de acuerdo con que la IA le ayuda a aprender, pero solo el 15% acuerda con la idea de que la IA les hace obtener mejores notas.",
+        "La IA se ha consolidado como un instrumento masivo para resolver lo que solicitan los docentes, con o sin su acompañamiento. Las prácticas de los estudiantes justifican la urgencia de una intervención escolar que comande estos usos, pero no salda la discusión sobre el presunto carácter beneficioso de la IA en educación. Según la encuesta, el 32% de los estudiantes revisa siempre la información que le brinda la IA, en tanto que el 51% lo hace a veces, y son pocos los que manifiestan interés en comprender cómo se producen las respuestas: al 35% le da lo mismo y al 19% le importa poco.",
+        "La escuela, una vez más, se encuentra en una posición estratégica. Frente a este panorama, habría que tomar prestado el llamado a una “pausa” que tanto gusta repetir a la industria tecnológica. El campo educativo carece de la posibilidad de pausar el desarrollo de la IA, pero sí puede darse el tiempo para discutir qué hacer con esta tecnología en las escuelas –y, por supuesto, en las universidades– antes de incorporarla en el apuro de cumplir con un mandato de innovación que reproduce los lineamientos publicitarios de las corporaciones.",
+        "Los cambios en los métodos de evaluación y en el aprendizaje de la lectura y escritura son tan solo algunas de las preocupaciones que afrontan los docentes en su tarea cotidiana. La autoridad pedagógica de la escuela, en retirada por múltiples motivos, encuentra un nuevo obstáculo. La IA acentúa la crisis de los rituales escolares, sobre todo de aquellos que se inscriben en una tradición ilustrada que requiere darse nuevas formas para sobrevivir. La escuela necesita conducir los usos de la IA sin resignar el derecho al conocimiento, la vocación crítica ni la tarea de formar sujetos que reflexionen sobre sus propias condiciones de vida en un mundo que no eligieron.",
+        "Las plataformas y las inteligencias artificiales deben discutirse en conjunto. Se trata de la misma fracción del capital y de tecnologías que comparten un sustrato epistémico: la traducción de la vida social a datos y operaciones algorítmicas que automatizan y particularizan la relación con el lenguaje, la cultura y los saberes. La tarea educativa conservará su sentido mientras gobierne esa relación a través del trabajo docente, los acuerdos curriculares y la transmisión de conocimientos en articulación con los distintos campos científicos.",
+        "En esta búsqueda, el horizonte de la intervención política puede ordenarse en tres grandes frentes, que van de los tiempos largos a la actuación inmediata: la confrontación con las corporaciones tecnológicas, la política educativa y el territorio escolar.",
+        "¿Qué hacer, entonces? La regulación es una respuesta evidente, aunque habría que cuidarse de santificar al derecho como el campo de batalla privilegiado contra unas corporaciones expertas en torcerlo a su favor y eludirlo cuando contraría sus intereses. La eficacia de una ley que se proponga disputar y transformar la arquitectura algorítmica, que establezca límites y protecciones para las infancias y las adolescencias, dependerá de su articulación con una práctica política que haga de la regulación el punto de llegada de una discusión democrática, que además deberá sostenerse durante la implementación y la aplicación de sanciones. No hay resquicio para la ingenuidad: se trata de una lucha contra corporaciones monopólicas globales que se sirven de sus propios Estados para defenderse en el extranjero. Las tecnologías informáticas desafían la imaginación jurídica y el poder de las fuerzas populares para ejercer soberanía sobre los espacios digitales.",
+        "Habrá que seguir de cerca al Brasil de Lula, que tras el triunfo contra el bolsonarismo, en el marco de una campaña electoral que estuvo signada por la injerencia de Meta, manifestó la necesidad de regular las plataformas y desarrollar una IA nacional. En el país vecino, se avanza en la implementación de la ley ECA Digital, que prohibió el perfilado publicitario para menores de 18, entre otras disposiciones destinadas a proteger a las infancias y las adolescencias. Tras un periodo de difusión pública de la normativa y la publicación del reglamento de sanciones, se proyecta que las acciones de inspección contra las plataformas y otras aplicaciones comience en enero de 2027.",
+        "Las políticas educativas sobre estas tecnologías, por otra parte, deberían encuadrarse en una reflexión más amplia sobre la imaginación del espacio-tiempo escolar del siglo XXI. El uso del celular con fines exclusivamente pedagógicos, bajo autoridad docente, se trata de una medida necesaria, pero que requiere de la incorporación de otras pantallas y de garantizar el acceso a conectividad para no reproducir las desigualdades que ya existen. No hay restricción ni prohibición que alcance para garantizar el derecho al conocimiento de las nuevas generaciones, que necesitan de propuestas pedagógicas que los ayuden a entender, problematizar y cuestionar la arquitectura algorítmica de las plataformas y las IA.",
+        "Mientras la regulación y las políticas educativas se demoran, la escuela queda librada al compromiso de sus trabajadores, que asumen bajo criterios propios el desafío de afrontar los conflictos y los dilemas que surcan el espacio escolar por las prácticas de las nuevas generaciones en el espacio digital.",
+        "Hay dibujos que muestran a personas encadenadas a los celulares. En otros, los adolescentes asumen una posición distante ante la fascinación por los likes. “A la gente no le importa su dignidad con tal de unos cuantos likes y visualizaciones en su video”, escribe un varón de una escuela técnica ante un corazón y un ojo que esclavizan al usuario sediento por la aprobación de los demás y lo trasladan hacia una pantalla.",
+        "La crítica de las plataformas ya está en las aulas: los pibes entienden muchas cosas, pero necesitan de conceptos, de una teoría que los ayude a pensarse como sujetos y a convertir sus saberes intuitivos en conocimiento. Frente a los desafíos que plantean estas tecnologías, tanto por sus características como por el poder de sus dueños, las transformaciones que persistan en el tiempo serán las que inclinen la balanza en favor de la escuela como el ámbito en el que las trayectorias de los estudiantes pueden verse atravesadas por la vocación de intervenir en el mundo."
+      ],
+      "imagen": "https://www.revistaanfibia.com/wp-content/uploads/2026/12/educacion-ia_02.jpg",
+      "publicada": "2026-12-10T09:00:00+00:00",
+      "minutos": 15,
+      "etiquetas": [
+        "educación",
+        "IA",
+        "adolescencia"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "adolescentes inteligencia artificial escuela Defensoría CABA"
+    },
+    {
+      "id": "dc07ed168366",
+      "tema": "psi",
+      "fuente": "Psyche",
+      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
+      "idioma_original": "en",
+      "titulo": "Matrescencia: un corto sobre cómo la maternidad transforma a una persona",
+      "resumen": [
+        "Es un documental breve de la directora canadiense Elizabeth Laferrière, publicado por Psyche.",
+        "Toma la palabra “matrescencia”, acuñada por la antropóloga Dana Raphael en los 70, para nombrar los cambios biológicos, psicológicos y sociales de la maternidad.",
+        "A partir de imágenes de su madre, su hermana y su hija, recorre tres generaciones de mujeres."
+      ],
+      "texto": [
+        "Que la maternidad transforma a una persona es algo ampliamente reconocido, pero la escala completa de esa transformación recién se empieza a entender. Este documental breve de la directora canadiense Elizabeth Laferrière empezó como un mensaje de voz que la cineasta grabó para una amiga que escribía una obra de teatro sobre la maternidad. En él, Laferrière habla de su experiencia personal y de una palabra que descubrió y que nombra lo que ser madre le había hecho: “matrescencia”, un término que la antropóloga estadounidense Dana Raphael introdujo en los años 70 para el cambio profundo que pone en marcha la maternidad. Retrabajando imágenes de su madre, su hermana y su hija mediante una serie de procesos manuales, Laferrière recorre tres generaciones de mujeres para construir un retrato íntimo de la matrescencia. Junto a esos retratos, el film entrelaza imágenes médicas y escenas del mundo, que evocan las transformaciones biológicas, psicológicas y sociales que acompañan a la maternidad."
+      ],
+      "imagen": "https://images.aeonmedia.co/images/fc4f4ac9-9585-442c-9464-833ebcd2d369/matrescence-landscape-1.jpg?top=0&left=0&cropWidth=2560&cropHeight=1440&width=1200&quality=75&format=auto",
+      "publicada": "2026-12-11T11:01:00+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "maternidad",
+        "identidad",
+        "documental"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "matrescencia transformación maternidad Dana Raphael"
+    },
+    {
+      "id": "478ab2d39361",
+      "tema": "gen",
+      "fuente": "Them",
+      "url": "https://www.them.us/news/fox-news-no-contact-guide",
+      "idioma_original": "en",
+      "titulo": "Fox News publicó una guía para que los padres eviten el “contacto cero” de sus hijos, y las críticas no tardaron",
+      "resumen": [
+        "Fox News difundió un video con diez frases que los padres deberían evitar para no alejar a sus hijos adultos.",
+        "Muchos usuarios respondieron que la propia cadena es una de las razones por las que cortaron el vínculo con sus padres, sobre todo personas LGBTQ+.",
+        "Según una encuesta de YouGov, cerca del 16 % de los adultos en EE. UU. ya no tiene contacto significativo con sus padres."
+      ],
+      "texto": [
+        "Una guía publicada en las redes de Fox News con el objetivo de ayudar a padres distanciados a hablar con sus hijos durante las fiestas generó revuelo tanto entre lectores habituales de Fox News como entre usuarios de redes sociales.",
+        "El martes, Fox News publicó un video en TikTok titulado “Dejá de decir estas 10 cosas para no alejar a tus hijos adultos”. El video salió en medio de una conversación nacional sobre adultos que pasaron al “contacto cero”, es decir, que dejaron de comunicarse con sus padres. Entre los consejos del video está evitar frases como: “Así no fue como pasó”, “¿Por qué no podés ser más como tu hermano/hermana?”, “Lamento que te sientas así”, “Sos demasiado sensible” y “Supongo que soy una madre/un padre terrible”.",
+        "Los comentaristas reaccionaron enseguida, y varios señalaron ese mismo día que, para muchos hijos, Fox News es la razón por la que pasaron al “contacto cero” con sus padres.",
+        "“Fox News es probablemente la razón número uno por la que ya no hablamos con nuestros padres”, escribió una persona debajo del TikTok, mientras otra dijo: “Fox News les hizo a nuestros padres lo que ellos creían que los videojuegos nos iban a hacer a nosotros”.",
+        "Una tercera persona agregó: “Es como un dealer advirtiéndote sobre los riesgos de la heroína”.",
+        "Un artículo digital con las frases se publicó en los canales de Fox News y también generó muchas respuestas en su página de Facebook Fox News Health. En los comentarios de Facebook aparecieron muchos padres molestos con hijos que habían decidido cortar la comunicación.",
+        "“Supongo que los padres tienen que andar con pies de plomo con sus hijos hasta que se mueran”, dijo una persona. “Lo vi de cerca y es bastante triste.”",
+        "La publicación de Fox News en TikTok también llevó a muchos usuarios a crear sus propios videos criticando el papel de la cadena en la separación de sus familias.",
+        "“No asumir ninguna responsabilidad por cómo Fox News contribuyó a las grietas familiares”, dijo un usuario de TikTok en un video. “Al menos podemos decir que conocen muy bien a su público.”",
+        "“Los medios de izquierda no tienen que publicar cosas así”, escribió otro usuario. “Porque sus hijos no les cortan el contacto.”",
+        "Aunque no hay cifras oficiales sobre cuántos adultos en Estados Unidos cortaron con su familia, una encuesta de YouGov a más de 4.300 estadounidenses encontró que alrededor del 16 % ya no tiene contacto significativo con sus padres, y el 9 % no tiene contacto con un abuelo o abuela. Entre quienes ya no tenían relación, era mucho más probable que dijeran que fueron ellos quienes cortaron el contacto y no sus padres.",
+        "Las razones más comunes que dieron los encuestados para pasar al contacto cero fueron conflictos de personalidad (29 %), mentiras o traiciones (29 %) y conductas manipuladoras (26 %).",
+        "De los encuestados, cerca de 4 de cada 10 dijeron que no estarían dispuestos a reconciliarse con su padre o madre.",
+        "Para las personas de la comunidad LGBTQ+, Fox News puede ser una cuña todavía mayor entre familias. La cadena es conocida por su cobertura divisiva de temas LGBTQ+, y cubre temas trans, a menudo de forma negativa, al doble de la frecuencia que cualquier otra cadena importante. En la previa de las elecciones de medio término de 2026, la mayoría de sus segmentos sobre James Talarico incluyeron ataques anti-LGBTQ+, según Media Matters. Un análisis de su programación de 2022 encontró que en la primera mitad del año hubo 100 días con segmentos dedicados a ataques anti-LGBTQ+, y que el 90 % de la cobertura del Mes del Orgullo se centró en la atención de afirmación de género y en acusaciones de “grooming”.",
+        "En un hilo de Reddit del foro dedicado a los xennials, la microgeneración entre la generación X y los millennials, muchos usuarios encontraron irónico que Fox News intente ahora reparar una grieta generacional después de haber pasado tanto tiempo culpando a la cultura juvenil de casi todos los males de Estados Unidos.",
+        "“Me acuerdo de Fox News destrozándonos a los chicos de la generación X y después destrozando a los millennials por TODO. Los de la generación X éramos vagos, los millennials eran llorones que recibían trofeos por participar y eran malos con la plata por las tostadas con palta y el espresso”, escribió una persona. “Hicieron más para dividir a las generaciones que cualquier otra organización, ¿y ahora quieren hablar de no alejarnos, después de meterles esa propaganda divisiva a los boomers durante más de tres décadas?”",
+        "Aunque no hay un informe oficial sobre si Fox News contribuye al distanciamiento de adultos con sus familias, el medio cubrió muchas veces lo que llama “cultura del corte”, con segmentos televisivos enteros dedicados al tema y artículos digitales que culpan a la terapia de las rupturas familiares."
+      ],
+      "imagen": "https://www.them.us/media-library/someone-with-fox-news-on-their-phone.jpg?id=66812777&width=980",
+      "publicada": "2026-12-10T17:45:18+00:00",
+      "minutos": 4,
+      "etiquetas": [
+        "vínculos familiares",
+        "LGBTQ+",
+        "medios"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "contacto cero padres hijos adultos distanciamiento familiar"
+    },
+    {
+      "id": "502868eec587",
+      "tema": "gen",
+      "fuente": "Medium · psychology",
+      "url": "https://medium.com/@samsoniton/the-modern-male-confidence-crisis-why-so-many-young-men-struggle-with-women-a7629562f915?source=rss------psychology-5",
+      "idioma_original": "en",
+      "titulo": "La crisis de confianza masculina: por qué a tantos hombres jóvenes les cuesta vincularse con mujeres",
+      "resumen": [
+        "Es un estudio de caso que se presenta como basado en evidencia.",
+        "Aborda el aislamiento social, la ansiedad ante las citas, la caída de la interacción cara a cara y la disciplina física."
+      ],
+      "texto": [],
+      "imagen": "https://cdn-images-1.medium.com/max/673/1*s_0HtuRXLXOHyISc3pGbag.jpeg",
+      "publicada": "2026-12-11T11:51:15+00:00",
+      "minutos": 1,
+      "etiquetas": [
+        "masculinidades",
+        "vínculos",
+        "soledad"
+      ],
+      "grupo": [],
+      "breve": false,
+      "consulta": "hombres jóvenes aislamiento social ansiedad citas"
+    },
     {
       "id": "dd1e248e34b2",
       "tema": "mkt",
@@ -1416,625 +2131,6 @@
         "tipografía",
         "IA",
         "derechos de autor"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "7b0233b52a38",
-      "tema": "tec",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
-      "idioma_original": "es",
-      "titulo": "La UE designa a Amazon y Microsoft como «guardianes de acceso» por sus nubes AWS y Azure",
-      "resumen": [
-        "La Comisión Europea aplicó por primera vez la Ley de Mercados Digitales a servicios de computación en la nube.",
-        "AWS y Azure tienen seis meses para cumplir obligaciones sobre portabilidad de datos y para no poner trabas a quienes quieran irse.",
-        "Amazon anunció que recurrirá la decisión ante los tribunales de la UE y sostiene que el sector ya es muy competitivo."
-      ],
-      "texto": [
-        "Podemos utilizar decenas de servicios digitales a lo largo del día, ofrecidos por empresas de distintos tamaños, países y sectores, sin que necesariamente exista una gran diversidad en la infraestructura que los sostiene. Una entidad bancaria y una plataforma de streaming pueden recurrir al mismo proveedor para almacenar información, procesar datos o mantener sus aplicaciones en funcionamiento. Una de las grandes ventajas de la computación en la nube es precisamente esa capacidad de atender necesidades muy diferentes. Pero la concentración de estos servicios en manos de unas pocas compañías también plantea interrogantes sobre la competencia y la autonomía tecnológica.",
-        "La Comisión Europea ha reconocido este 8 de diciembre hasta qué punto dos compañías estadounidenses han adquirido poder sobre esa infraestructura. Tras más de un año de investigaciones, ha designado a Amazon y Microsoft como \"guardianes de acceso\" en virtud de la Ley de Mercados Digitales (DMA, por sus siglas en inglés) en relación con sus respectivas plataformas de computación en la nube, Amazon Web Services (AWS) y Microsoft Azure. Es la primera vez que Bruselas extiende esta figura a servicios de este tipo. Según la Comisión, ambos son los mayores proveedores de la UE en este sector y mantienen una posición de liderazgo desde hace casi dos décadas.",
-        "Para entender la dimensión del problema, conviene echar un vistazo a las cifras. Según los datos publicados en julio de 2025 por la consultora Synergy Research Group, Amazon, Microsoft y Google concentraban alrededor del 70% del mercado europeo de infraestructura en la nube, que también incluye Reino Unido, frente al 15% de los proveedores locales. Lo llamativo es que estos últimos habían conseguido más que triplicar sus ingresos en Europa entre 2017 y 2024. Sin embargo, en ese mismo periodo el conjunto del mercado se había multiplicado por seis. Las compañías europeas crecían, pero sus competidores lo hacían mucho más deprisa.",
-        "Cambiar de proveedor no siempre es tan sencillo como trasladar los datos de un servidor a otro. Imaginemos una tienda online que ha construido su sistema de gestión de pedidos utilizando las bases de datos, las herramientas de seguridad y otros recursos específicos de una plataforma. Si decide migrar a otra, puede verse obligada a modificar parte de sus aplicaciones, con el coste económico y técnico que eso implica. La Comisión Europea señala precisamente las tecnologías propietarias como uno de los factores que dificultan estos cambios y considera que las grandes inversiones en servicios de inteligencia artificial refuerzan esa dependencia.",
-        "¿Qué cambia para las empresas que utilizan AWS o Azure? Los dos proveedores disponen de seis meses para adaptarse a las obligaciones aplicables de la DMA. Según ha explicado un representante de la Comisión Europea a Reuters, estas incluyen medidas relativas al acceso y la portabilidad de los datos, así como la prohibición de utilizar información no pública de sus clientes empresariales para competir con ellos. También tendrán que evitar condiciones desproporcionadas para quienes quieran poner fin a sus contratos, como determinadas penalizaciones económicas. El objetivo es que los clientes tengan más libertad para elegir proveedor.",
-        "Bruselas ya había empezado a abordar algunas de estas dificultades con la Ley de Datos (Data Act), aplicable desde el 12 de septiembre de 2025. Esta normativa establece que, a partir del 12 de enero de 2027, los proveedores no podrán cobrar las tarifas de migración contempladas en la ley, incluidas las correspondientes a la transferencia de datos durante ese proceso. Pero eliminar determinadas barreras económicas no resuelve necesariamente las técnicas. El Ejecutivo comunitario mantiene abierta una tercera investigación para determinar si las obligaciones actuales de la DMA son suficientes para abordar obstáculos como las limitaciones a la interoperabilidad entre servicios.",
-        "Las dos compañías estadounidenses discrepan del diagnóstico de Bruselas. Amazon ha anunciado su intención de recurrir la decisión ante los tribunales de la Unión Europea y sostiene que el sector ya es altamente competitivo. Andrew DeVore, vicepresidente y asesor jurídico general adjunto de la compañía, advierte de que la medida puede desincentivar las inversiones, elevar los costes para las empresas europeas y retrasar su acceso a tecnologías avanzadas de computación en la nube e inteligencia artificial. Microsoft, por su parte, ha cuestionado la ausencia de Google en la designación y considera que ignorar el creciente peso de Google Cloud y Gemini entraña el riesgo de distorsionar la competencia.",
-        "Todo esto sucede en un momento en el que Europa intenta reducir su dependencia tecnológica del exterior. El pasado mes de junio, la Comisión Europea presentó un paquete de medidas que incluye una propuesta legislativa, denominada Cloud and AI Development Act, para impulsar el desarrollo de la infraestructura en la nube y la inteligencia artificial en territorio comunitario. Son dos líneas de actuación que persiguen objetivos complementarios, pero que plantean desafíos muy distintos. Europa puede imponer nuevas reglas a quienes tienen las llaves de buena parte de su infraestructura digital, pero eso no significa que haya conseguido desarrollar alternativas capaces de competir con ellos."
-      ],
-      "imagen": "https://i.blogs.es/ba33c4/microsoft/1024_2000.jpeg",
-      "publicada": "2026-12-10T00:02:00+01:00",
-      "minutos": 4,
-      "etiquetas": [
-        "nube",
-        "Unión Europea",
-        "competencia"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "39e587dbcd5c",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
-      "idioma_original": "en",
-      "titulo": "La sonda Mars Odyssey de la NASA se queda sin combustible tras 25 años",
-      "resumen": [
-        "La sonda Mars Odyssey se quedó sin combustible esta semana y terminó una misión de 25 años que marcó un récord de longevidad.",
-        "Descubrió grandes depósitos de hielo cerca de los polos de Marte y sirvió de enlace de radio entre la Tierra y los rovers.",
-        "Estaba diseñada para durar dos años y medio; el lunes recibió la orden de fin de misión tras una caída de presión en sus tanques."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
-      "publicada": "2026-12-09T23:04:03+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "NASA",
-        "Marte",
-        "espacio"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "1b5da3abeb8d",
-      "tema": "cine",
-      "fuente": "Espinof",
-      "url": "https://www.espinof.com/actores-y-actrices/sylvester-stallone-celebra-50-anos-rocky-nunca-imagine-que-esta-pequena-historia-tocaria-a-tanta-gente-todo-mundo",
-      "idioma_original": "es",
-      "titulo": "Stallone celebra los 50 años de «Rocky»: «Nunca imaginé que esta pequeña historia tocaría a tanta gente»",
-      "resumen": [
-        "Sylvester Stallone celebró en Instagram los 50 años de «Rocky» y agradeció al público por mantener vivo al personaje.",
-        "La película costó cerca de un millón de dólares, recaudó unos 225 millones y ganó tres Óscar, incluido el de mejor película.",
-        "El aniversario coincide con «Yo soy Rocky», de Peter Farrelly, y con actividades en Filadelfia como una carrera de 40.000 personas."
-      ],
-      "texto": [
-        "Hay personajes que terminan escapando de sus creadores. Sylvester Stallone lo sabe bien. Cuando escribió y protagonizó 'Rocky' en 1976, difícilmente podía imaginar que aquel boxeador de Filadelfia acabaría convirtiéndose en un referente cinematográfico para millones de personas. Ahora, con motivo del 50 aniversario de la película, el actor ha querido echar la vista atrás y compartir una reflexión sobre el legado de una de las historias más importantes de su carrera.",
-        "Stallone ha celebrado la efeméride con un vídeo publicado en Instagram, acompañado de unas palabras de agradecimiento a todos los espectadores que han mantenido vivo al personaje durante cinco décadas. Un mensaje cargado de emoción en el que reconoce que el alcance de su creación superó cualquier expectativa inicial.",
-        "\"Cuando escribí 'Rocky', nunca imaginé que esta pequeña historia tocaría a tanta gente en todo el mundo. 'Rocky' pudo haber empezado conmigo, pero ahora les pertenece a todos ustedes\", ha compartido el intérprete.",
-        "El actor también ha aprovechado la publicación para recordar el espíritu con el que nació el proyecto: contar una historia sencilla sobre las dificultades de la vida y la capacidad de las personas para levantarse después de cada golpe. Su despedida ha sido toda una declaración de intenciones, muy en la línea del personaje: \"Sigan dando pelea\". Unas palabras con las que también quiso agradecer el cariño recibido en nombre de su familia.",
-        "La relación entre el intérprete y Rocky Balboa ha evolucionado con el paso de los años. Stallone ha reconocido que encuentra cada vez más conexiones entre el personaje y su propia manera de entender la vida. Especialmente por su fortaleza moral, su capacidad para resistir y la importancia que concede al amor, la gratitud y el apoyo de las personas cercanas.",
-        "Para el actor, Rocky nunca fue únicamente un boxeador que perseguía una victoria deportiva. Su verdadero valor reside en representar a alguien que descubre de lo que es capaz incluso cuando todo parece estar en su contra.",
-        "El recorrido de la película también explica su dimensión. Con un presupuesto cercano al millón de dólares, 'Rocky' terminó recaudando alrededor de 225 millones en todo el mundo y consiguió diez nominaciones a los Oscar, de los que obtuvo tres, incluido el de mejor película. El éxito dio lugar a una saga que se prolongó durante décadas y encontró continuidad con 'Creed', protagonizada por Michael B. Jordan.",
-        "El aniversario llega, además, acompañado de 'Yo soy Rocky', la película de Peter Farrelly que reconstruye las dificultades que atravesó Stallone para sacar adelante su proyecto. Aunque no participó oficialmente en la producción, sí elogió el trabajo de Anthony Ippolito, encargado de interpretarlo.",
-        "Filadelfia también se ha sumado a la celebración con diferentes actividades, entre ellas una carrera inspirada en el personaje que reunió a unos 40.000 participantes. Medio siglo después, 'Rocky' ya no necesita demostrar nada en el ring: su mayor victoria ha sido permanecer en la memoria colectiva."
-      ],
-      "imagen": "https://i.blogs.es/e4ed96/stall2/1024_2000.jpeg",
-      "publicada": "2026-12-09T23:01:24+01:00",
-      "minutos": 3,
-      "etiquetas": [
-        "Rocky",
-        "Stallone",
-        "aniversario"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "4992ae77a8a2",
-      "tema": "tec",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
-      "idioma_original": "es",
-      "titulo": "ChatGPT y Gemini encabezan las apps gratuitas más descargadas del iPhone en España en 2026",
-      "resumen": [
-        "Según la lista anual de Apple, ChatGPT fue la app gratuita más descargada del iPhone en España, seguida por Gemini.",
-        "En iPad se repitió el mismo orden en la App Store española.",
-        "En México y Argentina, en cambio, WhatsApp y otras apps sociales superaron a los asistentes de IA."
-      ],
-      "texto": [
-        "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone. Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el trono, como WhatsApp o TikTok. El Top 10 de la App Store quedó en manos de ChatGPT, que superó a Gemini como la aplicación gratuita más descargada de España.",
-        "De acuerdo con las tablas oficiales, ChatGPT fue la app gratuita más popular para el iPhone en España. El asistente de OpenAI, que tiene más de 1,1 millones de valoraciones positivas, permite hacer prácticamente todo desde la pantalla del móvil. ChatGPT responde preguntas, genera imágenes, resume textos y te ofrece iniciar una conversación de voz con una IA que suena tan real como un humano.",
-        "En el caso de Gemini, la oferta es similar y los usuarios pueden hacer preguntas o generar contenidos multimedia. Una de las ventajas del asistente de Google es que otorga acceso a otras herramientas como Gemini Omni o Lyria 3, que te pueden ayudar a crear y editar vídeos y bandas sonoras con ayuda de la IA.",
-        "Apple también publicó cuáles fueron las aplicaciones gratuitas más descargadas del iPad en 2026. Para sorpresa de nadie, ChatGPT y Gemini repitieron la dosis en la App Store de España, robándose el primero y segundo lugar, respectivamente. Otro que se ha colado al Top 10 del iPad es Gemini Notebook (NotebookLM), que permite acceder a todas las funciones para olvidarte del ordenador.",
-        "Si bien ChatGPT y Gemini dominaron la lista de las apps gratuitas más descargadas de la App Store en 2026, este fenómeno no se replica en todos los países. En México, el primer lugar fue para WhatsApp, que superó a ChatGPT, TikTok e Instagram. Curiosamente, Gemini ni siquiera alcanzó el Top 10 y quedó por detrás de otras aplicaciones como MercadoLibre, Google Maps o Gmail.",
-        "En Argentina vemos un fenómeno similar en donde redes sociales y aplicaciones de mensajería superan a la IA. Aquí, WhatsApp y TikTok pelearon por las descargas, desplazando a ChatGPT hasta el tercer lugar. Gemini logró colarse en el Top 10, aunque por detrás de Gmail y la app oficial de Temu."
-      ],
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/gemini-chatgpt.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "publicada": "2026-12-09T22:50:00+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "App Store",
-        "ChatGPT",
-        "Gemini"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "488fb0f518fd",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "idioma_original": "en",
-      "titulo": "Microsoft rehace la búsqueda de Windows 11 tras años de quejas",
-      "resumen": [
-        "Microsoft reconstruyó la búsqueda de Windows 11 para responder a quejas de usuarios que vienen de antes de ese sistema.",
-        "La actualización KB5135566 del 8 de diciembre hace permanentes cambios que antes eran parte de una actualización opcional de noviembre.",
-        "Según Ars Technica, el intento de sumar resultados web de Bing había empeorado la función básica de la barra de búsqueda."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png",
-      "publicada": "2026-12-09T22:18:23+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "Windows 11",
-        "Microsoft",
-        "búsqueda"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "f07f7bbefc87",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
-      "idioma_original": "en",
-      "titulo": "Pediatras de EE. UU. recomiendan una dosis extra de vacuna contra el sarampión para más bebés",
-      "resumen": [
-        "La Academia Estadounidense de Pediatría actualizó su guía por los brotes de sarampión en Estados Unidos.",
-        "Recomienda que más bebés reciban una dosis temprana extra de la vacuna triple viral, llamada «dosis cero».",
-        "Esa dosis da protección moderada por poco tiempo, así que los bebés igual necesitan las dos dosis habituales desde el año."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1201217212-1152x648.jpg",
-      "publicada": "2026-12-09T21:49:28+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "sarampión",
-        "vacunas",
-        "salud"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "47c318e40477",
-      "tema": "psi",
-      "fuente": "Psychology Today",
-      "url": "https://www.psychologytoday.com/us/blog/your-personal-renaissance/202612/new-research-shows-how-gratitude-helps-relieve-stress",
-      "idioma_original": "en",
-      "titulo": "Una investigación muestra cómo la gratitud ayuda a aliviar el estrés",
-      "resumen": [
-        "En un estudio, 350 personas llevaron un diario de gratitud durante seis semanas.",
-        "Al final mostraron menos estrés y más resiliencia y bienestar, con mejores resultados entre quienes practicaron de 5 a 7 días por semana.",
-        "Los participantes dijeron que la práctica los ayudó a reinterpretar experiencias negativas y a tener una mirada más positiva."
-      ],
-      "texto": [
-        "Mientras millones de adultos estadounidenses atraviesan un estrés mayor (American Psychological Association, 2026), una nueva investigación muestra que practicar la gratitud puede ayudarnos a afrontar el estrés y a adaptarnos mejor a situaciones difíciles (Flores et al., 2026).",
-        "Investigaciones recientes mostraron cómo las prácticas breves de meditación pueden ayudarnos a desarrollar resiliencia (Berns-Zare, 2026; Simonsson et al., 2026). Ahora, los investigadores descubrieron que la gratitud puede ser otra fuente de resiliencia. Una práctica regular de gratitud no solo puede mejorar nuestro bienestar emocional y físico (Emmons, 2007), sino que también puede fortalecer nuestra resiliencia, bajar nuestros niveles de estrés y ayudarnos a enfrentar desafíos (Flores et al., 2026).",
-        "En un estudio reciente sobre gratitud y resiliencia, 350 participantes hicieron un programa de práctica de gratitud de seis semanas: llevaron un diario de gratitud y reflexionaron cada día sobre las experiencias positivas y las personas que apreciaban (Flores et al., 2026). Los investigadores descubrieron que, después de esas seis semanas, los participantes mostraron una disminución significativa de los niveles de estrés y aumentos significativos de la resiliencia y el bienestar general.",
-        "Cuanto más practicamos la gratitud, mayores son los beneficios potenciales. Los investigadores encontraron que quienes practicaron la gratitud con más frecuencia, de 5 a 7 días por semana, mostraron mayores mejoras en resiliencia y bienestar que quienes practicaron solo de 2 a 4 días por semana.",
-        "La gratitud nos ayuda a ver las cosas de otra manera. Los participantes del estudio dijeron que las prácticas de gratitud ayudaron a mejorar su forma de pensar. Practicar la gratitud se asoció con reinterpretar experiencias negativas y desarrollar una mirada más positiva, además de mejores relaciones y un sentido de propósito más fuerte (Flores et al., 2026).",
-        "Con todo el estrés que hay hoy en nuestras vidas, nosotros también podríamos beneficiarnos de una práctica regular de gratitud.",
-        "El psicólogo Robert Emmons, que inició los estudios científicos sobre los beneficios de la gratitud, dice que «la gratitud es el reconocimiento de lo bueno en la propia vida», lo que puede dar lugar a una mentalidad más positiva y a niveles más altos de emociones positivas como la alegría, el entusiasmo, el amor y la felicidad (2007, p. 4).",
-        "Sea cual sea la práctica que elijas, cultivar la gratitud puede ayudarte a aliviar el estrés y a desarrollar más resiliencia, alegría y bienestar.",
-        "Este artículo es informativo y no reemplaza la psicoterapia con un profesional calificado."
-      ],
-      "imagen": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-olly-3756168.jpg?itok=_6M3Xxfd",
-      "publicada": "2026-12-09T19:41:15-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "gratitud",
-        "estrés",
-        "resiliencia"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "ec8b3cc9d965",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "idioma_original": "en",
-      "titulo": "OpenAI suma intervenciones en ChatGPT para conversaciones con riesgo de violencia hacia otros",
-      "resumen": [
-        "ChatGPT podrá mostrar advertencias, cortar conversaciones y pausar cuentas cuando alguien muestre un interés persistente en la violencia.",
-        "Según OpenAI, en pruebas las cuentas con estas protecciones enviaron un 43% menos de mensajes con posible riesgo de daño a terceros.",
-        "El anuncio llega un día después de nuevas presentaciones en las demandas por el tiroteo de Tumbler Ridge, en Canadá."
-      ],
-      "texto": [
-        "ChatGPT pausará el acceso y enviará advertencias dentro del chat cuando un usuario «parezca obsesionado con la violencia».",
-        "OpenAI detalló nuevas salvaguardas en ChatGPT para intervenir en conversaciones que «muestran un interés persistente y preocupante en la violencia», entre ellas advertencias automáticas dentro del chat, el cierre de conversaciones y la pausa del acceso a la cuenta. Afirma que, en pruebas, las cuentas con estas protecciones activadas enviaron un 43% menos de mensajes considerados como «indicio de un posible riesgo de daño a otros».",
-        "La noticia llega un día después de que se informara sobre presentaciones actualizadas en las demandas contra OpenAI por el tiroteo masivo de Tumbler Ridge, en Canadá, que dejó ocho muertos y al menos 25 heridos. Las familias de las víctimas acusan a OpenAI de no haber derivado la cuenta de la presunta tiradora a las fuerzas de seguridad para proteger sus planes de salida a bolsa.",
-        "La demanda modificada, desclasificada esta semana, detalla miles de mensajes entre ChatGPT y la presunta tiradora, Jesse Van Rootselaar, de 18 años, en los que escribía escenarios sobre posibles ataques. Según informa el Wall Street Journal, al parecer eludía las negativas del sistema pulsando el botón de regenerar para volver a ejecutar sus pedidos, a veces con otro modelo. La cuenta de Rootselaar terminó suspendida, y la demanda sostiene que, cuando volvió a entrar con otra cuenta, el bot le dio consejos para evitar que se detectara el contenido violento.",
-        "Associated Press cita a OpenAI diciendo que «rechazó sus pedidos más de 1.800 veces y le envió 500 mensajes instándola a buscar ayuda profesional». Además de las negativas del modelo y las restricciones de acceso a la cuenta, si los pedidos preocupantes continúan a lo largo de varias conversaciones, la empresa dice ahora que las nuevas respuestas ayudarán a abordar situaciones «en las que una persona parece obsesionada con la violencia».",
-        "«Cuando una conversación genera preocupación por la seguridad de otras personas, ChatGPT puede terminar el intercambio y mostrar un mensaje que explica el motivo. La conversación deja de estar disponible para el usuario. El mensaje también anima a la persona a contactar un servicio de atención en crisis, a un profesional o a alguien de confianza. En el caso de adolescentes, sugerirá hablar con un padre, tutor, orientador, docente u otro adulto de confianza.»",
-        "Las nuevas intervenciones se desarrollaron con ayuda de Moonshot, una organización que trabaja en problemas de seguridad en línea, como las personas en riesgo de ser reclutadas por el terrorismo. Según OpenAI, «Moonshot ayudó a identificar los momentos adecuados para una intervención temprana y dio forma al diseño de los avisos que la gente ve cuando una conversación termina o una cuenta se pausa. Para adolescentes, la orientación incluye animarlos a acudir a un adulto de confianza»."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-09T18:19:04-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "ChatGPT",
-        "seguridad",
-        "OpenAI"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "3845308c3091",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/por-que-regresan-los-corzos-y-los-lobos-mientras-desaparecen-las-alondras-y-las-mariposas-296729",
-      "idioma_original": "es",
-      "titulo": "Por qué vuelven los corzos y los lobos mientras desaparecen las alondras y las mariposas",
-      "resumen": [
-        "Un estudio liderado por el Instituto Pirenaico de Ecología vincula la vuelta de grandes animales y el declive de la fauna pequeña a un mismo origen.",
-        "El abandono del campo y la menor persecución favorecieron a los grandes vertebrados desde mediados del siglo XX.",
-        "La intensificación agrícola, los pesticidas y las enfermedades emergentes, en cambio, golpean a insectos, anfibios y pequeñas aves."
-      ],
-      "texto": [
-        "Ver más corzos, lobos o grandes rapaces en los paisajes es una buena noticia para la conservación de la naturaleza. Sin embargo, mientras estos animales más visibles y emblemáticos están regresando, numerosas especies de insectos, anfibios y pequeñas aves están experimentando grandes declives.",
-        "En un estudio liderado por investigadores del Instituto Pirenaico de Ecología (IPE-CSIC) subrayamos que estas tendencias contrapuestas entre grandes vertebrados y fauna de pequeño tamaño tienen un origen común en los grandes cambios socioeconómicos del último siglo asociados a la transición agraria. Esta situación plantea una aparente paradoja con consecuencias directas para los ecosistemas.",
-        "Esta combinación representa algo más que dos tendencias opuestas radicadas en un mismo origen. Grandes y pequeños animales están conectados mediante multitud de interacciones ecológicas tanto tróficas (de alimentación) como mutualistas o de competencia. Por ello, la recuperación de unos y el declive de otros puede dar lugar no solo a comunidades con una composición novedosa, sino también a la alteración de procesos ecológicos. Entre otros, la productividad vegetal, la descomposición, la dispersión de semillas y la transmisión de enfermedades.",
-        "La recuperación de algunas especies, de gran tamaño y fácilmente reconocibles por el público, puede transmitir una imagen sesgada del estado de conservación de los ecosistemas. Podemos estar viendo paisajes que experimentan un notable regreso de los grandes vertebrados y que por ello nos parezcan menos alterados. Sin embargo, muchos de estos paisajes están sufriendo simultáneamente un empobrecimiento silencioso de otros animales. Por ello, la recuperación de la gran fauna, aunque deseable y necesaria, no es necesariamente un indicador del estado de todos los componentes de un ecosistema.",
-        "Los vertebrados como los ungulados silvestres y los grandes carnívoros o rapaces ocupan un papel de enorme relevancia en los ecosistemas terrestres. Su tamaño no solo les permite modelar la estructura del paisaje, sino que además miles de especies están tróficamente vinculadas a ellos.",
-        "Durante milenios, la principal presión humana sobre la fauna fue la persecución directa de estos grandes vertebrados. El auge de las sociedades agrarias mantuvo en gran medida la caza de subsistencia. Pero además, trajo consigo la sustitución de herbívoros silvestres por ganado, la persecución activa de depredadores y la sustitución de paisajes naturales por agrarios. En consecuencia, la gran fauna vertebrada vio drásticamente reducidas sus poblaciones y áreas de distribución.",
-        "Este patrón comenzó a cambiar con el declive de las sociedades agrarias tradicionales, acelerado desde mediados del siglo XX. El abandono de tierras agrícolas y ganaderas y la reducción de la persecución directa, junto con las políticas de conservación, están permitiendo la recuperación de multitud de especies de grandes vertebrados, incluyendo tanto herbívoros como depredadores.",
-        "Sin embargo, la presión humana sobre la fauna no ha desaparecido en las regiones que han abandonado el modelo de sociedad agraria, sino que se ha transformado. La intensificación agroganadera, el uso de pesticidas y medicamentos veterinarios, la simplificación de los paisajes, el cambio climático y la expansión de especies invasoras están afectando especialmente a numerosos grupos de fauna de pequeño tamaño.",
-        "Así, multitud de especies de anfibios están en declive debido a enfermedades emergentes dispersadas por el comercio global. Grupos de insectos como las mariposas y los escarabajos coprófagos también están en retroceso debido a al uso de fitosanitarios y antiparasitarios propios de la intensificación agraria. Incluso múltiples especies de pequeñas aves como los paseriformes están en declive por cambios en los usos del suelo, estrés climático y otros.",
-        "En resumen, la evolución de las sociedades agrarias hacia sociedades industriales y tecnológicas ha trasladado la presión humana de la persecución directa de grandes vertebrados a la erosión silenciosa de la fauna de menor tamaño.",
-        "Nuestro trabajo señala que las potenciales interacciones y consecuencias de estas tendencias opuestas permanecen ampliamente inexploradas e incluso inadvertidas.",
-        "Proponemos, por tanto, un marco novedoso para entender algunos cambios a gran escala en la biodiversidad y el surgimiento de nuevas comunidades biológicas. Comprender cómo interactúan la recuperación de los grandes vertebrados y el declive de la pequeña fauna será clave para gestionar los paisajes del futuro y desarrollar estrategias de conservación adecuadas que tengan en cuenta también a los animales de menor tamaño."
-      ],
-      "imagen": "https://images.theconversation.com/files/775711/original/file-20261202-62-lg49vq.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C564%2C4722%2C3148&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T16:45:59+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "biodiversidad",
-        "ecología",
-        "fauna"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "0c23680e9dc0",
-      "tema": "psi",
-      "fuente": "The Conversation (español)",
-      "url": "https://theconversation.com/no-albondiga-no-viene-del-arabe-falsos-arabismos-en-espanol-298385",
-      "idioma_original": "es",
-      "titulo": "No, «albóndiga» no viene del árabe: falsos arabismos en español",
-      "resumen": [
-        "Muchas palabras que parecen árabes llegaron al español a través del árabe, pero su origen está en el griego o el latín.",
-        "«Albóndiga» viene de un plato que el romano Lúculo llevó del Ponto a Roma; «alcázar» remite al latín castra.",
-        "«Arroz», «azúcar», «guitarra» y «alquimia» también tienen una base griega, aunque muchas palabras con al- sí son arabismos."
-      ],
-      "texto": [
-        "Es lógico que el árabe, tras casi ocho siglos de presencia en la península ibérica, haya impregnado el castellano naciente de multitud de términos, sobre todo, los pertenecientes a la vida cotidiana. Pero aunque hay muchos, no lo son todos aquellos que lo parecen.",
-        "A comienzos del siglo I a. e. c. fue enviado al reino del Ponto (actual Turquía), durante la Tercera Guerra Mitridática (73-63 a. C.), Lucio Licinio Lúculo (118-56 a. e. c.), que fue el procónsul que conquistó y reorganizó el reino. Se dice de él que fue un gran gourmet de su tiempo.",
-        "Y en el Ponto aprendió a comer bolitas de carne picada, plato que él mismo llevó a Roma y que llamaron karia Pontiká, por la forma (karia, nueces) y por la región de la que provenían. Como en tantos grupos formados por sustantivo y adjetivo, desapareció el primero, y quedaron las pontiká a las que los árabes tan solo le añadieron el artículo que, con cambio de acento, derivó en albóndiga.",
-        "Algo muy parecido le ocurrió al albérchigo (malum Persicum), una fruta parecida al melocotón, manzana por la forma (malum) y procedente de Persia (persicum): estamos ante otro epónimo, es decir, un objeto cuyo nombre proviene de un nombre propio. Al perderse el sustantivo, que era común a muchas otras frutas, el adjetivo fue sustantivado y, al pasar por el tamiz árabe, se convirtió en nuestro al-bérchigo. Lo mismo le pasó al albaricoque, nombre que procede del árabe hispano albarqúq, pero, en último término, del latín Persica praecocia, melocotones precoces.",
-        "La acelga, esa verdura que, si no se condimenta muy bien, sabe a poco o a nada, procede del árabe hispano assílqa, pero el verdadero origen hay que buscarlo en el griego σικελή sikelḗ; propiamente “la siciliana”, es decir, que esta verdura, como otras muchas (lombarda, coles de Bruselas, col de Milán, chalota), es un epónimo que consigna el origen en el nombre.",
-        "Más camufladas aún están aquellas palabras en que la ele del prefijo al- se ha asimilado a la consonante siguiente, como es el caso de arroz, que procede del árabe hispánico arráwz, aunque la base está en el griego ὄρυζα óryza, que a su vez lo habría tomado del tamil arici.",
-        "Algo similar ocurre con azúcar, que proviene del árabe hispano assúkkar, este del árabe clásico sukkar, pero habría que remontarse al griego σάκχαρι sákchari.",
-        "En estas dos palabras, basta comparar las equivalentes en los idiomas occidentales para ver que se trata de la misma fonética a la que en español se añade la a-. Así podemos comparar arroz con su equivalente en inglés, rice; francés, riz; italiano, riso; alemán, Reis y neerlandés rijsty. O bien azúcar con el término en francés y catalán sucre; italiano, zucchero; inglés, sugar y alemán, Zucker.",
-        "Sin salirnos aún de la alimentación, llegamos a atún, donde vemos esa a- (al-) inicial por influencia del árabe hispánico attún, pero al final de la cadena nos encontramos con el latín thunnus y el griego θύννος thýnnos, cuyas formas las vemos mejor en otras lenguas como italiano, tono; rumano, ton; inglés, tuna; alemán, Thunfisch y neerlandés, tonijn.",
-        "O almidón, que añadió el prefijo al- al término griego ἄμυλον (no molido), y se refería a la harina que se obtenía de los cereales sin molerse, solo por fermentación.",
-        "Fuera ya de la comida vemos alcázar, tan imponentes los de Segovia o Toledo, y nadie sospecharía a primera vista (o a primera oída) que esa palabra tan árabe (así lo juraríamos) pueda proceder del latín, pero la base de alcázar está en castra (“campamento”), la misma raíz que conservamos en más de veinte topónimos de la Península, como Castro Urdiales (Cantabria), Castrogeriz (Burgos), Castromonte (Valladolid), etc.",
-        "Menos conocida es alcaicería, que en Granada y otros pueblos de su antiguo reino era la “aduana o casa pública donde los cosecheros presentaban la seda para pagar los derechos establecidos por los reyes moros” y procede del árabe hispano alqaysaríyya, pero este a su vez del latín Caesarea, “propio del césar”, por levantarse tales edificios por privilegio imperial.",
-        "Y para los aficionados a la música tenemos guitarra, que aun procediendo del árabe qīṯārah, la base nos recuerda al griego κιθάρα kithára, “cítara”, instrumento que aparece en la iconografía griega junto a las figuras de Apolo, Orfeo, la musa Calíope, etc.",
-        "Podríamos insinuar que entre griego y árabe hay mucha química, y precisamente tenemos alquimia, tan medieval, del árabe hispánico alkímya, que remonta al griego χυμεία chymeía, “mezcla de líquidos”.",
-        "Para esas mezclas se puede usar un alambique, “utensilio que sirve para destilar una sustancia volátil, compuesto fundamentalmente de un recipiente para calentar el líquido y de un conducto por el que sale la sustancia destilada”, que proviene del árabe hispánico alanbíq y, en última instancia, del griego ἄμβιξ, -ικος ámbix, -ikos. Para hacer prácticas con el alambique quizás haya que ponerse un mandil, del árabe hispánico mandil, que nos lleva finalmente al latín mantīle ‘toalla’, ‘paño de manos’.",
-        "Quilate proviene del árabe hispánico qiráṭ y, en último término, del griego κεράτιον kerátion: el peso de cuatro granos, un tercio del óbolo. También el quintal procede del árabe hispánico qinṭár, este del siriaco qanṭīrā, y éste a su vez del latín centenarium, “unidad de peso de cien libras”.",
-        "Digamos finalmente que el nombre femenino Azucena es la arabización del hebreo Susana, que significa “lirio”.",
-        "Lo anterior es tan sólo una pequeña muestra, pero suficiente para ver que no es oro ni árabe todo lo que reluce y que no toda palabra con apariencia de arabismo realmente lo es. De nuevo hemos de romper una lanza por el gran influjo de los clásicos en nuestra cultura, aunque su léxico no nos haya llegado directamente, sino a través de un intermediario que las adoptó.",
-        "Pero no seamos negacionistas, es evidente que muchísimas palabras que comienzan por al- sí proceden del árabe. Y, si no, que se lo digan a alberca, albornoz, algarabía, almohades, almohada y muchísimos más. Sí, hay arabismos de pura cepa, sin máscara."
-      ],
-      "imagen": "https://images.theconversation.com/files/777218/original/file-20261209-62-uuzuwe.jpeg?ixlib=rb-4.1.1&amp;rect=204%2C165%2C4938%2C3292&amp;q=45&amp;auto=format&amp;w=1050&amp;h=700&amp;fit=crop",
-      "publicada": "2026-12-09T16:44:25+00:00",
-      "minutos": 5,
-      "etiquetas": [
-        "etimología",
-        "lengua",
-        "español"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "92f1b0f556ea",
-      "tema": "dis",
-      "fuente": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/09/nothing-ai-ear-note-earbuds-brutalism-walkman/",
-      "idioma_original": "en",
-      "titulo": "El brutalismo y el Walkman inspiran el diseño del primer producto de IA de Nothing",
-      "resumen": [
-        "Nothing lanzó Ear (note), unos auriculares con un estuche con micrófono que graban, transcriben y resumen conversaciones.",
-        "El estuche, de aluminio y bordes rectos, toma referencias del brutalismo y del Walkman, y funciona como grabadora de mesa.",
-        "Sale a la venta el 15 de diciembre; las grabaciones se procesan en la nube con el modelo Scribe v3 de ElevenLabs."
-      ],
-      "texto": [
-        "La empresa tecnológica británica Nothing lanzó su primer producto centrado en IA: una versión mejorada de sus auriculares Ear con un estuche equipado con micrófono, pensado para grabar, transcribir y analizar conversaciones.",
-        "Presentado como una herramienta de productividad, el Ear (note) es un par de auriculares con IA para tomar notas y escuchar audio, en la línea de los productos de las tecnológicas Viaim y Plaud.",
-        "Se integra con un nuevo software de Nothing, la app Essentials, para transcribir y resumir automáticamente reuniones, clases y otras conversaciones elegidas. También puede traducirlas a otros idiomas, crear listas de tareas o actualizar a los agentes de IA del usuario sobre sus pendientes.",
-        "Un punto de venta clave del Nothing Ear (note) es el estuche Super Mic, que funciona también como una grabadora de mesa independiente, al estilo de un dictáfono, sin que el usuario tenga que sacar el teléfono ni ponerse los auriculares.",
-        "Para el Ear (note) se creó un diseño totalmente nuevo respecto del Ear (3): una forma de aluminio mecanizado y bordes rectos que, según Nothing, remite al brutalismo, y botones táctiles de grabar y hablar que se inspiran en el clásico Walkman.",
-        "Se aparta de las carcasas a menudo transparentes de Nothing: solo tiene dos ventanas transparentes con forma de cápsula que dejan ver los auriculares. Según la marca, es la versión más evolucionada de su lenguaje de diseño.",
-        "Nothing apunta el Ear (note) a profesionales y creativos que tienen muchas reuniones y llamadas, además de alguna nota de voz para sí mismos. Esos monólogos y diálogos aportan información de contexto útil para otras herramientas de IA que el usuario esté usando.",
-        "«La IA es tan útil como el contexto que le das, y la mayor parte del contexto de nuestras vidas se dice en voz alta y después se pierde», dijo Carl Pei, director ejecutivo de Nothing.",
-        "«No queríamos hacer otro producto para cargar. En cambio, nos enfocamos en algo que la gente ya usa todos los días, lo convertimos en los auriculares con mejor sonido que hicimos, con un diseño a la altura de los estándares de Nothing, y le dimos capacidad de grabación».",
-        "«Ear (note) y Essential te permiten estar presente en la conversación y confiar en que lo importante seguirá ahí después y se actuará en consecuencia», continuó.",
-        "Ear (note) y Essential ofrecen tres formas de grabar: con los auriculares, pulsando su botón de grabación; con el estuche, pulsando el suyo; o con la app de escritorio Essentials, para grabar reuniones virtuales.",
-        "Los auriculares graban ambos lados de la conversación en llamadas y reuniones en línea, mientras que el Super Mic es ideal para salas de reuniones, cafés y aulas, con una arquitectura de doble micrófono que capta voces a hasta cinco metros de distancia.",
-        "Ambos dispositivos graban solo cuando se activan manualmente, y Nothing dice que también cuida la privacidad con una luz LED de grabación en vivo en el estuche y un aviso de voz obligatorio que suena antes de grabar una llamada.",
-        "Las grabaciones se guardan primero en el estuche, lo que permite que el Ear (note) funcione sin conexión a internet, pero finalmente se procesan en la nube al sincronizarse con Essential, donde el modelo de voz a texto Scribe v3 de ElevenLabs hace la transcripción.",
-        "Las grabaciones pasan a formar parte de una biblioteca de conversaciones del usuario en la que se puede buscar, y se resumen con el estilo de una de seis plantillas predefinidas: general, entrevista, clase, lluvia de ideas, llamada o memo.",
-        "Los usuarios también pueden hacer preguntas a la IA de Nothing o al asistente de voz de su teléfono pulsando «hablar» en el estuche y recibir respuestas habladas.",
-        "Para funciones de IA más amplias, tienen la opción de conectar Essential a su chatbot o agente de IA preferido mediante el conector Model Context Protocol (MCP).",
-        "Para las necesidades de audio cotidianas, Nothing promete su mejor sonido intrauricular hasta la fecha, con un altavoz dinámico de 11 milímetros y una unidad de armadura balanceada de 4 milímetros que, en conjunto, deberían potenciar graves y agudos.",
-        "El primer producto de Nothing centrado en IA es, podría decirse, contenido, dada la reputación de la empresa por sus diseños rupturistas de teléfonos, con funciones como la modularidad y los glifos.",
-        "Esa cautela podría deberse a los fracasos sonados de algunos de los primeros y ambiciosos dispositivos de IA, como el Rabbit R1 y el Humane AI Pin.",
-        "«En Nothing, nuestra ambición es que la IA sea una parte natural de la vida», dijo la empresa sobre su visión de la IA. «En lugar de limitar la inteligencia a apps o chats, estamos desarrollando herramientas específicas, pensadas desde el diseño, en una nueva categoría».",
-        "El Nothing Ear (note) saldrá a la venta el 15 de diciembre, y ya está abierta una lista de espera para pedirlo en el Reino Unido y Estados Unidos.",
-        "Otros dispositivos portátiles con IA lanzados recientemente son el anillo Sandbar, también orientado a tomar notas, y el colgante Muse de Meta, un acompañante cuestionablemente tierno y siempre presente."
-      ],
-      "imagen": "https://static-2026.dezeen.com/uploads/2026/12/nothing-ear-note-headphones-design_dezeen_2364_sq-1024x1024.jpg",
-      "publicada": "2026-12-09T10:07:19+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "Nothing",
-        "auriculares",
-        "diseño industrial"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "aff2854175bf",
-      "tema": "mkt",
-      "fuente": "Marketing4eCommerce",
-      "url": "https://marketing4ecommerce.net/google-completa-spam-update-diciembre-2026/",
-      "idioma_original": "es",
-      "titulo": "Google termina su actualización contra el spam de diciembre en poco más de un día",
-      "resumen": [
-        "Google completó en 28 horas su quinta actualización contra el spam de 2026, aunque había avisado que podía durar una semana.",
-        "Fue global, afectó a todos los idiomas y es la segunda más rápida del año, después de la de marzo.",
-        "El artículo recomienda revisar el tráfico en Search Console y advierte que recuperar posiciones puede llevar meses."
-      ],
-      "texto": [
-        "Como lees, marketer, esto ha sido un visto y no visto. Google ha dado por finalizado el despliegue de su quinta spam update de 2026 apenas 28 horas después de ponerla en marcha. Así lo ha confirmado la compañía este 9 de diciembre a través de su panel de estado de Google Search.",
-        "La tecnológica había iniciado el despliegue de esta actualización el 8 de diciembre a las 09:29 (hora peninsular española) y había advertido de que el proceso podría prolongarse hasta una semana. Finalmente, ha concluido mucho antes de lo previsto, este 9 de diciembre a las 04:43 PST.",
-        "Si bien nos ha sorprendido la velocidad de Google, cabe señalar que esta ha sido la segunda actualización contra el spam más rápida implementación de 2026, solo superada por la de marzo, que se completó en menos de 20 horas. Las de junio, agosto y septiembre necesitaron más tiempo. En esta ocasión, la actualización ha tenido un alcance global y ha afectado a todos los idiomas, aunque Google no ha especificado qué prácticas fraudulentas ha perseguido especialmente.",
-        "Recordemos que, a diferencia de las core updates, las spam updates están destinadas específicamente a mejorar los sistemas automatizados de detección de spam de Google, entre los que se encuentra SpamBrain, su tecnología de prevención de spam basada en inteligencia artificial.",
-        "Entre las prácticas que Google persigue se encuentran la saturación de palabras clave, la manipulación de enlaces, el abuso de dominios caducados, el aprovechamiento de la reputación de otras webs para posicionar contenidos y la generación masiva de contenidos que no aportan valor al usuario, independientemente de si se utiliza IA o no.",
-        "Ahora que ha finalizado el despliegue de la última spam update de Google, es un buen momento para revisar en Google Search Console la evolución del tráfico orgánico, las impresiones y el posicionamiento de tu web. Si has respetado las directrices del buscador, incluso podrías verte beneficiado si algunos de tus competidores pierden visibilidad.",
-        "Si, por el contrario, detectas una caída significativa, Google recomienda revisar sus políticas de spam y corregir posibles incumplimientos. Eso sí, toca armarse de paciencia: tal y como advierte en su documentación oficial, la recuperación del posicionamiento puede tardar varios meses, hasta que sus sistemas comprueben que la web vuelve a cumplir sus directrices de forma sostenida."
-      ],
-      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/12/google-finaliza-su-spam-update-de-diciembre-2026-1024x614.jpg",
-      "publicada": "2026-12-09T08:23:32+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "SEO",
-        "Google",
-        "spam"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "d91ac2f4ba4f",
-      "tema": "tec",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/internet/esto-ha-sido-lo-mas-buscado-en-google-espana-en-2026/",
-      "idioma_original": "es",
-      "titulo": "El Mundial 2026 encabeza lo más buscado en Google en España este año",
-      "resumen": [
-        "Google publicó sus búsquedas más populares de 2026 en España, con el Mundial en primer lugar y los Juegos de Invierno en segundo.",
-        "El top 10 incluye vivienda, la crisis migratoria de Ceuta, las pensiones, La Bola Negra y el eclipse total de agosto.",
-        "También hubo búsquedas ligadas a tendencias virales de TikTok e Instagram."
-      ],
-      "texto": [
-        "Con el final de 2026 a pocos días de distancia, Google ha revelado lo más buscado del año en España. Como ya se ha vuelto una costumbre, la empresa de Mountain View ha publicado los listados con los tópicos que han acaparado el interés principal de los usuarios de su buscador.",
-        "Si bien puede decirse que 2026 ha sido un año convulso en todo el mundo, también lo ha sido en lo particular para España. Eso se refleja con claridad en lo que más se ha buscado en Google a lo largo de estos 12 meses, donde los deportes y la cultura española han vuelto a marcar presencia en el escenario global, pero en los que también han dejado una marca varios eventos sociales de importancia.",
-        "En el listado de tendencias principales, dos citas deportivas han marcado su lugar como la más buscado en Google en España. La Copa del Mundo 2026 que se desarrolló en Estados Unidos, México y Canadá, y donde La Roja logró su segunda estrella, se quedó con el puesto número 1. Por su parte, los Juegos Olímpicos de Invierno 2026 acapararon la suficiente atención a comienzos de año como para quedarse con el segundo peldaño del ranking de búsquedas.",
-        "El Top 10 lo más buscado en Google durante 2026 se ha completado con temas que han sido los recurrentes de las conversaciones en España: la vivienda, la crisis migratoria de Ceuta, las pensiones, el fenómeno de La Bola Negra, el eclipse total de sol de agosto, el gobierno de Pedro Sánchez, las tragedias ferroviarias y el caso Noelia, que reavivó el debate por la eutanasia.",
-        "Más allá del listado general de tendencias, Google ha revelado lo más buscado en España en varias categorías. En el segmento de artes, La Bola Negra acaparó la mayor atención de los internautas, mientras que Javier Bardem y Joan Manuel Serrat hicieron lo propio en las aristas de actores y cantantes.",
-        "El tenista Rafael Jódar fue el deportista más buscado en Google en 2026, mientras que Marc Cucurella fue el futbolista que despertó mayor interés entre el público, seguido de Ferrán Torres, el autor del gol que le dio la Copa del Mundo a España en la final ante Argentina.",
-        "Claro que lo más buscado en Google España este año no se ha limitado a nombres propios o a eventos puntuales. Las consultas de la gente también se volcaron hacia cuestiones bastante más llamativas, varias de ellas vinculadas con las tendencias virales de TikTok e Instagram. A continuación, algunos de los ejemplos más notorios:"
-      ],
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/El-Ano-en-Busquedas-2026-scaled.jpg?fit=1024%2C576&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "publicada": "2026-12-09T08:00:00+00:00",
-      "minutos": 2,
-      "etiquetas": [
-        "Google",
-        "búsquedas",
-        "España"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "1789053a99e6",
-      "tema": "mkt",
-      "fuente": "Marketing4eCommerce",
-      "url": "https://marketing4ecommerce.net/compradores-abandonaria-una-compra-si-no-encontrase-su-metodo-de-pago-preferido/",
-      "idioma_original": "es",
-      "titulo": "El 62% de los compradores abandonaría una compra si no encuentra su método de pago preferido",
-      "resumen": [
-        "Según el informe de tendencias de comercio electrónico 2026 de DHL, el 62% de los compradores dejaría una compra sin su método de pago preferido.",
-        "Solo el 45% de las empresas ve ese factor como un motivo clave de abandono del carrito.",
-        "Las tarjetas dominan, con el 76% de uso, seguidas por las billeteras digitales (58%); las criptomonedas las usa el 13%."
-      ],
-      "texto": [
-        "Cada vez tenemos más métodos de pago a nuestra disposición para comprar online. Opciones cada vez más diversas, con particularidades que cambian de un mercado a otro y que dibujan un panorama tan interesante como complejo.",
-        "Según el informe 2026 E-Commerce Trends Report de DHL, los compradores utilizan una media de cuatro métodos de pago distintos, mientras que las empresas ofrecen un promedio de siete opciones diferentes a sus clientes. En cualquier caso, ofrecer más métodos de pago no garantiza necesariamente mejores resultados para un eCommerce: la clave está en conocer las preferencias de los consumidores de cada mercado y adaptar las opciones disponibles a sus necesidades. Ofrecer muchas alternativas sirve de poco si entre ellas no está la que el cliente quiere utilizar.",
-        "En cualquier caso, las diferencias sobre cómo se ve el papel de los métodos de pago en el proceso de compra no termina aquí: aunque ambos grupos coinciden en que la fase de pago es relevante, su percepción sobre el impacto en el abandono de carritos durante el proceso de compra, difiere: el 62% de los compradores explica que abandonaría una compra si no encontrase su método de pago preferido, pero solo el 45% de las empresas identifica este factor como un motivo clave de abandono.",
-        "Asimismo, el 17% de los consumidores afirma que disponer de más opciones les habría animado a completar su compra, frente al 26% de los comercios que considera que ampliar el abanico de pagos mejora la conversión en sus plataformas.",
-        "Al analizar las preferencias globales, el estudio muestra que los métodos tradicionales y consolidados lideran tanto en uso por parte de los consumidores como en implementación empresarial.",
-        "Las clásicas tarjetas son, por méritos propios, el método dominante a nivel mundial, utilizadas actualmente por el 76% de los compradores y ofrecidas como medio de pago por el 88% de los negocios. Entre los consumidores que todavía no las usan, el 14% dice estar considerando hacerlo próximamente.",
-        "En cuanto a nombres, a escala global destacan, como no, Visa (64%) y Mastercard (57%), aunque hay proveedores locales dominan en mercados específicos, como UnionPay en China (75%), Bancontact en Bélgica (61%), RuPay en India (52%) o Verve en Nigeria (49%). Otros proveedores no tienen una posición tan dominante, pero son igualmente relevantes en sus mercados, como sucede con Elo en Brasil (23%), Bancomat en Italia (16%), Cartes Bancaires en Francia (15%).",
-        "Además, hay proveedores que tienen amplia presencia en más de un mercado al margen de Visa y Mastercard, como American Express (China, Estados Unidos, Alemania) o Maestro (Países Bajos, Bélgica y Austria).",
-        "Pero como decíamos al principio, hay mucha vida más allá de las tarjetas de crédito a la hora de elegir cómo pagar nuestras compras online. Así, por ejemplo, las wallets son utilizadas por el 58% de los usuarios, mientras que el 74% de los comercios ya las acepta. Curiosamente, el tercer método de pago más popular son las tarjetas regalo y puntos de fidelización: las tarjetas regalo son usadas por el 47% de los consumidores, mientras que los puntos de recompensa alcanzan el 46% de uso.",
-        "El añejo pago contra reembolso sigue siendo muy utilizado a nivel global: más de un tercio de los compradores (35%) lo usa habitualmente, con especial foco en regiones como Oriente Medio y Norte de África con un 73% de implantación y Asia-Pacífico con un 69%, destacando especialmente en Marruecos (74%), Tailandia (70%) y Emiratos Árabes Unidos (64%).",
-        "Entre las alternativas que todavía tienen margen para crecer destaca el pago aplazado o BNPL, utilizado por el 28% de los compradores, aunque ya lo ofrece el 48% de las empresas. También gana presencia la autenticación biométrica, que permite autorizar pagos mediante sistemas como el reconocimiento facial o las huellas dactilares: el 24% de los compradores la utiliza y el 33% de los negocios la ofrece.",
-        "En el extremo opuesto se sitúan las criptomonedas, que siguen bastante lejos de convertirse en una opción mayoritaria: actualmente las utiliza el 13% de los compradores, mientras que el 58% ni siquiera contempla hacerlo. Por parte de las empresas, el 26% ya las acepta y otro 40% se plantea incorporarlas, aunque DHL recoge previsiones de que su adopción podría acercarse al 30% en 2030."
-      ],
-      "imagen": "https://marketing4ecommerce.net/wp-content/uploads/2026/11/metodos-de-pago-ecommerce-1-1024x614.jpg",
-      "publicada": "2026-12-09T07:30:50+00:00",
-      "minutos": 4,
-      "etiquetas": [
-        "comercio electrónico",
-        "pagos",
-        "conversión"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "cdda7eecaaee",
-      "tema": "tec",
-      "fuente": "Hipertextual",
-      "url": "https://hipertextual.com/tecnologia/kodak-revive-microfilm-preservacion-documentos-ciberataques/",
-      "idioma_original": "es",
-      "titulo": "Kodak vuelve a fabricar microfilm para preservar archivos durante siglos",
-      "resumen": [
-        "Kodak anunció que volverá a fabricar microfilm, un soporte analógico para guardar documentos a largo plazo.",
-        "La empresa dice que lo pidieron organizaciones que buscan proteger su información de ciberataques y pérdidas de datos.",
-        "El nuevo microfilm promete conservar información hasta 500 años y se venderá a partir de 2027."
-      ],
-      "texto": [
-        "Kodak ha anunciado que resucitará una de sus tecnologías más antiguas para preservar nuestros datos en la era de la IA. La compañía fabricará de nuevo el microfilm, un soporte fotográfico diseñado para almacenar documentos y otros materiales. Debido a que los datos se guardan en películas analógicas, los usuarios pueden estar seguros de que no se perderán por culpa de una filtración.",
-        "De acuerdo con un comunicado de prensa, Kodak anunció el regreso del microfilm con una nueva línea de productos enfocada a preservar documentos a largo plazo. El gigante fotográfico reveló que tomó la decisión debido al interés de organizaciones que buscan blindar su información con métodos inmunes a ciberataques o pérdidas de datos. Kodak afirma que empresas, gobiernos, universidades, bibliotecas y otras instituciones están adoptando estrategias híbridas de conservación, las cuales combinan archivos digitales con soportes analógicos.",
-        "Kodak, que fue una de las pioneras en la comercialización del microfilm a gran escala hace casi un siglo, considera que esta tecnología sigue siendo relevante. Según la empresa, los documentos almacenados no se pueden alterar ni eliminar mediante ransomware y otros ataques. A esto se suma que el acceso siempre está a la mano, ya que no dependen de actualizaciones de software, hardware o suministro constante de energía.",
-        "El nuevo microfilm que venderá Kodak está diseñado para conservar información durante hasta 500 años, siempre y cuando se procese y almacene bajo los estándares archivísticos adecuados. Kodak usará una emulsión de gelatina y plata, la cual se combina con una base de poliéster KODAK ESTAR que ofrece durabilidad y buena calidad de imagen.",
-        "El microfilm fue uno de los formatos más populares del siglo XX para almacenar documentos. Antes de la llegada del ordenador y el escáner, el microfilm era el formato ideal para almacenar periódicos, registros y otros materiales en una versión reducida de su tamaño original. La información se graba en una película fotográfica que puede consultarse mediante lectores especiales que amplían las imágenes para hacerlas legibles.",
-        "Uno de sus grandes hitos ocurrió durante las décadas de 1930 y 1940, cuando las bibliotecas, gobiernos y empresas comenzaron a usarlo para conservar la documentación. El espacio físico necesario para almacenar documentos y archivos ya no fue necesario, ya que el microfilm simplificó todo.",
-        "Con la llegada de los ordenadores y los discos duros, todo parecía que terminaría para esta tecnología, pero no fue así. El microfilm se convirtió en una de las soluciones más fiables para el archivado permanente para muchas instituciones. Al ser un medio analógico, las películas son inmunes a los ciberataques y problemas derivados de la obsolescencia tecnológica, razón por la cual muchos lo prefieren como una capa de seguridad adicional para los documentos más valiosos.",
-        "Kodak confirmó que los nuevos microfilms comenzarán a venderse a partir de 2027. Entre ellos se encuentran el Camera Negative Microfilm 1461, disponible en formatos de 16 mm x 30,5 metros, 35 mm x 30,5 metros y 35 mm x 274,32 metros; el Duplicating Microfilm 2462, en versiones de 16 mm y 35 mm de 305 metros; el Direct Duplicating Microfilm 2468, también en formatos de 16 mm y 35 mm de 305 metros; y el Document Archiving Microfilm 1433, con formato de 16 mm x 30,5 metros."
-      ],
-      "imagen": "https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2026/12/rollo-pelicula-microfilm.jpg?fit=1024%2C683&amp;quality=70&amp;strip=all&amp;ssl=1",
-      "publicada": "2026-12-09T18:02:04+00:00",
-      "minutos": 3,
-      "etiquetas": [
-        "Kodak",
-        "archivos",
-        "microfilm"
-      ],
-      "grupo": [
-        {
-          "fuente": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-          "publicada": "2026-12-09T17:57:19+00:00"
-        },
-        {
-          "fuente": "Hacker News (más de 200 puntos)",
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-          "publicada": "2026-12-09T05:08:06+00:00"
-        }
-      ],
-      "breve": false
-    },
-    {
-      "id": "05cea0677172",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "idioma_original": "en",
-      "titulo": "Google lanza su agente Gemini para el trabajo y los agentes personalizados «Minis»",
-      "resumen": [
-        "Google empieza a desplegar en todo el mundo el agente Gemini, que hace tareas dentro de Workspace y servicios como Slack.",
-        "El agente funciona en la nube y puede usar el correo, los documentos y el calendario para resolver pedidos.",
-        "Además, se podrán crear «Minis», agentes con funciones y límites propios para uso personal o de equipo."
-      ],
-      "texto": [
-        "Google empieza a desplegar en todo el mundo el agente Gemini, un agente de IA orientado al trabajo que puede hacer tareas dentro de los productos de Google Workspace y de otros servicios conectados, como Slack. Además, anunció que se podrán crear agentes de IA especializados llamados «Minis», para uso individual o de equipo.",
-        "El agente Gemini funciona en la nube, así que se le puede encargar una tarea desde un dispositivo y revisar el resultado en otro. Como está conectado a Google Workspace, puede tomar información del correo, los documentos y el calendario para resolver tareas y ayudar a mantener el orden. Con los Minis se pueden crear agentes con funciones y límites definidos: por ejemplo, etiquetar en Google Chat a un Mini de equipo (que tiene su propia cuenta de Workspace) para que ayude a redactar listas de control, o mencionar a un Mini en un comentario de un documento de Google y ver cómo propone texto nuevo en tiempo real.",
-        "Según Google, el agente Gemini fue «diseñado desde cero» para su nuevo modelo Gemini 4 Neon, pero también puede usar otros modelos de Gemini y modelos de otras empresas. Ya admite Claude Opus 5.5 y Sonnet 5.5, y el soporte para modelos de OpenAI llegará en versión preliminar la semana próxima.",
-        "Google empieza a desplegar el agente Gemini desde hoy, de forma escalonada en todo el mundo. Los Minis llegan primero en versión preliminar, empezando por los de equipo; la empresa dice que los Minis personales y la «colaboración entre varios usuarios» para los Minis de equipo «en Chat, Docs y el correo» estarán disponibles en las próximas semanas."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-09T09:30:00-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "Google",
-        "agentes de IA",
-        "Workspace"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "6de4709edc95",
-      "tema": "ia",
-      "fuente": "The Verge · IA",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "idioma_original": "en",
-      "titulo": "La gobernadora de Nueva York anuncia más de 500 reformas detectadas con ayuda de IA",
-      "resumen": [
-        "Kathy Hochul presentó 516 cambios regulatorios en 42 agencias estatales para eliminar reglas y tasas que considera obsoletas.",
-        "El gobierno usó IA para revisar los 18 millones de palabras de las leyes y normas del estado, y luego expertos revisaron las propuestas.",
-        "No está claro cuántas de las recomendaciones finales salieron de la IA y cuántas de las personas."
-      ],
-      "texto": [
-        "La gobernadora de Nueva York, Kathy Hochul, anunció el miércoles cientos de reformas y cambios regulatorios en decenas de agencias estatales, como parte de un amplio esfuerzo por reducir la burocracia con inteligencia artificial, y anticipó que vendrán más cambios.",
-        "En un borrador compartido con The Verge, la oficina de Hochul detalló 516 cambios regulatorios propuestos en 42 agencias estatales —entre ellas los departamentos de Estado, Salud, Trabajo, Transporte y Servicios Financieros, además de la comisión estatal de juegos de azar y la oficina de gestión del cannabis— dirigidos a lo que describe como reglas obsoletas y tasas excesivas.",
-        "Entre los requisitos anticuados que se modernizarán están las normas que exigen fotos en papel para las licencias de cambio de cheques, los estándares de aseo personal para ciertos empleados estatales, la comparecencia en persona para apelar multas de estacionamiento en los campus de la Universidad Estatal de Nueva York y el uso del telégrafo para notificar a las agencias estatales. El plan también apunta a decenas de tasas anacrónicas, como los cargos por fabricar o vender postres helados, solicitar licencias, copiar guías telefónicas y obtener licencias de cultivo de cannabis.",
-        "Los funcionarios usaron IA para revisar los 18 millones de palabras de las leyes y regulaciones de Nueva York y marcar posibles cambios, que luego los expertos de cada agencia revisaron y ampliaron. No está claro cuántas de las recomendaciones finales surgieron de la IA y cuántas de los expertos humanos, ni cuántas sugerencias generadas por IA se descartaron.",
-        "La administración describe el trabajo como «el esfuerzo estatal más amplio del país para revisar sistemáticamente las regulaciones obsoletas y mejorar la eficiencia del gobierno». Dijo que «en los próximos meses» se propondrán más reformas, centradas en «informes obligatorios y juntas, comisiones y consejos».",
-        "«Mi administración está totalmente enfocada en cómo hacer de Nueva York un lugar mejor para todos los que viven aquí. Y como vivimos en el siglo XXI, le pedí a mi equipo que usara la tecnología actual para modernizar el gobierno como nunca antes», dijo Hochul. «Al aprovechar herramientas de IA líderes en el país para apoyar la experiencia humana, estamos tomando medidas concretas para facilitarles la vida a las empresas, a los referentes comunitarios y a los neoyorquinos de a pie».",
-        "El impulso con ayuda de la IA es parte de un «reinicio regulatorio» que Hochul anunció en julio. Muestra el equilibrio cada vez más delicado que enfrentan los legisladores al usar la IA para agilizar el gobierno mientras intentan regular la tecnología y mantener el control humano. En los últimos meses, Hochul también firmó una moratoria a los nuevos centros de datos en el estado y prohibió los juguetes con chatbots de IA para niños."
-      ],
-      "imagen": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "publicada": "2026-12-09T07:00:00-05:00",
-      "minutos": 2,
-      "etiquetas": [
-        "IA",
-        "gobierno",
-        "regulación"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "b098f669c844",
-      "tema": "ia",
-      "fuente": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "idioma_original": "en",
-      "titulo": "Un informe pronosticó una catástrofe por la IA para 2030: cómo vienen sus predicciones",
-      "resumen": [
-        "«AI 2027», publicado en abril de 2025 por el AI Futures Project, imaginó con mucho detalle cómo avanzaría la IA, con un final posible de extinción humana.",
-        "Según el análisis de MIT Technology Review, acertó bastante en los números: ingresos de los laboratorios, consumo de energía, gasto en centros de datos y capacidades de programación y hackeo.",
-        "Fue menos preciso al anticipar los efectos sociales, económicos y regulatorios, como reconoce su autor principal, Daniel Kokotajlo."
-      ],
-      "texto": [],
-      "imagen": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
-      "publicada": "2026-12-09T14:54:05+00:00",
-      "minutos": 7,
-      "etiquetas": [
-        "IA",
-        "pronósticos",
-        "seguridad"
-      ],
-      "grupo": [],
-      "breve": false
-    },
-    {
-      "id": "5d93c3fbfd5a",
-      "tema": "tec",
-      "fuente": "Ars Technica",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "idioma_original": "en",
-      "titulo": "Un píxel de seguimiento en Backblaze enviaba a LinkedIn los nombres de los archivos de los usuarios",
-      "resumen": [
-        "Backblaze dice que quitó de su servicio de almacenamiento B2 una herramienta de seguimiento que enviaba metadatos de archivos a LinkedIn.",
-        "El investigador de seguridad Simon Fondrie-Teitler mostró que, al hacer clic en un archivo, se mandaba su nombre y datos sobre su carga.",
-        "El director ejecutivo, Gleb Budman, dijo que la herramienta de terceros se retiró de las secciones de la web que requieren iniciar sesión."
-      ],
-      "texto": [],
-      "imagen": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2213358269-1024x648.jpg",
-      "publicada": "2026-12-09T19:24:38+00:00",
-      "minutos": 1,
-      "etiquetas": [
-        "privacidad",
-        "rastreo",
-        "nube"
       ],
       "grupo": [],
       "breve": false
