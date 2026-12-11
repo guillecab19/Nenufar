@@ -24,6 +24,7 @@ export type Libro = {
 const BASE = 'nenufar-libros';
 const LIBROS = 'libros';
 const ARCHIVOS = 'archivos';
+const AUDIO = 'audio'; // audiolibros: tramos de audio y su índice de tiempos
 
 export const hayBiblioteca = () => typeof window !== 'undefined' && typeof indexedDB !== 'undefined';
 
@@ -31,11 +32,12 @@ let conexion: Promise<IDBDatabase> | null = null;
 function abrir(): Promise<IDBDatabase> {
   if (!conexion) {
     conexion = new Promise((resolver, fallar) => {
-      const pedido = indexedDB.open(BASE, 1);
+      const pedido = indexedDB.open(BASE, 2);
       pedido.onupgradeneeded = () => {
         const db = pedido.result;
         if (!db.objectStoreNames.contains(LIBROS)) db.createObjectStore(LIBROS, { keyPath: 'id' });
         if (!db.objectStoreNames.contains(ARCHIVOS)) db.createObjectStore(ARCHIVOS);
+        if (!db.objectStoreNames.contains(AUDIO)) db.createObjectStore(AUDIO);
       };
       pedido.onsuccess = () => resolver(pedido.result);
       pedido.onerror = () => {
@@ -86,9 +88,10 @@ export async function actualizarLibro(id: string, cambio: Partial<Libro>) {
 
 export async function borrarLibro(id: string) {
   const db = await abrir();
-  const tx = db.transaction([LIBROS, ARCHIVOS], 'readwrite');
+  const tx = db.transaction([LIBROS, ARCHIVOS, AUDIO], 'readwrite');
   tx.objectStore(LIBROS).delete(id);
   tx.objectStore(ARCHIVOS).delete(id);
+  tx.objectStore(AUDIO).delete(IDBKeyRange.bound(`${id}|`, `${id}|\uffff`)); // su audiolibro también
   await new Promise<void>((resolver, fallar) => {
     tx.oncomplete = () => resolver();
     tx.onerror = () => fallar(tx.error);
@@ -118,4 +121,23 @@ export function elegirArchivo(): Promise<File | null> {
     document.body.appendChild(entrada);
     entrada.click();
   });
+}
+
+// ——— Audio de los audiolibros ———
+// Claves: "libro|voz|capítulo" para el índice y "libro|voz|capítulo|tramo" para el audio.
+
+export async function audioLeer<T>(clave: string): Promise<T | null> {
+  const db = await abrir();
+  return ((await hecho(db.transaction(AUDIO).objectStore(AUDIO).get(clave))) as T) ?? null;
+}
+
+export async function audioGuardar(clave: string, valor: unknown) {
+  const db = await abrir();
+  await hecho(db.transaction(AUDIO, 'readwrite').objectStore(AUDIO).put(valor, clave));
+}
+
+// Borra todo lo que empieza con un prefijo (un capítulo, o un libro entero)
+export async function audioBorrar(prefijo: string, exacta = false) {
+  const db = await abrir();
+  await hecho(db.transaction(AUDIO, 'readwrite').objectStore(AUDIO).delete(exacta ? prefijo : IDBKeyRange.bound(prefijo, prefijo + '\uffff')));
 }

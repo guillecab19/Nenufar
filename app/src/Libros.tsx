@@ -7,6 +7,7 @@ import { actualizarLibro, archivoDe, borrarLibro, elegirArchivo, guardarLibro, h
 import { TAM_LETRA } from './datos';
 import { Boton, Icono, vibrar, Vidrio } from './piezas';
 import { color, fuente } from './tema';
+import { Audiolibro, hayAudiolibro, hojasDe, Info } from './audiolibro';
 import { hayVoz, useVoz } from './voz';
 
 export type ModoLibro = 'paginas' | 'scroll';
@@ -369,8 +370,8 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   const [tocado, setTocado] = useState<string | null>(null); // resaltado tocado, para poder quitarlo
   const lugarRef = useRef(lugar);
   lugarRef.current = lugar;
-  const acciones = useRef({ onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (_el: HTMLElement): boolean => false, saltarCapitulo: (_p: number) => {} });
-  acciones.current = { onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (el) => tocarParrafo(el), saltarCapitulo: (p) => saltarCapitulo(p) };
+  const acciones = useRef({ onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (_el: HTMLElement): boolean => false, saltarCapitulo: (_p: number) => {}, aMano: () => {} });
+  acciones.current = { onCerrar, setControles, setSeleccion, setTocado, tocarParrafo: (el) => tocarParrafo(el), saltarCapitulo: (p) => saltarCapitulo(p), aMano: () => (manual.current = Date.now()) };
   const resaltadosRef = useRef(resaltados);
   resaltadosRef.current = resaltados;
   const dy = useRef(new Animated.Value(0)).current;
@@ -387,29 +388,165 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   const vozRef = useRef(voz);
   vozRef.current = voz;
 
-  const sacarResaltadoVoz = () => bloques.current.forEach((b) => b.classList?.remove('nf-sonando'));
+  const sacarResaltadoVoz = () => {
+    bloques.current.forEach((b) => b.classList?.remove('nf-sonando'));
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    motor.current?.vista?.getContents?.().forEach((c: any) => c.document?.querySelectorAll('.nf-sonando').forEach((e: Element) => e.classList.remove('nf-sonando')));
+  };
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const contenido = (): any => motor.current?.vista?.getContents?.()[0];
+  const seccionVisible = (): number => motor.current?.vista?.location?.start?.index ?? -1;
+
+  // Primer párrafo que se ve en la página actual
+  const primeraHojaVisible = (hojas: HTMLElement[]): number => {
+    const c = contenido();
+    if (!c || !lugarRef.current.cfi) return 0;
+    try {
+      const nodo = c.range(lugarRef.current.cfi).startContainer as Node;
+      return Math.max(0, hojas.findIndex((el) => el.contains(nodo) || !!(el.compareDocumentPosition(nodo) & Node.DOCUMENT_POSITION_PRECEDING)));
+    } catch {
+      return 0;
+    }
+  };
 
   // Párrafos del capítulo que se ve, desde la página actual (o desde el principio)
   const tomarParrafos = (desdeElPrincipio = false): string[] => {
-    const c = motor.current?.vista?.getContents?.()[0];
+    const c = contenido();
     if (!c) return [];
-    const doc: Document = c.document;
-    const hojas = (Array.from(doc.body.querySelectorAll(BLOQUES)) as HTMLElement[]).filter((el) => !el.querySelector(BLOQUES) && limpio(el.textContent));
-    let desde = 0;
-    if (!desdeElPrincipio && lugarRef.current.cfi) {
-      try {
-        const nodo = c.range(lugarRef.current.cfi).startContainer as Node;
-        desde = Math.max(0, hojas.findIndex((el) => el.contains(nodo) || !!(el.compareDocumentPosition(nodo) & Node.DOCUMENT_POSITION_PRECEDING)));
-      } catch {
-        desde = 0;
-      }
-    }
+    const hojas = hojasDe(c.document);
+    const desde = desdeElPrincipio ? 0 : primeraHojaVisible(hojas);
     sacarResaltadoVoz();
     bloques.current = hojas.slice(desde);
     return bloques.current.map((el) => limpio(el.textContent));
   };
 
+  // ——— Audiolibro: con una voz natural, el audio se arma por adelantado y suena continuo ———
+  const conAudiolibro = hayAudiolibro(vozId);
+  const libroAudio = useRef<Audiolibro | null>(null);
+  const [info, setInfo] = useState<Info | null>(null);
+  const infoRef = useRef<Info | null>(null);
+  const mostrada = useRef<Info | null>(null);
+  const manual = useRef(0); // cuándo moviste la página a mano: la voz no te arrastra por unos segundos
+  const siguiendo = useRef(false);
+
+  const audiolibro = (): Audiolibro | null => {
+    const m = motor.current;
+    if (!m) return null;
+    if (!libroAudio.current) {
+      const a = new Audiolibro(libro.id, vozId, m.libro, libro.titulo, libro.autor, {
+        alCambiar: (i) => {
+          infoRef.current = i;
+          const v = mostrada.current;
+          // La pantalla se actualiza solo si cambió algo que se ve
+          if (
+            !v || v.estado !== i.estado || v.bloque !== i.bloque || v.caracter !== i.caracter || v.seccion !== i.seccion || v.aviso !== i.aviso || v.progreso !== i.progreso ||
+            Math.abs(v.tiempo - i.tiempo) >= 0.5 || Math.abs(v.duracion - i.duracion) >= 1 || Math.abs(v.listoHasta - i.listoHasta) >= 1 || v.estimada !== i.estimada
+          ) {
+            mostrada.current = i;
+            setInfo(i);
+          }
+        },
+        alCapitulo: (s) => void mostrarCapituloQueSuena(s),
+      });
+      a.setVelocidad(velocidad);
+      libroAudio.current = a;
+    }
+    return libroAudio.current;
+  };
+
+  const escucharAudio = () => {
+    const a = audiolibro();
+    if (!a) return;
+    const i = infoRef.current;
+    if (i && i.estado !== 'quieto') return a.alternar();
+    const c = contenido();
+    const s = seccionVisible();
+    if (!c || s < 0) return;
+    manual.current = 0;
+    a.capitulo = lugarRef.current.capitulo;
+    void a.escucharDesdeBloque(s, primeraHojaVisible(hojasDe(c.document)));
+  };
+
+  // Terminó un capítulo y empezó el siguiente: el lector lo muestra (salvo que estés hojeando otra parte)
+  const mostrarCapituloQueSuena = async (s: number) => {
+    const m = motor.current;
+    const sec = m?.libro.spine.get(s);
+    if (!m || !sec || Date.now() - manual.current < 8000) return;
+    await m.vista.display(sec.href);
+    seguirVoz();
+  };
+
+  // Un rango de un carácter, en el punto del párrafo donde empieza la frase que suena
+  const puntoEn = (el: HTMLElement, caracter: number): Range | null => {
+    const doc = el.ownerDocument;
+    const w = doc.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    let cuenta = 0;
+    let primero = true;
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      const crudo = n.textContent ?? '';
+      let t = crudo.replace(/\s+/g, ' ');
+      if (primero) t = t.replace(/^ /, '');
+      if (t) primero = false;
+      if (cuenta + t.length > caracter) {
+        const r = doc.createRange();
+        const o = Math.max(0, Math.min(crudo.length - 1, caracter - cuenta));
+        r.setStart(n, o);
+        r.setEnd(n, Math.min(crudo.length, o + 1));
+        return r;
+      }
+      cuenta += t.length;
+    }
+    return null;
+  };
+
+  // Marca el párrafo que suena y, si la frase quedó fuera de la pantalla, la pagina la acompaña
+  const seguirVoz = async () => {
+    const i = infoRef.current;
+    const c = contenido();
+    sacarResaltadoVoz();
+    if (!i || i.estado === 'quieto' || !c || seccionVisible() !== i.seccion) return;
+    const el = hojasDe(c.document)[i.bloque];
+    if (!el) return;
+    el.classList.add('nf-sonando');
+    if (libroAudio.current) libroAudio.current.capitulo = lugarRef.current.capitulo;
+    if (siguiendo.current || Date.now() - manual.current < 8000) return;
+    const r = puntoEn(el, i.caracter);
+    const marco = el.ownerDocument.defaultView?.frameElement?.getBoundingClientRect();
+    if (!r || !marco) return;
+    siguiendo.current = true;
+    try {
+      if (modoRef.current === 'paginas') {
+        const v = motor.current?.vista;
+        const lado = () => {
+          const x = (el.ownerDocument.defaultView?.frameElement?.getBoundingClientRect().left ?? 0) + r.getBoundingClientRect().left;
+          return x < 0 ? -1 : x > window.innerWidth - 4 ? 1 : 0;
+        };
+        // Lejos (por ejemplo, después de adelantar): primero al principio del párrafo
+        if (Math.abs(marco.left + r.getBoundingClientRect().left) > window.innerWidth * 3) await v?.display(c.cfiFromRange(r));
+        for (let n = 0, d = lado(); d !== 0 && n < 8 && seccionVisible() === i.seccion; n++, d = lado()) await (d > 0 ? v?.next() : v?.prev());
+      } else {
+        const y = marco.top + r.getBoundingClientRect().top;
+        if (y < 90 || y > window.innerHeight * 0.66) {
+          let caja: HTMLElement | null = (el.ownerDocument.defaultView?.frameElement as HTMLElement | null)?.parentElement ?? null;
+          while (caja && !(caja.scrollHeight > caja.clientHeight + 4 && /(auto|scroll)/.test(getComputedStyle(caja).overflowY))) caja = caja.parentElement;
+          if (caja) caja.scrollBy({ top: y - window.innerHeight * 0.3, behavior: 'smooth' });
+          else el.scrollIntoView({ block: 'start', behavior: 'smooth' });
+        }
+      }
+    } catch {
+      // nada
+    } finally {
+      siguiendo.current = false;
+    }
+  };
+  useEffect(() => {
+    void seguirVoz();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [info?.bloque, info?.caracter, info?.seccion, info?.estado === 'quieto', lugar.cfi]);
+  useEffect(() => libroAudio.current?.setVelocidad(velocidad), [velocidad]);
+
   const escuchar = () => {
+    if (conAudiolibro) return escucharAudio();
     if (voz.estado !== 'quieto') return voz.alternar();
     const lista = tomarParrafos();
     if (!lista.length) return;
@@ -418,6 +555,20 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   };
   // Mientras suena, tocar un párrafo lee desde ahí. Devuelve true si lo usó.
   const tocarParrafo = (el: HTMLElement): boolean => {
+    if (libroAudio.current) {
+      const i = infoRef.current;
+      if (!i || i.estado === 'quieto') return false;
+      const bloque = el.closest?.(BLOQUES) as HTMLElement | null;
+      if (!bloque) return false;
+      const hojas = hojasDe(el.ownerDocument);
+      let k = hojas.indexOf(bloque);
+      if (k < 0) k = hojas.findIndex((h) => bloque.contains(h));
+      if (k < 0) return false;
+      vibrar();
+      manual.current = 0;
+      void libroAudio.current.escucharDesdeBloque(seccionVisible(), k);
+      return true;
+    }
     if (vozRef.current.estado === 'quieto') return false;
     const bloque = el.closest?.(BLOQUES) as HTMLElement | null;
     if (!bloque) return false;
@@ -438,6 +589,7 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   const dejarDeEscuchar = useCallback(() => {
     leyendo.current = false;
     vozRef.current.detener();
+    libroAudio.current?.detener();
     sacarResaltadoVoz();
   }, []);
 
@@ -593,6 +745,7 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
             if (Math.abs(gx) > 40 && Math.abs(gx) > Math.abs(gy) * 1.2 && e.timeStamp - t0 < 900) {
               deslizo = true;
               vibrar();
+              acciones.current.aMano();
               return gx < 0 ? vista.next() : vista.prev();
             }
             if (gy > 90 && gy > Math.abs(gx) * 1.5) {
@@ -612,8 +765,8 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
             const marco = contenido.window.frameElement?.getBoundingClientRect();
             const x = (marco?.left ?? 0) + e.clientX;
             const ancho = window.innerWidth;
-            if (modoRef.current === 'paginas' && x < ancho * 0.2) return vista.prev();
-            if (modoRef.current === 'paginas' && x > ancho * 0.8) return vista.next();
+            if (modoRef.current === 'paginas' && x < ancho * 0.2) return acciones.current.aMano(), vista.prev();
+            if (modoRef.current === 'paginas' && x > ancho * 0.8) return acciones.current.aMano(), vista.next();
             if (acciones.current.tocarParrafo(blanco)) return;
             acciones.current.setTocado(null);
             acciones.current.setControles((c) => !c);
@@ -682,6 +835,11 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
     return () => {
       vivo = false;
       dejarDeEscuchar();
+      libroAudio.current?.cerrar();
+      libroAudio.current = null;
+      infoRef.current = null;
+      mostrada.current = null;
+      setInfo(null);
       guardar();
       motor.current?.libro?.destroy();
       motor.current = null;
@@ -739,6 +897,7 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
   };
   // En modo scroll se lee un capítulo a la vez: estos botones pasan al anterior o al siguiente
   const saltarCapitulo = (paso: number) => {
+    manual.current = Date.now();
     const m = motor.current;
     const i = m?.vista?.location?.start?.index;
     if (!m || typeof i !== 'number') return;
@@ -753,16 +912,18 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
     const v = motor.current?.vista;
     if (!v) return;
     vibrar();
+    manual.current = Date.now();
     if (modo === 'scroll') return saltarCapitulo(p);
     return p > 0 ? v.next() : v.prev();
   };
   const ir = (destino: string) => {
     setIndice(false);
+    manual.current = Date.now();
     motor.current?.vista?.display(destino);
   };
 
   const pct = Math.round(lugar.porcentaje * 100);
-  const sonando = voz.estado !== 'quieto';
+  const sonando = conAudiolibro ? !!info && info.estado !== 'quieto' : voz.estado !== 'quieto';
   const estadoVoz =
     voz.estado === 'cargando'
       ? voz.progreso > 0 && voz.progreso < 1
@@ -807,13 +968,29 @@ function LectorLibro({ libro, letra, modo, vozId, velocidad, onLetra, onModo, on
             <Pressable onPress={() => paso(1)} style={[st.costado, { right: 0, top: ins.top + 60, bottom: ins.bottom + 104 }]} accessibilityLabel="Página siguiente" />
           </>
         )}
-        {voz.aviso ? (
-          <Text style={[st.mono, { position: 'absolute', top: ins.top + 60, left: 20, right: 20, textAlign: 'center', color: color.blush }]}>{voz.aviso}</Text>
+        {(conAudiolibro ? info?.aviso : voz.aviso) ? (
+          <Text style={[st.mono, { position: 'absolute', top: ins.top + 60, left: 20, right: 20, textAlign: 'center', color: color.blush }]}>{conAudiolibro ? info?.aviso : voz.aviso}</Text>
         ) : null}
 
         {/* Barra inferior: siempre a mano. Si se escucha, el reproductor; si no, pasar página y ajustes */}
         <View style={[st.barraAbajo, { bottom: ins.bottom + 6 }]} pointerEvents="box-none">
-          {sonando ? (
+          {sonando && info && libroAudio.current ? (
+            <BarraAudio
+              info={info}
+              capitulo={lugar.capitulo}
+              lento={libroAudio.current.ritmo > 1}
+              onAlternar={escuchar}
+              onSaltar={(seg: number) => {
+                manual.current = 0;
+                void libroAudio.current?.saltar(seg);
+              }}
+              onIr={(t: number) => {
+                manual.current = 0;
+                void libroAudio.current?.irA(t);
+              }}
+              onDetener={dejarDeEscuchar}
+            />
+          ) : sonando ? (
             <View style={{ gap: 6 }}>
               <Text style={[st.mono, { textAlign: 'center', color: color.blush }]} numberOfLines={1}>
                 {estadoVoz}
@@ -982,6 +1159,75 @@ function Redondo({ icono, onPress, etiqueta, lleno, activo }: { icono: string; o
   );
 }
 
+// Reproductor del audiolibro: línea de tiempo del capítulo (con lo ya armado sombreado), −10 / +30 y pausa
+const reloj = (seg: number) => {
+  const t = Math.max(0, Math.round(seg));
+  const h = Math.floor(t / 3600);
+  const m = Math.floor((t % 3600) / 60);
+  const s = String(t % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${s}` : `${m}:${s}`;
+};
+
+type BarraAudioProps = { info: Info; capitulo: string; lento: boolean; onAlternar: () => void; onSaltar: (seg: number) => void; onIr: (t: number) => void; onDetener: () => void };
+function BarraAudio({ info, capitulo, lento, onAlternar, onSaltar, onIr, onDetener }: BarraAudioProps) {
+  const linea = useRef<React.ComponentRef<typeof View>>(null);
+  const dur = Math.max(info.duracion, 1);
+  const pos = Math.min(1, info.tiempo / dur);
+  const listo = Math.min(1, Math.max(pos, info.listoHasta / dur));
+  const preparando = info.estado === 'preparando';
+  const estado = preparando
+    ? info.progreso > 0 && info.progreso < 1
+      ? `BAJANDO LA VOZ · ${Math.round(info.progreso * 100)}%`
+      : 'ARMANDO EL AUDIO…'
+    : info.estado === 'pausa'
+      ? 'EN PAUSA'
+      : info.tiempo < 6
+        ? 'TOCÁ UN PÁRRAFO PARA ESCUCHAR DESDE AHÍ'
+        : 'ESCUCHANDO';
+  const tocarLinea = (e: { nativeEvent: unknown }) => {
+    const ev = e.nativeEvent as { pageX?: number; clientX?: number };
+    const caja = (linea.current as unknown as HTMLElement | null)?.getBoundingClientRect?.();
+    const x = ev.clientX ?? ev.pageX;
+    if (!caja || x === undefined || !caja.width) return;
+    onIr(((x - caja.left) / caja.width) * info.duracion);
+  };
+  return (
+    <View style={{ gap: 8 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 6 }}>
+        <Text style={st.tiempo}>{reloj(info.tiempo)}</Text>
+        <Pressable ref={linea} onPress={tocarLinea} hitSlop={{ top: 14, bottom: 14 }} style={st.linea} accessibilityLabel="Línea de tiempo del capítulo: tocá para ir a ese momento">
+          <View style={[st.lineaListo, { width: `${listo * 100}%` }]} />
+          <View style={[st.lineaHecho, { width: `${pos * 100}%` }]} />
+          <View style={[st.lineaPunto, { left: `${pos * 100}%` }]} />
+        </Pressable>
+        <Text style={st.tiempo}>
+          {info.estimada ? '≈' : ''}
+          {reloj(info.duracion)}
+        </Text>
+      </View>
+      <View style={{ flexDirection: 'row', gap: 12, justifyContent: 'center', alignItems: 'center' }}>
+        <Pressable onPress={() => onSaltar(-10)} style={st.boton} accessibilityLabel="Retroceder 10 segundos">
+          <Text style={st.salto}>−10</Text>
+        </Pressable>
+        <Pressable onPress={onAlternar} style={[st.boton, st.botonGrande]} accessibilityLabel={info.estado === 'sonando' ? 'Pausar' : 'Seguir escuchando'}>
+          {preparando ? <ActivityIndicator color="#2a1f1e" /> : <Icono nombre={info.estado === 'sonando' ? 'pausa' : 'play'} col="#2a1f1e" tam={24} />}
+        </Pressable>
+        <Pressable onPress={() => onSaltar(30)} style={st.boton} accessibilityLabel="Adelantar 30 segundos">
+          <Text style={st.salto}>+30</Text>
+        </Pressable>
+        <Pressable onPress={onDetener} style={st.boton} accessibilityLabel="Dejar de escuchar">
+          <Icono nombre="detener" />
+        </Pressable>
+      </View>
+      <Text style={[st.mono, { textAlign: 'center', color: color.blush, fontSize: 11 }]} numberOfLines={1}>
+        {estado}
+        {!preparando && info.estado !== 'pausa' && info.tiempo >= 6 && capitulo ? ` · ${capitulo.toUpperCase()}` : ''}
+        {preparando && lento ? ' · TU TELÉFONO VA MÁS LENTO QUE LA LECTURA' : ''}
+      </Text>
+    </View>
+  );
+}
+
 const st = StyleSheet.create({
   hola: { paddingHorizontal: 20, paddingBottom: 20 },
   mono: { fontFamily: fuente.mono, fontSize: 12, color: color.mute, letterSpacing: 0.4 },
@@ -1009,6 +1255,12 @@ const st = StyleSheet.create({
   barraAbajo: { position: 'absolute', left: 14, right: 14 },
   redondo: { width: 44, height: 44, borderRadius: 22, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: color.borde },
   boton: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(30,31,28,0.75)' },
+  salto: { fontFamily: fuente.mono, fontSize: 13, color: color.tinta },
+  tiempo: { fontFamily: fuente.mono, fontSize: 11, color: color.mute, minWidth: 40, textAlign: 'center' },
+  linea: { flex: 1, height: 4, borderRadius: 2, backgroundColor: 'rgba(255,255,255,0.12)', justifyContent: 'center' },
+  lineaListo: { position: 'absolute', left: 0, top: 0, bottom: 0, borderRadius: 2, backgroundColor: 'rgba(255,255,255,0.22)' },
+  lineaHecho: { position: 'absolute', left: 0, top: 0, bottom: 0, borderRadius: 2, backgroundColor: color.blush },
+  lineaPunto: { position: 'absolute', width: 12, height: 12, borderRadius: 6, marginLeft: -6, top: -4, backgroundColor: color.blush },
   botonGrande: { width: 52, height: 52, borderRadius: 26, backgroundColor: color.blush, borderColor: color.blush },
   costado: { position: 'absolute', width: '13%' },
   chip: { height: 34, minWidth: 52, paddingHorizontal: 14, borderRadius: 999, justifyContent: 'center', alignItems: 'center', borderWidth: 1, borderColor: color.borde, backgroundColor: 'rgba(30,31,28,0.75)' },

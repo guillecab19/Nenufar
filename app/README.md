@@ -31,7 +31,9 @@ La app de Nenúfar, hecha con Expo (React Native). Se prueba con **Expo Go** en 
   - El libro se muestra con scripts permitidos (Safari no entrega toques ni selección si no), pero antes se borra todo código que traiga el ePub
   - Elegir texto → "Resaltar" o "Preguntarle a Claude". Tocar un resaltado permite quitarlo. Índice con capítulos y resaltados
   - Recuerda dónde quedaste, con capítulo y porcentaje. Mantener apretado un libro lo borra (con "Deshacer")
-  - Escuchar (botón del parlante): lee en voz alta desde la página que se ve, con la voz elegida en Ajustes. Marca el párrafo que suena, pasa de página solo y sigue con el capítulo siguiente. Abajo aparece un reproductor: retroceder y adelantar (de a una frase, unos 10 a 15 segundos), pausa y detener. Tocar un párrafo lo lee desde ahí
+  - Escuchar (botón del parlante): lee en voz alta desde la página que se ve, con la voz elegida en Ajustes. Marca el párrafo que suena, pasa de página solo y sigue con el capítulo siguiente. Tocar un párrafo lo lee desde ahí
+  - **Modo audiolibro** (con una voz natural, Daniela o Claude): el audio se arma por adelantado en el teléfono y suena continuo, como un audiolibro. Reproductor con línea de tiempo del capítulo (tocala para ir a ese momento; lo ya armado se ve sombreado), −10 s, +30 s, pausa y detener; también desde la pantalla bloqueada y los auriculares. La página acompaña la frase que suena; si pasás de página a mano, la voz no te arrastra por unos segundos
+  - Con la voz del iPhone se lee en vivo, frase por frase, con retroceder/adelantar de a una frase
   - Marcadores: el botón de marcador guarda la página; aparecen en el índice, en la pestaña Marcadores
   - Lo que resaltás aparece en Guardados, en "De tus libros": abrir el libro en esa frase, preguntarle a Claude, compartir o sacarla de Guardados (sigue resaltada en el libro)
 - **Ajustes**: token de GitHub y estado de la edición
@@ -81,6 +83,8 @@ Las voces naturales (Daniela y Claude, unos 63 MB cada una) se copian dentro del
 Con esa última regla, las ediciones de noticias (que solo tocan `data/`) no vuelven a publicar el sitio: la app trae las notas sola desde GitHub. La edición de muestra que va dentro del sitio no lleva los textos completos, solo títulos y resúmenes, porque la dirección del sitio es pública (aunque no aparece en buscadores).
 
 **Voces naturales (Piper).** En la versión web, Ajustes ofrece voces de [Piper](https://github.com/rhasspy/piper) (código abierto, MIT): Daniela (Argentina) y Claude (México). El modelo (~63 MB) se baja una vez desde Hugging Face (repositorio oficial, con una réplica de respaldo) y queda en el teléfono; el audio se genera en el iPhone, frase por frase. El resto del motor se sirve desde el mismo sitio, en `public/voz/`: `onnxruntime-web` 1.18 (MIT) y el fonetizador de `piper-tts-web` / `piper-wasm` (MIT, con datos de espeak-ng, GPL-3.0). Si algo falla, la app dice qué archivo y por qué.
+
+**Audiolibro (`src/audiolibro.ts`).** Con una voz natural, cada capítulo se parte en tramos de ~40 segundos (unas 650 letras) que la voz arma en segundo plano (`public/voz/obrero.js`, un Web Worker; si el teléfono no lo permite, en la pantalla principal). Primero el tramo donde empezás, después los siguientes y los próximos capítulos, hasta tener ~30 minutos listos. Cada tramo se guarda en IndexedDB (`nenufar-libros`, almacén `audio`) como PCM de 16 bits, con el segundo en que empieza cada frase; entre frases hay 0,28 s de silencio y entre párrafos 0,6 s. Suena con un único `<audio>` (un WAV armado al vuelo; cuando el capítulo está completo, un solo archivo), con `MediaSession` para la pantalla bloqueada. Se borra el audio de los capítulos ya escuchados (queda el anterior). En Ajustes, "Probar la velocidad del teléfono" mide cuántos segundos tarda en armar cada segundo de voz.
 
 En la web no existen la máscara de trébol ni el pie desenfocado de las fotos; se ven un poco más simples.
 

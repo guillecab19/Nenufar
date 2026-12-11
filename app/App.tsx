@@ -43,6 +43,7 @@ import {
   traerEdicion,
   esDelDia,
 } from './src/datos';
+import { medirVelocidad } from './src/audiolibro';
 import { Detalle } from './src/Detalle';
 import { Biblioteca, Destino, FrasesGuardadas } from './src/Libros';
 import { hayVoz, listarVoces, probarVoz, VELOCIDADES, VozInfo } from './src/voz';
@@ -785,7 +786,43 @@ function VocesNaturales({ vozId, velocidad, onVoz }: { vozId: string; velocidad:
         );
       })}
       {error ? <Text style={[st.sub, { color: color.blush }]}>{error}</Text> : null}
+      {vozId.startsWith(PREFIJO) && <PruebaVelocidad vozId={vozId} />}
     </>
+  );
+}
+
+// Mide si el teléfono arma la voz natural más rápido de lo que se escucha (para los audiolibros)
+function PruebaVelocidad({ vozId }: { vozId: string }) {
+  const [estado, setEstado] = useState<'nada' | 'midiendo' | 'listo' | 'error'>('nada');
+  const [texto, setTexto] = useState('');
+  const probar = async () => {
+    setEstado('midiendo');
+    setTexto('Preparando la voz…');
+    try {
+      const r = await medirVelocidad(vozId, (p) => setTexto(p > 0 && p < 1 ? `Bajando la voz · ${Math.round(p * 100)}%` : 'Preparando la voz…'));
+      const veces = 1 / Math.max(r, 0.01);
+      setTexto(
+        r < 0.6
+          ? `Tu teléfono arma la voz ${veces.toFixed(1).replace('.', ',')} veces más rápido de lo que se escucha. Los audiolibros van a sonar sin cortes.`
+          : r < 1
+            ? `Tu teléfono arma la voz apenas más rápido de lo que se escucha. Va a andar; si notás una pausa al empezar un capítulo, esperá unos segundos.`
+            : `Tu teléfono tarda ${r.toFixed(1).replace('.', ',')} segundos en armar cada segundo de voz: más lento que la lectura. Al escuchar un libro puede haber pausas mientras arma el audio. Si te pasa seguido, hay otra forma de prepararlo (en GitHub, gratis).`,
+      );
+      setEstado('listo');
+    } catch (e) {
+      setTexto(`No pude medirlo: ${motivo(e)}.`);
+      setEstado('error');
+    }
+  };
+  return (
+    <View style={{ gap: 8, marginTop: 6 }}>
+      <Text style={st.mono}>AUDIOLIBROS</Text>
+      <Text style={st.sub}>Con una voz natural, los libros se escuchan como audiolibro: el audio se arma por adelantado en el teléfono y suena continuo. Probá si tu teléfono es lo bastante rápido.</Text>
+      <Pressable onPress={probar} disabled={estado === 'midiendo'} style={[st.chip, { alignSelf: 'flex-start' }]} accessibilityLabel="Probar la velocidad del teléfono">
+        <Text style={st.chipTxt}>{estado === 'midiendo' ? 'Midiendo…' : 'Probar la velocidad del teléfono'}</Text>
+      </Pressable>
+      {texto ? <Text style={[st.sub, estado === 'listo' || estado === 'error' ? { color: color.tinta } : null]}>{texto}</Text> : null}
+    </View>
   );
 }
 

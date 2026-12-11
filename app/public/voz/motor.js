@@ -300,3 +300,27 @@ export async function sintetizar(texto) {
   const { output } = await sesion.run(feeds);
   return aWav(output.data, config.audio.sample_rate);
 }
+
+// Igual que sintetizar, pero devuelve el audio crudo (16 bits) para armar audiolibros
+export async function sintetizarPcm(texto) {
+  if (!estado.id) throw new Error('La voz no está lista');
+  const { sesion, config } = estado;
+  const ids = await fonemas(texto.trim(), config.espeak.voice);
+  const inf = config.inference || {};
+  const feeds = {
+    input: new ort.Tensor('int64', BigInt64Array.from(ids.map(BigInt)), [1, ids.length]),
+    input_lengths: new ort.Tensor('int64', BigInt64Array.from([BigInt(ids.length)]), [1]),
+    scales: new ort.Tensor('float32', Float32Array.from([inf.noise_scale ?? 0.667, inf.length_scale ?? 1, inf.noise_w ?? 0.8]), [3]),
+  };
+  if (config.speaker_id_map && Object.keys(config.speaker_id_map).length) {
+    feeds.sid = new ort.Tensor('int64', BigInt64Array.from([0n]), [1]);
+  }
+  const { output } = await sesion.run(feeds);
+  const datos = output.data;
+  const pcm = new Int16Array(datos.length);
+  for (let i = 0; i < datos.length; i++) {
+    const s = Math.max(-1, Math.min(1, datos[i]));
+    pcm[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+  }
+  return { pcm, frecuencia: config.audio.sample_rate };
+}
